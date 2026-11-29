@@ -1,4 +1,4 @@
-name: KERNEL-COMP-01–08 reproducibility
+name: KERNEL-COMP-01–09 reproducibility
 on:
   pull_request:
     paths:
@@ -36,3 +36,5 @@ jobs:
           node research/kernel_compactification/compare_json.mjs /tmp/kc07.json research/kernel_compactification/summary_07.json
           node research/kernel_compactification/kernel_comp_08.mjs /tmp/kc08.json
           node research/kernel_compactification/compare_json.mjs /tmp/kc08.json research/kernel_compactification/summary_08.json
+          node research/kernel_compactification/kernel_comp_09.mjs /tmp/kc09.json
+          node research/kernel_compactification/compare_json.mjs /tmp/kc09.json research/kernel_compactification/summary_09.json
