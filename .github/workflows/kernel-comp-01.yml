@@ -1,0 +1,22 @@
+name: KERNEL-COMP-01 reproducibility
+on:
+  pull_request:
+    paths:
+      - 'research/kernel_compactification/**'
+      - '.github/workflows/kernel-comp-01.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  reproduce:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: |
+          node research/kernel_compactification/kernel_comp_01.mjs /tmp/kc-summary.json /tmp/kc-train.jsonl
+          cmp /tmp/kc-summary.json research/kernel_compactification/summary.json
+          cmp /tmp/kc-train.jsonl research/kernel_compactification/train.jsonl
