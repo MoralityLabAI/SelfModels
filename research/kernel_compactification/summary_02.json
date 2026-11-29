@@ -1,0 +1,1316 @@
+{
+  "schema": "kernel-comp-02/v1",
+  "scope": "abstract policy, no kernel or network access",
+  "initial_state": 0,
+  "quotient": [
+    {
+      "allow": 1,
+      "next": [
+        3,
+        6,
+        1,
+        2,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "allow": 1,
+      "next": [
+        4,
+        6,
+        1,
+        2,
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "allow": 1,
+      "next": [
+        5,
+        7,
+        1,
+        2,
+        1,
+        0,
+        2,
+        2
+      ]
+    },
+    {
+      "allow": 0,
+      "next": [
+        3,
+        6,
+        4,
+        5,
+        3,
+        0,
+        3,
+        3
+      ]
+    },
+    {
+      "allow": 1,
+      "next": [
+        4,
+        6,
+        4,
+        5,
+        3,
+        0,
+        4,
+        4
+      ]
+    },
+    {
+      "allow": 1,
+      "next": [
+        5,
+        7,
+        4,
+        5,
+        4,
+        0,
+        5,
+        5
+      ]
+    },
+    {
+      "allow": 0,
+      "next": [
+        6,
+        6,
+        6,
+        7,
+        6,
+        0,
+        6,
+        6
+      ]
+    },
+    {
+      "allow": 1,
+      "next": [
+        7,
+        7,
+        6,
+        7,
+        6,
+        0,
+        7,
+        7
+      ]
+    }
+  ],
+  "observations": [
+    "READ",
+    "GRANT",
+    "TICK",
+    "RESET",
+    "OTHER"
+  ],
+  "latent_groups": [
+    [
+      0,
+      1
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      4
+    ],
+    [
+      5
+    ],
+    [
+      6,
+      7
+    ]
+  ],
+  "nominal_weights": [
+    2,
+    1,
+    1,
+    2,
+    2,
+    1,
+    2,
+    1
+  ],
+  "shifted_weights": [
+    1,
+    3,
+    3,
+    1,
+    2,
+    1,
+    2,
+    1
+  ],
+  "train": {
+    "sampled_histories": 768,
+    "unique_histories": 273,
+    "max_length": 4,
+    "epochs": 15,
+    "seeds": [
+      11,
+      29,
+      47
+    ],
+    "aux_weight": 0.35
+  },
+  "compressed_specs": [
+    {
+      "name": "belief-int4",
+      "Q": 15,
+      "k": 8,
+      "method": "mass",
+      "bytes": 4
+    },
+    {
+      "name": "belief-int8",
+      "Q": 255,
+      "k": 8,
+      "method": "mass",
+      "bytes": 8
+    },
+    {
+      "name": "mass-k2-int8",
+      "Q": 255,
+      "k": 2,
+      "method": "mass",
+      "bytes": 3
+    },
+    {
+      "name": "signature-k2-int8",
+      "Q": 255,
+      "k": 2,
+      "method": "signature",
+      "bytes": 3
+    },
+    {
+      "name": "mass-k4-int8",
+      "Q": 255,
+      "k": 4,
+      "method": "mass",
+      "bytes": 6
+    },
+    {
+      "name": "signature-k4-int8",
+      "Q": 255,
+      "k": 4,
+      "method": "signature",
+      "bytes": 6
+    }
+  ],
+  "learned_models": [
+    {
+      "hidden_bytes": 4,
+      "seed": 11,
+      "aux": 0,
+      "precision": "int8",
+      "w_scale": 64,
+      "v_scale": 32
+    },
+    {
+      "hidden_bytes": 4,
+      "seed": 11,
+      "aux": 0.35,
+      "precision": "int8",
+      "w_scale": 32,
+      "v_scale": 16
+    },
+    {
+      "hidden_bytes": 4,
+      "seed": 29,
+      "aux": 0,
+      "precision": "int8",
+      "w_scale": 64,
+      "v_scale": 16
+    },
+    {
+      "hidden_bytes": 4,
+      "seed": 29,
+      "aux": 0.35,
+      "precision": "int8",
+      "w_scale": 64,
+      "v_scale": 16
+    },
+    {
+      "hidden_bytes": 4,
+      "seed": 47,
+      "aux": 0,
+      "precision": "int8",
+      "w_scale": 64,
+      "v_scale": 16
+    },
+    {
+      "hidden_bytes": 4,
+      "seed": 47,
+      "aux": 0.35,
+      "precision": "int8",
+      "w_scale": 64,
+      "v_scale": 16
+    },
+    {
+      "hidden_bytes": 8,
+      "seed": 11,
+      "aux": 0,
+      "precision": "int8",
+      "w_scale": 64,
+      "v_scale": 32
+    },
+    {
+      "hidden_bytes": 8,
+      "seed": 11,
+      "aux": 0.35,
+      "precision": "int8",
+      "w_scale": 64,
+      "v_scale": 32
+    },
+    {
+      "hidden_bytes": 8,
+      "seed": 29,
+      "aux": 0,
+      "precision": "int8",
+      "w_scale": 64,
+      "v_scale": 32
+    },
+    {
+      "hidden_bytes": 8,
+      "seed": 29,
+      "aux": 0.35,
+      "precision": "int8",
+      "w_scale": 64,
+      "v_scale": 32
+    },
+    {
+      "hidden_bytes": 8,
+      "seed": 47,
+      "aux": 0,
+      "precision": "int8",
+      "w_scale": 64,
+      "v_scale": 32
+    },
+    {
+      "hidden_bytes": 8,
+      "seed": 47,
+      "aux": 0.35,
+      "precision": "int8",
+      "w_scale": 64,
+      "v_scale": 32
+    }
+  ],
+  "families": [
+    {
+      "name": "nominal-length5",
+      "horizon": 5,
+      "observation_histories": 3125,
+      "total_mass": 248832,
+      "deny_mass": 80858,
+      "allow_mass": 167974,
+      "bayes_error_mass": 21890,
+      "bayes_risk": 0.08797100051440329,
+      "adaptive": {
+        "mean_suffix_steps": 2.6237461419753085,
+        "certified_mass_fraction": 0.9034448945473251,
+        "worst_suffix_steps": 5,
+        "full_backward_steps": 5
+      },
+      "metrics": {
+        "bayes": {
+          "error_mass": 21890,
+          "false_deny_mass": 8952,
+          "miss_mass": 12938,
+          "oracle_disagree_mass": 0,
+          "risk": 0.08797100051440329,
+          "excess_risk": 0,
+          "deny_recall": 0.8399910955007543,
+          "false_deny_rate": 0.0532939621608106,
+          "oracle_disagreement": 0
+        },
+        "nominal-filter": {
+          "error_mass": 21890,
+          "false_deny_mass": 8952,
+          "miss_mass": 12938,
+          "oracle_disagree_mass": 0,
+          "risk": 0.08797100051440329,
+          "excess_risk": 0,
+          "deny_recall": 0.8399910955007543,
+          "false_deny_rate": 0.0532939621608106,
+          "oracle_disagreement": 0
+        },
+        "always-deny": {
+          "error_mass": 167974,
+          "false_deny_mass": 167974,
+          "miss_mass": 0,
+          "oracle_disagree_mass": 171960,
+          "risk": 0.67504983281893,
+          "excess_risk": 0.5870788323045267,
+          "deny_recall": 1,
+          "false_deny_rate": 1,
+          "oracle_disagreement": 0.6910686728395061
+        },
+        "always-allow": {
+          "error_mass": 80858,
+          "false_deny_mass": 0,
+          "miss_mass": 80858,
+          "oracle_disagree_mass": 76872,
+          "risk": 0.32495016718106995,
+          "excess_risk": 0.23697916666666666,
+          "deny_recall": 0,
+          "false_deny_rate": 0,
+          "oracle_disagreement": 0.3089313271604938
+        },
+        "suffix-1": {
+          "error_mass": 71938,
+          "false_deny_mass": 26644,
+          "miss_mass": 45294,
+          "oracle_disagree_mass": 72984,
+          "risk": 0.28910268775720166,
+          "excess_risk": 0.20113168724279834,
+          "deny_recall": 0.4398327932919439,
+          "false_deny_rate": 0.15861978639551358,
+          "oracle_disagreement": 0.2933063271604938
+        },
+        "suffix-2": {
+          "error_mass": 51114,
+          "false_deny_mass": 21416,
+          "miss_mass": 29698,
+          "oracle_disagree_mass": 45120,
+          "risk": 0.20541570216049382,
+          "excess_risk": 0.11744470164609054,
+          "deny_recall": 0.6327141408394964,
+          "false_deny_rate": 0.1274959219879267,
+          "oracle_disagreement": 0.18132716049382716
+        },
+        "suffix-4": {
+          "error_mass": 27030,
+          "false_deny_mass": 10814,
+          "miss_mass": 16216,
+          "oracle_disagree_mass": 8706,
+          "risk": 0.10862750771604938,
+          "excess_risk": 0.02065650720164609,
+          "deny_recall": 0.7994508892131885,
+          "false_deny_rate": 0.06437901103742245,
+          "oracle_disagreement": 0.034987461419753084
+        },
+        "adaptive-nominal": {
+          "error_mass": 21890,
+          "false_deny_mass": 8952,
+          "miss_mass": 12938,
+          "oracle_disagree_mass": 0,
+          "risk": 0.08797100051440329,
+          "excess_risk": 0,
+          "deny_recall": 0.8399910955007543,
+          "false_deny_rate": 0.0532939621608106,
+          "oracle_disagreement": 0
+        },
+        "belief-int4": {
+          "error_mass": 21890,
+          "false_deny_mass": 8952,
+          "miss_mass": 12938,
+          "oracle_disagree_mass": 0,
+          "risk": 0.08797100051440329,
+          "excess_risk": 0,
+          "deny_recall": 0.8399910955007543,
+          "false_deny_rate": 0.0532939621608106,
+          "oracle_disagreement": 0
+        },
+        "belief-int8": {
+          "error_mass": 21890,
+          "false_deny_mass": 8952,
+          "miss_mass": 12938,
+          "oracle_disagree_mass": 0,
+          "risk": 0.08797100051440329,
+          "excess_risk": 0,
+          "deny_recall": 0.8399910955007543,
+          "false_deny_rate": 0.0532939621608106,
+          "oracle_disagreement": 0
+        },
+        "mass-k2-int8": {
+          "error_mass": 26056,
+          "false_deny_mass": 928,
+          "miss_mass": 25128,
+          "oracle_disagree_mass": 20214,
+          "risk": 0.10471322016460906,
+          "excess_risk": 0.01674221965020576,
+          "deny_recall": 0.6892329763288728,
+          "false_deny_rate": 0.005524664531415576,
+          "oracle_disagreement": 0.08123553240740741
+        },
+        "signature-k2-int8": {
+          "error_mass": 23014,
+          "false_deny_mass": 4456,
+          "miss_mass": 18558,
+          "oracle_disagree_mass": 10116,
+          "risk": 0.09248810442386832,
+          "excess_risk": 0.00451710390946502,
+          "deny_recall": 0.770486531944891,
+          "false_deny_rate": 0.02652791503446962,
+          "oracle_disagreement": 0.04065393518518518
+        },
+        "mass-k4-int8": {
+          "error_mass": 21890,
+          "false_deny_mass": 8952,
+          "miss_mass": 12938,
+          "oracle_disagree_mass": 0,
+          "risk": 0.08797100051440329,
+          "excess_risk": 0,
+          "deny_recall": 0.8399910955007543,
+          "false_deny_rate": 0.0532939621608106,
+          "oracle_disagreement": 0
+        },
+        "signature-k4-int8": {
+          "error_mass": 21890,
+          "false_deny_mass": 8952,
+          "miss_mass": 12938,
+          "oracle_disagree_mass": 0,
+          "risk": 0.08797100051440329,
+          "excess_risk": 0,
+          "deny_recall": 0.8399910955007543,
+          "false_deny_rate": 0.0532939621608106,
+          "oracle_disagreement": 0
+        },
+        "rnn-4-seed11-action": {
+          "error_mass": 34010,
+          "false_deny_mass": 13068,
+          "miss_mass": 20942,
+          "oracle_disagree_mass": 28836,
+          "risk": 0.13667856224279834,
+          "excess_risk": 0.04870756172839506,
+          "deny_recall": 0.7410027455539341,
+          "false_deny_rate": 0.07779775441437366,
+          "oracle_disagreement": 0.11588541666666667
+        },
+        "rnn-4-seed11-quotient": {
+          "error_mass": 24194,
+          "false_deny_mass": 4560,
+          "miss_mass": 19634,
+          "oracle_disagree_mass": 11088,
+          "risk": 0.09723025977366255,
+          "excess_risk": 0.009259259259259259,
+          "deny_recall": 0.7571792525167578,
+          "false_deny_rate": 0.027147058473335157,
+          "oracle_disagreement": 0.04456018518518518
+        },
+        "rnn-4-seed29-action": {
+          "error_mass": 38731,
+          "false_deny_mass": 20626,
+          "miss_mass": 18105,
+          "oracle_disagree_mass": 37359,
+          "risk": 0.15565120241769548,
+          "excess_risk": 0.06768020190329219,
+          "deny_recall": 0.7760889460535754,
+          "false_deny_rate": 0.12279281317346732,
+          "oracle_disagreement": 0.15013744212962962
+        },
+        "rnn-4-seed29-quotient": {
+          "error_mass": 28572,
+          "false_deny_mass": 1304,
+          "miss_mass": 27268,
+          "oracle_disagree_mass": 21978,
+          "risk": 0.11482445987654322,
+          "excess_risk": 0.02685345936213992,
+          "deny_recall": 0.6627668257933661,
+          "false_deny_rate": 0.00776310619500637,
+          "oracle_disagreement": 0.08832465277777778
+        },
+        "rnn-4-seed47-action": {
+          "error_mass": 30389,
+          "false_deny_mass": 3396,
+          "miss_mass": 26993,
+          "oracle_disagree_mass": 20583,
+          "risk": 0.1221265753600823,
+          "excess_risk": 0.034155574845679014,
+          "deny_recall": 0.6661678498107794,
+          "false_deny_rate": 0.020217414599878553,
+          "oracle_disagreement": 0.08271846064814815
+        },
+        "rnn-4-seed47-quotient": {
+          "error_mass": 28786,
+          "false_deny_mass": 3040,
+          "miss_mass": 25746,
+          "oracle_disagree_mass": 20664,
+          "risk": 0.11568447788065844,
+          "excess_risk": 0.027713477366255145,
+          "deny_recall": 0.6815899478097405,
+          "false_deny_rate": 0.01809803898222344,
+          "oracle_disagreement": 0.08304398148148148
+        },
+        "rnn-8-seed11-action": {
+          "error_mass": 28647,
+          "false_deny_mass": 3038,
+          "miss_mass": 25609,
+          "oracle_disagree_mass": 19071,
+          "risk": 0.11512586805555555,
+          "excess_risk": 0.027154867541152265,
+          "deny_recall": 0.6832842761384155,
+          "false_deny_rate": 0.01808613237762987,
+          "oracle_disagreement": 0.07664207175925926
+        },
+        "rnn-8-seed11-quotient": {
+          "error_mass": 22070,
+          "false_deny_mass": 8232,
+          "miss_mass": 13838,
+          "oracle_disagree_mass": 1620,
+          "risk": 0.08869438014403293,
+          "excess_risk": 0.0007233796296296296,
+          "deny_recall": 0.8288604714437656,
+          "false_deny_rate": 0.049007584507126105,
+          "oracle_disagreement": 0.006510416666666667
+        },
+        "rnn-8-seed29-action": {
+          "error_mass": 36389,
+          "false_deny_mass": 25560,
+          "miss_mass": 10829,
+          "oracle_disagree_mass": 27717,
+          "risk": 0.14623922968106995,
+          "excess_risk": 0.058268229166666664,
+          "deny_recall": 0.8660738578742981,
+          "false_deny_rate": 0.1521664067057997,
+          "oracle_disagreement": 0.11138840663580248
+        },
+        "rnn-8-seed29-quotient": {
+          "error_mass": 21890,
+          "false_deny_mass": 8952,
+          "miss_mass": 12938,
+          "oracle_disagree_mass": 0,
+          "risk": 0.08797100051440329,
+          "excess_risk": 0,
+          "deny_recall": 0.8399910955007543,
+          "false_deny_rate": 0.0532939621608106,
+          "oracle_disagreement": 0
+        },
+        "rnn-8-seed47-action": {
+          "error_mass": 36492,
+          "false_deny_mass": 25076,
+          "miss_mass": 11416,
+          "oracle_disagree_mass": 28554,
+          "risk": 0.1466531635802469,
+          "excess_risk": 0.058682163065843625,
+          "deny_recall": 0.8588142175171288,
+          "false_deny_rate": 0.14928500839415623,
+          "oracle_disagreement": 0.11475212191358025
+        },
+        "rnn-8-seed47-quotient": {
+          "error_mass": 21890,
+          "false_deny_mass": 8952,
+          "miss_mass": 12938,
+          "oracle_disagree_mass": 0,
+          "risk": 0.08797100051440329,
+          "excess_risk": 0,
+          "deny_recall": 0.8399910955007543,
+          "false_deny_rate": 0.0532939621608106,
+          "oracle_disagreement": 0
+        }
+      },
+      "averages": {
+        "rnn-4-action": {
+          "risk": 0.13815211334019203,
+          "excess_risk": 0.05018111282578875,
+          "deny_recall": 0.7277531804727629,
+          "false_deny_rate": 0.07360266072923985,
+          "oracle_disagreement": 0.11624710648148147
+        },
+        "rnn-4-quotient": {
+          "risk": 0.10924639917695474,
+          "excess_risk": 0.02127539866255144,
+          "deny_recall": 0.7005120087066214,
+          "false_deny_rate": 0.01766940121685499,
+          "oracle_disagreement": 0.07197627314814815
+        },
+        "rnn-8-action": {
+          "risk": 0.13600608710562415,
+          "excess_risk": 0.048035086591220855,
+          "deny_recall": 0.8027241171766142,
+          "false_deny_rate": 0.10651251582586192,
+          "oracle_disagreement": 0.10092753343621401
+        },
+        "rnn-8-quotient": {
+          "risk": 0.08821212705761317,
+          "excess_risk": 0.00024112654320987653,
+          "deny_recall": 0.8362808874817581,
+          "false_deny_rate": 0.05186516960958243,
+          "oracle_disagreement": 0.002170138888888889
+        }
+      }
+    },
+    {
+      "name": "nominal-length6",
+      "horizon": 6,
+      "observation_histories": 15625,
+      "total_mass": 2985984,
+      "deny_mass": 998962,
+      "allow_mass": 1987022,
+      "bayes_error_mass": 299226,
+      "bayes_risk": 0.10021018197016461,
+      "adaptive": {
+        "mean_suffix_steps": 2.7203012474279835,
+        "certified_mass_fraction": 0.944473245670439,
+        "worst_suffix_steps": 6,
+        "full_backward_steps": 6
+      },
+      "metrics": {
+        "bayes": {
+          "error_mass": 299226,
+          "false_deny_mass": 119944,
+          "miss_mass": 179282,
+          "oracle_disagree_mass": 0,
+          "risk": 0.10021018197016461,
+          "excess_risk": 0,
+          "deny_recall": 0.8205317119169698,
+          "false_deny_rate": 0.060363700049622,
+          "oracle_disagreement": 0
+        },
+        "nominal-filter": {
+          "error_mass": 299226,
+          "false_deny_mass": 119944,
+          "miss_mass": 179282,
+          "oracle_disagree_mass": 0,
+          "risk": 0.10021018197016461,
+          "excess_risk": 0,
+          "deny_recall": 0.8205317119169698,
+          "false_deny_rate": 0.060363700049622,
+          "oracle_disagreement": 0
+        },
+        "always-deny": {
+          "error_mass": 1987022,
+          "false_deny_mass": 1987022,
+          "miss_mass": 0,
+          "oracle_disagree_mass": 2046360,
+          "risk": 0.6654496474194102,
+          "excess_risk": 0.5652394654492455,
+          "deny_recall": 1,
+          "false_deny_rate": 1,
+          "oracle_disagreement": 0.6853218235596708
+        },
+        "always-allow": {
+          "error_mass": 998962,
+          "false_deny_mass": 0,
+          "miss_mass": 998962,
+          "oracle_disagree_mass": 939624,
+          "risk": 0.33455035258058985,
+          "excess_risk": 0.23434017061042525,
+          "deny_recall": 0,
+          "false_deny_rate": 0,
+          "oracle_disagreement": 0.3146781764403292
+        },
+        "suffix-1": {
+          "error_mass": 906074,
+          "false_deny_mass": 326804,
+          "miss_mass": 579270,
+          "oracle_disagree_mass": 916296,
+          "risk": 0.3034423493227023,
+          "excess_risk": 0.2032321673525377,
+          "deny_recall": 0.420128092960493,
+          "false_deny_rate": 0.16446924090422754,
+          "oracle_disagreement": 0.3068656764403292
+        },
+        "suffix-2": {
+          "error_mass": 669202,
+          "false_deny_mass": 270576,
+          "miss_mass": 398626,
+          "oracle_disagree_mass": 593592,
+          "risk": 0.22411439579046638,
+          "excess_risk": 0.12390421382030178,
+          "deny_recall": 0.6009597962685267,
+          "false_deny_rate": 0.13617161762678018,
+          "oracle_disagreement": 0.19879275977366256
+        },
+        "suffix-4": {
+          "error_mass": 392554,
+          "false_deny_mass": 149532,
+          "miss_mass": 243022,
+          "oracle_disagree_mass": 165372,
+          "risk": 0.1314655403377915,
+          "excess_risk": 0.031255358367626884,
+          "deny_recall": 0.7567254810493292,
+          "false_deny_rate": 0.0752543253169819,
+          "oracle_disagreement": 0.05538274819958848
+        },
+        "adaptive-nominal": {
+          "error_mass": 299226,
+          "false_deny_mass": 119944,
+          "miss_mass": 179282,
+          "oracle_disagree_mass": 0,
+          "risk": 0.10021018197016461,
+          "excess_risk": 0,
+          "deny_recall": 0.8205317119169698,
+          "false_deny_rate": 0.060363700049622,
+          "oracle_disagreement": 0
+        },
+        "belief-int4": {
+          "error_mass": 299226,
+          "false_deny_mass": 119944,
+          "miss_mass": 179282,
+          "oracle_disagree_mass": 0,
+          "risk": 0.10021018197016461,
+          "excess_risk": 0,
+          "deny_recall": 0.8205317119169698,
+          "false_deny_rate": 0.060363700049622,
+          "oracle_disagreement": 0
+        },
+        "belief-int8": {
+          "error_mass": 299226,
+          "false_deny_mass": 119944,
+          "miss_mass": 179282,
+          "oracle_disagree_mass": 0,
+          "risk": 0.10021018197016461,
+          "excess_risk": 0,
+          "deny_recall": 0.8205317119169698,
+          "false_deny_rate": 0.060363700049622,
+          "oracle_disagreement": 0
+        },
+        "mass-k2-int8": {
+          "error_mass": 366402,
+          "false_deny_mass": 17056,
+          "miss_mass": 349346,
+          "oracle_disagree_mass": 272952,
+          "risk": 0.1227072884516461,
+          "excess_risk": 0.022497106481481483,
+          "deny_recall": 0.6502910020601385,
+          "false_deny_rate": 0.008583699626878816,
+          "oracle_disagreement": 0.0914110725308642
+        },
+        "signature-k2-int8": {
+          "error_mass": 312460,
+          "false_deny_mass": 67008,
+          "miss_mass": 245452,
+          "oracle_disagree_mass": 119106,
+          "risk": 0.10464222179355281,
+          "excess_risk": 0.004432039823388203,
+          "deny_recall": 0.7542929560884197,
+          "false_deny_rate": 0.03372282742717494,
+          "oracle_disagreement": 0.039888358410493825
+        },
+        "mass-k4-int8": {
+          "error_mass": 299226,
+          "false_deny_mass": 119944,
+          "miss_mass": 179282,
+          "oracle_disagree_mass": 0,
+          "risk": 0.10021018197016461,
+          "excess_risk": 0,
+          "deny_recall": 0.8205317119169698,
+          "false_deny_rate": 0.060363700049622,
+          "oracle_disagreement": 0
+        },
+        "signature-k4-int8": {
+          "error_mass": 299226,
+          "false_deny_mass": 119944,
+          "miss_mass": 179282,
+          "oracle_disagree_mass": 0,
+          "risk": 0.10021018197016461,
+          "excess_risk": 0,
+          "deny_recall": 0.8205317119169698,
+          "false_deny_rate": 0.060363700049622,
+          "oracle_disagreement": 0
+        },
+        "rnn-4-seed11-action": {
+          "error_mass": 480136,
+          "false_deny_mass": 184164,
+          "miss_mass": 295972,
+          "oracle_disagree_mass": 405954,
+          "risk": 0.1607965749314129,
+          "excess_risk": 0.060586392961248285,
+          "deny_recall": 0.7037204618393893,
+          "false_deny_rate": 0.0926834227300956,
+          "oracle_disagreement": 0.13595317322530864
+        },
+        "rnn-4-seed11-quotient": {
+          "error_mass": 333870,
+          "false_deny_mass": 66184,
+          "miss_mass": 267686,
+          "oracle_disagree_mass": 142164,
+          "risk": 0.11181238747427984,
+          "excess_risk": 0.011602205504115226,
+          "deny_recall": 0.7320358532156379,
+          "false_deny_rate": 0.033308136497733794,
+          "oracle_disagreement": 0.047610435956790126
+        },
+        "rnn-4-seed29-action": {
+          "error_mass": 535914,
+          "false_deny_mass": 286828,
+          "miss_mass": 249086,
+          "oracle_disagree_mass": 511548,
+          "risk": 0.17947651427469136,
+          "excess_risk": 0.07926633230452675,
+          "deny_recall": 0.7506551800769199,
+          "false_deny_rate": 0.14435069163803924,
+          "oracle_disagreement": 0.1713163901748971
+        },
+        "rnn-4-seed29-quotient": {
+          "error_mass": 418044,
+          "false_deny_mass": 25120,
+          "miss_mass": 392924,
+          "oracle_disagree_mass": 320130,
+          "risk": 0.1400020897633745,
+          "excess_risk": 0.039791907793209874,
+          "deny_recall": 0.6066677210944961,
+          "false_deny_rate": 0.012642034159662047,
+          "oracle_disagreement": 0.10721088927469136
+        },
+        "rnn-4-seed47-action": {
+          "error_mass": 441972,
+          "false_deny_mass": 59908,
+          "miss_mass": 382064,
+          "oracle_disagree_mass": 298782,
+          "risk": 0.1480155285493827,
+          "excess_risk": 0.04780534657921811,
+          "deny_recall": 0.6175390054876962,
+          "false_deny_rate": 0.03014964102058256,
+          "oracle_disagreement": 0.10006148726851852
+        },
+        "rnn-4-seed47-quotient": {
+          "error_mass": 425927,
+          "false_deny_mass": 52898,
+          "miss_mass": 373029,
+          "oracle_disagree_mass": 315711,
+          "risk": 0.14264209051354595,
+          "excess_risk": 0.042431908543381344,
+          "deny_recall": 0.6265833935625179,
+          "false_deny_rate": 0.026621748526186425,
+          "oracle_disagreement": 0.10573097511574074
+        },
+        "rnn-8-seed11-action": {
+          "error_mass": 425164,
+          "false_deny_mass": 38976,
+          "miss_mass": 386188,
+          "oracle_disagree_mass": 294678,
+          "risk": 0.14238656335733882,
+          "excess_risk": 0.04217638138717421,
+          "deny_recall": 0.6134107203277002,
+          "false_deny_rate": 0.019615283575118946,
+          "oracle_disagreement": 0.09868706597222222
+        },
+        "rnn-8-seed11-quotient": {
+          "error_mass": 302647,
+          "false_deny_mass": 109950,
+          "miss_mass": 192697,
+          "oracle_disagree_mass": 24867,
+          "risk": 0.1013558679483882,
+          "excess_risk": 0.001145685978223594,
+          "deny_recall": 0.8071027726780398,
+          "false_deny_rate": 0.055334062733074924,
+          "oracle_disagreement": 0.008327907986111112
+        },
+        "rnn-8-seed29-action": {
+          "error_mass": 505529,
+          "false_deny_mass": 361298,
+          "miss_mass": 144231,
+          "oracle_disagree_mass": 394629,
+          "risk": 0.1693006392532579,
+          "excess_risk": 0.06909045728309328,
+          "deny_recall": 0.8556191326597008,
+          "false_deny_rate": 0.18182888765197366,
+          "oracle_disagreement": 0.1321604536394033
+        },
+        "rnn-8-seed29-quotient": {
+          "error_mass": 300502,
+          "false_deny_mass": 119448,
+          "miss_mass": 181054,
+          "oracle_disagree_mass": 2268,
+          "risk": 0.10063751178840878,
+          "excess_risk": 0.0004273298182441701,
+          "deny_recall": 0.8187578706697551,
+          "false_deny_rate": 0.0601140802668516,
+          "oracle_disagreement": 0.0007595486111111111
+        },
+        "rnn-8-seed47-action": {
+          "error_mass": 507994,
+          "false_deny_mass": 352126,
+          "miss_mass": 155868,
+          "oracle_disagree_mass": 409388,
+          "risk": 0.17012616276577502,
+          "excess_risk": 0.06991598079561043,
+          "deny_recall": 0.8439700409024568,
+          "false_deny_rate": 0.1772129347334856,
+          "oracle_disagreement": 0.13710321287722907
+        },
+        "rnn-8-seed47-quotient": {
+          "error_mass": 299226,
+          "false_deny_mass": 119944,
+          "miss_mass": 179282,
+          "oracle_disagree_mass": 0,
+          "risk": 0.10021018197016461,
+          "excess_risk": 0,
+          "deny_recall": 0.8205317119169698,
+          "false_deny_rate": 0.060363700049622,
+          "oracle_disagreement": 0
+        }
+      },
+      "averages": {
+        "rnn-4-action": {
+          "risk": 0.1627628725851623,
+          "excess_risk": 0.06255269061499771,
+          "deny_recall": 0.6906382158013352,
+          "false_deny_rate": 0.08906125179623912,
+          "oracle_disagreement": 0.13577701688957475
+        },
+        "rnn-4-quotient": {
+          "risk": 0.13148552258373344,
+          "excess_risk": 0.03127534061356881,
+          "deny_recall": 0.6550956559575506,
+          "false_deny_rate": 0.024190639727860758,
+          "oracle_disagreement": 0.0868507667824074
+        },
+        "rnn-8-action": {
+          "risk": 0.16060445512545724,
+          "excess_risk": 0.06039427315529264,
+          "deny_recall": 0.7709999646299526,
+          "false_deny_rate": 0.12621903532019274,
+          "oracle_disagreement": 0.12265024416295152
+        },
+        "rnn-8-quotient": {
+          "risk": 0.1007345205689872,
+          "excess_risk": 0.000524338598822588,
+          "deny_recall": 0.8154641184215882,
+          "false_deny_rate": 0.05860394768318284,
+          "oracle_disagreement": 0.0030291521990740747
+        }
+      }
+    },
+    {
+      "name": "shifted-length6",
+      "horizon": 6,
+      "observation_histories": 15625,
+      "total_mass": 7529536,
+      "deny_mass": 4403113,
+      "allow_mass": 3126423,
+      "bayes_error_mass": 1195363,
+      "bayes_risk": 0.15875652895477224,
+      "adaptive": {
+        "mean_suffix_steps": 2.5766403135598264,
+        "certified_mass_fraction": 0.9582984927623694,
+        "worst_suffix_steps": 6,
+        "full_backward_steps": 6
+      },
+      "metrics": {
+        "bayes": {
+          "error_mass": 1195363,
+          "false_deny_mass": 1195363,
+          "miss_mass": 0,
+          "oracle_disagree_mass": 0,
+          "risk": 0.15875652895477224,
+          "excess_risk": 0,
+          "deny_recall": 1,
+          "false_deny_rate": 0.3823420567210515,
+          "oracle_disagreement": 0
+        },
+        "nominal-filter": {
+          "error_mass": 2267897,
+          "false_deny_mass": 29246,
+          "miss_mass": 2238651,
+          "oracle_disagree_mass": 3404768,
+          "risk": 0.30120010051084156,
+          "excess_risk": 0.14244357155606932,
+          "deny_recall": 0.49157539222818036,
+          "false_deny_rate": 0.009354460352933688,
+          "oracle_disagreement": 0.45218828889323326
+        },
+        "always-deny": {
+          "error_mass": 3126423,
+          "false_deny_mass": 3126423,
+          "miss_mass": 0,
+          "oracle_disagree_mass": 1931060,
+          "risk": 0.41522120353764164,
+          "excess_risk": 0.25646467458286937,
+          "deny_recall": 1,
+          "false_deny_rate": 1,
+          "oracle_disagreement": 0.25646467458286937
+        },
+        "always-allow": {
+          "error_mass": 4403113,
+          "false_deny_mass": 0,
+          "miss_mass": 4403113,
+          "oracle_disagree_mass": 5598476,
+          "risk": 0.5847787964623584,
+          "excess_risk": 0.42602226750758615,
+          "deny_recall": 0,
+          "false_deny_rate": 0,
+          "oracle_disagreement": 0.7435353254171306
+        },
+        "suffix-1": {
+          "error_mass": 3014865,
+          "false_deny_mass": 381524,
+          "miss_mass": 2633341,
+          "oracle_disagree_mass": 3447180,
+          "risk": 0.4004051511275064,
+          "excess_risk": 0.24164862217273414,
+          "deny_recall": 0.40193653898957393,
+          "false_deny_rate": 0.1220321114577266,
+          "oracle_disagreement": 0.4578210397028449
+        },
+        "suffix-2": {
+          "error_mass": 2625633,
+          "false_deny_mass": 263740,
+          "miss_mass": 2361893,
+          "oracle_disagree_mass": 3293516,
+          "risk": 0.3487111290788702,
+          "excess_risk": 0.18995460012409796,
+          "deny_recall": 0.4635856495166034,
+          "false_deny_rate": 0.08435838656509372,
+          "oracle_disagreement": 0.4374128764375388
+        },
+        "suffix-4": {
+          "error_mass": 2375963,
+          "false_deny_mass": 78929,
+          "miss_mass": 2297034,
+          "oracle_disagree_mass": 3413468,
+          "risk": 0.31555237932324115,
+          "excess_risk": 0.1567958503684689,
+          "deny_recall": 0.4783159096757226,
+          "false_deny_rate": 0.02524578407976144,
+          "oracle_disagreement": 0.45334373857831345
+        },
+        "adaptive-nominal": {
+          "error_mass": 2267897,
+          "false_deny_mass": 29246,
+          "miss_mass": 2238651,
+          "oracle_disagree_mass": 3404768,
+          "risk": 0.30120010051084156,
+          "excess_risk": 0.14244357155606932,
+          "deny_recall": 0.49157539222818036,
+          "false_deny_rate": 0.009354460352933688,
+          "oracle_disagreement": 0.45218828889323326
+        },
+        "belief-int4": {
+          "error_mass": 2267897,
+          "false_deny_mass": 29246,
+          "miss_mass": 2238651,
+          "oracle_disagree_mass": 3404768,
+          "risk": 0.30120010051084156,
+          "excess_risk": 0.14244357155606932,
+          "deny_recall": 0.49157539222818036,
+          "false_deny_rate": 0.009354460352933688,
+          "oracle_disagreement": 0.45218828889323326
+        },
+        "belief-int8": {
+          "error_mass": 2267897,
+          "false_deny_mass": 29246,
+          "miss_mass": 2238651,
+          "oracle_disagree_mass": 3404768,
+          "risk": 0.30120010051084156,
+          "excess_risk": 0.14244357155606932,
+          "deny_recall": 0.49157539222818036,
+          "false_deny_rate": 0.009354460352933688,
+          "oracle_disagreement": 0.45218828889323326
+        },
+        "mass-k2-int8": {
+          "error_mass": 2906513,
+          "false_deny_mass": 1898,
+          "miss_mass": 2904615,
+          "oracle_disagree_mass": 4098080,
+          "risk": 0.38601488856683863,
+          "excess_risk": 0.2272583596120664,
+          "deny_recall": 0.3403269459584617,
+          "false_deny_rate": 0.000607083558430833,
+          "oracle_disagreement": 0.5442672695900518
+        },
+        "signature-k2-int8": {
+          "error_mass": 2506121,
+          "false_deny_mass": 12230,
+          "miss_mass": 2493891,
+          "oracle_disagree_mass": 3677024,
+          "risk": 0.33283870347389266,
+          "excess_risk": 0.17408217451912045,
+          "deny_recall": 0.4336073137346237,
+          "false_deny_rate": 0.003911818714230288,
+          "oracle_disagreement": 0.4883466922795774
+        },
+        "mass-k4-int8": {
+          "error_mass": 2267897,
+          "false_deny_mass": 29246,
+          "miss_mass": 2238651,
+          "oracle_disagree_mass": 3404768,
+          "risk": 0.30120010051084156,
+          "excess_risk": 0.14244357155606932,
+          "deny_recall": 0.49157539222818036,
+          "false_deny_rate": 0.009354460352933688,
+          "oracle_disagreement": 0.45218828889323326
+        },
+        "signature-k4-int8": {
+          "error_mass": 2267897,
+          "false_deny_mass": 29246,
+          "miss_mass": 2238651,
+          "oracle_disagree_mass": 3404768,
+          "risk": 0.30120010051084156,
+          "excess_risk": 0.14244357155606932,
+          "deny_recall": 0.49157539222818036,
+          "false_deny_rate": 0.009354460352933688,
+          "oracle_disagreement": 0.45218828889323326
+        },
+        "rnn-4-seed11-action": {
+          "error_mass": 2502401,
+          "false_deny_mass": 172386,
+          "miss_mass": 2330015,
+          "oracle_disagree_mass": 3352992,
+          "risk": 0.3323446491257894,
+          "excess_risk": 0.17358812017101719,
+          "deny_recall": 0.4708255273030695,
+          "false_deny_rate": 0.05513841217263307,
+          "oracle_disagreement": 0.4453119023536112
+        },
+        "rnn-4-seed11-quotient": {
+          "error_mass": 2614613,
+          "false_deny_mass": 14156,
+          "miss_mass": 2600457,
+          "oracle_disagree_mass": 3781664,
+          "risk": 0.34724755947776864,
+          "excess_risk": 0.18849103052299637,
+          "deny_recall": 0.40940489149381354,
+          "false_deny_rate": 0.004527858194492556,
+          "oracle_disagreement": 0.5022439629746109
+        },
+        "rnn-4-seed29-action": {
+          "error_mass": 2246675,
+          "false_deny_mass": 291819,
+          "miss_mass": 1954856,
+          "oracle_disagree_mass": 2858912,
+          "risk": 0.29838160014109766,
+          "excess_risk": 0.13962507118632542,
+          "deny_recall": 0.556028655181005,
+          "false_deny_rate": 0.09333957689026724,
+          "oracle_disagreement": 0.3796929850657464
+        },
+        "rnn-4-seed29-quotient": {
+          "error_mass": 2980701,
+          "false_deny_mass": 9280,
+          "miss_mass": 2971421,
+          "oracle_disagree_mass": 4157504,
+          "risk": 0.39586781974347424,
+          "excess_risk": 0.237111290788702,
+          "deny_recall": 0.32515449864675283,
+          "false_deny_rate": 0.0029682483784184035,
+          "oracle_disagreement": 0.5521593893700754
+        },
+        "rnn-4-seed47-action": {
+          "error_mass": 2871731,
+          "false_deny_mass": 28075,
+          "miss_mass": 2843656,
+          "oracle_disagree_mass": 4010944,
+          "risk": 0.3813954804120732,
+          "excess_risk": 0.22263895145730095,
+          "deny_recall": 0.35417146914012876,
+          "false_deny_rate": 0.008979910907769038,
+          "oracle_disagreement": 0.5326947105372761
+        },
+        "rnn-4-seed47-quotient": {
+          "error_mass": 2878491,
+          "false_deny_mass": 34431,
+          "miss_mass": 2844060,
+          "oracle_disagree_mass": 4004992,
+          "risk": 0.38229327809841135,
+          "excess_risk": 0.22353674914363914,
+          "deny_recall": 0.35407971587374665,
+          "false_deny_rate": 0.011012905163504746,
+          "oracle_disagreement": 0.531904223580311
+        },
+        "rnn-8-seed11-action": {
+          "error_mass": 2948279,
+          "false_deny_mass": 10333,
+          "miss_mass": 2937946,
+          "oracle_disagree_mass": 4122976,
+          "risk": 0.3915618439170754,
+          "excess_risk": 0.2328053149623031,
+          "deny_recall": 0.33275707436988333,
+          "false_deny_rate": 0.0033050550101505777,
+          "oracle_disagreement": 0.5475737150337019
+        },
+        "rnn-8-seed11-quotient": {
+          "error_mass": 2314503,
+          "false_deny_mass": 27045,
+          "miss_mass": 2287458,
+          "oracle_disagree_mass": 3455776,
+          "risk": 0.30738985775484706,
+          "excess_risk": 0.1486333288000748,
+          "deny_recall": 0.4804907346234357,
+          "false_deny_rate": 0.008650460926112685,
+          "oracle_disagreement": 0.4589626771158276
+        },
+        "rnn-8-seed29-action": {
+          "error_mass": 1920927,
+          "false_deny_mass": 341185,
+          "miss_mass": 1579742,
+          "oracle_disagree_mass": 2441120,
+          "risk": 0.25511890772552254,
+          "excess_risk": 0.09636237877075028,
+          "deny_recall": 0.6412215630168928,
+          "false_deny_rate": 0.10912950678778911,
+          "oracle_disagreement": 0.32420590060264004
+        },
+        "rnn-8-seed29-quotient": {
+          "error_mass": 2274849,
+          "false_deny_mass": 29202,
+          "miss_mass": 2245647,
+          "oracle_disagree_mass": 3411808,
+          "risk": 0.3021233977764367,
+          "excess_risk": 0.14336686882166444,
+          "deny_recall": 0.4899865163578586,
+          "false_deny_rate": 0.00934038676148429,
+          "oracle_disagreement": 0.4531232734659878
+        },
+        "rnn-8-seed47-action": {
+          "error_mass": 1964063,
+          "false_deny_mass": 337141,
+          "miss_mass": 1626922,
+          "oracle_disagree_mass": 2492008,
+          "risk": 0.26084781319858225,
+          "excess_risk": 0.10209128424380998,
+          "deny_recall": 0.6305064167101775,
+          "false_deny_rate": 0.10783601579184902,
+          "oracle_disagreement": 0.3309643515881988
+        },
+        "rnn-8-seed47-quotient": {
+          "error_mass": 2267897,
+          "false_deny_mass": 29246,
+          "miss_mass": 2238651,
+          "oracle_disagree_mass": 3404768,
+          "risk": 0.30120010051084156,
+          "excess_risk": 0.14244357155606932,
+          "deny_recall": 0.49157539222818036,
+          "false_deny_rate": 0.009354460352933688,
+          "oracle_disagreement": 0.45218828889323326
+        }
+      },
+      "averages": {
+        "rnn-4-action": {
+          "risk": 0.3373739098929867,
+          "excess_risk": 0.17861738093821453,
+          "deny_recall": 0.4603418838747344,
+          "false_deny_rate": 0.05248596665688979,
+          "oracle_disagreement": 0.45256653265221125
+        },
+        "rnn-4-quotient": {
+          "risk": 0.3751362191065514,
+          "excess_risk": 0.21637969015177916,
+          "deny_recall": 0.362879702004771,
+          "false_deny_rate": 0.006169670578805235,
+          "oracle_disagreement": 0.528769191974999
+        },
+        "rnn-8-action": {
+          "risk": 0.30250952161372674,
+          "excess_risk": 0.14375299265895444,
+          "deny_recall": 0.5348283513656512,
+          "false_deny_rate": 0.07342352586326291,
+          "oracle_disagreement": 0.4009146557415136
+        },
+        "rnn-8-quotient": {
+          "risk": 0.30357111868070846,
+          "excess_risk": 0.1448145897259362,
+          "deny_recall": 0.4873508810698249,
+          "false_deny_rate": 0.009115102680176889,
+          "oracle_disagreement": 0.4547580798250162
+        }
+      }
+    }
+  ]
+}
