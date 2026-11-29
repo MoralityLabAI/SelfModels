@@ -32,3 +32,5 @@ jobs:
           node research/kernel_compactification/compare_json.mjs /tmp/kc06.json research/kernel_compactification/summary_06.json
           node research/kernel_compactification/kc06_two_direction.mjs /tmp/kc06s.json
           node research/kernel_compactification/compare_json.mjs /tmp/kc06s.json research/kernel_compactification/summary_06_two_direction.json
+          node research/kernel_compactification/kernel_comp_07.mjs /tmp/kc07.json
+          node research/kernel_compactification/compare_json.mjs /tmp/kc07.json research/kernel_compactification/summary_07.json
