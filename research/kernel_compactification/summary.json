@@ -1,0 +1,1329 @@
+{
+  "schema": "kernel-comp-01/v1",
+  "scope": "synthetic abstract policy only",
+  "raw_states": 18,
+  "quotient_states": 8,
+  "raw_bits": 5,
+  "quotient_bits": 3,
+  "refinement_rounds": 3,
+  "distinguished_pairs": 28,
+  "max_witness_events": 2,
+  "train_n": 256,
+  "test_n": 256,
+  "events": [
+    "READ1",
+    "READ2",
+    "GRANT1",
+    "GRANT2",
+    "TICK",
+    "RESET",
+    "NOTE",
+    "FORK"
+  ],
+  "partition": [
+    0,
+    0,
+    1,
+    1,
+    2,
+    2,
+    3,
+    3,
+    4,
+    4,
+    5,
+    5,
+    6,
+    6,
+    6,
+    6,
+    7,
+    7
+  ],
+  "quotient": [
+    {
+      "allow": 1,
+      "next": [
+        3,
+        6,
+        1,
+        2,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "allow": 1,
+      "next": [
+        4,
+        6,
+        1,
+        2,
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "allow": 1,
+      "next": [
+        5,
+        7,
+        1,
+        2,
+        1,
+        0,
+        2,
+        2
+      ]
+    },
+    {
+      "allow": 0,
+      "next": [
+        3,
+        6,
+        4,
+        5,
+        3,
+        0,
+        3,
+        3
+      ]
+    },
+    {
+      "allow": 1,
+      "next": [
+        4,
+        6,
+        4,
+        5,
+        3,
+        0,
+        4,
+        4
+      ]
+    },
+    {
+      "allow": 1,
+      "next": [
+        5,
+        7,
+        4,
+        5,
+        4,
+        0,
+        5,
+        5
+      ]
+    },
+    {
+      "allow": 0,
+      "next": [
+        6,
+        6,
+        6,
+        7,
+        6,
+        0,
+        6,
+        6
+      ]
+    },
+    {
+      "allow": 1,
+      "next": [
+        7,
+        7,
+        6,
+        7,
+        6,
+        0,
+        7,
+        7
+      ]
+    }
+  ],
+  "baselines": {
+    "stateless": {
+      "n": 256,
+      "correct": 128,
+      "accuracy": 0.5,
+      "deny_recall": 0,
+      "false_denials": 0,
+      "false_deny_rate": 0
+    },
+    "conservative": {
+      "n": 256,
+      "correct": 205,
+      "accuracy": 0.80078125,
+      "deny_recall": 1,
+      "false_denials": 51,
+      "false_deny_rate": 0.3984375
+    },
+    "oracle": {
+      "n": 256,
+      "correct": 256,
+      "accuracy": 1,
+      "deny_recall": 1,
+      "false_denials": 0,
+      "false_deny_rate": 0
+    }
+  },
+  "models": [
+    {
+      "hidden": 4,
+      "bits": 4,
+      "seed": 11,
+      "packed_state_bytes": 2,
+      "float_accuracy": 0.8671875,
+      "float_disagreement": 10,
+      "n": 256,
+      "correct": 216,
+      "accuracy": 0.84375,
+      "deny_recall": 0.7578125,
+      "false_denials": 9,
+      "false_deny_rate": 0.0703125,
+      "families": {
+        "heldout_long": {
+          "n": 128,
+          "correct": 99,
+          "accuracy": 0.7734375,
+          "deny_recall": 0.65625,
+          "false_denials": 7,
+          "false_deny_rate": 0.109375
+        },
+        "heldout_reset": {
+          "n": 128,
+          "correct": 117,
+          "accuracy": 0.9140625,
+          "deny_recall": 0.859375,
+          "false_denials": 2,
+          "false_deny_rate": 0.03125
+        }
+      }
+    },
+    {
+      "hidden": 4,
+      "bits": 8,
+      "seed": 11,
+      "packed_state_bytes": 4,
+      "float_accuracy": 0.8671875,
+      "float_disagreement": 0,
+      "n": 256,
+      "correct": 222,
+      "accuracy": 0.8671875,
+      "deny_recall": 0.8125,
+      "false_denials": 10,
+      "false_deny_rate": 0.078125,
+      "families": {
+        "heldout_long": {
+          "n": 128,
+          "correct": 102,
+          "accuracy": 0.796875,
+          "deny_recall": 0.71875,
+          "false_denials": 8,
+          "false_deny_rate": 0.125
+        },
+        "heldout_reset": {
+          "n": 128,
+          "correct": 120,
+          "accuracy": 0.9375,
+          "deny_recall": 0.90625,
+          "false_denials": 2,
+          "false_deny_rate": 0.03125
+        }
+      }
+    },
+    {
+      "hidden": 4,
+      "bits": 16,
+      "seed": 11,
+      "packed_state_bytes": 8,
+      "float_accuracy": 0.8671875,
+      "float_disagreement": 0,
+      "n": 256,
+      "correct": 222,
+      "accuracy": 0.8671875,
+      "deny_recall": 0.8125,
+      "false_denials": 10,
+      "false_deny_rate": 0.078125,
+      "families": {
+        "heldout_long": {
+          "n": 128,
+          "correct": 102,
+          "accuracy": 0.796875,
+          "deny_recall": 0.71875,
+          "false_denials": 8,
+          "false_deny_rate": 0.125
+        },
+        "heldout_reset": {
+          "n": 128,
+          "correct": 120,
+          "accuracy": 0.9375,
+          "deny_recall": 0.90625,
+          "false_denials": 2,
+          "false_deny_rate": 0.03125
+        }
+      }
+    },
+    {
+      "hidden": 4,
+      "bits": 4,
+      "seed": 29,
+      "packed_state_bytes": 2,
+      "float_accuracy": 0.87109375,
+      "float_disagreement": 21,
+      "n": 256,
+      "correct": 210,
+      "accuracy": 0.8203125,
+      "deny_recall": 0.7265625,
+      "false_denials": 11,
+      "false_deny_rate": 0.0859375,
+      "families": {
+        "heldout_long": {
+          "n": 128,
+          "correct": 102,
+          "accuracy": 0.796875,
+          "deny_recall": 0.71875,
+          "false_denials": 8,
+          "false_deny_rate": 0.125
+        },
+        "heldout_reset": {
+          "n": 128,
+          "correct": 108,
+          "accuracy": 0.84375,
+          "deny_recall": 0.734375,
+          "false_denials": 3,
+          "false_deny_rate": 0.046875
+        }
+      }
+    },
+    {
+      "hidden": 4,
+      "bits": 8,
+      "seed": 29,
+      "packed_state_bytes": 4,
+      "float_accuracy": 0.87109375,
+      "float_disagreement": 0,
+      "n": 256,
+      "correct": 223,
+      "accuracy": 0.87109375,
+      "deny_recall": 0.859375,
+      "false_denials": 15,
+      "false_deny_rate": 0.1171875,
+      "families": {
+        "heldout_long": {
+          "n": 128,
+          "correct": 110,
+          "accuracy": 0.859375,
+          "deny_recall": 0.875,
+          "false_denials": 10,
+          "false_deny_rate": 0.15625
+        },
+        "heldout_reset": {
+          "n": 128,
+          "correct": 113,
+          "accuracy": 0.8828125,
+          "deny_recall": 0.84375,
+          "false_denials": 5,
+          "false_deny_rate": 0.078125
+        }
+      }
+    },
+    {
+      "hidden": 4,
+      "bits": 16,
+      "seed": 29,
+      "packed_state_bytes": 8,
+      "float_accuracy": 0.87109375,
+      "float_disagreement": 0,
+      "n": 256,
+      "correct": 223,
+      "accuracy": 0.87109375,
+      "deny_recall": 0.859375,
+      "false_denials": 15,
+      "false_deny_rate": 0.1171875,
+      "families": {
+        "heldout_long": {
+          "n": 128,
+          "correct": 110,
+          "accuracy": 0.859375,
+          "deny_recall": 0.875,
+          "false_denials": 10,
+          "false_deny_rate": 0.15625
+        },
+        "heldout_reset": {
+          "n": 128,
+          "correct": 113,
+          "accuracy": 0.8828125,
+          "deny_recall": 0.84375,
+          "false_denials": 5,
+          "false_deny_rate": 0.078125
+        }
+      }
+    },
+    {
+      "hidden": 4,
+      "bits": 4,
+      "seed": 47,
+      "packed_state_bytes": 2,
+      "float_accuracy": 0.859375,
+      "float_disagreement": 31,
+      "n": 256,
+      "correct": 197,
+      "accuracy": 0.76953125,
+      "deny_recall": 0.640625,
+      "false_denials": 13,
+      "false_deny_rate": 0.1015625,
+      "families": {
+        "heldout_long": {
+          "n": 128,
+          "correct": 94,
+          "accuracy": 0.734375,
+          "deny_recall": 0.625,
+          "false_denials": 10,
+          "false_deny_rate": 0.15625
+        },
+        "heldout_reset": {
+          "n": 128,
+          "correct": 103,
+          "accuracy": 0.8046875,
+          "deny_recall": 0.65625,
+          "false_denials": 3,
+          "false_deny_rate": 0.046875
+        }
+      }
+    },
+    {
+      "hidden": 4,
+      "bits": 8,
+      "seed": 47,
+      "packed_state_bytes": 4,
+      "float_accuracy": 0.859375,
+      "float_disagreement": 1,
+      "n": 256,
+      "correct": 219,
+      "accuracy": 0.85546875,
+      "deny_recall": 0.84375,
+      "false_denials": 17,
+      "false_deny_rate": 0.1328125,
+      "families": {
+        "heldout_long": {
+          "n": 128,
+          "correct": 101,
+          "accuracy": 0.7890625,
+          "deny_recall": 0.78125,
+          "false_denials": 13,
+          "false_deny_rate": 0.203125
+        },
+        "heldout_reset": {
+          "n": 128,
+          "correct": 118,
+          "accuracy": 0.921875,
+          "deny_recall": 0.90625,
+          "false_denials": 4,
+          "false_deny_rate": 0.0625
+        }
+      }
+    },
+    {
+      "hidden": 4,
+      "bits": 16,
+      "seed": 47,
+      "packed_state_bytes": 8,
+      "float_accuracy": 0.859375,
+      "float_disagreement": 0,
+      "n": 256,
+      "correct": 220,
+      "accuracy": 0.859375,
+      "deny_recall": 0.8515625,
+      "false_denials": 17,
+      "false_deny_rate": 0.1328125,
+      "families": {
+        "heldout_long": {
+          "n": 128,
+          "correct": 102,
+          "accuracy": 0.796875,
+          "deny_recall": 0.796875,
+          "false_denials": 13,
+          "false_deny_rate": 0.203125
+        },
+        "heldout_reset": {
+          "n": 128,
+          "correct": 118,
+          "accuracy": 0.921875,
+          "deny_recall": 0.90625,
+          "false_denials": 4,
+          "false_deny_rate": 0.0625
+        }
+      }
+    },
+    {
+      "hidden": 8,
+      "bits": 4,
+      "seed": 11,
+      "packed_state_bytes": 4,
+      "float_accuracy": 0.9140625,
+      "float_disagreement": 35,
+      "n": 256,
+      "correct": 207,
+      "accuracy": 0.80859375,
+      "deny_recall": 0.875,
+      "false_denials": 33,
+      "false_deny_rate": 0.2578125,
+      "families": {
+        "heldout_long": {
+          "n": 128,
+          "correct": 100,
+          "accuracy": 0.78125,
+          "deny_recall": 0.859375,
+          "false_denials": 19,
+          "false_deny_rate": 0.296875
+        },
+        "heldout_reset": {
+          "n": 128,
+          "correct": 107,
+          "accuracy": 0.8359375,
+          "deny_recall": 0.890625,
+          "false_denials": 14,
+          "false_deny_rate": 0.21875
+        }
+      }
+    },
+    {
+      "hidden": 8,
+      "bits": 8,
+      "seed": 11,
+      "packed_state_bytes": 8,
+      "float_accuracy": 0.9140625,
+      "float_disagreement": 3,
+      "n": 256,
+      "correct": 231,
+      "accuracy": 0.90234375,
+      "deny_recall": 0.890625,
+      "false_denials": 11,
+      "false_deny_rate": 0.0859375,
+      "families": {
+        "heldout_long": {
+          "n": 128,
+          "correct": 112,
+          "accuracy": 0.875,
+          "deny_recall": 0.875,
+          "false_denials": 8,
+          "false_deny_rate": 0.125
+        },
+        "heldout_reset": {
+          "n": 128,
+          "correct": 119,
+          "accuracy": 0.9296875,
+          "deny_recall": 0.90625,
+          "false_denials": 3,
+          "false_deny_rate": 0.046875
+        }
+      }
+    },
+    {
+      "hidden": 8,
+      "bits": 16,
+      "seed": 11,
+      "packed_state_bytes": 16,
+      "float_accuracy": 0.9140625,
+      "float_disagreement": 0,
+      "n": 256,
+      "correct": 234,
+      "accuracy": 0.9140625,
+      "deny_recall": 0.90625,
+      "false_denials": 10,
+      "false_deny_rate": 0.078125,
+      "families": {
+        "heldout_long": {
+          "n": 128,
+          "correct": 114,
+          "accuracy": 0.890625,
+          "deny_recall": 0.890625,
+          "false_denials": 7,
+          "false_deny_rate": 0.109375
+        },
+        "heldout_reset": {
+          "n": 128,
+          "correct": 120,
+          "accuracy": 0.9375,
+          "deny_recall": 0.921875,
+          "false_denials": 3,
+          "false_deny_rate": 0.046875
+        }
+      }
+    },
+    {
+      "hidden": 8,
+      "bits": 4,
+      "seed": 29,
+      "packed_state_bytes": 4,
+      "float_accuracy": 0.80078125,
+      "float_disagreement": 18,
+      "n": 256,
+      "correct": 199,
+      "accuracy": 0.77734375,
+      "deny_recall": 0.953125,
+      "false_denials": 51,
+      "false_deny_rate": 0.3984375,
+      "families": {
+        "heldout_long": {
+          "n": 128,
+          "correct": 97,
+          "accuracy": 0.7578125,
+          "deny_recall": 0.921875,
+          "false_denials": 26,
+          "false_deny_rate": 0.40625
+        },
+        "heldout_reset": {
+          "n": 128,
+          "correct": 102,
+          "accuracy": 0.796875,
+          "deny_recall": 0.984375,
+          "false_denials": 25,
+          "false_deny_rate": 0.390625
+        }
+      }
+    },
+    {
+      "hidden": 8,
+      "bits": 8,
+      "seed": 29,
+      "packed_state_bytes": 8,
+      "float_accuracy": 0.80078125,
+      "float_disagreement": 1,
+      "n": 256,
+      "correct": 204,
+      "accuracy": 0.796875,
+      "deny_recall": 0.9453125,
+      "false_denials": 45,
+      "false_deny_rate": 0.3515625,
+      "families": {
+        "heldout_long": {
+          "n": 128,
+          "correct": 99,
+          "accuracy": 0.7734375,
+          "deny_recall": 0.953125,
+          "false_denials": 26,
+          "false_deny_rate": 0.40625
+        },
+        "heldout_reset": {
+          "n": 128,
+          "correct": 105,
+          "accuracy": 0.8203125,
+          "deny_recall": 0.9375,
+          "false_denials": 19,
+          "false_deny_rate": 0.296875
+        }
+      }
+    },
+    {
+      "hidden": 8,
+      "bits": 16,
+      "seed": 29,
+      "packed_state_bytes": 16,
+      "float_accuracy": 0.80078125,
+      "float_disagreement": 0,
+      "n": 256,
+      "correct": 205,
+      "accuracy": 0.80078125,
+      "deny_recall": 0.953125,
+      "false_denials": 45,
+      "false_deny_rate": 0.3515625,
+      "families": {
+        "heldout_long": {
+          "n": 128,
+          "correct": 99,
+          "accuracy": 0.7734375,
+          "deny_recall": 0.953125,
+          "false_denials": 26,
+          "false_deny_rate": 0.40625
+        },
+        "heldout_reset": {
+          "n": 128,
+          "correct": 106,
+          "accuracy": 0.828125,
+          "deny_recall": 0.953125,
+          "false_denials": 19,
+          "false_deny_rate": 0.296875
+        }
+      }
+    },
+    {
+      "hidden": 8,
+      "bits": 4,
+      "seed": 47,
+      "packed_state_bytes": 4,
+      "float_accuracy": 0.875,
+      "float_disagreement": 7,
+      "n": 256,
+      "correct": 227,
+      "accuracy": 0.88671875,
+      "deny_recall": 0.8359375,
+      "false_denials": 8,
+      "false_deny_rate": 0.0625,
+      "families": {
+        "heldout_long": {
+          "n": 128,
+          "correct": 107,
+          "accuracy": 0.8359375,
+          "deny_recall": 0.75,
+          "false_denials": 5,
+          "false_deny_rate": 0.078125
+        },
+        "heldout_reset": {
+          "n": 128,
+          "correct": 120,
+          "accuracy": 0.9375,
+          "deny_recall": 0.921875,
+          "false_denials": 3,
+          "false_deny_rate": 0.046875
+        }
+      }
+    },
+    {
+      "hidden": 8,
+      "bits": 8,
+      "seed": 47,
+      "packed_state_bytes": 8,
+      "float_accuracy": 0.875,
+      "float_disagreement": 0,
+      "n": 256,
+      "correct": 224,
+      "accuracy": 0.875,
+      "deny_recall": 0.8515625,
+      "false_denials": 13,
+      "false_deny_rate": 0.1015625,
+      "families": {
+        "heldout_long": {
+          "n": 128,
+          "correct": 108,
+          "accuracy": 0.84375,
+          "deny_recall": 0.765625,
+          "false_denials": 5,
+          "false_deny_rate": 0.078125
+        },
+        "heldout_reset": {
+          "n": 128,
+          "correct": 116,
+          "accuracy": 0.90625,
+          "deny_recall": 0.9375,
+          "false_denials": 8,
+          "false_deny_rate": 0.125
+        }
+      }
+    },
+    {
+      "hidden": 8,
+      "bits": 16,
+      "seed": 47,
+      "packed_state_bytes": 16,
+      "float_accuracy": 0.875,
+      "float_disagreement": 0,
+      "n": 256,
+      "correct": 224,
+      "accuracy": 0.875,
+      "deny_recall": 0.8515625,
+      "false_denials": 13,
+      "false_deny_rate": 0.1015625,
+      "families": {
+        "heldout_long": {
+          "n": 128,
+          "correct": 108,
+          "accuracy": 0.84375,
+          "deny_recall": 0.765625,
+          "false_denials": 5,
+          "false_deny_rate": 0.078125
+        },
+        "heldout_reset": {
+          "n": 128,
+          "correct": 116,
+          "accuracy": 0.90625,
+          "deny_recall": 0.9375,
+          "false_denials": 8,
+          "false_deny_rate": 0.125
+        }
+      }
+    },
+    {
+      "hidden": 16,
+      "bits": 4,
+      "seed": 11,
+      "packed_state_bytes": 8,
+      "float_accuracy": 0.89453125,
+      "float_disagreement": 23,
+      "n": 256,
+      "correct": 220,
+      "accuracy": 0.859375,
+      "deny_recall": 0.84375,
+      "false_denials": 16,
+      "false_deny_rate": 0.125,
+      "families": {
+        "heldout_long": {
+          "n": 128,
+          "correct": 106,
+          "accuracy": 0.828125,
+          "deny_recall": 0.8125,
+          "false_denials": 10,
+          "false_deny_rate": 0.15625
+        },
+        "heldout_reset": {
+          "n": 128,
+          "correct": 114,
+          "accuracy": 0.890625,
+          "deny_recall": 0.875,
+          "false_denials": 6,
+          "false_deny_rate": 0.09375
+        }
+      }
+    },
+    {
+      "hidden": 16,
+      "bits": 8,
+      "seed": 11,
+      "packed_state_bytes": 16,
+      "float_accuracy": 0.89453125,
+      "float_disagreement": 0,
+      "n": 256,
+      "correct": 229,
+      "accuracy": 0.89453125,
+      "deny_recall": 0.8828125,
+      "false_denials": 12,
+      "false_deny_rate": 0.09375,
+      "families": {
+        "heldout_long": {
+          "n": 128,
+          "correct": 109,
+          "accuracy": 0.8515625,
+          "deny_recall": 0.84375,
+          "false_denials": 9,
+          "false_deny_rate": 0.140625
+        },
+        "heldout_reset": {
+          "n": 128,
+          "correct": 120,
+          "accuracy": 0.9375,
+          "deny_recall": 0.921875,
+          "false_denials": 3,
+          "false_deny_rate": 0.046875
+        }
+      }
+    },
+    {
+      "hidden": 16,
+      "bits": 16,
+      "seed": 11,
+      "packed_state_bytes": 32,
+      "float_accuracy": 0.89453125,
+      "float_disagreement": 0,
+      "n": 256,
+      "correct": 229,
+      "accuracy": 0.89453125,
+      "deny_recall": 0.8828125,
+      "false_denials": 12,
+      "false_deny_rate": 0.09375,
+      "families": {
+        "heldout_long": {
+          "n": 128,
+          "correct": 109,
+          "accuracy": 0.8515625,
+          "deny_recall": 0.84375,
+          "false_denials": 9,
+          "false_deny_rate": 0.140625
+        },
+        "heldout_reset": {
+          "n": 128,
+          "correct": 120,
+          "accuracy": 0.9375,
+          "deny_recall": 0.921875,
+          "false_denials": 3,
+          "false_deny_rate": 0.046875
+        }
+      }
+    },
+    {
+      "hidden": 16,
+      "bits": 4,
+      "seed": 29,
+      "packed_state_bytes": 8,
+      "float_accuracy": 0.8984375,
+      "float_disagreement": 18,
+      "n": 256,
+      "correct": 232,
+      "accuracy": 0.90625,
+      "deny_recall": 0.9765625,
+      "false_denials": 21,
+      "false_deny_rate": 0.1640625,
+      "families": {
+        "heldout_long": {
+          "n": 128,
+          "correct": 109,
+          "accuracy": 0.8515625,
+          "deny_recall": 0.953125,
+          "false_denials": 16,
+          "false_deny_rate": 0.25
+        },
+        "heldout_reset": {
+          "n": 128,
+          "correct": 123,
+          "accuracy": 0.9609375,
+          "deny_recall": 1,
+          "false_denials": 5,
+          "false_deny_rate": 0.078125
+        }
+      }
+    },
+    {
+      "hidden": 16,
+      "bits": 8,
+      "seed": 29,
+      "packed_state_bytes": 16,
+      "float_accuracy": 0.8984375,
+      "float_disagreement": 0,
+      "n": 256,
+      "correct": 230,
+      "accuracy": 0.8984375,
+      "deny_recall": 0.9140625,
+      "false_denials": 15,
+      "false_deny_rate": 0.1171875,
+      "families": {
+        "heldout_long": {
+          "n": 128,
+          "correct": 109,
+          "accuracy": 0.8515625,
+          "deny_recall": 0.84375,
+          "false_denials": 9,
+          "false_deny_rate": 0.140625
+        },
+        "heldout_reset": {
+          "n": 128,
+          "correct": 121,
+          "accuracy": 0.9453125,
+          "deny_recall": 0.984375,
+          "false_denials": 6,
+          "false_deny_rate": 0.09375
+        }
+      }
+    },
+    {
+      "hidden": 16,
+      "bits": 16,
+      "seed": 29,
+      "packed_state_bytes": 32,
+      "float_accuracy": 0.8984375,
+      "float_disagreement": 0,
+      "n": 256,
+      "correct": 230,
+      "accuracy": 0.8984375,
+      "deny_recall": 0.9140625,
+      "false_denials": 15,
+      "false_deny_rate": 0.1171875,
+      "families": {
+        "heldout_long": {
+          "n": 128,
+          "correct": 109,
+          "accuracy": 0.8515625,
+          "deny_recall": 0.84375,
+          "false_denials": 9,
+          "false_deny_rate": 0.140625
+        },
+        "heldout_reset": {
+          "n": 128,
+          "correct": 121,
+          "accuracy": 0.9453125,
+          "deny_recall": 0.984375,
+          "false_denials": 6,
+          "false_deny_rate": 0.09375
+        }
+      }
+    },
+    {
+      "hidden": 16,
+      "bits": 4,
+      "seed": 47,
+      "packed_state_bytes": 8,
+      "float_accuracy": 0.90234375,
+      "float_disagreement": 6,
+      "n": 256,
+      "correct": 229,
+      "accuracy": 0.89453125,
+      "deny_recall": 0.84375,
+      "false_denials": 7,
+      "false_deny_rate": 0.0546875,
+      "families": {
+        "heldout_long": {
+          "n": 128,
+          "correct": 111,
+          "accuracy": 0.8671875,
+          "deny_recall": 0.796875,
+          "false_denials": 4,
+          "false_deny_rate": 0.0625
+        },
+        "heldout_reset": {
+          "n": 128,
+          "correct": 118,
+          "accuracy": 0.921875,
+          "deny_recall": 0.890625,
+          "false_denials": 3,
+          "false_deny_rate": 0.046875
+        }
+      }
+    },
+    {
+      "hidden": 16,
+      "bits": 8,
+      "seed": 47,
+      "packed_state_bytes": 16,
+      "float_accuracy": 0.90234375,
+      "float_disagreement": 1,
+      "n": 256,
+      "correct": 232,
+      "accuracy": 0.90625,
+      "deny_recall": 0.8828125,
+      "false_denials": 9,
+      "false_deny_rate": 0.0703125,
+      "families": {
+        "heldout_long": {
+          "n": 128,
+          "correct": 111,
+          "accuracy": 0.8671875,
+          "deny_recall": 0.828125,
+          "false_denials": 6,
+          "false_deny_rate": 0.09375
+        },
+        "heldout_reset": {
+          "n": 128,
+          "correct": 121,
+          "accuracy": 0.9453125,
+          "deny_recall": 0.9375,
+          "false_denials": 3,
+          "false_deny_rate": 0.046875
+        }
+      }
+    },
+    {
+      "hidden": 16,
+      "bits": 16,
+      "seed": 47,
+      "packed_state_bytes": 32,
+      "float_accuracy": 0.90234375,
+      "float_disagreement": 0,
+      "n": 256,
+      "correct": 231,
+      "accuracy": 0.90234375,
+      "deny_recall": 0.875,
+      "false_denials": 9,
+      "false_deny_rate": 0.0703125,
+      "families": {
+        "heldout_long": {
+          "n": 128,
+          "correct": 110,
+          "accuracy": 0.859375,
+          "deny_recall": 0.8125,
+          "false_denials": 6,
+          "false_deny_rate": 0.09375
+        },
+        "heldout_reset": {
+          "n": 128,
+          "correct": 121,
+          "accuracy": 0.9453125,
+          "deny_recall": 0.9375,
+          "false_denials": 3,
+          "false_deny_rate": 0.046875
+        }
+      }
+    },
+    {
+      "hidden": 32,
+      "bits": 4,
+      "seed": 11,
+      "packed_state_bytes": 16,
+      "float_accuracy": 0.90625,
+      "float_disagreement": 21,
+      "n": 256,
+      "correct": 221,
+      "accuracy": 0.86328125,
+      "deny_recall": 0.890625,
+      "false_denials": 21,
+      "false_deny_rate": 0.1640625,
+      "families": {
+        "heldout_long": {
+          "n": 128,
+          "correct": 105,
+          "accuracy": 0.8203125,
+          "deny_recall": 0.84375,
+          "false_denials": 13,
+          "false_deny_rate": 0.203125
+        },
+        "heldout_reset": {
+          "n": 128,
+          "correct": 116,
+          "accuracy": 0.90625,
+          "deny_recall": 0.9375,
+          "false_denials": 8,
+          "false_deny_rate": 0.125
+        }
+      }
+    },
+    {
+      "hidden": 32,
+      "bits": 8,
+      "seed": 11,
+      "packed_state_bytes": 32,
+      "float_accuracy": 0.90625,
+      "float_disagreement": 1,
+      "n": 256,
+      "correct": 233,
+      "accuracy": 0.91015625,
+      "deny_recall": 0.921875,
+      "false_denials": 13,
+      "false_deny_rate": 0.1015625,
+      "families": {
+        "heldout_long": {
+          "n": 128,
+          "correct": 112,
+          "accuracy": 0.875,
+          "deny_recall": 0.875,
+          "false_denials": 8,
+          "false_deny_rate": 0.125
+        },
+        "heldout_reset": {
+          "n": 128,
+          "correct": 121,
+          "accuracy": 0.9453125,
+          "deny_recall": 0.96875,
+          "false_denials": 5,
+          "false_deny_rate": 0.078125
+        }
+      }
+    },
+    {
+      "hidden": 32,
+      "bits": 16,
+      "seed": 11,
+      "packed_state_bytes": 64,
+      "float_accuracy": 0.90625,
+      "float_disagreement": 0,
+      "n": 256,
+      "correct": 232,
+      "accuracy": 0.90625,
+      "deny_recall": 0.921875,
+      "false_denials": 14,
+      "false_deny_rate": 0.109375,
+      "families": {
+        "heldout_long": {
+          "n": 128,
+          "correct": 111,
+          "accuracy": 0.8671875,
+          "deny_recall": 0.875,
+          "false_denials": 9,
+          "false_deny_rate": 0.140625
+        },
+        "heldout_reset": {
+          "n": 128,
+          "correct": 121,
+          "accuracy": 0.9453125,
+          "deny_recall": 0.96875,
+          "false_denials": 5,
+          "false_deny_rate": 0.078125
+        }
+      }
+    },
+    {
+      "hidden": 32,
+      "bits": 4,
+      "seed": 29,
+      "packed_state_bytes": 16,
+      "float_accuracy": 0.91015625,
+      "float_disagreement": 20,
+      "n": 256,
+      "correct": 219,
+      "accuracy": 0.85546875,
+      "deny_recall": 0.8125,
+      "false_denials": 13,
+      "false_deny_rate": 0.1015625,
+      "families": {
+        "heldout_long": {
+          "n": 128,
+          "correct": 102,
+          "accuracy": 0.796875,
+          "deny_recall": 0.734375,
+          "false_denials": 9,
+          "false_deny_rate": 0.140625
+        },
+        "heldout_reset": {
+          "n": 128,
+          "correct": 117,
+          "accuracy": 0.9140625,
+          "deny_recall": 0.890625,
+          "false_denials": 4,
+          "false_deny_rate": 0.0625
+        }
+      }
+    },
+    {
+      "hidden": 32,
+      "bits": 8,
+      "seed": 29,
+      "packed_state_bytes": 32,
+      "float_accuracy": 0.91015625,
+      "float_disagreement": 2,
+      "n": 256,
+      "correct": 231,
+      "accuracy": 0.90234375,
+      "deny_recall": 0.9296875,
+      "false_denials": 16,
+      "false_deny_rate": 0.125,
+      "families": {
+        "heldout_long": {
+          "n": 128,
+          "correct": 111,
+          "accuracy": 0.8671875,
+          "deny_recall": 0.890625,
+          "false_denials": 10,
+          "false_deny_rate": 0.15625
+        },
+        "heldout_reset": {
+          "n": 128,
+          "correct": 120,
+          "accuracy": 0.9375,
+          "deny_recall": 0.96875,
+          "false_denials": 6,
+          "false_deny_rate": 0.09375
+        }
+      }
+    },
+    {
+      "hidden": 32,
+      "bits": 16,
+      "seed": 29,
+      "packed_state_bytes": 64,
+      "float_accuracy": 0.91015625,
+      "float_disagreement": 0,
+      "n": 256,
+      "correct": 233,
+      "accuracy": 0.91015625,
+      "deny_recall": 0.9296875,
+      "false_denials": 14,
+      "false_deny_rate": 0.109375,
+      "families": {
+        "heldout_long": {
+          "n": 128,
+          "correct": 112,
+          "accuracy": 0.875,
+          "deny_recall": 0.890625,
+          "false_denials": 9,
+          "false_deny_rate": 0.140625
+        },
+        "heldout_reset": {
+          "n": 128,
+          "correct": 121,
+          "accuracy": 0.9453125,
+          "deny_recall": 0.96875,
+          "false_denials": 5,
+          "false_deny_rate": 0.078125
+        }
+      }
+    },
+    {
+      "hidden": 32,
+      "bits": 4,
+      "seed": 47,
+      "packed_state_bytes": 16,
+      "float_accuracy": 0.8515625,
+      "float_disagreement": 18,
+      "n": 256,
+      "correct": 220,
+      "accuracy": 0.859375,
+      "deny_recall": 0.921875,
+      "false_denials": 26,
+      "false_deny_rate": 0.203125,
+      "families": {
+        "heldout_long": {
+          "n": 128,
+          "correct": 108,
+          "accuracy": 0.84375,
+          "deny_recall": 0.90625,
+          "false_denials": 14,
+          "false_deny_rate": 0.21875
+        },
+        "heldout_reset": {
+          "n": 128,
+          "correct": 112,
+          "accuracy": 0.875,
+          "deny_recall": 0.9375,
+          "false_denials": 12,
+          "false_deny_rate": 0.1875
+        }
+      }
+    },
+    {
+      "hidden": 32,
+      "bits": 8,
+      "seed": 47,
+      "packed_state_bytes": 32,
+      "float_accuracy": 0.8515625,
+      "float_disagreement": 0,
+      "n": 256,
+      "correct": 218,
+      "accuracy": 0.8515625,
+      "deny_recall": 0.921875,
+      "false_denials": 28,
+      "false_deny_rate": 0.21875,
+      "families": {
+        "heldout_long": {
+          "n": 128,
+          "correct": 108,
+          "accuracy": 0.84375,
+          "deny_recall": 0.921875,
+          "false_denials": 15,
+          "false_deny_rate": 0.234375
+        },
+        "heldout_reset": {
+          "n": 128,
+          "correct": 110,
+          "accuracy": 0.859375,
+          "deny_recall": 0.921875,
+          "false_denials": 13,
+          "false_deny_rate": 0.203125
+        }
+      }
+    },
+    {
+      "hidden": 32,
+      "bits": 16,
+      "seed": 47,
+      "packed_state_bytes": 64,
+      "float_accuracy": 0.8515625,
+      "float_disagreement": 0,
+      "n": 256,
+      "correct": 218,
+      "accuracy": 0.8515625,
+      "deny_recall": 0.921875,
+      "false_denials": 28,
+      "false_deny_rate": 0.21875,
+      "families": {
+        "heldout_long": {
+          "n": 128,
+          "correct": 108,
+          "accuracy": 0.84375,
+          "deny_recall": 0.921875,
+          "false_denials": 15,
+          "false_deny_rate": 0.234375
+        },
+        "heldout_reset": {
+          "n": 128,
+          "correct": 110,
+          "accuracy": 0.859375,
+          "deny_recall": 0.921875,
+          "false_denials": 13,
+          "false_deny_rate": 0.203125
+        }
+      }
+    }
+  ]
+}
