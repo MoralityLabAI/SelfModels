@@ -70,3 +70,7 @@ Compute the greatest closed monochromatic region by synchronous elimination, as 
 240 fitted-model/abstraction configurations, 54272 admitted root/configuration pairs (repeated across budgets/abstractions), 13947904 future-observation comparisons, zero mismatches. Stronger local error information trades metadata and validation cost for better coverage; a signed interval can represent systematic bias that a symmetric radius cannot. KC27 is a finite mathematical abstraction experiment, not a new LLM, actual kernel policy, or deployment. The general certificate theorem composes KC26 checked invariants with bounded universal preimage entry. The JS algorithm is not itself mechanized.
 
 Reproduce: node research/kernel_compactification/kernel_comp_27.mjs /tmp/kc27.json; cmp /tmp/kc27.json research/kernel_compactification/summary_27.json. Add --full to export every per-root entry time and label.
+
+## Full-domain concrete receipt
+
+KC27Extrapolation.lean freezes the 32-observation fit at seed 20271, signed error buckets of width 16, checks inclusion of every actual transition in the interval relation, and checks a sequence of preimage certificates with layer sizes 64, 186, 256. The final theorem states that every initial state in 0..255 has bin label 2 after 2 steps and every later actual path, without enumerating histories. This is one representative complete-domain proof, not a formal replay of all 240 configurations. Qualification requires the pinned Lean workflow.

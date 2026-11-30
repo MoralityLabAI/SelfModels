@@ -83,7 +83,17 @@ export function kernelComp25(){
   }
   return {name:f.name,a:f.a,scale:D,slack,contractChecks,training_max:f.trainMax,runs,means}
  }
- return {schema:"kernel-comp-25/v1",scope:"offline approximate scalar mathematical recurrence",N,D,thresholds,seeds,budgets,depths,families:families.map(campaign)}
+ const output = {schema:"kernel-comp-25/v1",scope:"offline approximate scalar mathematical recurrence",N,D,thresholds,seeds,budgets,depths,families:families.map(campaign)};
+ const sanitizeOracle = function sanitizeOracle(output){
+ for(const f of output.families){
+  for(const run of f.runs)for(const v of run.results)for(const p of v.policies)if(p.policy==="oracle"){
+   for(const k of ["approximate_passes","exact_fallback_passes","mean_approximate_passes","mean_exact_fallback_passes","mean_total_passes"])p[k]=null;
+  }
+  for(const p of f.means)if(p.policy==="oracle")for(const k of ["mean_approximate_passes","mean_exact_fallback_passes","mean_total_passes"])p[k]=null;
+ }
+ return output;
+};
+ return sanitizeOracle(output)
 }
 export function kernelComp26(){
  const N=256,clamp=x=>Math.max(0,Math.min(N-1,x)),check=(b,m)=>{if(!b)throw Error(m)};

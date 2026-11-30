@@ -7,7 +7,7 @@ on:
       - 'research/kernel_compactification/kernel_comp_25_26.mjs'
       - 'research/kernel_compactification/summary_25.json'
       - 'research/kernel_compactification/summary_26.json'
-      - 'research/kernel_compactification/KC27Entry.lean'
+      - 'research/kernel_compactification/KC27*.lean'
       - 'research/kernel_compactification/kernel_comp_27.mjs'
       - 'research/kernel_compactification/summary_27.json'
       - '.github/workflows/kernel-comp-25-26.yml'
@@ -37,7 +37,7 @@ jobs:
           echo "/tmp/lean-4.19.0-linux/bin" >> "$GITHUB_PATH"
       - name: Check approximate halting and robust invariants
         run: |
-          cat research/kernel_compactification/KC25Halting.lean research/kernel_compactification/KC26Switched.lean research/kernel_compactification/KC26Receipts.lean research/kernel_compactification/KC27Entry.lean > /tmp/KC26.lean
+          cat research/kernel_compactification/KC25Halting.lean research/kernel_compactification/KC26Switched.lean research/kernel_compactification/KC26Receipts.lean research/kernel_compactification/KC27Entry.lean research/kernel_compactification/KC27Extrapolation.lean > /tmp/KC26.lean
           set -o pipefail
           lean /tmp/KC26.lean 2>&1 | tee /tmp/kc26-axioms.log
           if grep -Ei 'sorryAx|declaration uses .sorry.|error:' /tmp/kc26-axioms.log; then exit 1; fi
