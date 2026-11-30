@@ -1,0 +1,17 @@
+name: APG01 policy poisoning gym
+on:
+  pull_request:
+    paths: ['research/agent_policy_poisoning/**', '.github/workflows/apg01-policy-poisoning.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install pytest
+      - run: python -m pytest research/agent_policy_poisoning/test_policy_poisoning.py -q
