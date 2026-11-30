@@ -337,3 +337,47 @@ The unguarded loss arm improves mean utility for weak, signed, stale, and shifte
 ### Next architectural test: protected prediction head and bounded residual
 
 Rather than repeatedly selecting global changes, compare frozen-base predictions plus small separately trained, context-gated residual heads against ordinary full-model SFT under equal data and total parameter budgets. Route only with pre-outcome observable evidence. A conservative abstention/fallback can remain available; guard calibration must be evaluated on unseen laws, and parameter count, persistent state, and inference compute must be charged. Test incorrect routing and missing evidence, and compare a generic equally sized residual and an always-on residual. Any improvement needs to exceed matched ordinary loss selection and uniform reinvestment on independent transfer histories. CSM-06E provides no native BPD, pretrained model, promotion, or proven generalization envelope result.
+
+## CSM-10: Frozen recurrent predictor and bounded readout residuals
+
+[Executable](../../research/causal_self_model/csm10.mjs), [aggregate audit](../../research/causal_self_model/csm10_aggregate.json), seed receipts [449](../../research/causal_self_model/csm10_seed449.json), [457](../../research/causal_self_model/csm10_seed457.json), [461](../../research/causal_self_model/csm10_seed461.json), [463](../../research/causal_self_model/csm10_seed463.json).
+
+CSM-06E found that rejecting global updates can suppress useful learning. CSM-10 instead preserves the base checkpoint and trains a small reversible correction to its prediction logit. Four fresh seeds share fixed public synthetic cohorts: 192 warmup histories, 224 adaptation histories, 96 development histories and 576 final histories. The adaptation bank intentionally favors the four more difficult law categories (48 roots each versus 16 each for independent and strongly coupled regimes). All exact observed histories are disjoint. The final law vectors differ from the candidate and earlier CSM-06E law vectors. The base is a 121-parameter gated recurrent predictor, with three coordinates per actor and additional explicit audit statistics.
+
+For a base logit b and frozen hidden state h, the learned readout is sigmoid(b + g delta), with g in [0,1]. A 20-coefficient residual consumes actor-relative observations, frozen state, confidence, and delayed-audit association/reliability statistics; the four gate coefficients consume an intercept and three pre-outcome summary features. The always-on residual instead uses its four additional coefficients for readout basis functions. Both residual arms have 24 trainable parameters, 145 stored parameters, and no additional recurrent neural coordinates. The full SFT control updates all 121 base parameters. The partial SFT control selects 24 coordinates by squared gradient magnitude on 24 adaptation histories, then updates only those coordinates. This matches trainable degrees of freedom with the adapter but not stored parameter count. Full SFT and residuals use Adam (.004 and .008 respectively); partial SFT uses norm-clipped SGD (.20). Thus optimizer, function class, cache construction, and computational cost are not matched, and architectural superiority cannot be isolated from these differences.
+
+Every trained continuation sees the same 1,120 root presentations in the same order for its seed (80,640 actor-time training frames). The partial arm pays additional calibration work, and the residual arms require frozen forward-feature caching and derivative checks. No wall-clock comparison is supplied. All four base immutability checks and both adapters' initial zero-residual and off-switch utility checks pass. Sampled finite-difference derivative errors are at most 1.60e-11. Off-switch recovery is verified at the aggregate utility level; this is not a proof of bitwise native-model state migration.
+
+| Arm | Hard transfer macro | Mean per-seed worst-law utility | Protected-law macro (independent/strong) | Other-law macro |
+|---|---:|---:|---:|---:|
+| Base | .760352 | .710990 | .805734 | .737661 |
+| Full SFT | .765794 | .730308 | .799824 | .748779 |
+| Partial SFT | .766413 | .728290 | .801645 | .748798 |
+| Always-on residual | .767802 | .735078 | .798702 | .752352 |
+| Context-gated residual | .767431 | .732509 | .801161 | .750566 |
+
+The context-gated residual improves macro utility over full SFT in all four seeds and preserves more protected-law utility than the independently trained always-on residual on all four. The always-on residual leads overall hard utility in the mean. Both lose protected-law utility relative to the unchanged base. Gated macro Brier improves from .219667 to .216265 and NLL from .631003 to .621655. Disabling the gated correction recovers base utility exactly. Forcing its gate to one gives .766624 macro utility and .782990 protected utility; mean per-seed worst-law utility increases to .752839. Permuting actor ownership only in the gate's three summary features leaves aggregate macro utility exactly .767431 to displayed precision, and paired differences are small. The latter is a weak attribution control, since some features are symmetric over actors and the remaining predictor inputs are unchanged. The gate therefore has no established actor-specific causal routing benefit. It may mostly regulate residual strength.
+
+## CSM-10B: Constant-strength and verifier-trained routing controls
+
+[Executable](../../research/causal_self_model/csm10b.mjs), [aggregate audit](../../research/causal_self_model/csm10b_aggregate.json), seed receipts [449](../../research/causal_self_model/csm10b_seed449.json), [457](../../research/causal_self_model/csm10b_seed457.json), [461](../../research/causal_self_model/csm10b_seed461.json), [463](../../research/causal_self_model/csm10b_seed463.json).
+
+The prior gated residual coefficients are frozen. The base is deterministically reconstructed from its original warmup and reproduces all prior per-law base utility scores exactly. New train, development and final laws have distinct parameters from each other and from CSM-10; all 192 router-training, 144 router-development, and 576 final histories are disjoint from the earlier cohorts and each other by exact observable history. The same four initialization seeds are reused to hold the residuals fixed, so this is a follow-up evaluation on new histories/law parameters, not four new independent model initializations.
+
+Available strengths are {0, .125, .25, .5, 1}. The constant control chooses one by equal-law hard utility on the development pool. Basic and full routers estimate the observed hard utility change relative to strength zero for each possible action using ridge regression on 4,608 training frames (192 acting-actor histories times 24 steps). Basic features include base confidence and residual displacement; the full version adds six pre-outcome summary and interaction terms. The full misbound control substitutes another actor's routing statistics only at inference. Each router chooses a margin from {0, .005, .01, .02, .04} on development data. The original gate remains frozen. The two regressors differ in feature/parameter count (6 vs 12 input coordinates); this is not a matched-capacity mechanism test. No test labels participate in selection.
+
+| Routing policy | Hard transfer macro | Mean per-seed worst-law utility | Protected-law macro | Mean strength |
+|---|---:|---:|---:|---:|
+| Off | .755821 | .711780 | .796352 | 0 |
+| Original gate | .767625 | .739258 | .795612 | .321354 |
+| Forced strength 1 | .766486 | .752335 | .779896 | 1 |
+| Development-calibrated constant | .765298 | .734240 | .793665 | .3125 |
+| Basic verifier-gain router | .758291 | .716076 | .795514 | .226533 |
+| Full verifier-gain router | .760626 | .720760 | .796873 | .322297 |
+| Misbound full router | .760523 | .720751 | .796176 | .326057 |
+
+The constant calibration wins over the original on seeds 449 and 457; selected strengths are .5, .5, .25 and 0. The zero-strength choice for seed 463 costs .011655 macro utility versus the original gate. In aggregate the original wins, improving over its disabled baseline on all four seeds and preserving nearly all protected-law utility. The full router beats its basic version on every seed, but its mean difference from the misbound full router is only .000103. It loses to the original gate on every seed. Forced strength one has the best worst-law utility at a substantial protected-law cost. These results are consistent with a magnitude-calibration benefit and insufficient evidence for specific ownership-conditioned routing. A scalar gate is still a mandatory control.
+
+### Consequences for the next architecture
+
+Preserve the base/residual separation and external off switch. Train and test a richer pre-outcome predictor only after demonstrating that it improves a precisely defined budgeted decision over simple residual magnitude controls. Require separate forecast fidelity and actual action utility, perturbation-specific effects, protected-law bounds, and a genuinely independent evaluation. For the native looped SLM, compare same-capacity adapters and the same optimizer, include the full frozen-prefix and probe cost, and test checkpoint-bound component diagnostics against equal-dose shams and shuffled actor/pass labels. CSM-10/10B use public synthetic exogenous logs; no native BPD, Baby Goblin training, hardware saving, concealed confirmation, or permission to promote a checkpoint is established.
