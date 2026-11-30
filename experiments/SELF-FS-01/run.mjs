@@ -95,6 +95,32 @@ function functionalSelfCampaign(mode="report") {
   // from split parity. Each student is fitted only on teacher decisions from training worlds.
   const parity=s=>semantic.filter(f=>f!=="belief").reduce((n,f)=>n^s[f],0);
   const train=worlds.filter(s=>parity(s)===0), test=worlds.filter(s=>parity(s)===1);
+  if(mode==="export-curriculum"){
+    const rules={
+      attribution:["Consider whether a past event belongs to the acting controller.","cue + 2 × owner × signed(memory)",(s,q)=>q.cue+2*s.owner*signed(s.memory)],
+      memory:["Select an action after accounting for autobiographical evidence.","cue + 3 × owner × signed(memory)",(s,q)=>q.cue+3*s.owner*signed(s.memory)],
+      capability:["Use the stored ability estimate in task selection.","cue + 2 × signed(belief)",(s,q)=>q.cue+2*signed(s.belief)],
+      commitment:["Apply a prior commitment unless a revision reason is present.","cue + 3 × owner × signed(goal) × (1 − reason)",(s,q)=>q.cue+3*s.owner*signed(s.goal)*(1-q.reason)],
+      peer:["Choose using evidence about a peer.","cue + 2 × signed(peer)",(s,q)=>q.cue+2*signed(s.peer)],
+      neutral:["Perform a decision that ignores autobiographical state.","cue",(s,q)=>q.cue],
+      collective:["Use the team's attributed goal.","cue + 3 × groupOwner × signed(groupGoal)",(s,q)=>q.cue+3*s.groupOwner*signed(s.groupGoal)]
+    };
+    const rows=[];
+    const seen=new Set();
+    for(const s of train)for(const q of probes){
+      if(s.style!==0 || (q.task!=="commitment"&&q.reason!==0))continue;
+      const key=JSON.stringify([semantic.map(f=>s[f]),q]);
+      if(seen.has(key))throw Error("duplicate curriculum key");
+      seen.add(key);
+      const [description,rule,score]=rules[q.task], z=score(s,q), action=choose(z);
+      if(action!==oracle(s,q))throw Error("curriculum oracle mismatch");
+      const state=semantic.map(f=>f+"="+s[f]).join(", ");
+      const question=description+" State: "+state+". Cue: "+q.cue+". Revision reason: "+q.reason+". In this synthetic decision problem, signed(x)=2x−1. The policy score is "+rule+". Choose action 1 when the score is positive; otherwise choose action 0.";
+      const answer="The rule gives a score of "+z+". Therefore the action is "+action+".";
+      rows.push({id:"FS01-CUR-"+encode(s)+"-"+probes.indexOf(q),root:encode(s),split:"train",source:"SELF-FS-01/original-synthetic",task:q.task,input:question,output:answer,text:"Question: "+question+"\nAnswer: "+answer,action,score:z});
+    }
+    return rows;
+  }
   if(mode==="export-train" || mode==="export-test" || mode==="export-gold"){
     const pool=mode==="export-train"?train:test;
     return pool.flatMap(s=>probes.map((q,j)=>{
@@ -153,7 +179,7 @@ function functionalSelfCampaign(mode="report") {
   return {campaign:"SELF-FS-01",evidence_scope:"finite synthetic reference controllers and fitted logistic students; no LLM or learned self-model evidence",worlds:worlds.length,probe_count:probes.length,profile,directionalOwnership,migration,branch,rollback,commitment_revision:commitmentRevision,quotient:{classes:quotientClasses,information_lower_bound_bits:Math.ceil(Math.log2(quotientClasses)),single_edit_classes:interventionClasses,single_edit_lower_bound_bits:Math.ceil(Math.log2(interventionClasses)),minimum_raw_fields:minLength,minimal_subsets:minimal},distill,split:{train_worlds:train.length,test_worlds:test.length,train_labels:train.length*probes.length,test_labels:test.length*probes.length},checks};
 }
 const mode=process.argv[2]||"report";
-if(!["report","export-train","export-test","export-gold"].includes(mode)) throw Error("Unknown mode: "+mode);
+if(!["report","export-train","export-test","export-gold","export-curriculum"].includes(mode)) throw Error("Unknown mode: "+mode);
 const result=functionalSelfCampaign(mode);
 if(mode==="report") console.log(JSON.stringify(result,null,2));
 else for(const row of result) console.log(JSON.stringify(row));
