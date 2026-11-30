@@ -1,0 +1,36 @@
+name: KERNEL-COMP-21 algebraic certificates
+on:
+  pull_request:
+    paths:
+      - 'research/kernel_compactification/KC20Finite.lean'
+      - 'research/kernel_compactification/KC21*.lean'
+      - 'research/kernel_compactification/kernel_comp_21.mjs'
+      - 'research/kernel_compactification/summary_21.json'
+      - '.github/workflows/kernel-comp-21.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Reproduce polynomial certificates and probes
+        run: |
+          node research/kernel_compactification/kernel_comp_21.mjs /tmp/kc21.json
+          cmp /tmp/kc21.json research/kernel_compactification/summary_21.json
+      - name: Install pinned Lean
+        run: |
+          curl --fail --retry 3 --location https://github.com/leanprover/lean4/releases/download/v4.19.0/lean-4.19.0-linux.tar.zst -o /tmp/lean.tar.zst
+          tar --zstd -xf /tmp/lean.tar.zst -C /tmp
+          echo "/tmp/lean-4.19.0-linux/bin" >> "$GITHUB_PATH"
+      - name: Verify compositional normalization and degree theorem
+        run: |
+          cat research/kernel_compactification/KC20Finite.lean research/kernel_compactification/KC21Polynomial.lean research/kernel_compactification/KC21Degree.lean research/kernel_compactification/KC21Receipts.lean > /tmp/KC21.lean
+          set -o pipefail
+          lean /tmp/KC21.lean 2>&1 | tee /tmp/kc21-axioms.log
+          if grep -Ei 'sorryAx|declaration uses .sorry.|error:' /tmp/kc21-axioms.log; then exit 1; fi

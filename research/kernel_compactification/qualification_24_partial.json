@@ -1,0 +1,66 @@
+{
+  "schema": "kc24-partial-ci/v1",
+  "source": {
+    "commit": "d79ba7bbfe00edc3631ce8c763482825062e970e",
+    "run": 46385470323,
+    "job": 141734577416
+  },
+  "formal_qualification": "passed",
+  "global_receipts": 12,
+  "local_receipts": 90,
+  "benchmark": "incomplete: direct stack overflow at width8 depth1024",
+  "completed_cells": [
+    {
+      "width": 8,
+      "depth": 32,
+      "arm": "direct",
+      "claims": 4,
+      "cpu_seconds": 2.4126069999999995,
+      "wall_seconds": 1.5882533779999903,
+      "body_bytes": 361
+    },
+    {
+      "width": 8,
+      "depth": 32,
+      "arm": "cycle",
+      "claims": 4,
+      "cpu_seconds": 2.406252000000001,
+      "wall_seconds": 1.5710364640000023,
+      "body_bytes": 680
+    },
+    {
+      "width": 8,
+      "depth": 128,
+      "arm": "direct",
+      "claims": 4,
+      "cpu_seconds": 2.508093999999998,
+      "wall_seconds": 1.629518970999996,
+      "body_bytes": 365
+    },
+    {
+      "width": 8,
+      "depth": 128,
+      "arm": "cycle",
+      "claims": 4,
+      "cpu_seconds": 2.396992000000001,
+      "wall_seconds": 1.5710145869999934,
+      "body_bytes": 688
+    },
+    {
+      "width": 8,
+      "depth": 1024,
+      "arm": "cycle",
+      "claims": 4,
+      "cpu_seconds": 2.307291000000001,
+      "wall_seconds": 1.510373586,
+      "body_bytes": 696
+    }
+  ],
+  "axioms": [
+    "'KC24.local_period' depends on axioms: [propext, Quot.sound]",
+    "'KC24.global_period' depends on axioms: [propext, Quot.sound]",
+    "'KC24.reduced_sound' depends on axioms: [propext, Quot.sound]",
+    "'KC24.local_skip' depends on axioms: [propext, Quot.sound]",
+    "'KC24.global_checked_skip' depends on axioms: [propext, Quot.sound]"
+  ]
+}

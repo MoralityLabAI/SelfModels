@@ -1,0 +1,59 @@
+{
+  "schema": "kc25-27-ci/v1",
+  "commit": "ad6cf2ac0a276f04cc02a7e9c8a508975ca00943",
+  "run": 46396879132,
+  "job": 141773037071,
+  "conclusion": "success",
+  "steps": [
+    {
+      "name": "Set up job",
+      "conclusion": "success"
+    },
+    {
+      "name": "Run actions/checkout@v4",
+      "conclusion": "success"
+    },
+    {
+      "name": "Run actions/setup-node@v4",
+      "conclusion": "success"
+    },
+    {
+      "name": "Reproduce learned recurrence and switched graph results",
+      "conclusion": "success"
+    },
+    {
+      "name": "Install pinned Lean",
+      "conclusion": "success"
+    },
+    {
+      "name": "Check approximate halting and robust invariants",
+      "conclusion": "success"
+    },
+    {
+      "name": "Post Run actions/setup-node@v4",
+      "conclusion": "success"
+    },
+    {
+      "name": "Post Run actions/checkout@v4",
+      "conclusion": "success"
+    },
+    {
+      "name": "Complete job",
+      "conclusion": "success"
+    }
+  ],
+  "axioms": [
+    "\u001b[36;1mlean /tmp/KC26.lean 2>&1 | tee /tmp/kc26-axioms.log\u001b[0m",
+    "'KC25.error_path' depends on axioms: [propext, Quot.sound]",
+    "'KC25.adaptive_halt' depends on axioms: [propext, Quot.sound]",
+    "'KC25.concrete_halt' depends on axioms: [propext, Quot.sound]",
+    "'KC26.checked_invariant' depends on axioms: [propext, Quot.sound]",
+    "'KC26.robust_invariant' depends on axioms: [propext, Quot.sound]",
+    "'KC26.region_exact' depends on axioms: [propext, Quot.sound]",
+    "'KC26.path_sound' depends on axioms: [propext, Quot.sound]",
+    "'KC27.entry_sound' depends on axioms: [propext, Quot.sound]",
+    "'KC27.robust_entry' depends on axioms: [propext, Quot.sound]",
+    "'KC27.small_receipt' depends on axioms: [propext, Quot.sound]",
+    "'KC27Extrapolation.full_domain_receipt' depends on axioms: [propext, Quot.sound]"
+  ]
+}

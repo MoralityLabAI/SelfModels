@@ -1,0 +1,54 @@
+name: KERNEL-COMP-22 structural probe certificates
+on:
+  pull_request:
+    paths:
+      - 'research/kernel_compactification/KC20Finite.lean'
+      - 'research/kernel_compactification/KC21Polynomial.lean'
+      - 'research/kernel_compactification/KC22Structural.lean'
+      - 'research/kernel_compactification/kernel_comp_22.mjs'
+      - 'research/kernel_compactification/summary_22.json'
+      - 'research/kernel_compactification/kernel_comp_22_colored.mjs'
+      - 'research/kernel_compactification/summary_22_colored.json'
+      - 'research/kernel_compactification/kc22_benchmark.py'
+      - '.github/workflows/kernel-comp-22.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Reproduce structural probe designs
+        run: |
+          node research/kernel_compactification/kernel_comp_22.mjs /tmp/kc22.json
+          cmp /tmp/kc22.json research/kernel_compactification/summary_22.json
+          node research/kernel_compactification/kernel_comp_22.mjs /tmp/kc22-full.json --full
+          node research/kernel_compactification/kernel_comp_22_colored.mjs /tmp/kc22-colored.json
+          cmp /tmp/kc22-colored.json research/kernel_compactification/summary_22_colored.json
+          node research/kernel_compactification/kernel_comp_22_colored.mjs /tmp/kc22-colored-full.json --full
+      - name: Install Lean
+        run: |
+          curl --fail --retry 3 --location https://github.com/leanprover/lean4/releases/download/v4.19.0/lean-4.19.0-linux.tar.zst -o /tmp/lean.tar.zst
+          tar --zstd -xf /tmp/lean.tar.zst -C /tmp
+          echo "/tmp/lean-4.19.0-linux/bin" >> "$GITHUB_PATH"
+      - name: Check rank and bound theorems
+        run: |
+          mkdir -p /tmp/kc22-receipts
+          cat research/kernel_compactification/KC20Finite.lean research/kernel_compactification/KC21Polynomial.lean research/kernel_compactification/KC22Structural.lean > /tmp/KC22.lean
+          set -o pipefail
+          lean /tmp/KC22.lean 2>&1 | tee /tmp/kc22-receipts/axioms.log
+          if grep -Ei 'sorryAx|declaration uses .sorry.|error:' /tmp/kc22-receipts/axioms.log; then exit 1; fi
+      - name: Benchmark and replay certificates
+        run: python3 research/kernel_compactification/kc22_benchmark.py /tmp/kc22-full.json "$(command -v lean)" /tmp/kc22-receipts/cpu.json
+      - name: Benchmark colored certificates
+        run: python3 research/kernel_compactification/kc22_benchmark.py /tmp/kc22-colored-full.json "$(command -v lean)" /tmp/kc22-receipts/colored-cpu.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: kc22-receipts
+          path: /tmp/kc22-receipts/

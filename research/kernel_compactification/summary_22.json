@@ -1,0 +1,1383 @@
+{
+  "schema": "kernel-comp-22/v1",
+  "scope": "offline structural Boolean polynomial probes",
+  "widths": [
+    6,
+    8,
+    10,
+    12,
+    16
+  ],
+  "domains": [
+    {
+      "width": 6,
+      "universe": 64,
+      "cases": [
+        {
+          "name": "double-complement",
+          "l": [],
+          "r": [
+            "invert",
+            "invert"
+          ],
+          "equal": true,
+          "degree_bound": 1,
+          "global_probes": 7,
+          "local_probes": 7,
+          "dimension_lower_bound": 2,
+          "rank_probes": 2,
+          "optimal_by_dimension": true,
+          "pool_size": 54,
+          "planning_candidates": 108,
+          "isolation_witnesses": 12,
+          "witness_row_references": 18,
+          "counterexample": null,
+          "probes": [
+            10,
+            53
+          ]
+        },
+        {
+          "name": "rotation-square",
+          "l": [
+            "rotL2"
+          ],
+          "r": [
+            "rotL1",
+            "rotL1"
+          ],
+          "equal": true,
+          "degree_bound": 1,
+          "global_probes": 7,
+          "local_probes": 7,
+          "dimension_lower_bound": 2,
+          "rank_probes": 2,
+          "optimal_by_dimension": true,
+          "pool_size": 57,
+          "planning_candidates": 158,
+          "isolation_witnesses": 12,
+          "witness_row_references": 18,
+          "counterexample": null,
+          "probes": [
+            18,
+            45
+          ]
+        },
+        {
+          "name": "union-shift-commute",
+          "l": [
+            "orL1",
+            "orL2"
+          ],
+          "r": [
+            "orL2",
+            "orL1"
+          ],
+          "equal": true,
+          "degree_bound": 4,
+          "global_probes": 57,
+          "local_probes": 32,
+          "dimension_lower_bound": 16,
+          "rank_probes": 16,
+          "optimal_by_dimension": true,
+          "pool_size": 63,
+          "planning_candidates": 767,
+          "isolation_witnesses": 62,
+          "witness_row_references": 282,
+          "counterexample": null,
+          "probes": [
+            0,
+            5,
+            8,
+            12,
+            19,
+            20,
+            27,
+            29,
+            34,
+            38,
+            42,
+            47,
+            49,
+            55,
+            57,
+            62
+          ]
+        },
+        {
+          "name": "union-intersection",
+          "l": [
+            "orL2",
+            "andR1"
+          ],
+          "r": [
+            "orL2",
+            "andR1",
+            "invert",
+            "invert"
+          ],
+          "equal": true,
+          "degree_bound": 4,
+          "global_probes": 57,
+          "local_probes": 32,
+          "dimension_lower_bound": 16,
+          "rank_probes": 16,
+          "optimal_by_dimension": true,
+          "pool_size": 61,
+          "planning_candidates": 626,
+          "isolation_witnesses": 64,
+          "witness_row_references": 288,
+          "counterexample": null,
+          "probes": [
+            3,
+            4,
+            8,
+            12,
+            18,
+            21,
+            27,
+            29,
+            33,
+            38,
+            42,
+            46,
+            48,
+            55,
+            57,
+            63
+          ]
+        },
+        {
+          "name": "three-composition",
+          "l": [
+            "orL1",
+            "xorR2",
+            "andL1"
+          ],
+          "r": [
+            "orL1",
+            "xorR2",
+            "andL1",
+            "invert",
+            "invert"
+          ],
+          "equal": true,
+          "degree_bound": 4,
+          "global_probes": 57,
+          "local_probes": 46,
+          "dimension_lower_bound": 31,
+          "rank_probes": 31,
+          "optimal_by_dimension": true,
+          "pool_size": 62,
+          "planning_candidates": 2242,
+          "isolation_witnesses": 109,
+          "witness_row_references": 774,
+          "counterexample": null,
+          "probes": [
+            1,
+            2,
+            5,
+            6,
+            9,
+            10,
+            12,
+            15,
+            16,
+            19,
+            21,
+            22,
+            25,
+            26,
+            29,
+            30,
+            32,
+            35,
+            36,
+            39,
+            40,
+            43,
+            45,
+            46,
+            50,
+            52,
+            55,
+            56,
+            59,
+            60,
+            63
+          ]
+        },
+        {
+          "name": "union-vs-xor",
+          "l": [
+            "orL1"
+          ],
+          "r": [
+            "xorL1"
+          ],
+          "equal": false,
+          "degree_bound": 2,
+          "global_probes": 22,
+          "local_probes": 12,
+          "dimension_lower_bound": 4,
+          "rank_probes": 4,
+          "optimal_by_dimension": true,
+          "pool_size": 60,
+          "planning_candidates": 117,
+          "isolation_witnesses": 22,
+          "witness_row_references": 48,
+          "counterexample": 39,
+          "probes": [
+            10,
+            16,
+            39,
+            61
+          ]
+        },
+        {
+          "name": "intersection-direction",
+          "l": [
+            "andL1"
+          ],
+          "r": [
+            "andR1"
+          ],
+          "equal": false,
+          "degree_bound": 2,
+          "global_probes": 22,
+          "local_probes": 12,
+          "dimension_lower_bound": 6,
+          "rank_probes": 6,
+          "optimal_by_dimension": true,
+          "pool_size": 56,
+          "planning_candidates": 298,
+          "isolation_witnesses": 32,
+          "witness_row_references": 90,
+          "counterexample": 44,
+          "probes": [
+            5,
+            9,
+            18,
+            44,
+            54,
+            59
+          ]
+        }
+      ]
+    },
+    {
+      "width": 8,
+      "universe": 256,
+      "cases": [
+        {
+          "name": "double-complement",
+          "l": [],
+          "r": [
+            "invert",
+            "invert"
+          ],
+          "equal": true,
+          "degree_bound": 1,
+          "global_probes": 9,
+          "local_probes": 9,
+          "dimension_lower_bound": 2,
+          "rank_probes": 2,
+          "optimal_by_dimension": true,
+          "pool_size": 109,
+          "planning_candidates": 317,
+          "isolation_witnesses": 16,
+          "witness_row_references": 24,
+          "counterexample": null,
+          "probes": [
+            21,
+            234
+          ]
+        },
+        {
+          "name": "rotation-square",
+          "l": [
+            "rotL2"
+          ],
+          "r": [
+            "rotL1",
+            "rotL1"
+          ],
+          "equal": true,
+          "degree_bound": 1,
+          "global_probes": 9,
+          "local_probes": 9,
+          "dimension_lower_bound": 2,
+          "rank_probes": 2,
+          "optimal_by_dimension": true,
+          "pool_size": 103,
+          "planning_candidates": 79,
+          "isolation_witnesses": 16,
+          "witness_row_references": 24,
+          "counterexample": null,
+          "probes": [
+            78,
+            177
+          ]
+        },
+        {
+          "name": "union-shift-commute",
+          "l": [
+            "orL1",
+            "orL2"
+          ],
+          "r": [
+            "orL2",
+            "orL1"
+          ],
+          "equal": true,
+          "degree_bound": 4,
+          "global_probes": 163,
+          "local_probes": 48,
+          "dimension_lower_bound": 16,
+          "rank_probes": 17,
+          "optimal_by_dimension": false,
+          "pool_size": 128,
+          "planning_candidates": 6130,
+          "isolation_witnesses": 94,
+          "witness_row_references": 444,
+          "counterexample": null,
+          "probes": [
+            10,
+            18,
+            39,
+            41,
+            56,
+            76,
+            86,
+            111,
+            112,
+            133,
+            158,
+            160,
+            180,
+            193,
+            219,
+            227,
+            253
+          ]
+        },
+        {
+          "name": "union-intersection",
+          "l": [
+            "orL2",
+            "andR1"
+          ],
+          "r": [
+            "orL2",
+            "andR1",
+            "invert",
+            "invert"
+          ],
+          "equal": true,
+          "degree_bound": 4,
+          "global_probes": 163,
+          "local_probes": 48,
+          "dimension_lower_bound": 16,
+          "rank_probes": 17,
+          "optimal_by_dimension": false,
+          "pool_size": 126,
+          "planning_candidates": 5166,
+          "isolation_witnesses": 96,
+          "witness_row_references": 450,
+          "counterexample": null,
+          "probes": [
+            2,
+            27,
+            33,
+            51,
+            60,
+            70,
+            80,
+            100,
+            120,
+            137,
+            151,
+            170,
+            176,
+            206,
+            223,
+            237,
+            245
+          ]
+        },
+        {
+          "name": "three-composition",
+          "l": [
+            "orL1",
+            "xorR2",
+            "andL1"
+          ],
+          "r": [
+            "orL1",
+            "xorR2",
+            "andL1",
+            "invert",
+            "invert"
+          ],
+          "equal": true,
+          "degree_bound": 4,
+          "global_probes": 163,
+          "local_probes": 76,
+          "dimension_lower_bound": 31,
+          "rank_probes": 34,
+          "optimal_by_dimension": false,
+          "pool_size": 141,
+          "planning_candidates": 10689,
+          "isolation_witnesses": 171,
+          "witness_row_references": 1284,
+          "counterexample": null,
+          "probes": [
+            3,
+            5,
+            11,
+            18,
+            27,
+            28,
+            33,
+            41,
+            54,
+            57,
+            62,
+            64,
+            76,
+            87,
+            88,
+            100,
+            111,
+            116,
+            125,
+            135,
+            142,
+            149,
+            167,
+            173,
+            179,
+            186,
+            194,
+            200,
+            209,
+            223,
+            224,
+            234,
+            240,
+            250
+          ]
+        },
+        {
+          "name": "union-vs-xor",
+          "l": [
+            "orL1"
+          ],
+          "r": [
+            "xorL1"
+          ],
+          "equal": false,
+          "degree_bound": 2,
+          "global_probes": 37,
+          "local_probes": 16,
+          "dimension_lower_bound": 4,
+          "rank_probes": 4,
+          "optimal_by_dimension": true,
+          "pool_size": 109,
+          "planning_candidates": 537,
+          "isolation_witnesses": 30,
+          "witness_row_references": 66,
+          "counterexample": 24,
+          "probes": [
+            24,
+            115,
+            173,
+            198
+          ]
+        },
+        {
+          "name": "intersection-direction",
+          "l": [
+            "andL1"
+          ],
+          "r": [
+            "andR1"
+          ],
+          "equal": false,
+          "degree_bound": 2,
+          "global_probes": 37,
+          "local_probes": 16,
+          "dimension_lower_bound": 6,
+          "rank_probes": 7,
+          "optimal_by_dimension": false,
+          "pool_size": 109,
+          "planning_candidates": 1090,
+          "isolation_witnesses": 44,
+          "witness_row_references": 110,
+          "counterexample": 110,
+          "probes": [
+            1,
+            72,
+            110,
+            149,
+            186,
+            243,
+            247
+          ]
+        }
+      ]
+    },
+    {
+      "width": 10,
+      "universe": 1024,
+      "cases": [
+        {
+          "name": "double-complement",
+          "l": [],
+          "r": [
+            "invert",
+            "invert"
+          ],
+          "equal": true,
+          "degree_bound": 1,
+          "global_probes": 11,
+          "local_probes": 11,
+          "dimension_lower_bound": 2,
+          "rank_probes": 3,
+          "optimal_by_dimension": false,
+          "pool_size": 134,
+          "planning_candidates": 798,
+          "isolation_witnesses": 20,
+          "witness_row_references": 30,
+          "counterexample": null,
+          "probes": [
+            119,
+            344,
+            905
+          ]
+        },
+        {
+          "name": "rotation-square",
+          "l": [
+            "rotL2"
+          ],
+          "r": [
+            "rotL1",
+            "rotL1"
+          ],
+          "equal": true,
+          "degree_bound": 1,
+          "global_probes": 11,
+          "local_probes": 11,
+          "dimension_lower_bound": 2,
+          "rank_probes": 3,
+          "optimal_by_dimension": false,
+          "pool_size": 128,
+          "planning_candidates": 762,
+          "isolation_witnesses": 20,
+          "witness_row_references": 30,
+          "counterexample": null,
+          "probes": [
+            107,
+            221,
+            912
+          ]
+        },
+        {
+          "name": "union-shift-commute",
+          "l": [
+            "orL1",
+            "orL2"
+          ],
+          "r": [
+            "orL2",
+            "orL1"
+          ],
+          "equal": true,
+          "degree_bound": 4,
+          "global_probes": 386,
+          "local_probes": 64,
+          "dimension_lower_bound": 16,
+          "rank_probes": 19,
+          "optimal_by_dimension": false,
+          "pool_size": 175,
+          "planning_candidates": 9831,
+          "isolation_witnesses": 126,
+          "witness_row_references": 606,
+          "counterexample": null,
+          "probes": [
+            6,
+            87,
+            112,
+            146,
+            227,
+            283,
+            346,
+            405,
+            504,
+            555,
+            585,
+            654,
+            676,
+            735,
+            817,
+            877,
+            948,
+            956,
+            960
+          ]
+        },
+        {
+          "name": "union-intersection",
+          "l": [
+            "orL2",
+            "andR1"
+          ],
+          "r": [
+            "orL2",
+            "andR1",
+            "invert",
+            "invert"
+          ],
+          "equal": true,
+          "degree_bound": 4,
+          "global_probes": 386,
+          "local_probes": 64,
+          "dimension_lower_bound": 16,
+          "rank_probes": 19,
+          "optimal_by_dimension": false,
+          "pool_size": 177,
+          "planning_candidates": 8067,
+          "isolation_witnesses": 128,
+          "witness_row_references": 612,
+          "counterexample": null,
+          "probes": [
+            22,
+            121,
+            160,
+            217,
+            258,
+            282,
+            339,
+            413,
+            460,
+            555,
+            583,
+            651,
+            703,
+            750,
+            753,
+            820,
+            869,
+            953,
+            1000
+          ]
+        },
+        {
+          "name": "three-composition",
+          "l": [
+            "orL1",
+            "xorR2",
+            "andL1"
+          ],
+          "r": [
+            "orL1",
+            "xorR2",
+            "andL1",
+            "invert",
+            "invert"
+          ],
+          "equal": true,
+          "degree_bound": 4,
+          "global_probes": 386,
+          "local_probes": 106,
+          "dimension_lower_bound": 31,
+          "rank_probes": 41,
+          "optimal_by_dimension": false,
+          "pool_size": 214,
+          "planning_candidates": 20430,
+          "isolation_witnesses": 233,
+          "witness_row_references": 1802,
+          "counterexample": null,
+          "probes": [
+            6,
+            10,
+            19,
+            32,
+            54,
+            68,
+            84,
+            120,
+            128,
+            190,
+            200,
+            226,
+            256,
+            314,
+            348,
+            368,
+            427,
+            464,
+            484,
+            539,
+            547,
+            579,
+            588,
+            621,
+            658,
+            677,
+            686,
+            735,
+            750,
+            793,
+            810,
+            832,
+            871,
+            873,
+            893,
+            911,
+            919,
+            925,
+            945,
+            960,
+            1013
+          ]
+        },
+        {
+          "name": "union-vs-xor",
+          "l": [
+            "orL1"
+          ],
+          "r": [
+            "xorL1"
+          ],
+          "equal": false,
+          "degree_bound": 2,
+          "global_probes": 56,
+          "local_probes": 20,
+          "dimension_lower_bound": 4,
+          "rank_probes": 4,
+          "optimal_by_dimension": true,
+          "pool_size": 141,
+          "planning_candidates": 1180,
+          "isolation_witnesses": 38,
+          "witness_row_references": 84,
+          "counterexample": 75,
+          "probes": [
+            75,
+            288,
+            765,
+            918
+          ]
+        },
+        {
+          "name": "intersection-direction",
+          "l": [
+            "andL1"
+          ],
+          "r": [
+            "andR1"
+          ],
+          "equal": false,
+          "degree_bound": 2,
+          "global_probes": 56,
+          "local_probes": 20,
+          "dimension_lower_bound": 6,
+          "rank_probes": 7,
+          "optimal_by_dimension": false,
+          "pool_size": 144,
+          "planning_candidates": 1514,
+          "isolation_witnesses": 56,
+          "witness_row_references": 146,
+          "counterexample": 61,
+          "probes": [
+            61,
+            241,
+            259,
+            623,
+            662,
+            774,
+            968
+          ]
+        }
+      ]
+    },
+    {
+      "width": 12,
+      "universe": 4096,
+      "cases": [
+        {
+          "name": "double-complement",
+          "l": [],
+          "r": [
+            "invert",
+            "invert"
+          ],
+          "equal": true,
+          "degree_bound": 1,
+          "global_probes": 13,
+          "local_probes": 13,
+          "dimension_lower_bound": 2,
+          "rank_probes": 3,
+          "optimal_by_dimension": false,
+          "pool_size": 140,
+          "planning_candidates": 834,
+          "isolation_witnesses": 24,
+          "witness_row_references": 36,
+          "counterexample": null,
+          "probes": [
+            128,
+            1570,
+            3421
+          ]
+        },
+        {
+          "name": "rotation-square",
+          "l": [
+            "rotL2"
+          ],
+          "r": [
+            "rotL1",
+            "rotL1"
+          ],
+          "equal": true,
+          "degree_bound": 1,
+          "global_probes": 13,
+          "local_probes": 13,
+          "dimension_lower_bound": 2,
+          "rank_probes": 3,
+          "optimal_by_dimension": false,
+          "pool_size": 142,
+          "planning_candidates": 846,
+          "isolation_witnesses": 24,
+          "witness_row_references": 36,
+          "counterexample": null,
+          "probes": [
+            1833,
+            2374,
+            2812
+          ]
+        },
+        {
+          "name": "union-shift-commute",
+          "l": [
+            "orL1",
+            "orL2"
+          ],
+          "r": [
+            "orL2",
+            "orL1"
+          ],
+          "equal": true,
+          "degree_bound": 4,
+          "global_probes": 794,
+          "local_probes": 80,
+          "dimension_lower_bound": 16,
+          "rank_probes": 21,
+          "optimal_by_dimension": false,
+          "pool_size": 203,
+          "planning_candidates": 11536,
+          "isolation_witnesses": 158,
+          "witness_row_references": 768,
+          "counterexample": null,
+          "probes": [
+            72,
+            192,
+            266,
+            499,
+            749,
+            988,
+            1278,
+            1328,
+            1618,
+            1979,
+            2211,
+            2421,
+            2581,
+            2876,
+            3108,
+            3190,
+            3480,
+            3625,
+            3719,
+            3919,
+            3937
+          ]
+        },
+        {
+          "name": "union-intersection",
+          "l": [
+            "orL2",
+            "andR1"
+          ],
+          "r": [
+            "orL2",
+            "andR1",
+            "invert",
+            "invert"
+          ],
+          "equal": true,
+          "degree_bound": 4,
+          "global_probes": 794,
+          "local_probes": 80,
+          "dimension_lower_bound": 16,
+          "rank_probes": 21,
+          "optimal_by_dimension": false,
+          "pool_size": 206,
+          "planning_candidates": 11057,
+          "isolation_witnesses": 160,
+          "witness_row_references": 774,
+          "counterexample": null,
+          "probes": [
+            22,
+            104,
+            240,
+            485,
+            522,
+            889,
+            948,
+            978,
+            1180,
+            1408,
+            1536,
+            1838,
+            2202,
+            2381,
+            2759,
+            2816,
+            3134,
+            3387,
+            3679,
+            3747,
+            4081
+          ]
+        },
+        {
+          "name": "three-composition",
+          "l": [
+            "orL1",
+            "xorR2",
+            "andL1"
+          ],
+          "r": [
+            "orL1",
+            "xorR2",
+            "andL1",
+            "invert",
+            "invert"
+          ],
+          "equal": true,
+          "degree_bound": 4,
+          "global_probes": 794,
+          "local_probes": 136,
+          "dimension_lower_bound": 31,
+          "rank_probes": 42,
+          "optimal_by_dimension": false,
+          "pool_size": 261,
+          "planning_candidates": 27225,
+          "isolation_witnesses": 295,
+          "witness_row_references": 2090,
+          "counterexample": null,
+          "probes": [
+            14,
+            19,
+            23,
+            29,
+            42,
+            84,
+            185,
+            200,
+            241,
+            283,
+            333,
+            504,
+            512,
+            611,
+            656,
+            863,
+            960,
+            1024,
+            1254,
+            1340,
+            1455,
+            1569,
+            1759,
+            1797,
+            1897,
+            1956,
+            2165,
+            2185,
+            2432,
+            2614,
+            2768,
+            2785,
+            2853,
+            2995,
+            3138,
+            3224,
+            3454,
+            3546,
+            3655,
+            3756,
+            3851,
+            4075
+          ]
+        },
+        {
+          "name": "union-vs-xor",
+          "l": [
+            "orL1"
+          ],
+          "r": [
+            "xorL1"
+          ],
+          "equal": false,
+          "degree_bound": 2,
+          "global_probes": 79,
+          "local_probes": 24,
+          "dimension_lower_bound": 4,
+          "rank_probes": 5,
+          "optimal_by_dimension": false,
+          "pool_size": 148,
+          "planning_candidates": 1333,
+          "isolation_witnesses": 46,
+          "witness_row_references": 102,
+          "counterexample": 89,
+          "probes": [
+            89,
+            512,
+            1172,
+            2346,
+            4095
+          ]
+        },
+        {
+          "name": "intersection-direction",
+          "l": [
+            "andL1"
+          ],
+          "r": [
+            "andR1"
+          ],
+          "equal": false,
+          "degree_bound": 2,
+          "global_probes": 79,
+          "local_probes": 24,
+          "dimension_lower_bound": 6,
+          "rank_probes": 7,
+          "optimal_by_dimension": false,
+          "pool_size": 148,
+          "planning_candidates": 1659,
+          "isolation_witnesses": 68,
+          "witness_row_references": 182,
+          "counterexample": 403,
+          "probes": [
+            403,
+            975,
+            1068,
+            1974,
+            2296,
+            3649,
+            3851
+          ]
+        }
+      ]
+    },
+    {
+      "width": 16,
+      "universe": 65536,
+      "cases": [
+        {
+          "name": "double-complement",
+          "l": [],
+          "r": [
+            "invert",
+            "invert"
+          ],
+          "equal": true,
+          "degree_bound": 1,
+          "global_probes": 17,
+          "local_probes": 17,
+          "dimension_lower_bound": 2,
+          "rank_probes": 3,
+          "optimal_by_dimension": false,
+          "pool_size": 146,
+          "planning_candidates": 870,
+          "isolation_witnesses": 32,
+          "witness_row_references": 48,
+          "counterexample": null,
+          "probes": [
+            5070,
+            16544,
+            48215
+          ]
+        },
+        {
+          "name": "rotation-square",
+          "l": [
+            "rotL2"
+          ],
+          "r": [
+            "rotL1",
+            "rotL1"
+          ],
+          "equal": true,
+          "degree_bound": 1,
+          "global_probes": 17,
+          "local_probes": 17,
+          "dimension_lower_bound": 2,
+          "rank_probes": 3,
+          "optimal_by_dimension": false,
+          "pool_size": 146,
+          "planning_candidates": 870,
+          "isolation_witnesses": 32,
+          "witness_row_references": 48,
+          "counterexample": null,
+          "probes": [
+            8053,
+            32768,
+            65535
+          ]
+        },
+        {
+          "name": "union-shift-commute",
+          "l": [
+            "orL1",
+            "orL2"
+          ],
+          "r": [
+            "orL2",
+            "orL1"
+          ],
+          "equal": true,
+          "degree_bound": 4,
+          "global_probes": 2517,
+          "local_probes": 112,
+          "dimension_lower_bound": 16,
+          "rank_probes": 24,
+          "optimal_by_dimension": false,
+          "pool_size": 241,
+          "planning_candidates": 16527,
+          "isolation_witnesses": 222,
+          "witness_row_references": 1092,
+          "counterexample": null,
+          "probes": [
+            18,
+            3139,
+            5752,
+            6129,
+            7721,
+            8710,
+            9113,
+            14694,
+            15543,
+            19288,
+            20193,
+            23180,
+            24892,
+            25823,
+            26836,
+            30155,
+            33518,
+            37549,
+            43429,
+            45108,
+            50960,
+            53815,
+            61306,
+            64895
+          ]
+        },
+        {
+          "name": "union-intersection",
+          "l": [
+            "orL2",
+            "andR1"
+          ],
+          "r": [
+            "orL2",
+            "andR1",
+            "invert",
+            "invert"
+          ],
+          "equal": true,
+          "degree_bound": 4,
+          "global_probes": 2517,
+          "local_probes": 112,
+          "dimension_lower_bound": 16,
+          "rank_probes": 24,
+          "optimal_by_dimension": false,
+          "pool_size": 241,
+          "planning_candidates": 14958,
+          "isolation_witnesses": 224,
+          "witness_row_references": 1098,
+          "counterexample": null,
+          "probes": [
+            176,
+            448,
+            512,
+            3498,
+            5074,
+            6946,
+            8556,
+            9879,
+            11885,
+            14726,
+            16158,
+            17500,
+            23646,
+            26520,
+            28707,
+            36617,
+            38518,
+            42645,
+            46308,
+            51393,
+            52046,
+            54586,
+            60123,
+            65535
+          ]
+        },
+        {
+          "name": "three-composition",
+          "l": [
+            "orL1",
+            "xorR2",
+            "andL1"
+          ],
+          "r": [
+            "orL1",
+            "xorR2",
+            "andL1",
+            "invert",
+            "invert"
+          ],
+          "equal": true,
+          "degree_bound": 4,
+          "global_probes": 2517,
+          "local_probes": 196,
+          "dimension_lower_bound": 31,
+          "rank_probes": 49,
+          "optimal_by_dimension": false,
+          "pool_size": 325,
+          "planning_candidates": 40526,
+          "isolation_witnesses": 419,
+          "witness_row_references": 3260,
+          "counterexample": null,
+          "probes": [
+            84,
+            152,
+            544,
+            768,
+            3140,
+            4790,
+            5099,
+            5363,
+            6400,
+            9850,
+            10752,
+            11518,
+            13475,
+            14222,
+            14988,
+            16407,
+            19090,
+            19896,
+            21504,
+            24531,
+            25795,
+            25919,
+            27018,
+            28643,
+            29597,
+            31261,
+            33853,
+            35049,
+            38237,
+            40456,
+            40833,
+            42001,
+            45413,
+            47214,
+            48176,
+            50907,
+            51061,
+            52604,
+            53031,
+            53282,
+            55889,
+            56655,
+            57800,
+            57926,
+            60226,
+            62971,
+            63109,
+            64429,
+            65535
+          ]
+        },
+        {
+          "name": "union-vs-xor",
+          "l": [
+            "orL1"
+          ],
+          "r": [
+            "xorL1"
+          ],
+          "equal": false,
+          "degree_bound": 2,
+          "global_probes": 137,
+          "local_probes": 32,
+          "dimension_lower_bound": 4,
+          "rank_probes": 6,
+          "optimal_by_dimension": false,
+          "pool_size": 160,
+          "planning_candidates": 1934,
+          "isolation_witnesses": 62,
+          "witness_row_references": 138,
+          "counterexample": 4009,
+          "probes": [
+            4009,
+            16384,
+            39198,
+            41404,
+            45783,
+            62563
+          ]
+        },
+        {
+          "name": "intersection-direction",
+          "l": [
+            "andL1"
+          ],
+          "r": [
+            "andR1"
+          ],
+          "equal": false,
+          "degree_bound": 2,
+          "global_probes": 137,
+          "local_probes": 32,
+          "dimension_lower_bound": 6,
+          "rank_probes": 8,
+          "optimal_by_dimension": false,
+          "pool_size": 161,
+          "planning_candidates": 2502,
+          "isolation_witnesses": 92,
+          "witness_row_references": 232,
+          "counterexample": 9734,
+          "probes": [
+            128,
+            9734,
+            22181,
+            27954,
+            31062,
+            42443,
+            51833,
+            63375
+          ]
+        }
+      ]
+    }
+  ]
+}

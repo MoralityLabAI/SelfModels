@@ -1,0 +1,402 @@
+{
+  "schema": "kc23-ci/v1",
+  "source": {
+    "commit": "d60d3b57050ed95183b73b1000f7970813b87af8",
+    "run": 46386012250,
+    "job": 141736395383
+  },
+  "receipt": {
+    "schema": "kc23-cpu/v1",
+    "lean_version": "Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)",
+    "startup": {
+      "status": "completed",
+      "cpu_seconds": 1.5422879999999999,
+      "wall_seconds": 1.0672103260000014,
+      "body_bytes": 0
+    },
+    "cells": [
+      {
+        "width": 8,
+        "depth": 1,
+        "arm": "compositional",
+        "pairs": [
+          "affine-xor",
+          "union-commutation",
+          "mixed-nonlinear"
+        ],
+        "source_pairs": 3,
+        "status": "completed",
+        "cpu_seconds": 1.9886340000000002,
+        "wall_seconds": 1.3481183009999995,
+        "body_bytes": 1076
+      },
+      {
+        "width": 8,
+        "depth": 1,
+        "arm": "flat-normalize",
+        "pairs": [
+          "affine-xor",
+          "union-commutation",
+          "mixed-nonlinear"
+        ],
+        "source_pairs": 3,
+        "status": "completed",
+        "cpu_seconds": 2.0500799999999995,
+        "wall_seconds": 1.4054205420000017,
+        "body_bytes": 1193
+      },
+      {
+        "width": 8,
+        "depth": 1,
+        "arm": "exhaustive",
+        "pairs": [
+          "affine-xor",
+          "union-commutation",
+          "mixed-nonlinear"
+        ],
+        "source_pairs": 3,
+        "status": "completed",
+        "cpu_seconds": 2.5048449999999995,
+        "wall_seconds": 1.6668933190000033,
+        "body_bytes": 1292
+      },
+      {
+        "width": 8,
+        "depth": 2,
+        "arm": "flat-normalize",
+        "pairs": [
+          "affine-xor",
+          "union-commutation",
+          "mixed-nonlinear"
+        ],
+        "source_pairs": 3,
+        "status": "completed",
+        "cpu_seconds": 33.409868,
+        "wall_seconds": 25.843790382999998,
+        "body_bytes": 1193
+      },
+      {
+        "width": 8,
+        "depth": 2,
+        "arm": "compositional",
+        "pairs": [
+          "affine-xor",
+          "union-commutation",
+          "mixed-nonlinear"
+        ],
+        "source_pairs": 3,
+        "status": "completed",
+        "cpu_seconds": 1.9853920000000045,
+        "wall_seconds": 1.3425604430000107,
+        "body_bytes": 1076
+      },
+      {
+        "width": 8,
+        "depth": 4,
+        "arm": "flat-normalize",
+        "pairs": [
+          "affine-xor",
+          "union-commutation",
+          "mixed-nonlinear"
+        ],
+        "source_pairs": 3,
+        "status": "timeout",
+        "timeout_seconds": 180,
+        "cpu_seconds": 360.114992,
+        "wall_seconds": 180.303788285,
+        "body_bytes": 1193
+      },
+      {
+        "width": 8,
+        "depth": 4,
+        "arm": "exhaustive",
+        "pairs": [
+          "affine-xor",
+          "union-commutation",
+          "mixed-nonlinear"
+        ],
+        "source_pairs": 3,
+        "status": "completed",
+        "cpu_seconds": 4.9354640000000245,
+        "wall_seconds": 3.0035560329999953,
+        "body_bytes": 1292
+      },
+      {
+        "width": 8,
+        "depth": 4,
+        "arm": "compositional",
+        "pairs": [
+          "affine-xor",
+          "union-commutation",
+          "mixed-nonlinear"
+        ],
+        "source_pairs": 3,
+        "status": "completed",
+        "cpu_seconds": 2.0265229999999974,
+        "wall_seconds": 1.3671759519999682,
+        "body_bytes": 1076
+      },
+      {
+        "width": 8,
+        "depth": 16,
+        "arm": "exhaustive",
+        "pairs": [
+          "affine-xor",
+          "union-commutation",
+          "mixed-nonlinear"
+        ],
+        "source_pairs": 3,
+        "status": "completed",
+        "cpu_seconds": 14.904904999999985,
+        "wall_seconds": 8.967603655999994,
+        "body_bytes": 1304
+      },
+      {
+        "width": 8,
+        "depth": 16,
+        "arm": "compositional",
+        "pairs": [
+          "affine-xor",
+          "union-commutation",
+          "mixed-nonlinear"
+        ],
+        "source_pairs": 3,
+        "status": "completed",
+        "cpu_seconds": 1.961765000000014,
+        "wall_seconds": 1.323167082999987,
+        "body_bytes": 1085
+      },
+      {
+        "width": 8,
+        "depth": 32,
+        "arm": "compositional",
+        "pairs": [
+          "affine-xor",
+          "union-commutation",
+          "mixed-nonlinear"
+        ],
+        "source_pairs": 3,
+        "status": "completed",
+        "cpu_seconds": 2.0138749999999845,
+        "wall_seconds": 1.361060340999984,
+        "body_bytes": 1085
+      },
+      {
+        "width": 12,
+        "depth": 1,
+        "arm": "compositional",
+        "pairs": [
+          "affine-xor",
+          "union-commutation",
+          "mixed-nonlinear"
+        ],
+        "source_pairs": 3,
+        "status": "completed",
+        "cpu_seconds": 2.3589150000000245,
+        "wall_seconds": 1.596267437999984,
+        "body_bytes": 1088
+      },
+      {
+        "width": 12,
+        "depth": 1,
+        "arm": "flat-normalize",
+        "pairs": [
+          "affine-xor",
+          "union-commutation",
+          "mixed-nonlinear"
+        ],
+        "source_pairs": 3,
+        "status": "completed",
+        "cpu_seconds": 2.344869000000017,
+        "wall_seconds": 1.5909007480000241,
+        "body_bytes": 1205
+      },
+      {
+        "width": 12,
+        "depth": 2,
+        "arm": "flat-normalize",
+        "pairs": [
+          "affine-xor",
+          "union-commutation",
+          "mixed-nonlinear"
+        ],
+        "source_pairs": 3,
+        "status": "completed",
+        "cpu_seconds": 80.87899499999992,
+        "wall_seconds": 63.85625892600001,
+        "body_bytes": 1205
+      },
+      {
+        "width": 12,
+        "depth": 2,
+        "arm": "compositional",
+        "pairs": [
+          "affine-xor",
+          "union-commutation",
+          "mixed-nonlinear"
+        ],
+        "source_pairs": 3,
+        "status": "completed",
+        "cpu_seconds": 2.4815670000001546,
+        "wall_seconds": 1.6941378280000094,
+        "body_bytes": 1088
+      },
+      {
+        "width": 12,
+        "depth": 4,
+        "arm": "compositional",
+        "pairs": [
+          "affine-xor",
+          "union-commutation",
+          "mixed-nonlinear"
+        ],
+        "source_pairs": 3,
+        "status": "completed",
+        "cpu_seconds": 2.4723249999999553,
+        "wall_seconds": 1.6769376099999818,
+        "body_bytes": 1088
+      },
+      {
+        "width": 12,
+        "depth": 16,
+        "arm": "compositional",
+        "pairs": [
+          "affine-xor",
+          "union-commutation",
+          "mixed-nonlinear"
+        ],
+        "source_pairs": 3,
+        "status": "completed",
+        "cpu_seconds": 2.439390000000003,
+        "wall_seconds": 1.6750603469999987,
+        "body_bytes": 1097
+      },
+      {
+        "width": 12,
+        "depth": 32,
+        "arm": "compositional",
+        "pairs": [
+          "affine-xor",
+          "union-commutation",
+          "mixed-nonlinear"
+        ],
+        "source_pairs": 3,
+        "status": "completed",
+        "cpu_seconds": 2.509698999999955,
+        "wall_seconds": 1.7073673679999501,
+        "body_bytes": 1097
+      },
+      {
+        "width": 16,
+        "depth": 1,
+        "arm": "compositional",
+        "pairs": [
+          "affine-xor",
+          "union-commutation",
+          "mixed-nonlinear"
+        ],
+        "source_pairs": 3,
+        "status": "completed",
+        "cpu_seconds": 3.101134000000002,
+        "wall_seconds": 2.151409951000005,
+        "body_bytes": 1088
+      },
+      {
+        "width": 16,
+        "depth": 1,
+        "arm": "flat-normalize",
+        "pairs": [
+          "affine-xor",
+          "union-commutation",
+          "mixed-nonlinear"
+        ],
+        "source_pairs": 3,
+        "status": "completed",
+        "cpu_seconds": 2.9903060000000323,
+        "wall_seconds": 2.031344129000047,
+        "body_bytes": 1205
+      },
+      {
+        "width": 16,
+        "depth": 2,
+        "arm": "flat-normalize",
+        "pairs": [
+          "affine-xor",
+          "union-commutation",
+          "mixed-nonlinear"
+        ],
+        "source_pairs": 3,
+        "status": "completed",
+        "cpu_seconds": 136.89731900000004,
+        "wall_seconds": 109.14684893900005,
+        "body_bytes": 1205
+      },
+      {
+        "width": 16,
+        "depth": 2,
+        "arm": "compositional",
+        "pairs": [
+          "affine-xor",
+          "union-commutation",
+          "mixed-nonlinear"
+        ],
+        "source_pairs": 3,
+        "status": "completed",
+        "cpu_seconds": 2.814758999999981,
+        "wall_seconds": 1.9357962640000324,
+        "body_bytes": 1088
+      },
+      {
+        "width": 16,
+        "depth": 4,
+        "arm": "compositional",
+        "pairs": [
+          "affine-xor",
+          "union-commutation",
+          "mixed-nonlinear"
+        ],
+        "source_pairs": 3,
+        "status": "completed",
+        "cpu_seconds": 2.8168190000000095,
+        "wall_seconds": 1.9056659799999807,
+        "body_bytes": 1088
+      },
+      {
+        "width": 16,
+        "depth": 16,
+        "arm": "compositional",
+        "pairs": [
+          "affine-xor",
+          "union-commutation",
+          "mixed-nonlinear"
+        ],
+        "source_pairs": 3,
+        "status": "completed",
+        "cpu_seconds": 2.7577159999999594,
+        "wall_seconds": 1.8938566360000095,
+        "body_bytes": 1097
+      },
+      {
+        "width": 16,
+        "depth": 32,
+        "arm": "compositional",
+        "pairs": [
+          "affine-xor",
+          "union-commutation",
+          "mixed-nonlinear"
+        ],
+        "source_pairs": 3,
+        "status": "completed",
+        "cpu_seconds": 2.782662999999957,
+        "wall_seconds": 1.9094455019999828,
+        "body_bytes": 1097
+      }
+    ]
+  },
+  "axioms": [
+    "'KC23.program_preserves' depends on axioms: [propext, Quot.sound]",
+    "'KC23.iterate_agree' does not depend on any axioms",
+    "'KC23.repeat_checked' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'KC23.blocks_checked' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ]
+}

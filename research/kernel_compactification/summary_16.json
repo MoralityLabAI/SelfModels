@@ -1,0 +1,3360 @@
+{
+  "schema": "kernel-comp-16/v1",
+  "scope": "offline finite exact behavioral quotient of subset-sum supports",
+  "horizons": [
+    0,
+    1,
+    2,
+    4,
+    6
+  ],
+  "seeds": [
+    11,
+    29,
+    47,
+    71,
+    101,
+    131,
+    173,
+    211
+  ],
+  "sizes": [
+    8,
+    12,
+    16
+  ],
+  "families": [
+    {
+      "name": "all-mask-small",
+      "kind": "arbitrary",
+      "q": [
+        4,
+        8
+      ],
+      "a": [
+        1,
+        3
+      ],
+      "generated_roots": 512,
+      "distinct_root_masks": 512,
+      "dense_bits": 9,
+      "cells": [
+        {
+          "horizon": 0,
+          "root": {
+            "depth": 0,
+            "remaining": 0,
+            "distinct_masks": 512,
+            "distinct_cone_projections": 4,
+            "cone_bits": 2,
+            "classes": 4,
+            "packed_id_bits": 2,
+            "dictionary_projection_id_bits": 2,
+            "output_bits_per_class": 2,
+            "transition_id_bits_per_edge": 0,
+            "table_bits": 8
+          },
+          "layers": [
+            {
+              "depth": 0,
+              "remaining": 0,
+              "distinct_masks": 512,
+              "distinct_cone_projections": 4,
+              "cone_bits": 2,
+              "classes": 4,
+              "packed_id_bits": 2,
+              "dictionary_projection_id_bits": 2,
+              "output_bits_per_class": 2,
+              "transition_id_bits_per_edge": 0,
+              "table_bits": 8
+            }
+          ],
+          "checks": {
+            "outputs": 512,
+            "edges": 0,
+            "projectionChecks": 512,
+            "witnessChecks": 6,
+            "exhaustivePairChecks": 6,
+            "sampledPairChecks": 0,
+            "maxWitness": 0,
+            "quotientEdges": 0
+          },
+          "shared_table_bits": 8,
+          "first_root_merge": null
+        },
+        {
+          "horizon": 1,
+          "root": {
+            "depth": 0,
+            "remaining": 1,
+            "distinct_masks": 512,
+            "distinct_cone_projections": 64,
+            "cone_bits": 6,
+            "classes": 25,
+            "packed_id_bits": 5,
+            "dictionary_projection_id_bits": 6,
+            "output_bits_per_class": 2,
+            "transition_id_bits_per_edge": 2,
+            "table_bits": 150
+          },
+          "layers": [
+            {
+              "depth": 0,
+              "remaining": 1,
+              "distinct_masks": 512,
+              "distinct_cone_projections": 64,
+              "cone_bits": 6,
+              "classes": 25,
+              "packed_id_bits": 5,
+              "dictionary_projection_id_bits": 6,
+              "output_bits_per_class": 2,
+              "transition_id_bits_per_edge": 2,
+              "table_bits": 150
+            },
+            {
+              "depth": 1,
+              "remaining": 0,
+              "distinct_masks": 231,
+              "distinct_cone_projections": 4,
+              "cone_bits": 2,
+              "classes": 4,
+              "packed_id_bits": 2,
+              "dictionary_projection_id_bits": 2,
+              "output_bits_per_class": 2,
+              "transition_id_bits_per_edge": 0,
+              "table_bits": 8
+            }
+          ],
+          "checks": {
+            "outputs": 743,
+            "edges": 1024,
+            "projectionChecks": 743,
+            "witnessChecks": 306,
+            "exhaustivePairChecks": 306,
+            "sampledPairChecks": 0,
+            "maxWitness": 1,
+            "quotientEdges": 50
+          },
+          "shared_table_bits": 158,
+          "first_root_merge": {
+            "class_id": 4,
+            "left_mask": "16",
+            "right_mask": "18",
+            "left_weights": null,
+            "right_weights": null,
+            "left_projection": "001000",
+            "right_projection": "101000",
+            "current_output": "10"
+          }
+        },
+        {
+          "horizon": 2,
+          "root": {
+            "depth": 0,
+            "remaining": 2,
+            "distinct_masks": 512,
+            "distinct_cone_projections": 512,
+            "cone_bits": 9,
+            "classes": 72,
+            "packed_id_bits": 7,
+            "dictionary_projection_id_bits": 9,
+            "output_bits_per_class": 2,
+            "transition_id_bits_per_edge": 5,
+            "table_bits": 864
+          },
+          "layers": [
+            {
+              "depth": 0,
+              "remaining": 2,
+              "distinct_masks": 512,
+              "distinct_cone_projections": 512,
+              "cone_bits": 9,
+              "classes": 72,
+              "packed_id_bits": 7,
+              "dictionary_projection_id_bits": 9,
+              "output_bits_per_class": 2,
+              "transition_id_bits_per_edge": 5,
+              "table_bits": 864
+            },
+            {
+              "depth": 1,
+              "remaining": 1,
+              "distinct_masks": 231,
+              "distinct_cone_projections": 62,
+              "cone_bits": 6,
+              "classes": 25,
+              "packed_id_bits": 5,
+              "dictionary_projection_id_bits": 6,
+              "output_bits_per_class": 2,
+              "transition_id_bits_per_edge": 2,
+              "table_bits": 150
+            },
+            {
+              "depth": 2,
+              "remaining": 0,
+              "distinct_masks": 137,
+              "distinct_cone_projections": 4,
+              "cone_bits": 2,
+              "classes": 4,
+              "packed_id_bits": 2,
+              "dictionary_projection_id_bits": 2,
+              "output_bits_per_class": 2,
+              "transition_id_bits_per_edge": 0,
+              "table_bits": 8
+            }
+          ],
+          "checks": {
+            "outputs": 880,
+            "edges": 1486,
+            "projectionChecks": 880,
+            "witnessChecks": 2862,
+            "exhaustivePairChecks": 2862,
+            "sampledPairChecks": 0,
+            "maxWitness": 2,
+            "quotientEdges": 194
+          },
+          "shared_table_bits": 1022,
+          "first_root_merge": {
+            "class_id": 2,
+            "left_mask": "2",
+            "right_mask": "3",
+            "left_weights": null,
+            "right_weights": null,
+            "left_projection": "010000000",
+            "right_projection": "110000000",
+            "current_output": "00"
+          }
+        },
+        {
+          "horizon": 4,
+          "root": {
+            "depth": 0,
+            "remaining": 4,
+            "distinct_masks": 512,
+            "distinct_cone_projections": 512,
+            "cone_bits": 9,
+            "classes": 72,
+            "packed_id_bits": 7,
+            "dictionary_projection_id_bits": 9,
+            "output_bits_per_class": 2,
+            "transition_id_bits_per_edge": 6,
+            "table_bits": 1008
+          },
+          "layers": [
+            {
+              "depth": 0,
+              "remaining": 4,
+              "distinct_masks": 512,
+              "distinct_cone_projections": 512,
+              "cone_bits": 9,
+              "classes": 72,
+              "packed_id_bits": 7,
+              "dictionary_projection_id_bits": 9,
+              "output_bits_per_class": 2,
+              "transition_id_bits_per_edge": 6,
+              "table_bits": 1008
+            },
+            {
+              "depth": 1,
+              "remaining": 3,
+              "distinct_masks": 231,
+              "distinct_cone_projections": 231,
+              "cone_bits": 9,
+              "classes": 43,
+              "packed_id_bits": 6,
+              "dictionary_projection_id_bits": 8,
+              "output_bits_per_class": 2,
+              "transition_id_bits_per_edge": 5,
+              "table_bits": 516
+            },
+            {
+              "depth": 2,
+              "remaining": 2,
+              "distinct_masks": 137,
+              "distinct_cone_projections": 137,
+              "cone_bits": 9,
+              "classes": 24,
+              "packed_id_bits": 5,
+              "dictionary_projection_id_bits": 8,
+              "output_bits_per_class": 2,
+              "transition_id_bits_per_edge": 4,
+              "table_bits": 240
+            },
+            {
+              "depth": 3,
+              "remaining": 1,
+              "distinct_masks": 99,
+              "distinct_cone_projections": 37,
+              "cone_bits": 6,
+              "classes": 13,
+              "packed_id_bits": 4,
+              "dictionary_projection_id_bits": 6,
+              "output_bits_per_class": 2,
+              "transition_id_bits_per_edge": 2,
+              "table_bits": 78
+            },
+            {
+              "depth": 4,
+              "remaining": 0,
+              "distinct_masks": 84,
+              "distinct_cone_projections": 4,
+              "cone_bits": 2,
+              "classes": 4,
+              "packed_id_bits": 2,
+              "dictionary_projection_id_bits": 2,
+              "output_bits_per_class": 2,
+              "transition_id_bits_per_edge": 0,
+              "table_bits": 8
+            }
+          ],
+          "checks": {
+            "outputs": 1063,
+            "edges": 1958,
+            "projectionChecks": 1063,
+            "witnessChecks": 3819,
+            "exhaustivePairChecks": 3819,
+            "sampledPairChecks": 0,
+            "maxWitness": 4,
+            "quotientEdges": 304
+          },
+          "shared_table_bits": 1850,
+          "first_root_merge": {
+            "class_id": 2,
+            "left_mask": "2",
+            "right_mask": "3",
+            "left_weights": null,
+            "right_weights": null,
+            "left_projection": "010000000",
+            "right_projection": "110000000",
+            "current_output": "00"
+          }
+        },
+        {
+          "horizon": 6,
+          "root": {
+            "depth": 0,
+            "remaining": 6,
+            "distinct_masks": 512,
+            "distinct_cone_projections": 512,
+            "cone_bits": 9,
+            "classes": 72,
+            "packed_id_bits": 7,
+            "dictionary_projection_id_bits": 9,
+            "output_bits_per_class": 2,
+            "transition_id_bits_per_edge": 6,
+            "table_bits": 1008
+          },
+          "layers": [
+            {
+              "depth": 0,
+              "remaining": 6,
+              "distinct_masks": 512,
+              "distinct_cone_projections": 512,
+              "cone_bits": 9,
+              "classes": 72,
+              "packed_id_bits": 7,
+              "dictionary_projection_id_bits": 9,
+              "output_bits_per_class": 2,
+              "transition_id_bits_per_edge": 6,
+              "table_bits": 1008
+            },
+            {
+              "depth": 1,
+              "remaining": 5,
+              "distinct_masks": 231,
+              "distinct_cone_projections": 231,
+              "cone_bits": 9,
+              "classes": 43,
+              "packed_id_bits": 6,
+              "dictionary_projection_id_bits": 8,
+              "output_bits_per_class": 2,
+              "transition_id_bits_per_edge": 5,
+              "table_bits": 516
+            },
+            {
+              "depth": 2,
+              "remaining": 4,
+              "distinct_masks": 137,
+              "distinct_cone_projections": 137,
+              "cone_bits": 9,
+              "classes": 24,
+              "packed_id_bits": 5,
+              "dictionary_projection_id_bits": 8,
+              "output_bits_per_class": 2,
+              "transition_id_bits_per_edge": 4,
+              "table_bits": 240
+            },
+            {
+              "depth": 3,
+              "remaining": 3,
+              "distinct_masks": 99,
+              "distinct_cone_projections": 99,
+              "cone_bits": 9,
+              "classes": 16,
+              "packed_id_bits": 4,
+              "dictionary_projection_id_bits": 7,
+              "output_bits_per_class": 2,
+              "transition_id_bits_per_edge": 4,
+              "table_bits": 160
+            },
+            {
+              "depth": 4,
+              "remaining": 2,
+              "distinct_masks": 84,
+              "distinct_cone_projections": 84,
+              "cone_bits": 9,
+              "classes": 14,
+              "packed_id_bits": 4,
+              "dictionary_projection_id_bits": 7,
+              "output_bits_per_class": 2,
+              "transition_id_bits_per_edge": 4,
+              "table_bits": 140
+            },
+            {
+              "depth": 5,
+              "remaining": 1,
+              "distinct_masks": 74,
+              "distinct_cone_projections": 28,
+              "cone_bits": 6,
+              "classes": 10,
+              "packed_id_bits": 4,
+              "dictionary_projection_id_bits": 5,
+              "output_bits_per_class": 2,
+              "transition_id_bits_per_edge": 2,
+              "table_bits": 60
+            },
+            {
+              "depth": 6,
+              "remaining": 0,
+              "distinct_masks": 68,
+              "distinct_cone_projections": 4,
+              "cone_bits": 2,
+              "classes": 4,
+              "packed_id_bits": 2,
+              "dictionary_projection_id_bits": 2,
+              "output_bits_per_class": 2,
+              "transition_id_bits_per_edge": 0,
+              "table_bits": 8
+            }
+          ],
+          "checks": {
+            "outputs": 1205,
+            "edges": 2274,
+            "projectionChecks": 1205,
+            "witnessChecks": 3997,
+            "exhaustivePairChecks": 3997,
+            "sampledPairChecks": 0,
+            "maxWitness": 4,
+            "quotientEdges": 358
+          },
+          "shared_table_bits": 2132,
+          "first_root_merge": {
+            "class_id": 2,
+            "left_mask": "2",
+            "right_mask": "3",
+            "left_weights": null,
+            "right_weights": null,
+            "left_projection": "010000000",
+            "right_projection": "110000000",
+            "current_output": "00"
+          }
+        }
+      ]
+    },
+    {
+      "name": "all-mask-wide",
+      "kind": "arbitrary",
+      "q": [
+        5,
+        8,
+        12
+      ],
+      "a": [
+        2,
+        5
+      ],
+      "generated_roots": 8192,
+      "distinct_root_masks": 8192,
+      "dense_bits": 13,
+      "cells": [
+        {
+          "horizon": 0,
+          "root": {
+            "depth": 0,
+            "remaining": 0,
+            "distinct_masks": 8192,
+            "distinct_cone_projections": 8,
+            "cone_bits": 3,
+            "classes": 8,
+            "packed_id_bits": 3,
+            "dictionary_projection_id_bits": 3,
+            "output_bits_per_class": 3,
+            "transition_id_bits_per_edge": 0,
+            "table_bits": 24
+          },
+          "layers": [
+            {
+              "depth": 0,
+              "remaining": 0,
+              "distinct_masks": 8192,
+              "distinct_cone_projections": 8,
+              "cone_bits": 3,
+              "classes": 8,
+              "packed_id_bits": 3,
+              "dictionary_projection_id_bits": 3,
+              "output_bits_per_class": 3,
+              "transition_id_bits_per_edge": 0,
+              "table_bits": 24
+            }
+          ],
+          "checks": {
+            "outputs": 8192,
+            "edges": 0,
+            "projectionChecks": 8192,
+            "witnessChecks": 28,
+            "exhaustivePairChecks": 28,
+            "sampledPairChecks": 0,
+            "maxWitness": 0,
+            "quotientEdges": 0
+          },
+          "shared_table_bits": 24,
+          "first_root_merge": null
+        },
+        {
+          "horizon": 1,
+          "root": {
+            "depth": 0,
+            "remaining": 1,
+            "distinct_masks": 8192,
+            "distinct_cone_projections": 256,
+            "cone_bits": 8,
+            "classes": 85,
+            "packed_id_bits": 7,
+            "dictionary_projection_id_bits": 8,
+            "output_bits_per_class": 3,
+            "transition_id_bits_per_edge": 3,
+            "table_bits": 765
+          },
+          "layers": [
+            {
+              "depth": 0,
+              "remaining": 1,
+              "distinct_masks": 8192,
+              "distinct_cone_projections": 256,
+              "cone_bits": 8,
+              "classes": 85,
+              "packed_id_bits": 7,
+              "dictionary_projection_id_bits": 8,
+              "output_bits_per_class": 3,
+              "transition_id_bits_per_edge": 3,
+              "table_bits": 765
+            },
+            {
+              "depth": 1,
+              "remaining": 0,
+              "distinct_masks": 2249,
+              "distinct_cone_projections": 8,
+              "cone_bits": 3,
+              "classes": 8,
+              "packed_id_bits": 3,
+              "dictionary_projection_id_bits": 3,
+              "output_bits_per_class": 3,
+              "transition_id_bits_per_edge": 0,
+              "table_bits": 24
+            }
+          ],
+          "checks": {
+            "outputs": 10441,
+            "edges": 16384,
+            "projectionChecks": 10441,
+            "witnessChecks": 3598,
+            "exhaustivePairChecks": 3598,
+            "sampledPairChecks": 0,
+            "maxWitness": 1,
+            "quotientEdges": 170
+          },
+          "shared_table_bits": 789,
+          "first_root_merge": {
+            "class_id": 4,
+            "left_mask": "32",
+            "right_mask": "33",
+            "left_weights": null,
+            "right_weights": null,
+            "left_projection": "00100000",
+            "right_projection": "10100000",
+            "current_output": "100"
+          }
+        },
+        {
+          "horizon": 2,
+          "root": {
+            "depth": 0,
+            "remaining": 2,
+            "distinct_masks": 8192,
+            "distinct_cone_projections": 2048,
+            "cone_bits": 11,
+            "classes": 231,
+            "packed_id_bits": 8,
+            "dictionary_projection_id_bits": 11,
+            "output_bits_per_class": 3,
+            "transition_id_bits_per_edge": 7,
+            "table_bits": 3927
+          },
+          "layers": [
+            {
+              "depth": 0,
+              "remaining": 2,
+              "distinct_masks": 8192,
+              "distinct_cone_projections": 2048,
+              "cone_bits": 11,
+              "classes": 231,
+              "packed_id_bits": 8,
+              "dictionary_projection_id_bits": 11,
+              "output_bits_per_class": 3,
+              "transition_id_bits_per_edge": 7,
+              "table_bits": 3927
+            },
+            {
+              "depth": 1,
+              "remaining": 1,
+              "distinct_masks": 2249,
+              "distinct_cone_projections": 214,
+              "cone_bits": 8,
+              "classes": 69,
+              "packed_id_bits": 7,
+              "dictionary_projection_id_bits": 8,
+              "output_bits_per_class": 3,
+              "transition_id_bits_per_edge": 3,
+              "table_bits": 621
+            },
+            {
+              "depth": 2,
+              "remaining": 0,
+              "distinct_masks": 1041,
+              "distinct_cone_projections": 8,
+              "cone_bits": 3,
+              "classes": 8,
+              "packed_id_bits": 3,
+              "dictionary_projection_id_bits": 3,
+              "output_bits_per_class": 3,
+              "transition_id_bits_per_edge": 0,
+              "table_bits": 24
+            }
+          ],
+          "checks": {
+            "outputs": 11482,
+            "edges": 20882,
+            "projectionChecks": 11482,
+            "witnessChecks": 4422,
+            "exhaustivePairChecks": 2374,
+            "sampledPairChecks": 2048,
+            "maxWitness": 2,
+            "quotientEdges": 600
+          },
+          "shared_table_bits": 4572,
+          "first_root_merge": {
+            "class_id": 8,
+            "left_mask": "8",
+            "right_mask": "10",
+            "left_weights": null,
+            "right_weights": null,
+            "left_projection": "00010000000",
+            "right_projection": "01010000000",
+            "current_output": "000"
+          }
+        },
+        {
+          "horizon": 4,
+          "root": {
+            "depth": 0,
+            "remaining": 4,
+            "distinct_masks": 8192,
+            "distinct_cone_projections": 2048,
+            "cone_bits": 11,
+            "classes": 273,
+            "packed_id_bits": 9,
+            "dictionary_projection_id_bits": 11,
+            "output_bits_per_class": 3,
+            "transition_id_bits_per_edge": 7,
+            "table_bits": 4641
+          },
+          "layers": [
+            {
+              "depth": 0,
+              "remaining": 4,
+              "distinct_masks": 8192,
+              "distinct_cone_projections": 2048,
+              "cone_bits": 11,
+              "classes": 273,
+              "packed_id_bits": 9,
+              "dictionary_projection_id_bits": 11,
+              "output_bits_per_class": 3,
+              "transition_id_bits_per_edge": 7,
+              "table_bits": 4641
+            },
+            {
+              "depth": 1,
+              "remaining": 3,
+              "distinct_masks": 2249,
+              "distinct_cone_projections": 765,
+              "cone_bits": 11,
+              "classes": 118,
+              "packed_id_bits": 7,
+              "dictionary_projection_id_bits": 10,
+              "output_bits_per_class": 3,
+              "transition_id_bits_per_edge": 7,
+              "table_bits": 2006
+            },
+            {
+              "depth": 2,
+              "remaining": 2,
+              "distinct_masks": 1041,
+              "distinct_cone_projections": 430,
+              "cone_bits": 11,
+              "classes": 67,
+              "packed_id_bits": 7,
+              "dictionary_projection_id_bits": 9,
+              "output_bits_per_class": 3,
+              "transition_id_bits_per_edge": 6,
+              "table_bits": 1005
+            },
+            {
+              "depth": 3,
+              "remaining": 1,
+              "distinct_masks": 740,
+              "distinct_cone_projections": 114,
+              "cone_bits": 8,
+              "classes": 38,
+              "packed_id_bits": 6,
+              "dictionary_projection_id_bits": 7,
+              "output_bits_per_class": 3,
+              "transition_id_bits_per_edge": 3,
+              "table_bits": 342
+            },
+            {
+              "depth": 4,
+              "remaining": 0,
+              "distinct_masks": 640,
+              "distinct_cone_projections": 8,
+              "cone_bits": 3,
+              "classes": 8,
+              "packed_id_bits": 3,
+              "dictionary_projection_id_bits": 3,
+              "output_bits_per_class": 3,
+              "transition_id_bits_per_edge": 0,
+              "table_bits": 24
+            }
+          ],
+          "checks": {
+            "outputs": 12862,
+            "edges": 24444,
+            "projectionChecks": 12862,
+            "witnessChecks": 11893,
+            "exhaustivePairChecks": 9845,
+            "sampledPairChecks": 2048,
+            "maxWitness": 4,
+            "quotientEdges": 992
+          },
+          "shared_table_bits": 8018,
+          "first_root_merge": {
+            "class_id": 8,
+            "left_mask": "8",
+            "right_mask": "10",
+            "left_weights": null,
+            "right_weights": null,
+            "left_projection": "00010000000",
+            "right_projection": "01010000000",
+            "current_output": "000"
+          }
+        },
+        {
+          "horizon": 6,
+          "root": {
+            "depth": 0,
+            "remaining": 6,
+            "distinct_masks": 8192,
+            "distinct_cone_projections": 2048,
+            "cone_bits": 11,
+            "classes": 273,
+            "packed_id_bits": 9,
+            "dictionary_projection_id_bits": 11,
+            "output_bits_per_class": 3,
+            "transition_id_bits_per_edge": 7,
+            "table_bits": 4641
+          },
+          "layers": [
+            {
+              "depth": 0,
+              "remaining": 6,
+              "distinct_masks": 8192,
+              "distinct_cone_projections": 2048,
+              "cone_bits": 11,
+              "classes": 273,
+              "packed_id_bits": 9,
+              "dictionary_projection_id_bits": 11,
+              "output_bits_per_class": 3,
+              "transition_id_bits_per_edge": 7,
+              "table_bits": 4641
+            },
+            {
+              "depth": 1,
+              "remaining": 5,
+              "distinct_masks": 2249,
+              "distinct_cone_projections": 765,
+              "cone_bits": 11,
+              "classes": 120,
+              "packed_id_bits": 7,
+              "dictionary_projection_id_bits": 10,
+              "output_bits_per_class": 3,
+              "transition_id_bits_per_edge": 7,
+              "table_bits": 2040
+            },
+            {
+              "depth": 2,
+              "remaining": 4,
+              "distinct_masks": 1041,
+              "distinct_cone_projections": 430,
+              "cone_bits": 11,
+              "classes": 72,
+              "packed_id_bits": 7,
+              "dictionary_projection_id_bits": 9,
+              "output_bits_per_class": 3,
+              "transition_id_bits_per_edge": 6,
+              "table_bits": 1080
+            },
+            {
+              "depth": 3,
+              "remaining": 3,
+              "distinct_masks": 740,
+              "distinct_cone_projections": 351,
+              "cone_bits": 11,
+              "classes": 54,
+              "packed_id_bits": 6,
+              "dictionary_projection_id_bits": 9,
+              "output_bits_per_class": 3,
+              "transition_id_bits_per_edge": 6,
+              "table_bits": 810
+            },
+            {
+              "depth": 4,
+              "remaining": 2,
+              "distinct_masks": 640,
+              "distinct_cone_projections": 324,
+              "cone_bits": 11,
+              "classes": 44,
+              "packed_id_bits": 6,
+              "dictionary_projection_id_bits": 9,
+              "output_bits_per_class": 3,
+              "transition_id_bits_per_edge": 5,
+              "table_bits": 572
+            },
+            {
+              "depth": 5,
+              "remaining": 1,
+              "distinct_masks": 607,
+              "distinct_cone_projections": 87,
+              "cone_bits": 8,
+              "classes": 28,
+              "packed_id_bits": 5,
+              "dictionary_projection_id_bits": 7,
+              "output_bits_per_class": 3,
+              "transition_id_bits_per_edge": 3,
+              "table_bits": 252
+            },
+            {
+              "depth": 6,
+              "remaining": 0,
+              "distinct_masks": 597,
+              "distinct_cone_projections": 8,
+              "cone_bits": 3,
+              "classes": 8,
+              "packed_id_bits": 3,
+              "dictionary_projection_id_bits": 3,
+              "output_bits_per_class": 3,
+              "transition_id_bits_per_edge": 0,
+              "table_bits": 24
+            }
+          ],
+          "checks": {
+            "outputs": 14066,
+            "edges": 26938,
+            "projectionChecks": 14066,
+            "witnessChecks": 14527,
+            "exhaustivePairChecks": 12479,
+            "sampledPairChecks": 2048,
+            "maxWitness": 6,
+            "quotientEdges": 1182
+          },
+          "shared_table_bits": 9419,
+          "first_root_merge": {
+            "class_id": 8,
+            "left_mask": "8",
+            "right_mask": "10",
+            "left_weights": null,
+            "right_weights": null,
+            "left_projection": "00010000000",
+            "right_projection": "01010000000",
+            "current_output": "000"
+          }
+        }
+      ]
+    },
+    {
+      "name": "attainable-small",
+      "kind": "multisets",
+      "q": [
+        4,
+        8
+      ],
+      "a": [
+        1,
+        3
+      ],
+      "weights": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "max_length": 4,
+      "generated_roots": 210,
+      "distinct_root_masks": 72,
+      "dense_bits": 9,
+      "cells": [
+        {
+          "horizon": 0,
+          "root": {
+            "depth": 0,
+            "remaining": 0,
+            "distinct_masks": 72,
+            "distinct_cone_projections": 4,
+            "cone_bits": 2,
+            "classes": 4,
+            "packed_id_bits": 2,
+            "dictionary_projection_id_bits": 2,
+            "output_bits_per_class": 2,
+            "transition_id_bits_per_edge": 0,
+            "table_bits": 8
+          },
+          "layers": [
+            {
+              "depth": 0,
+              "remaining": 0,
+              "distinct_masks": 72,
+              "distinct_cone_projections": 4,
+              "cone_bits": 2,
+              "classes": 4,
+              "packed_id_bits": 2,
+              "dictionary_projection_id_bits": 2,
+              "output_bits_per_class": 2,
+              "transition_id_bits_per_edge": 0,
+              "table_bits": 8
+            }
+          ],
+          "checks": {
+            "outputs": 72,
+            "edges": 0,
+            "projectionChecks": 72,
+            "witnessChecks": 6,
+            "exhaustivePairChecks": 6,
+            "sampledPairChecks": 0,
+            "maxWitness": 0,
+            "quotientEdges": 0
+          },
+          "shared_table_bits": 8,
+          "first_root_merge": null
+        },
+        {
+          "horizon": 1,
+          "root": {
+            "depth": 0,
+            "remaining": 1,
+            "distinct_masks": 72,
+            "distinct_cone_projections": 39,
+            "cone_bits": 6,
+            "classes": 19,
+            "packed_id_bits": 5,
+            "dictionary_projection_id_bits": 6,
+            "output_bits_per_class": 2,
+            "transition_id_bits_per_edge": 2,
+            "table_bits": 114
+          },
+          "layers": [
+            {
+              "depth": 0,
+              "remaining": 1,
+              "distinct_masks": 72,
+              "distinct_cone_projections": 39,
+              "cone_bits": 6,
+              "classes": 19,
+              "packed_id_bits": 5,
+              "dictionary_projection_id_bits": 6,
+              "output_bits_per_class": 2,
+              "transition_id_bits_per_edge": 2,
+              "table_bits": 114
+            },
+            {
+              "depth": 1,
+              "remaining": 0,
+              "distinct_masks": 50,
+              "distinct_cone_projections": 4,
+              "cone_bits": 2,
+              "classes": 4,
+              "packed_id_bits": 2,
+              "dictionary_projection_id_bits": 2,
+              "output_bits_per_class": 2,
+              "transition_id_bits_per_edge": 0,
+              "table_bits": 8
+            }
+          ],
+          "checks": {
+            "outputs": 122,
+            "edges": 144,
+            "projectionChecks": 122,
+            "witnessChecks": 177,
+            "exhaustivePairChecks": 177,
+            "sampledPairChecks": 0,
+            "maxWitness": 1,
+            "quotientEdges": 38
+          },
+          "shared_table_bits": 122,
+          "first_root_merge": {
+            "class_id": 6,
+            "left_mask": "495",
+            "right_mask": "463",
+            "left_weights": [
+              1,
+              1,
+              1,
+              5
+            ],
+            "right_weights": [
+              1,
+              1,
+              1,
+              6
+            ],
+            "left_projection": "110111",
+            "right_projection": "110011",
+            "current_output": "01"
+          }
+        },
+        {
+          "horizon": 2,
+          "root": {
+            "depth": 0,
+            "remaining": 2,
+            "distinct_masks": 72,
+            "distinct_cone_projections": 72,
+            "cone_bits": 9,
+            "classes": 29,
+            "packed_id_bits": 5,
+            "dictionary_projection_id_bits": 7,
+            "output_bits_per_class": 2,
+            "transition_id_bits_per_edge": 4,
+            "table_bits": 290
+          },
+          "layers": [
+            {
+              "depth": 0,
+              "remaining": 2,
+              "distinct_masks": 72,
+              "distinct_cone_projections": 72,
+              "cone_bits": 9,
+              "classes": 29,
+              "packed_id_bits": 5,
+              "dictionary_projection_id_bits": 7,
+              "output_bits_per_class": 2,
+              "transition_id_bits_per_edge": 4,
+              "table_bits": 290
+            },
+            {
+              "depth": 1,
+              "remaining": 1,
+              "distinct_masks": 50,
+              "distinct_cone_projections": 28,
+              "cone_bits": 6,
+              "classes": 15,
+              "packed_id_bits": 4,
+              "dictionary_projection_id_bits": 5,
+              "output_bits_per_class": 2,
+              "transition_id_bits_per_edge": 2,
+              "table_bits": 90
+            },
+            {
+              "depth": 2,
+              "remaining": 0,
+              "distinct_masks": 30,
+              "distinct_cone_projections": 4,
+              "cone_bits": 2,
+              "classes": 4,
+              "packed_id_bits": 2,
+              "dictionary_projection_id_bits": 2,
+              "output_bits_per_class": 2,
+              "transition_id_bits_per_edge": 0,
+              "table_bits": 8
+            }
+          ],
+          "checks": {
+            "outputs": 152,
+            "edges": 244,
+            "projectionChecks": 152,
+            "witnessChecks": 517,
+            "exhaustivePairChecks": 517,
+            "sampledPairChecks": 0,
+            "maxWitness": 2,
+            "quotientEdges": 88
+          },
+          "shared_table_bits": 388,
+          "first_root_merge": {
+            "class_id": 8,
+            "left_mask": "495",
+            "right_mask": "463",
+            "left_weights": [
+              1,
+              1,
+              1,
+              5
+            ],
+            "right_weights": [
+              1,
+              1,
+              1,
+              6
+            ],
+            "left_projection": "111101111",
+            "right_projection": "111100111",
+            "current_output": "01"
+          }
+        },
+        {
+          "horizon": 4,
+          "root": {
+            "depth": 0,
+            "remaining": 4,
+            "distinct_masks": 72,
+            "distinct_cone_projections": 72,
+            "cone_bits": 9,
+            "classes": 29,
+            "packed_id_bits": 5,
+            "dictionary_projection_id_bits": 7,
+            "output_bits_per_class": 2,
+            "transition_id_bits_per_edge": 5,
+            "table_bits": 348
+          },
+          "layers": [
+            {
+              "depth": 0,
+              "remaining": 4,
+              "distinct_masks": 72,
+              "distinct_cone_projections": 72,
+              "cone_bits": 9,
+              "classes": 29,
+              "packed_id_bits": 5,
+              "dictionary_projection_id_bits": 7,
+              "output_bits_per_class": 2,
+              "transition_id_bits_per_edge": 5,
+              "table_bits": 348
+            },
+            {
+              "depth": 1,
+              "remaining": 3,
+              "distinct_masks": 50,
+              "distinct_cone_projections": 50,
+              "cone_bits": 9,
+              "classes": 20,
+              "packed_id_bits": 5,
+              "dictionary_projection_id_bits": 6,
+              "output_bits_per_class": 2,
+              "transition_id_bits_per_edge": 4,
+              "table_bits": 200
+            },
+            {
+              "depth": 2,
+              "remaining": 2,
+              "distinct_masks": 30,
+              "distinct_cone_projections": 30,
+              "cone_bits": 9,
+              "classes": 14,
+              "packed_id_bits": 4,
+              "dictionary_projection_id_bits": 5,
+              "output_bits_per_class": 2,
+              "transition_id_bits_per_edge": 4,
+              "table_bits": 140
+            },
+            {
+              "depth": 3,
+              "remaining": 1,
+              "distinct_masks": 19,
+              "distinct_cone_projections": 15,
+              "cone_bits": 6,
+              "classes": 9,
+              "packed_id_bits": 4,
+              "dictionary_projection_id_bits": 4,
+              "output_bits_per_class": 2,
+              "transition_id_bits_per_edge": 2,
+              "table_bits": 54
+            },
+            {
+              "depth": 4,
+              "remaining": 0,
+              "distinct_masks": 16,
+              "distinct_cone_projections": 4,
+              "cone_bits": 2,
+              "classes": 4,
+              "packed_id_bits": 2,
+              "dictionary_projection_id_bits": 2,
+              "output_bits_per_class": 2,
+              "transition_id_bits_per_edge": 0,
+              "table_bits": 8
+            }
+          ],
+          "checks": {
+            "outputs": 187,
+            "edges": 342,
+            "projectionChecks": 187,
+            "witnessChecks": 729,
+            "exhaustivePairChecks": 729,
+            "sampledPairChecks": 0,
+            "maxWitness": 3,
+            "quotientEdges": 144
+          },
+          "shared_table_bits": 750,
+          "first_root_merge": {
+            "class_id": 8,
+            "left_mask": "495",
+            "right_mask": "463",
+            "left_weights": [
+              1,
+              1,
+              1,
+              5
+            ],
+            "right_weights": [
+              1,
+              1,
+              1,
+              6
+            ],
+            "left_projection": "111101111",
+            "right_projection": "111100111",
+            "current_output": "01"
+          }
+        },
+        {
+          "horizon": 6,
+          "root": {
+            "depth": 0,
+            "remaining": 6,
+            "distinct_masks": 72,
+            "distinct_cone_projections": 72,
+            "cone_bits": 9,
+            "classes": 29,
+            "packed_id_bits": 5,
+            "dictionary_projection_id_bits": 7,
+            "output_bits_per_class": 2,
+            "transition_id_bits_per_edge": 5,
+            "table_bits": 348
+          },
+          "layers": [
+            {
+              "depth": 0,
+              "remaining": 6,
+              "distinct_masks": 72,
+              "distinct_cone_projections": 72,
+              "cone_bits": 9,
+              "classes": 29,
+              "packed_id_bits": 5,
+              "dictionary_projection_id_bits": 7,
+              "output_bits_per_class": 2,
+              "transition_id_bits_per_edge": 5,
+              "table_bits": 348
+            },
+            {
+              "depth": 1,
+              "remaining": 5,
+              "distinct_masks": 50,
+              "distinct_cone_projections": 50,
+              "cone_bits": 9,
+              "classes": 20,
+              "packed_id_bits": 5,
+              "dictionary_projection_id_bits": 6,
+              "output_bits_per_class": 2,
+              "transition_id_bits_per_edge": 4,
+              "table_bits": 200
+            },
+            {
+              "depth": 2,
+              "remaining": 4,
+              "distinct_masks": 30,
+              "distinct_cone_projections": 30,
+              "cone_bits": 9,
+              "classes": 14,
+              "packed_id_bits": 4,
+              "dictionary_projection_id_bits": 5,
+              "output_bits_per_class": 2,
+              "transition_id_bits_per_edge": 4,
+              "table_bits": 140
+            },
+            {
+              "depth": 3,
+              "remaining": 3,
+              "distinct_masks": 19,
+              "distinct_cone_projections": 19,
+              "cone_bits": 9,
+              "classes": 10,
+              "packed_id_bits": 4,
+              "dictionary_projection_id_bits": 5,
+              "output_bits_per_class": 2,
+              "transition_id_bits_per_edge": 3,
+              "table_bits": 80
+            },
+            {
+              "depth": 4,
+              "remaining": 2,
+              "distinct_masks": 16,
+              "distinct_cone_projections": 16,
+              "cone_bits": 9,
+              "classes": 8,
+              "packed_id_bits": 3,
+              "dictionary_projection_id_bits": 4,
+              "output_bits_per_class": 2,
+              "transition_id_bits_per_edge": 3,
+              "table_bits": 64
+            },
+            {
+              "depth": 5,
+              "remaining": 1,
+              "distinct_masks": 14,
+              "distinct_cone_projections": 10,
+              "cone_bits": 6,
+              "classes": 6,
+              "packed_id_bits": 3,
+              "dictionary_projection_id_bits": 4,
+              "output_bits_per_class": 2,
+              "transition_id_bits_per_edge": 2,
+              "table_bits": 36
+            },
+            {
+              "depth": 6,
+              "remaining": 0,
+              "distinct_masks": 13,
+              "distinct_cone_projections": 4,
+              "cone_bits": 2,
+              "classes": 4,
+              "packed_id_bits": 2,
+              "dictionary_projection_id_bits": 2,
+              "output_bits_per_class": 2,
+              "transition_id_bits_per_edge": 0,
+              "table_bits": 8
+            }
+          ],
+          "checks": {
+            "outputs": 214,
+            "edges": 402,
+            "projectionChecks": 214,
+            "witnessChecks": 781,
+            "exhaustivePairChecks": 781,
+            "sampledPairChecks": 0,
+            "maxWitness": 3,
+            "quotientEdges": 174
+          },
+          "shared_table_bits": 876,
+          "first_root_merge": {
+            "class_id": 8,
+            "left_mask": "495",
+            "right_mask": "463",
+            "left_weights": [
+              1,
+              1,
+              1,
+              5
+            ],
+            "right_weights": [
+              1,
+              1,
+              1,
+              6
+            ],
+            "left_projection": "111101111",
+            "right_projection": "111100111",
+            "current_output": "01"
+          }
+        }
+      ]
+    },
+    {
+      "name": "attainable-sparse",
+      "kind": "multisets",
+      "q": [
+        10,
+        17,
+        24
+      ],
+      "a": [
+        3,
+        7
+      ],
+      "weights": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        13
+      ],
+      "max_length": 5,
+      "generated_roots": 462,
+      "distinct_root_masks": 341,
+      "dense_bits": 25,
+      "cells": [
+        {
+          "horizon": 0,
+          "root": {
+            "depth": 0,
+            "remaining": 0,
+            "distinct_masks": 341,
+            "distinct_cone_projections": 8,
+            "cone_bits": 3,
+            "classes": 8,
+            "packed_id_bits": 3,
+            "dictionary_projection_id_bits": 3,
+            "output_bits_per_class": 3,
+            "transition_id_bits_per_edge": 0,
+            "table_bits": 24
+          },
+          "layers": [
+            {
+              "depth": 0,
+              "remaining": 0,
+              "distinct_masks": 341,
+              "distinct_cone_projections": 8,
+              "cone_bits": 3,
+              "classes": 8,
+              "packed_id_bits": 3,
+              "dictionary_projection_id_bits": 3,
+              "output_bits_per_class": 3,
+              "transition_id_bits_per_edge": 0,
+              "table_bits": 24
+            }
+          ],
+          "checks": {
+            "outputs": 341,
+            "edges": 0,
+            "projectionChecks": 341,
+            "witnessChecks": 28,
+            "exhaustivePairChecks": 28,
+            "sampledPairChecks": 0,
+            "maxWitness": 0,
+            "quotientEdges": 0
+          },
+          "shared_table_bits": 24,
+          "first_root_merge": null
+        },
+        {
+          "horizon": 1,
+          "root": {
+            "depth": 0,
+            "remaining": 1,
+            "distinct_masks": 341,
+            "distinct_cone_projections": 62,
+            "cone_bits": 7,
+            "classes": 33,
+            "packed_id_bits": 6,
+            "dictionary_projection_id_bits": 6,
+            "output_bits_per_class": 3,
+            "transition_id_bits_per_edge": 3,
+            "table_bits": 297
+          },
+          "layers": [
+            {
+              "depth": 0,
+              "remaining": 1,
+              "distinct_masks": 341,
+              "distinct_cone_projections": 62,
+              "cone_bits": 7,
+              "classes": 33,
+              "packed_id_bits": 6,
+              "dictionary_projection_id_bits": 6,
+              "output_bits_per_class": 3,
+              "transition_id_bits_per_edge": 3,
+              "table_bits": 297
+            },
+            {
+              "depth": 1,
+              "remaining": 0,
+              "distinct_masks": 444,
+              "distinct_cone_projections": 8,
+              "cone_bits": 3,
+              "classes": 8,
+              "packed_id_bits": 3,
+              "dictionary_projection_id_bits": 3,
+              "output_bits_per_class": 3,
+              "transition_id_bits_per_edge": 0,
+              "table_bits": 24
+            }
+          ],
+          "checks": {
+            "outputs": 785,
+            "edges": 682,
+            "projectionChecks": 785,
+            "witnessChecks": 556,
+            "exhaustivePairChecks": 556,
+            "sampledPairChecks": 0,
+            "maxWitness": 1,
+            "quotientEdges": 66
+          },
+          "shared_table_bits": 321,
+          "first_root_merge": {
+            "class_id": 1,
+            "left_mask": "1365",
+            "right_mask": "6141",
+            "left_weights": [
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            "right_weights": [
+              2,
+              2,
+              2,
+              3,
+              3
+            ],
+            "left_projection": "0010000",
+            "right_projection": "1110000",
+            "current_output": "100"
+          }
+        },
+        {
+          "horizon": 2,
+          "root": {
+            "depth": 0,
+            "remaining": 2,
+            "distinct_masks": 341,
+            "distinct_cone_projections": 121,
+            "cone_bits": 11,
+            "classes": 50,
+            "packed_id_bits": 6,
+            "dictionary_projection_id_bits": 7,
+            "output_bits_per_class": 3,
+            "transition_id_bits_per_edge": 5,
+            "table_bits": 650
+          },
+          "layers": [
+            {
+              "depth": 0,
+              "remaining": 2,
+              "distinct_masks": 341,
+              "distinct_cone_projections": 121,
+              "cone_bits": 11,
+              "classes": 50,
+              "packed_id_bits": 6,
+              "dictionary_projection_id_bits": 7,
+              "output_bits_per_class": 3,
+              "transition_id_bits_per_edge": 5,
+              "table_bits": 650
+            },
+            {
+              "depth": 1,
+              "remaining": 1,
+              "distinct_masks": 444,
+              "distinct_cone_projections": 53,
+              "cone_bits": 7,
+              "classes": 27,
+              "packed_id_bits": 5,
+              "dictionary_projection_id_bits": 6,
+              "output_bits_per_class": 3,
+              "transition_id_bits_per_edge": 3,
+              "table_bits": 243
+            },
+            {
+              "depth": 2,
+              "remaining": 0,
+              "distinct_masks": 385,
+              "distinct_cone_projections": 8,
+              "cone_bits": 3,
+              "classes": 8,
+              "packed_id_bits": 3,
+              "dictionary_projection_id_bits": 3,
+              "output_bits_per_class": 3,
+              "transition_id_bits_per_edge": 0,
+              "table_bits": 24
+            }
+          ],
+          "checks": {
+            "outputs": 1170,
+            "edges": 1570,
+            "projectionChecks": 1170,
+            "witnessChecks": 1604,
+            "exhaustivePairChecks": 1604,
+            "sampledPairChecks": 0,
+            "maxWitness": 2,
+            "quotientEdges": 154
+          },
+          "shared_table_bits": 917,
+          "first_root_merge": {
+            "class_id": 2,
+            "left_mask": "1365",
+            "right_mask": "6141",
+            "left_weights": [
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            "right_weights": [
+              2,
+              2,
+              2,
+              3,
+              3
+            ],
+            "left_projection": "10101000000",
+            "right_projection": "11111000000",
+            "current_output": "100"
+          }
+        },
+        {
+          "horizon": 4,
+          "root": {
+            "depth": 0,
+            "remaining": 4,
+            "distinct_masks": 341,
+            "distinct_cone_projections": 213,
+            "cone_bits": 16,
+            "classes": 77,
+            "packed_id_bits": 7,
+            "dictionary_projection_id_bits": 8,
+            "output_bits_per_class": 3,
+            "transition_id_bits_per_edge": 6,
+            "table_bits": 1155
+          },
+          "layers": [
+            {
+              "depth": 0,
+              "remaining": 4,
+              "distinct_masks": 341,
+              "distinct_cone_projections": 213,
+              "cone_bits": 16,
+              "classes": 77,
+              "packed_id_bits": 7,
+              "dictionary_projection_id_bits": 8,
+              "output_bits_per_class": 3,
+              "transition_id_bits_per_edge": 6,
+              "table_bits": 1155
+            },
+            {
+              "depth": 1,
+              "remaining": 3,
+              "distinct_masks": 444,
+              "distinct_cone_projections": 180,
+              "cone_bits": 14,
+              "classes": 52,
+              "packed_id_bits": 6,
+              "dictionary_projection_id_bits": 8,
+              "output_bits_per_class": 3,
+              "transition_id_bits_per_edge": 5,
+              "table_bits": 676
+            },
+            {
+              "depth": 2,
+              "remaining": 2,
+              "distinct_masks": 385,
+              "distinct_cone_projections": 81,
+              "cone_bits": 11,
+              "classes": 30,
+              "packed_id_bits": 5,
+              "dictionary_projection_id_bits": 7,
+              "output_bits_per_class": 3,
+              "transition_id_bits_per_edge": 5,
+              "table_bits": 390
+            },
+            {
+              "depth": 3,
+              "remaining": 1,
+              "distinct_masks": 287,
+              "distinct_cone_projections": 30,
+              "cone_bits": 7,
+              "classes": 20,
+              "packed_id_bits": 5,
+              "dictionary_projection_id_bits": 5,
+              "output_bits_per_class": 3,
+              "transition_id_bits_per_edge": 3,
+              "table_bits": 180
+            },
+            {
+              "depth": 4,
+              "remaining": 0,
+              "distinct_masks": 233,
+              "distinct_cone_projections": 8,
+              "cone_bits": 3,
+              "classes": 8,
+              "packed_id_bits": 3,
+              "dictionary_projection_id_bits": 3,
+              "output_bits_per_class": 3,
+              "transition_id_bits_per_edge": 0,
+              "table_bits": 24
+            }
+          ],
+          "checks": {
+            "outputs": 1690,
+            "edges": 2914,
+            "projectionChecks": 1690,
+            "witnessChecks": 4905,
+            "exhaustivePairChecks": 4905,
+            "sampledPairChecks": 0,
+            "maxWitness": 4,
+            "quotientEdges": 358
+          },
+          "shared_table_bits": 2425,
+          "first_root_merge": {
+            "class_id": 11,
+            "left_mask": "24573",
+            "right_mask": "98045",
+            "left_weights": [
+              2,
+              2,
+              2,
+              3,
+              5
+            ],
+            "right_weights": [
+              2,
+              2,
+              2,
+              3,
+              7
+            ],
+            "left_projection": "1011111111100000",
+            "right_projection": "1011110111100000",
+            "current_output": "100"
+          }
+        },
+        {
+          "horizon": 6,
+          "root": {
+            "depth": 0,
+            "remaining": 6,
+            "distinct_masks": 341,
+            "distinct_cone_projections": 282,
+            "cone_bits": 19,
+            "classes": 95,
+            "packed_id_bits": 7,
+            "dictionary_projection_id_bits": 9,
+            "output_bits_per_class": 3,
+            "transition_id_bits_per_edge": 7,
+            "table_bits": 1615
+          },
+          "layers": [
+            {
+              "depth": 0,
+              "remaining": 6,
+              "distinct_masks": 341,
+              "distinct_cone_projections": 282,
+              "cone_bits": 19,
+              "classes": 95,
+              "packed_id_bits": 7,
+              "dictionary_projection_id_bits": 9,
+              "output_bits_per_class": 3,
+              "transition_id_bits_per_edge": 7,
+              "table_bits": 1615
+            },
+            {
+              "depth": 1,
+              "remaining": 5,
+              "distinct_masks": 444,
+              "distinct_cone_projections": 303,
+              "cone_bits": 18,
+              "classes": 74,
+              "packed_id_bits": 7,
+              "dictionary_projection_id_bits": 9,
+              "output_bits_per_class": 3,
+              "transition_id_bits_per_edge": 6,
+              "table_bits": 1110
+            },
+            {
+              "depth": 2,
+              "remaining": 4,
+              "distinct_masks": 385,
+              "distinct_cone_projections": 179,
+              "cone_bits": 16,
+              "classes": 50,
+              "packed_id_bits": 6,
+              "dictionary_projection_id_bits": 8,
+              "output_bits_per_class": 3,
+              "transition_id_bits_per_edge": 6,
+              "table_bits": 750
+            },
+            {
+              "depth": 3,
+              "remaining": 3,
+              "distinct_masks": 287,
+              "distinct_cone_projections": 106,
+              "cone_bits": 14,
+              "classes": 36,
+              "packed_id_bits": 6,
+              "dictionary_projection_id_bits": 7,
+              "output_bits_per_class": 3,
+              "transition_id_bits_per_edge": 5,
+              "table_bits": 468
+            },
+            {
+              "depth": 4,
+              "remaining": 2,
+              "distinct_masks": 233,
+              "distinct_cone_projections": 52,
+              "cone_bits": 11,
+              "classes": 27,
+              "packed_id_bits": 5,
+              "dictionary_projection_id_bits": 6,
+              "output_bits_per_class": 3,
+              "transition_id_bits_per_edge": 5,
+              "table_bits": 351
+            },
+            {
+              "depth": 5,
+              "remaining": 1,
+              "distinct_masks": 196,
+              "distinct_cone_projections": 22,
+              "cone_bits": 7,
+              "classes": 17,
+              "packed_id_bits": 5,
+              "dictionary_projection_id_bits": 5,
+              "output_bits_per_class": 3,
+              "transition_id_bits_per_edge": 3,
+              "table_bits": 153
+            },
+            {
+              "depth": 6,
+              "remaining": 0,
+              "distinct_masks": 168,
+              "distinct_cone_projections": 8,
+              "cone_bits": 3,
+              "classes": 8,
+              "packed_id_bits": 3,
+              "dictionary_projection_id_bits": 3,
+              "output_bits_per_class": 3,
+              "transition_id_bits_per_edge": 0,
+              "table_bits": 24
+            }
+          ],
+          "checks": {
+            "outputs": 2054,
+            "edges": 3772,
+            "projectionChecks": 2054,
+            "witnessChecks": 9536,
+            "exhaustivePairChecks": 9536,
+            "sampledPairChecks": 0,
+            "maxWitness": 6,
+            "quotientEdges": 598
+          },
+          "shared_table_bits": 4471,
+          "first_root_merge": {
+            "class_id": 13,
+            "left_mask": "24573",
+            "right_mask": "98045",
+            "left_weights": [
+              2,
+              2,
+              2,
+              3,
+              5
+            ],
+            "right_weights": [
+              2,
+              2,
+              2,
+              3,
+              7
+            ],
+            "left_projection": "1011111111111100000",
+            "right_projection": "1011111101111100000",
+            "current_output": "100"
+          }
+        }
+      ]
+    },
+    {
+      "name": "attainable-clustered",
+      "kind": "multisets",
+      "q": [
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "a": [
+        1,
+        2,
+        3
+      ],
+      "weights": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        13
+      ],
+      "max_length": 5,
+      "generated_roots": 462,
+      "distinct_root_masks": 341,
+      "dense_bits": 25,
+      "cells": [
+        {
+          "horizon": 0,
+          "root": {
+            "depth": 0,
+            "remaining": 0,
+            "distinct_masks": 341,
+            "distinct_cone_projections": 29,
+            "cone_bits": 5,
+            "classes": 29,
+            "packed_id_bits": 5,
+            "dictionary_projection_id_bits": 5,
+            "output_bits_per_class": 5,
+            "transition_id_bits_per_edge": 0,
+            "table_bits": 145
+          },
+          "layers": [
+            {
+              "depth": 0,
+              "remaining": 0,
+              "distinct_masks": 341,
+              "distinct_cone_projections": 29,
+              "cone_bits": 5,
+              "classes": 29,
+              "packed_id_bits": 5,
+              "dictionary_projection_id_bits": 5,
+              "output_bits_per_class": 5,
+              "transition_id_bits_per_edge": 0,
+              "table_bits": 145
+            }
+          ],
+          "checks": {
+            "outputs": 341,
+            "edges": 0,
+            "projectionChecks": 341,
+            "witnessChecks": 406,
+            "exhaustivePairChecks": 406,
+            "sampledPairChecks": 0,
+            "maxWitness": 0,
+            "quotientEdges": 0
+          },
+          "shared_table_bits": 145,
+          "first_root_merge": null
+        },
+        {
+          "horizon": 1,
+          "root": {
+            "depth": 0,
+            "remaining": 1,
+            "distinct_masks": 341,
+            "distinct_cone_projections": 111,
+            "cone_bits": 8,
+            "classes": 88,
+            "packed_id_bits": 7,
+            "dictionary_projection_id_bits": 7,
+            "output_bits_per_class": 5,
+            "transition_id_bits_per_edge": 5,
+            "table_bits": 1760
+          },
+          "layers": [
+            {
+              "depth": 0,
+              "remaining": 1,
+              "distinct_masks": 341,
+              "distinct_cone_projections": 111,
+              "cone_bits": 8,
+              "classes": 88,
+              "packed_id_bits": 7,
+              "dictionary_projection_id_bits": 7,
+              "output_bits_per_class": 5,
+              "transition_id_bits_per_edge": 5,
+              "table_bits": 1760
+            },
+            {
+              "depth": 1,
+              "remaining": 0,
+              "distinct_masks": 701,
+              "distinct_cone_projections": 31,
+              "cone_bits": 5,
+              "classes": 31,
+              "packed_id_bits": 5,
+              "dictionary_projection_id_bits": 5,
+              "output_bits_per_class": 5,
+              "transition_id_bits_per_edge": 0,
+              "table_bits": 155
+            }
+          ],
+          "checks": {
+            "outputs": 1042,
+            "edges": 1023,
+            "projectionChecks": 1042,
+            "witnessChecks": 4293,
+            "exhaustivePairChecks": 4293,
+            "sampledPairChecks": 0,
+            "maxWitness": 1,
+            "quotientEdges": 264
+          },
+          "shared_table_bits": 1915,
+          "first_root_merge": {
+            "class_id": 3,
+            "left_mask": "1567485",
+            "right_mask": "1403605",
+            "left_weights": [
+              2,
+              2,
+              2,
+              3,
+              11
+            ],
+            "right_weights": [
+              2,
+              2,
+              2,
+              7,
+              7
+            ],
+            "left_projection": "11010000",
+            "right_projection": "01010000",
+            "current_output": "10000"
+          }
+        },
+        {
+          "horizon": 2,
+          "root": {
+            "depth": 0,
+            "remaining": 2,
+            "distinct_masks": 341,
+            "distinct_cone_projections": 221,
+            "cone_bits": 11,
+            "classes": 155,
+            "packed_id_bits": 8,
+            "dictionary_projection_id_bits": 8,
+            "output_bits_per_class": 5,
+            "transition_id_bits_per_edge": 7,
+            "table_bits": 4030
+          },
+          "layers": [
+            {
+              "depth": 0,
+              "remaining": 2,
+              "distinct_masks": 341,
+              "distinct_cone_projections": 221,
+              "cone_bits": 11,
+              "classes": 155,
+              "packed_id_bits": 8,
+              "dictionary_projection_id_bits": 8,
+              "output_bits_per_class": 5,
+              "transition_id_bits_per_edge": 7,
+              "table_bits": 4030
+            },
+            {
+              "depth": 1,
+              "remaining": 1,
+              "distinct_masks": 701,
+              "distinct_cone_projections": 151,
+              "cone_bits": 8,
+              "classes": 111,
+              "packed_id_bits": 7,
+              "dictionary_projection_id_bits": 8,
+              "output_bits_per_class": 5,
+              "transition_id_bits_per_edge": 5,
+              "table_bits": 2220
+            },
+            {
+              "depth": 2,
+              "remaining": 0,
+              "distinct_masks": 693,
+              "distinct_cone_projections": 30,
+              "cone_bits": 5,
+              "classes": 30,
+              "packed_id_bits": 5,
+              "dictionary_projection_id_bits": 5,
+              "output_bits_per_class": 5,
+              "transition_id_bits_per_edge": 0,
+              "table_bits": 150
+            }
+          ],
+          "checks": {
+            "outputs": 1735,
+            "edges": 3126,
+            "projectionChecks": 1735,
+            "witnessChecks": 18475,
+            "exhaustivePairChecks": 18475,
+            "sampledPairChecks": 0,
+            "maxWitness": 2,
+            "quotientEdges": 798
+          },
+          "shared_table_bits": 6400,
+          "first_root_merge": {
+            "class_id": 14,
+            "left_mask": "174165",
+            "right_mask": "196605",
+            "left_weights": [
+              2,
+              2,
+              2,
+              11
+            ],
+            "right_weights": [
+              2,
+              2,
+              3,
+              3,
+              7
+            ],
+            "left_projection": "01010000000",
+            "right_projection": "11010000000",
+            "current_output": "00000"
+          }
+        },
+        {
+          "horizon": 4,
+          "root": {
+            "depth": 0,
+            "remaining": 4,
+            "distinct_masks": 341,
+            "distinct_cone_projections": 308,
+            "cone_bits": 17,
+            "classes": 214,
+            "packed_id_bits": 8,
+            "dictionary_projection_id_bits": 9,
+            "output_bits_per_class": 5,
+            "transition_id_bits_per_edge": 8,
+            "table_bits": 6206
+          },
+          "layers": [
+            {
+              "depth": 0,
+              "remaining": 4,
+              "distinct_masks": 341,
+              "distinct_cone_projections": 308,
+              "cone_bits": 17,
+              "classes": 214,
+              "packed_id_bits": 8,
+              "dictionary_projection_id_bits": 9,
+              "output_bits_per_class": 5,
+              "transition_id_bits_per_edge": 8,
+              "table_bits": 6206
+            },
+            {
+              "depth": 1,
+              "remaining": 3,
+              "distinct_masks": 701,
+              "distinct_cone_projections": 445,
+              "cone_bits": 14,
+              "classes": 225,
+              "packed_id_bits": 8,
+              "dictionary_projection_id_bits": 9,
+              "output_bits_per_class": 5,
+              "transition_id_bits_per_edge": 8,
+              "table_bits": 6525
+            },
+            {
+              "depth": 2,
+              "remaining": 2,
+              "distinct_masks": 693,
+              "distinct_cone_projections": 275,
+              "cone_bits": 11,
+              "classes": 149,
+              "packed_id_bits": 8,
+              "dictionary_projection_id_bits": 9,
+              "output_bits_per_class": 5,
+              "transition_id_bits_per_edge": 7,
+              "table_bits": 3874
+            },
+            {
+              "depth": 3,
+              "remaining": 1,
+              "distinct_masks": 513,
+              "distinct_cone_projections": 105,
+              "cone_bits": 8,
+              "classes": 81,
+              "packed_id_bits": 7,
+              "dictionary_projection_id_bits": 7,
+              "output_bits_per_class": 5,
+              "transition_id_bits_per_edge": 5,
+              "table_bits": 1620
+            },
+            {
+              "depth": 4,
+              "remaining": 0,
+              "distinct_masks": 348,
+              "distinct_cone_projections": 27,
+              "cone_bits": 5,
+              "classes": 27,
+              "packed_id_bits": 5,
+              "dictionary_projection_id_bits": 5,
+              "output_bits_per_class": 5,
+              "transition_id_bits_per_edge": 0,
+              "table_bits": 135
+            }
+          ],
+          "checks": {
+            "outputs": 2596,
+            "edges": 6744,
+            "projectionChecks": 2596,
+            "witnessChecks": 18713,
+            "exhaustivePairChecks": 14617,
+            "sampledPairChecks": 4096,
+            "maxWitness": 4,
+            "quotientEdges": 2007
+          },
+          "shared_table_bits": 18360,
+          "first_root_merge": {
+            "class_id": 3,
+            "left_mask": "3069",
+            "right_mask": "2805",
+            "left_weights": [
+              2,
+              2,
+              2,
+              2,
+              3
+            ],
+            "right_weights": [
+              2,
+              2,
+              2,
+              5
+            ],
+            "left_projection": "11010000000000000",
+            "right_projection": "01010000000000000",
+            "current_output": "00000"
+          }
+        },
+        {
+          "horizon": 6,
+          "root": {
+            "depth": 0,
+            "remaining": 6,
+            "distinct_masks": 341,
+            "distinct_cone_projections": 341,
+            "cone_bits": 23,
+            "classes": 244,
+            "packed_id_bits": 8,
+            "dictionary_projection_id_bits": 9,
+            "output_bits_per_class": 5,
+            "transition_id_bits_per_edge": 9,
+            "table_bits": 7808
+          },
+          "layers": [
+            {
+              "depth": 0,
+              "remaining": 6,
+              "distinct_masks": 341,
+              "distinct_cone_projections": 341,
+              "cone_bits": 23,
+              "classes": 244,
+              "packed_id_bits": 8,
+              "dictionary_projection_id_bits": 9,
+              "output_bits_per_class": 5,
+              "transition_id_bits_per_edge": 9,
+              "table_bits": 7808
+            },
+            {
+              "depth": 1,
+              "remaining": 5,
+              "distinct_masks": 701,
+              "distinct_cone_projections": 631,
+              "cone_bits": 20,
+              "classes": 284,
+              "packed_id_bits": 9,
+              "dictionary_projection_id_bits": 10,
+              "output_bits_per_class": 5,
+              "transition_id_bits_per_edge": 8,
+              "table_bits": 8236
+            },
+            {
+              "depth": 2,
+              "remaining": 4,
+              "distinct_masks": 693,
+              "distinct_cone_projections": 519,
+              "cone_bits": 17,
+              "classes": 211,
+              "packed_id_bits": 8,
+              "dictionary_projection_id_bits": 10,
+              "output_bits_per_class": 5,
+              "transition_id_bits_per_edge": 8,
+              "table_bits": 6119
+            },
+            {
+              "depth": 3,
+              "remaining": 3,
+              "distinct_masks": 513,
+              "distinct_cone_projections": 296,
+              "cone_bits": 14,
+              "classes": 149,
+              "packed_id_bits": 8,
+              "dictionary_projection_id_bits": 9,
+              "output_bits_per_class": 5,
+              "transition_id_bits_per_edge": 7,
+              "table_bits": 3874
+            },
+            {
+              "depth": 4,
+              "remaining": 2,
+              "distinct_masks": 348,
+              "distinct_cone_projections": 142,
+              "cone_bits": 11,
+              "classes": 99,
+              "packed_id_bits": 7,
+              "dictionary_projection_id_bits": 8,
+              "output_bits_per_class": 5,
+              "transition_id_bits_per_edge": 6,
+              "table_bits": 2277
+            },
+            {
+              "depth": 5,
+              "remaining": 1,
+              "distinct_masks": 252,
+              "distinct_cone_projections": 66,
+              "cone_bits": 8,
+              "classes": 58,
+              "packed_id_bits": 6,
+              "dictionary_projection_id_bits": 7,
+              "output_bits_per_class": 5,
+              "transition_id_bits_per_edge": 5,
+              "table_bits": 1160
+            },
+            {
+              "depth": 6,
+              "remaining": 0,
+              "distinct_masks": 183,
+              "distinct_cone_projections": 26,
+              "cone_bits": 5,
+              "classes": 26,
+              "packed_id_bits": 5,
+              "dictionary_projection_id_bits": 5,
+              "output_bits_per_class": 5,
+              "transition_id_bits_per_edge": 0,
+              "table_bits": 130
+            }
+          ],
+          "checks": {
+            "outputs": 3031,
+            "edges": 8544,
+            "projectionChecks": 3031,
+            "witnessChecks": 23999,
+            "exhaustivePairChecks": 17855,
+            "sampledPairChecks": 6144,
+            "maxWitness": 6,
+            "quotientEdges": 3135
+          },
+          "shared_table_bits": 29604,
+          "first_root_merge": {
+            "class_id": 5,
+            "left_mask": "1365",
+            "right_mask": "1533",
+            "left_weights": [
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            "right_weights": [
+              2,
+              2,
+              3,
+              3
+            ],
+            "left_projection": "10101010100000000000000",
+            "right_projection": "11111110100000000000000",
+            "current_output": "00000"
+          }
+        }
+      ]
+    },
+    {
+      "name": "sampled-clustered",
+      "kind": "sampled",
+      "q": [
+        160,
+        161,
+        162,
+        163,
+        164,
+        165,
+        166,
+        167,
+        168,
+        169,
+        170,
+        171,
+        172,
+        173,
+        174,
+        175
+      ],
+      "a": [
+        1,
+        2,
+        3
+      ],
+      "generated_roots": 24,
+      "distinct_root_masks": 24,
+      "dense_bits": 176,
+      "cells": [
+        {
+          "horizon": 0,
+          "root": {
+            "depth": 0,
+            "remaining": 0,
+            "distinct_masks": 24,
+            "distinct_cone_projections": 11,
+            "cone_bits": 16,
+            "classes": 11,
+            "packed_id_bits": 4,
+            "dictionary_projection_id_bits": 4,
+            "output_bits_per_class": 16,
+            "transition_id_bits_per_edge": 0,
+            "table_bits": 176
+          },
+          "layers": [
+            {
+              "depth": 0,
+              "remaining": 0,
+              "distinct_masks": 24,
+              "distinct_cone_projections": 11,
+              "cone_bits": 16,
+              "classes": 11,
+              "packed_id_bits": 4,
+              "dictionary_projection_id_bits": 4,
+              "output_bits_per_class": 16,
+              "transition_id_bits_per_edge": 0,
+              "table_bits": 176
+            }
+          ],
+          "checks": {
+            "outputs": 24,
+            "edges": 0,
+            "projectionChecks": 24,
+            "witnessChecks": 55,
+            "exhaustivePairChecks": 55,
+            "sampledPairChecks": 0,
+            "maxWitness": 0,
+            "quotientEdges": 0
+          },
+          "shared_table_bits": 176,
+          "first_root_merge": null
+        },
+        {
+          "horizon": 1,
+          "root": {
+            "depth": 0,
+            "remaining": 1,
+            "distinct_masks": 24,
+            "distinct_cone_projections": 11,
+            "cone_bits": 19,
+            "classes": 11,
+            "packed_id_bits": 4,
+            "dictionary_projection_id_bits": 4,
+            "output_bits_per_class": 16,
+            "transition_id_bits_per_edge": 5,
+            "table_bits": 341
+          },
+          "layers": [
+            {
+              "depth": 0,
+              "remaining": 1,
+              "distinct_masks": 24,
+              "distinct_cone_projections": 11,
+              "cone_bits": 19,
+              "classes": 11,
+              "packed_id_bits": 4,
+              "dictionary_projection_id_bits": 4,
+              "output_bits_per_class": 16,
+              "transition_id_bits_per_edge": 5,
+              "table_bits": 341
+            },
+            {
+              "depth": 1,
+              "remaining": 0,
+              "distinct_masks": 72,
+              "distinct_cone_projections": 18,
+              "cone_bits": 16,
+              "classes": 18,
+              "packed_id_bits": 5,
+              "dictionary_projection_id_bits": 5,
+              "output_bits_per_class": 16,
+              "transition_id_bits_per_edge": 0,
+              "table_bits": 288
+            }
+          ],
+          "checks": {
+            "outputs": 96,
+            "edges": 72,
+            "projectionChecks": 96,
+            "witnessChecks": 208,
+            "exhaustivePairChecks": 208,
+            "sampledPairChecks": 0,
+            "maxWitness": 0,
+            "quotientEdges": 33
+          },
+          "shared_table_bits": 629,
+          "first_root_merge": null
+        },
+        {
+          "horizon": 2,
+          "root": {
+            "depth": 0,
+            "remaining": 2,
+            "distinct_masks": 24,
+            "distinct_cone_projections": 11,
+            "cone_bits": 22,
+            "classes": 11,
+            "packed_id_bits": 4,
+            "dictionary_projection_id_bits": 4,
+            "output_bits_per_class": 16,
+            "transition_id_bits_per_edge": 5,
+            "table_bits": 341
+          },
+          "layers": [
+            {
+              "depth": 0,
+              "remaining": 2,
+              "distinct_masks": 24,
+              "distinct_cone_projections": 11,
+              "cone_bits": 22,
+              "classes": 11,
+              "packed_id_bits": 4,
+              "dictionary_projection_id_bits": 4,
+              "output_bits_per_class": 16,
+              "transition_id_bits_per_edge": 5,
+              "table_bits": 341
+            },
+            {
+              "depth": 1,
+              "remaining": 1,
+              "distinct_masks": 72,
+              "distinct_cone_projections": 20,
+              "cone_bits": 19,
+              "classes": 18,
+              "packed_id_bits": 5,
+              "dictionary_projection_id_bits": 5,
+              "output_bits_per_class": 16,
+              "transition_id_bits_per_edge": 3,
+              "table_bits": 450
+            },
+            {
+              "depth": 2,
+              "remaining": 0,
+              "distinct_masks": 144,
+              "distinct_cone_projections": 6,
+              "cone_bits": 16,
+              "classes": 6,
+              "packed_id_bits": 3,
+              "dictionary_projection_id_bits": 3,
+              "output_bits_per_class": 16,
+              "transition_id_bits_per_edge": 0,
+              "table_bits": 96
+            }
+          ],
+          "checks": {
+            "outputs": 240,
+            "edges": 288,
+            "projectionChecks": 240,
+            "witnessChecks": 223,
+            "exhaustivePairChecks": 223,
+            "sampledPairChecks": 0,
+            "maxWitness": 0,
+            "quotientEdges": 87
+          },
+          "shared_table_bits": 887,
+          "first_root_merge": null
+        },
+        {
+          "horizon": 4,
+          "root": {
+            "depth": 0,
+            "remaining": 4,
+            "distinct_masks": 24,
+            "distinct_cone_projections": 11,
+            "cone_bits": 28,
+            "classes": 11,
+            "packed_id_bits": 4,
+            "dictionary_projection_id_bits": 4,
+            "output_bits_per_class": 16,
+            "transition_id_bits_per_edge": 5,
+            "table_bits": 341
+          },
+          "layers": [
+            {
+              "depth": 0,
+              "remaining": 4,
+              "distinct_masks": 24,
+              "distinct_cone_projections": 11,
+              "cone_bits": 28,
+              "classes": 11,
+              "packed_id_bits": 4,
+              "dictionary_projection_id_bits": 4,
+              "output_bits_per_class": 16,
+              "transition_id_bits_per_edge": 5,
+              "table_bits": 341
+            },
+            {
+              "depth": 1,
+              "remaining": 3,
+              "distinct_masks": 72,
+              "distinct_cone_projections": 21,
+              "cone_bits": 25,
+              "classes": 18,
+              "packed_id_bits": 5,
+              "dictionary_projection_id_bits": 5,
+              "output_bits_per_class": 16,
+              "transition_id_bits_per_edge": 3,
+              "table_bits": 450
+            },
+            {
+              "depth": 2,
+              "remaining": 2,
+              "distinct_masks": 144,
+              "distinct_cone_projections": 7,
+              "cone_bits": 22,
+              "classes": 6,
+              "packed_id_bits": 3,
+              "dictionary_projection_id_bits": 3,
+              "output_bits_per_class": 16,
+              "transition_id_bits_per_edge": 2,
+              "table_bits": 132
+            },
+            {
+              "depth": 3,
+              "remaining": 1,
+              "distinct_masks": 209,
+              "distinct_cone_projections": 3,
+              "cone_bits": 19,
+              "classes": 3,
+              "packed_id_bits": 2,
+              "dictionary_projection_id_bits": 2,
+              "output_bits_per_class": 16,
+              "transition_id_bits_per_edge": 1,
+              "table_bits": 57
+            },
+            {
+              "depth": 4,
+              "remaining": 0,
+              "distinct_masks": 241,
+              "distinct_cone_projections": 2,
+              "cone_bits": 16,
+              "classes": 2,
+              "packed_id_bits": 1,
+              "dictionary_projection_id_bits": 1,
+              "output_bits_per_class": 16,
+              "transition_id_bits_per_edge": 0,
+              "table_bits": 32
+            }
+          ],
+          "checks": {
+            "outputs": 690,
+            "edges": 1347,
+            "projectionChecks": 690,
+            "witnessChecks": 227,
+            "exhaustivePairChecks": 227,
+            "sampledPairChecks": 0,
+            "maxWitness": 0,
+            "quotientEdges": 114
+          },
+          "shared_table_bits": 1012,
+          "first_root_merge": null
+        },
+        {
+          "horizon": 6,
+          "root": {
+            "depth": 0,
+            "remaining": 6,
+            "distinct_masks": 24,
+            "distinct_cone_projections": 11,
+            "cone_bits": 34,
+            "classes": 11,
+            "packed_id_bits": 4,
+            "dictionary_projection_id_bits": 4,
+            "output_bits_per_class": 16,
+            "transition_id_bits_per_edge": 5,
+            "table_bits": 341
+          },
+          "layers": [
+            {
+              "depth": 0,
+              "remaining": 6,
+              "distinct_masks": 24,
+              "distinct_cone_projections": 11,
+              "cone_bits": 34,
+              "classes": 11,
+              "packed_id_bits": 4,
+              "dictionary_projection_id_bits": 4,
+              "output_bits_per_class": 16,
+              "transition_id_bits_per_edge": 5,
+              "table_bits": 341
+            },
+            {
+              "depth": 1,
+              "remaining": 5,
+              "distinct_masks": 72,
+              "distinct_cone_projections": 21,
+              "cone_bits": 31,
+              "classes": 18,
+              "packed_id_bits": 5,
+              "dictionary_projection_id_bits": 5,
+              "output_bits_per_class": 16,
+              "transition_id_bits_per_edge": 3,
+              "table_bits": 450
+            },
+            {
+              "depth": 2,
+              "remaining": 4,
+              "distinct_masks": 144,
+              "distinct_cone_projections": 9,
+              "cone_bits": 28,
+              "classes": 6,
+              "packed_id_bits": 3,
+              "dictionary_projection_id_bits": 4,
+              "output_bits_per_class": 16,
+              "transition_id_bits_per_edge": 2,
+              "table_bits": 132
+            },
+            {
+              "depth": 3,
+              "remaining": 3,
+              "distinct_masks": 209,
+              "distinct_cone_projections": 4,
+              "cone_bits": 25,
+              "classes": 3,
+              "packed_id_bits": 2,
+              "dictionary_projection_id_bits": 2,
+              "output_bits_per_class": 16,
+              "transition_id_bits_per_edge": 1,
+              "table_bits": 57
+            },
+            {
+              "depth": 4,
+              "remaining": 2,
+              "distinct_masks": 241,
+              "distinct_cone_projections": 2,
+              "cone_bits": 22,
+              "classes": 2,
+              "packed_id_bits": 1,
+              "dictionary_projection_id_bits": 1,
+              "output_bits_per_class": 16,
+              "transition_id_bits_per_edge": 0,
+              "table_bits": 32
+            },
+            {
+              "depth": 5,
+              "remaining": 1,
+              "distinct_masks": 245,
+              "distinct_cone_projections": 1,
+              "cone_bits": 19,
+              "classes": 1,
+              "packed_id_bits": 0,
+              "dictionary_projection_id_bits": 0,
+              "output_bits_per_class": 16,
+              "transition_id_bits_per_edge": 0,
+              "table_bits": 16
+            },
+            {
+              "depth": 6,
+              "remaining": 0,
+              "distinct_masks": 245,
+              "distinct_cone_projections": 1,
+              "cone_bits": 16,
+              "classes": 1,
+              "packed_id_bits": 0,
+              "dictionary_projection_id_bits": 0,
+              "output_bits_per_class": 16,
+              "transition_id_bits_per_edge": 0,
+              "table_bits": 16
+            }
+          ],
+          "checks": {
+            "outputs": 1180,
+            "edges": 2805,
+            "projectionChecks": 1180,
+            "witnessChecks": 227,
+            "exhaustivePairChecks": 227,
+            "sampledPairChecks": 0,
+            "maxWitness": 0,
+            "quotientEdges": 123
+          },
+          "shared_table_bits": 1044,
+          "first_root_merge": null
+        }
+      ]
+    },
+    {
+      "name": "sampled-sparse-high",
+      "kind": "sampled",
+      "q": [
+        101,
+        149,
+        197,
+        245,
+        293,
+        341,
+        389,
+        437
+      ],
+      "a": [
+        7,
+        13,
+        29
+      ],
+      "generated_roots": 24,
+      "distinct_root_masks": 24,
+      "dense_bits": 438,
+      "cells": [
+        {
+          "horizon": 0,
+          "root": {
+            "depth": 0,
+            "remaining": 0,
+            "distinct_masks": 24,
+            "distinct_cone_projections": 9,
+            "cone_bits": 8,
+            "classes": 9,
+            "packed_id_bits": 4,
+            "dictionary_projection_id_bits": 4,
+            "output_bits_per_class": 8,
+            "transition_id_bits_per_edge": 0,
+            "table_bits": 72
+          },
+          "layers": [
+            {
+              "depth": 0,
+              "remaining": 0,
+              "distinct_masks": 24,
+              "distinct_cone_projections": 9,
+              "cone_bits": 8,
+              "classes": 9,
+              "packed_id_bits": 4,
+              "dictionary_projection_id_bits": 4,
+              "output_bits_per_class": 8,
+              "transition_id_bits_per_edge": 0,
+              "table_bits": 72
+            }
+          ],
+          "checks": {
+            "outputs": 24,
+            "edges": 0,
+            "projectionChecks": 24,
+            "witnessChecks": 36,
+            "exhaustivePairChecks": 36,
+            "sampledPairChecks": 0,
+            "maxWitness": 0,
+            "quotientEdges": 0
+          },
+          "shared_table_bits": 72,
+          "first_root_merge": null
+        },
+        {
+          "horizon": 1,
+          "root": {
+            "depth": 0,
+            "remaining": 1,
+            "distinct_masks": 24,
+            "distinct_cone_projections": 16,
+            "cone_bits": 32,
+            "classes": 12,
+            "packed_id_bits": 4,
+            "dictionary_projection_id_bits": 4,
+            "output_bits_per_class": 8,
+            "transition_id_bits_per_edge": 4,
+            "table_bits": 240
+          },
+          "layers": [
+            {
+              "depth": 0,
+              "remaining": 1,
+              "distinct_masks": 24,
+              "distinct_cone_projections": 16,
+              "cone_bits": 32,
+              "classes": 12,
+              "packed_id_bits": 4,
+              "dictionary_projection_id_bits": 4,
+              "output_bits_per_class": 8,
+              "transition_id_bits_per_edge": 4,
+              "table_bits": 240
+            },
+            {
+              "depth": 1,
+              "remaining": 0,
+              "distinct_masks": 72,
+              "distinct_cone_projections": 15,
+              "cone_bits": 8,
+              "classes": 15,
+              "packed_id_bits": 4,
+              "dictionary_projection_id_bits": 4,
+              "output_bits_per_class": 8,
+              "transition_id_bits_per_edge": 0,
+              "table_bits": 120
+            }
+          ],
+          "checks": {
+            "outputs": 96,
+            "edges": 72,
+            "projectionChecks": 96,
+            "witnessChecks": 171,
+            "exhaustivePairChecks": 171,
+            "sampledPairChecks": 0,
+            "maxWitness": 1,
+            "quotientEdges": 36
+          },
+          "shared_table_bits": 360,
+          "first_root_merge": {
+            "class_id": 1,
+            "left_mask": "141094893217896647038693290126003612556885130113926975914166399530121967947608090086794626380589965441",
+            "right_mask": "18788484005891278781968138513236501924796639034751774376726785381965821834078286665705319682316083570269093889",
+            "left_weights": [
+              52,
+              44,
+              98,
+              34,
+              57,
+              7,
+              31,
+              13
+            ],
+            "right_weights": [
+              55,
+              46,
+              45,
+              39,
+              43,
+              17,
+              75,
+              43
+            ],
+            "left_projection": "11010111110101111000000000000000",
+            "right_projection": "11111011001111111000000000000000",
+            "current_output": "11110000"
+          }
+        },
+        {
+          "horizon": 2,
+          "root": {
+            "depth": 0,
+            "remaining": 2,
+            "distinct_masks": 24,
+            "distinct_cone_projections": 21,
+            "cone_bits": 80,
+            "classes": 13,
+            "packed_id_bits": 4,
+            "dictionary_projection_id_bits": 5,
+            "output_bits_per_class": 8,
+            "transition_id_bits_per_edge": 5,
+            "table_bits": 299
+          },
+          "layers": [
+            {
+              "depth": 0,
+              "remaining": 2,
+              "distinct_masks": 24,
+              "distinct_cone_projections": 21,
+              "cone_bits": 80,
+              "classes": 13,
+              "packed_id_bits": 4,
+              "dictionary_projection_id_bits": 5,
+              "output_bits_per_class": 8,
+              "transition_id_bits_per_edge": 5,
+              "table_bits": 299
+            },
+            {
+              "depth": 1,
+              "remaining": 1,
+              "distinct_masks": 72,
+              "distinct_cone_projections": 36,
+              "cone_bits": 32,
+              "classes": 24,
+              "packed_id_bits": 5,
+              "dictionary_projection_id_bits": 6,
+              "output_bits_per_class": 8,
+              "transition_id_bits_per_edge": 4,
+              "table_bits": 480
+            },
+            {
+              "depth": 2,
+              "remaining": 0,
+              "distinct_masks": 143,
+              "distinct_cone_projections": 12,
+              "cone_bits": 8,
+              "classes": 12,
+              "packed_id_bits": 4,
+              "dictionary_projection_id_bits": 4,
+              "output_bits_per_class": 8,
+              "transition_id_bits_per_edge": 0,
+              "table_bits": 96
+            }
+          ],
+          "checks": {
+            "outputs": 239,
+            "edges": 288,
+            "projectionChecks": 239,
+            "witnessChecks": 420,
+            "exhaustivePairChecks": 420,
+            "sampledPairChecks": 0,
+            "maxWitness": 2,
+            "quotientEdges": 111
+          },
+          "shared_table_bits": 875,
+          "first_root_merge": {
+            "class_id": 8,
+            "left_mask": "709803441694928604052074031140629428079727891296209043243642772637343054798240159498233447962659731992930911307765362003313078962241",
+            "right_mask": "709803441694928604052074031140629428079727891296209043243642772637343054798240159498233447962659690439145803420522696511025022373921",
+            "left_weights": [
+              74,
+              19,
+              11,
+              53,
+              28,
+              11,
+              33,
+              48,
+              6,
+              88,
+              80,
+              98
+            ],
+            "right_weights": [
+              74,
+              61,
+              48,
+              100,
+              99,
+              12,
+              75,
+              84,
+              60,
+              39,
+              5,
+              33
+            ],
+            "left_projection": "01111111111111111111111111111111111111111111111111111111111111111111111111111111",
+            "right_projection": "00111110111111111111111111111111111111111111111111111111111111111111111111111111",
+            "current_output": "11111111"
+          }
+        },
+        {
+          "horizon": 4,
+          "root": {
+            "depth": 0,
+            "remaining": 4,
+            "distinct_masks": 24,
+            "distinct_cone_projections": 24,
+            "cone_bits": 223,
+            "classes": 13,
+            "packed_id_bits": 4,
+            "dictionary_projection_id_bits": 5,
+            "output_bits_per_class": 8,
+            "transition_id_bits_per_edge": 5,
+            "table_bits": 299
+          },
+          "layers": [
+            {
+              "depth": 0,
+              "remaining": 4,
+              "distinct_masks": 24,
+              "distinct_cone_projections": 24,
+              "cone_bits": 223,
+              "classes": 13,
+              "packed_id_bits": 4,
+              "dictionary_projection_id_bits": 5,
+              "output_bits_per_class": 8,
+              "transition_id_bits_per_edge": 5,
+              "table_bits": 299
+            },
+            {
+              "depth": 1,
+              "remaining": 3,
+              "distinct_masks": 72,
+              "distinct_cone_projections": 63,
+              "cone_bits": 146,
+              "classes": 28,
+              "packed_id_bits": 5,
+              "dictionary_projection_id_bits": 6,
+              "output_bits_per_class": 8,
+              "transition_id_bits_per_edge": 6,
+              "table_bits": 728
+            },
+            {
+              "depth": 2,
+              "remaining": 2,
+              "distinct_masks": 143,
+              "distinct_cone_projections": 71,
+              "cone_bits": 80,
+              "classes": 44,
+              "packed_id_bits": 6,
+              "dictionary_projection_id_bits": 7,
+              "output_bits_per_class": 8,
+              "transition_id_bits_per_edge": 6,
+              "table_bits": 1144
+            },
+            {
+              "depth": 3,
+              "remaining": 1,
+              "distinct_masks": 225,
+              "distinct_cone_projections": 68,
+              "cone_bits": 32,
+              "classes": 40,
+              "packed_id_bits": 6,
+              "dictionary_projection_id_bits": 7,
+              "output_bits_per_class": 8,
+              "transition_id_bits_per_edge": 4,
+              "table_bits": 800
+            },
+            {
+              "depth": 4,
+              "remaining": 0,
+              "distinct_masks": 310,
+              "distinct_cone_projections": 10,
+              "cone_bits": 8,
+              "classes": 10,
+              "packed_id_bits": 4,
+              "dictionary_projection_id_bits": 4,
+              "output_bits_per_class": 8,
+              "transition_id_bits_per_edge": 0,
+              "table_bits": 80
+            }
+          ],
+          "checks": {
+            "outputs": 774,
+            "edges": 1392,
+            "projectionChecks": 774,
+            "witnessChecks": 2227,
+            "exhaustivePairChecks": 2227,
+            "sampledPairChecks": 0,
+            "maxWitness": 3,
+            "quotientEdges": 375
+          },
+          "shared_table_bits": 3051,
+          "first_root_merge": {
+            "class_id": 8,
+            "left_mask": "709803441694928604052074031140629428079727891296209043243642772637343054798240159498233447962659731992930911307765362003313078962241",
+            "right_mask": "709803441694928604052074031140629428079727891296209043243642772637343054798240159498233447962659690439145803420522696511025022373921",
+            "left_weights": [
+              74,
+              19,
+              11,
+              53,
+              28,
+              11,
+              33,
+              48,
+              6,
+              88,
+              80,
+              98
+            ],
+            "right_weights": [
+              74,
+              61,
+              48,
+              100,
+              99,
+              12,
+              75,
+              84,
+              60,
+              39,
+              5,
+              33
+            ],
+            "left_projection": "0001001111010001111101100111101111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111",
+            "right_projection": "0001000101010010000101000111111111101110111011111011111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111",
+            "current_output": "11111111"
+          }
+        },
+        {
+          "horizon": 6,
+          "root": {
+            "depth": 0,
+            "remaining": 6,
+            "distinct_masks": 24,
+            "distinct_cone_projections": 24,
+            "cone_bits": 362,
+            "classes": 13,
+            "packed_id_bits": 4,
+            "dictionary_projection_id_bits": 5,
+            "output_bits_per_class": 8,
+            "transition_id_bits_per_edge": 5,
+            "table_bits": 299
+          },
+          "layers": [
+            {
+              "depth": 0,
+              "remaining": 6,
+              "distinct_masks": 24,
+              "distinct_cone_projections": 24,
+              "cone_bits": 362,
+              "classes": 13,
+              "packed_id_bits": 4,
+              "dictionary_projection_id_bits": 5,
+              "output_bits_per_class": 8,
+              "transition_id_bits_per_edge": 5,
+              "table_bits": 299
+            },
+            {
+              "depth": 1,
+              "remaining": 5,
+              "distinct_masks": 72,
+              "distinct_cone_projections": 72,
+              "cone_bits": 301,
+              "classes": 28,
+              "packed_id_bits": 5,
+              "dictionary_projection_id_bits": 7,
+              "output_bits_per_class": 8,
+              "transition_id_bits_per_edge": 6,
+              "table_bits": 728
+            },
+            {
+              "depth": 2,
+              "remaining": 4,
+              "distinct_masks": 143,
+              "distinct_cone_projections": 132,
+              "cone_bits": 223,
+              "classes": 47,
+              "packed_id_bits": 6,
+              "dictionary_projection_id_bits": 8,
+              "output_bits_per_class": 8,
+              "transition_id_bits_per_edge": 7,
+              "table_bits": 1363
+            },
+            {
+              "depth": 3,
+              "remaining": 3,
+              "distinct_masks": 225,
+              "distinct_cone_projections": 159,
+              "cone_bits": 146,
+              "classes": 68,
+              "packed_id_bits": 7,
+              "dictionary_projection_id_bits": 8,
+              "output_bits_per_class": 8,
+              "transition_id_bits_per_edge": 7,
+              "table_bits": 1972
+            },
+            {
+              "depth": 4,
+              "remaining": 2,
+              "distinct_masks": 310,
+              "distinct_cone_projections": 134,
+              "cone_bits": 80,
+              "classes": 83,
+              "packed_id_bits": 7,
+              "dictionary_projection_id_bits": 8,
+              "output_bits_per_class": 8,
+              "transition_id_bits_per_edge": 6,
+              "table_bits": 2158
+            },
+            {
+              "depth": 5,
+              "remaining": 1,
+              "distinct_masks": 396,
+              "distinct_cone_projections": 65,
+              "cone_bits": 32,
+              "classes": 37,
+              "packed_id_bits": 6,
+              "dictionary_projection_id_bits": 7,
+              "output_bits_per_class": 8,
+              "transition_id_bits_per_edge": 3,
+              "table_bits": 629
+            },
+            {
+              "depth": 6,
+              "remaining": 0,
+              "distinct_masks": 473,
+              "distinct_cone_projections": 8,
+              "cone_bits": 8,
+              "classes": 8,
+              "packed_id_bits": 3,
+              "dictionary_projection_id_bits": 3,
+              "output_bits_per_class": 8,
+              "transition_id_bits_per_edge": 0,
+              "table_bits": 64
+            }
+          ],
+          "checks": {
+            "outputs": 1643,
+            "edges": 3510,
+            "projectionChecks": 1643,
+            "witnessChecks": 7912,
+            "exhaustivePairChecks": 7912,
+            "sampledPairChecks": 0,
+            "maxWitness": 5,
+            "quotientEdges": 828
+          },
+          "shared_table_bits": 7213,
+          "first_root_merge": {
+            "class_id": 8,
+            "left_mask": "709803441694928604052074031140629428079727891296209043243642772637343054798240159498233447962659731992930911307765362003313078962241",
+            "right_mask": "709803441694928604052074031140629428079727891296209043243642772637343054798240159498233447962659690439145803420522696511025022373921",
+            "left_weights": [
+              74,
+              19,
+              11,
+              53,
+              28,
+              11,
+              33,
+              48,
+              6,
+              88,
+              80,
+              98
+            ],
+            "right_weights": [
+              74,
+              61,
+              48,
+              100,
+              99,
+              12,
+              75,
+              84,
+              60,
+              39,
+              5,
+              33
+            ],
+            "left_projection": "10000000000110101001001010011001101100111101101011101010111101011111111101111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111",
+            "right_projection": "10000000000100000000001000110001100101010000011000110000111111111010110101111010111001111111111011111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111",
+            "current_output": "11111111"
+          }
+        }
+      ]
+    }
+  ],
+  "strict_actual_example": {
+    "q": [
+      2
+    ],
+    "a": [
+      1
+    ],
+    "horizon": 1,
+    "left": [
+      2
+    ],
+    "right": [
+      1,
+      2
+    ],
+    "cone": [
+      1,
+      2
+    ],
+    "different_coordinate": 1,
+    "outputs": [
+      1,
+      1
+    ]
+  }
+}
