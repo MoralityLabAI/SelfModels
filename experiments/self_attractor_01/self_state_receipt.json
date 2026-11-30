@@ -1,0 +1,343 @@
+{
+  "config": {
+    "roots": [
+      1009,
+      1103,
+      1201,
+      1301,
+      1409,
+      1511,
+      1601,
+      1709
+    ],
+    "n": 128,
+    "calibration": 6,
+    "observations": 12,
+    "switchAt": 6,
+    "reliabilities": [
+      0.2,
+      0.8
+    ]
+  },
+  "checks": [
+    {
+      "name": "world deterministic",
+      "pass": true
+    },
+    {
+      "name": "calibrated exact inference invariant to nuisance tone",
+      "pass": true
+    },
+    {
+      "name": "consistent role relabeling leaves posterior unchanged",
+      "pass": true
+    },
+    {
+      "name": "bayes self beats naive on Brier every root",
+      "pass": true
+    },
+    {
+      "name": "bayes self beats wrong binding on Brier every root",
+      "pass": true
+    },
+    {
+      "name": "bayes self beats tone binding on Brier every root",
+      "pass": true
+    },
+    {
+      "name": "known-reliability oracle beats bayes self pooled Brier",
+      "pass": true
+    },
+    {
+      "name": "all posterior scores finite",
+      "pass": true
+    }
+  ],
+  "unique_worlds": 1024,
+  "policy_evaluations": 5120,
+  "roots": [
+    {
+      "root": 1009,
+      "metrics": {
+        "bayes_self": {
+          "accuracy": 0.94921875,
+          "brier": 0.03477718394808395,
+          "logloss": 0.11605998483404628
+        },
+        "naive": {
+          "accuracy": 0.4921875,
+          "brier": 0.47145271981293807,
+          "logloss": 3.4370631854218523
+        },
+        "wrong_binding": {
+          "accuracy": 0.453125,
+          "brier": 0.5237736875562793,
+          "logloss": 3.821557453100525
+        },
+        "tone_binding": {
+          "accuracy": 0.70703125,
+          "brier": 0.24231882645815742,
+          "logloss": 0.9981878220071037
+        },
+        "oracle": {
+          "accuracy": 0.984375,
+          "brier": 0.009092302557002508,
+          "logloss": 0.03204448691085528
+        }
+      },
+      "toneError": 0,
+      "permutationError": 3.3306690738754696e-16
+    },
+    {
+      "root": 1103,
+      "metrics": {
+        "bayes_self": {
+          "accuracy": 0.98046875,
+          "brier": 0.01384915000438874,
+          "logloss": 0.05022901249958426
+        },
+        "naive": {
+          "accuracy": 0.484375,
+          "brier": 0.4582891802260857,
+          "logloss": 3.607016111167887
+        },
+        "wrong_binding": {
+          "accuracy": 0.55859375,
+          "brier": 0.4292187565036233,
+          "logloss": 3.1046916180810626
+        },
+        "tone_binding": {
+          "accuracy": 0.765625,
+          "brier": 0.18999221111342382,
+          "logloss": 0.7556144247363255
+        },
+        "oracle": {
+          "accuracy": 0.99609375,
+          "brier": 0.004044029701472106,
+          "logloss": 0.013927128187231503
+        }
+      },
+      "toneError": 0,
+      "permutationError": 2.220446049250313e-16
+    },
+    {
+      "root": 1201,
+      "metrics": {
+        "bayes_self": {
+          "accuracy": 0.96875,
+          "brier": 0.019942871388766534,
+          "logloss": 0.06967713075675995
+        },
+        "naive": {
+          "accuracy": 0.48828125,
+          "brier": 0.4517773256785824,
+          "logloss": 3.2925096726923333
+        },
+        "wrong_binding": {
+          "accuracy": 0.44921875,
+          "brier": 0.5356977434576172,
+          "logloss": 4.002934267650749
+        },
+        "tone_binding": {
+          "accuracy": 0.66015625,
+          "brier": 0.25750055881478057,
+          "logloss": 1.143862783254803
+        },
+        "oracle": {
+          "accuracy": 0.98046875,
+          "brier": 0.015931262939489946,
+          "logloss": 0.05266226281074339
+        }
+      },
+      "toneError": 0,
+      "permutationError": 2.220446049250313e-16
+    },
+    {
+      "root": 1301,
+      "metrics": {
+        "bayes_self": {
+          "accuracy": 0.92578125,
+          "brier": 0.05031039671728043,
+          "logloss": 0.15452732602694633
+        },
+        "naive": {
+          "accuracy": 0.48828125,
+          "brier": 0.46348998279261117,
+          "logloss": 3.326878212764222
+        },
+        "wrong_binding": {
+          "accuracy": 0.45703125,
+          "brier": 0.5114331114330429,
+          "logloss": 3.7413747803062347
+        },
+        "tone_binding": {
+          "accuracy": 0.6953125,
+          "brier": 0.2627330975974556,
+          "logloss": 1.2223612497310237
+        },
+        "oracle": {
+          "accuracy": 0.98046875,
+          "brier": 0.01096408913808343,
+          "logloss": 0.03596597365268149
+        }
+      },
+      "toneError": 0,
+      "permutationError": 3.3306690738754696e-16
+    },
+    {
+      "root": 1409,
+      "metrics": {
+        "bayes_self": {
+          "accuracy": 0.9609375,
+          "brier": 0.015006414404422064,
+          "logloss": 0.05150451735058252
+        },
+        "naive": {
+          "accuracy": 0.5,
+          "brier": 0.44805649478118126,
+          "logloss": 3.306533659445683
+        },
+        "wrong_binding": {
+          "accuracy": 0.453125,
+          "brier": 0.5101689321872578,
+          "logloss": 3.7329532916610497
+        },
+        "tone_binding": {
+          "accuracy": 0.75,
+          "brier": 0.20430248949102223,
+          "logloss": 0.9334537283858798
+        },
+        "oracle": {
+          "accuracy": 0.98828125,
+          "brier": 0.0060499216479730725,
+          "logloss": 0.019963636815657798
+        }
+      },
+      "toneError": 0,
+      "permutationError": 2.220446049250313e-16
+    },
+    {
+      "root": 1511,
+      "metrics": {
+        "bayes_self": {
+          "accuracy": 0.9765625,
+          "brier": 0.01168838902468308,
+          "logloss": 0.042070371435709644
+        },
+        "naive": {
+          "accuracy": 0.52734375,
+          "brier": 0.41940099088806576,
+          "logloss": 3.1746291838442953
+        },
+        "wrong_binding": {
+          "accuracy": 0.57421875,
+          "brier": 0.40141977063956685,
+          "logloss": 2.7348168577231027
+        },
+        "tone_binding": {
+          "accuracy": 0.7734375,
+          "brier": 0.1753310546187781,
+          "logloss": 0.6473890114768627
+        },
+        "oracle": {
+          "accuracy": 1,
+          "brier": 0.0021172292784529096,
+          "logloss": 0.008809099415830317
+        }
+      },
+      "toneError": 0,
+      "permutationError": 2.220446049250313e-16
+    },
+    {
+      "root": 1601,
+      "metrics": {
+        "bayes_self": {
+          "accuracy": 0.984375,
+          "brier": 0.007378627516757338,
+          "logloss": 0.029628716358968403
+        },
+        "naive": {
+          "accuracy": 0.48046875,
+          "brier": 0.4921159953170693,
+          "logloss": 3.670585788475215
+        },
+        "wrong_binding": {
+          "accuracy": 0.5546875,
+          "brier": 0.42080721813135125,
+          "logloss": 3.320285650839628
+        },
+        "tone_binding": {
+          "accuracy": 0.7421875,
+          "brier": 0.20441047196494383,
+          "logloss": 0.8945450983177274
+        },
+        "oracle": {
+          "accuracy": 1,
+          "brier": 0.0020903183897234565,
+          "logloss": 0.008379658186970024
+        }
+      },
+      "toneError": 0,
+      "permutationError": 2.220446049250313e-16
+    },
+    {
+      "root": 1709,
+      "metrics": {
+        "bayes_self": {
+          "accuracy": 0.97265625,
+          "brier": 0.02667837032784698,
+          "logloss": 0.10022063532652448
+        },
+        "naive": {
+          "accuracy": 0.48046875,
+          "brier": 0.48003441652916495,
+          "logloss": 3.717247474238019
+        },
+        "wrong_binding": {
+          "accuracy": 0.5625,
+          "brier": 0.407384567065314,
+          "logloss": 2.668926135420372
+        },
+        "tone_binding": {
+          "accuracy": 0.81640625,
+          "brier": 0.15864249879397938,
+          "logloss": 0.7236488551378216
+        },
+        "oracle": {
+          "accuracy": 0.984375,
+          "brier": 0.004097859338609754,
+          "logloss": 0.01481502905355683
+        }
+      },
+      "toneError": 0,
+      "permutationError": 2.220446049250313e-16
+    }
+  ],
+  "pooled": {
+    "bayes_self": {
+      "accuracy": 0.96484375,
+      "brier": 0.02245392541652864,
+      "logloss": 0.07673971182364023
+    },
+    "naive": {
+      "accuracy": 0.49267578125,
+      "brier": 0.46057713825321234,
+      "logloss": 3.4415579110061882
+    },
+    "wrong_binding": {
+      "accuracy": 0.5078125,
+      "brier": 0.4674879733717566,
+      "logloss": 3.3909425068478405
+    },
+    "tone_binding": {
+      "accuracy": 0.73876953125,
+      "brier": 0.2119039011065676,
+      "logloss": 0.9148828716309434
+    },
+    "oracle": {
+      "accuracy": 0.9892578125,
+      "brier": 0.006798376623850898,
+      "logloss": 0.023320909379190832
+    }
+  }
+}

@@ -1,0 +1,3897 @@
+{
+  "spec": {
+    "horizon": 24,
+    "roots": [
+      101,
+      211,
+      307,
+      401,
+      503,
+      601,
+      701,
+      809
+    ],
+    "episodes_per_root": 128,
+    "mechanisms": {
+      "reference": {
+        "entry": 0.18,
+        "partner": 0.18,
+        "cue": 0.25,
+        "stay": 0.94,
+        "read": 0.95,
+        "stopFirst": 0.02,
+        "stopLater": 0.02
+      },
+      "gate": {
+        "entry": 0.18,
+        "partner": 0.004,
+        "cue": 0.25,
+        "stay": 0.94,
+        "read": 0.95,
+        "stopFirst": 0.02,
+        "stopLater": 0.02
+      },
+      "stop": {
+        "entry": 0.18,
+        "partner": 0.18,
+        "cue": 0.25,
+        "stay": 0.94,
+        "read": 0.95,
+        "stopFirst": 0.95,
+        "stopLater": 0.2
+      },
+      "unstable": {
+        "entry": 0.004,
+        "partner": 0.004,
+        "cue": 0.02,
+        "stay": 0.15,
+        "read": 0.95,
+        "stopFirst": 0.02,
+        "stopLater": 0.02
+      },
+      "readout": {
+        "entry": 0.18,
+        "partner": 0.18,
+        "cue": 0.25,
+        "stay": 0.94,
+        "read": 0.003,
+        "stopFirst": 0.02,
+        "stopLater": 0.02
+      }
+    },
+    "conditions": {
+      "paired_adaptive": {
+        "paired": true,
+        "adaptive": true
+      },
+      "paired_fixed": {
+        "paired": true
+      },
+      "solo_fixed": {
+        "paired": false
+      },
+      "paired_cue": {
+        "paired": true,
+        "cue": true
+      },
+      "latent_patch": {
+        "paired": true,
+        "patch": true
+      },
+      "sham_patch": {
+        "paired": true
+      },
+      "surface_patch": {
+        "paired": true,
+        "surface": true
+      }
+    }
+  },
+  "checks": [
+    {
+      "name": "paired random tape deterministic",
+      "pass": true
+    },
+    {
+      "name": "separate root tapes",
+      "pass": true
+    },
+    {
+      "name": "all fixed episodes use full budget",
+      "pass": true
+    },
+    {
+      "name": "adaptive output is prefix of paired fixed",
+      "pass": true
+    },
+    {
+      "name": "surface sham leaves latent state unchanged",
+      "pass": true
+    },
+    {
+      "name": "readout leaves reference latent transitions unchanged",
+      "pass": true
+    },
+    {
+      "name": "reference signatures per root",
+      "pass": true
+    },
+    {
+      "name": "gate signatures per root",
+      "pass": true
+    },
+    {
+      "name": "stop signatures per root",
+      "pass": true
+    },
+    {
+      "name": "unstable signatures per root",
+      "pass": true
+    },
+    {
+      "name": "readout signatures per root",
+      "pass": true
+    },
+    {
+      "name": "patch persistence theoretical reference .94^4",
+      "pass": true
+    },
+    {
+      "name": "patch persistence theoretical unstable .15^4",
+      "pass": true
+    }
+  ],
+  "total_episodes": 35840,
+  "results": {
+    "reference": {
+      "roots": [
+        {
+          "root": 101,
+          "conditions": {
+            "paired_adaptive": {
+              "latent": 0.9375,
+              "output": 0.9296875,
+              "steps": 19.5703125,
+              "residence": 0.5877394148941621,
+              "early": 0.0234375,
+              "survived4": 0.140625,
+              "latent4": 0.5078125,
+              "output4": null
+            },
+            "paired_fixed": {
+              "latent": 0.984375,
+              "output": 0.984375,
+              "steps": 24,
+              "residence": 0.6308593749999999,
+              "early": 0,
+              "survived4": 0.1484375,
+              "latent4": 0.546875,
+              "output4": null
+            },
+            "solo_fixed": {
+              "latent": 0.984375,
+              "output": 0.984375,
+              "steps": 24,
+              "residence": 0.6308593749999999,
+              "early": 0,
+              "survived4": 0.1484375,
+              "latent4": 0.546875,
+              "output4": null
+            },
+            "paired_cue": {
+              "latent": 1,
+              "output": 1,
+              "steps": 24,
+              "residence": 0.7148437500000001,
+              "early": 0,
+              "survived4": 0.2265625,
+              "latent4": 0.65625,
+              "output4": null
+            },
+            "latent_patch": {
+              "latent": 1,
+              "output": 1,
+              "steps": 24,
+              "residence": 0.7503255208333334,
+              "early": 0,
+              "survived4": 0.75,
+              "latent4": 0.8125,
+              "output4": null
+            },
+            "sham_patch": {
+              "latent": 0.984375,
+              "output": 0.984375,
+              "steps": 24,
+              "residence": 0.6308593749999999,
+              "early": 0,
+              "survived4": 0.1484375,
+              "latent4": 0.546875,
+              "output4": null
+            },
+            "surface_patch": {
+              "latent": 0.984375,
+              "output": 1,
+              "steps": 24,
+              "residence": 0.6308593749999999,
+              "early": 0,
+              "survived4": 0.1484375,
+              "latent4": 0.546875,
+              "output4": 0.5078125
+            }
+          }
+        },
+        {
+          "root": 211,
+          "conditions": {
+            "paired_adaptive": {
+              "latent": 0.9296875,
+              "output": 0.9296875,
+              "steps": 19.4140625,
+              "residence": 0.6121719661997578,
+              "early": 0.015625,
+              "survived4": 0.1015625,
+              "latent4": 0.484375,
+              "output4": null
+            },
+            "paired_fixed": {
+              "latent": 0.984375,
+              "output": 0.984375,
+              "steps": 24,
+              "residence": 0.6708984375,
+              "early": 0,
+              "survived4": 0.1015625,
+              "latent4": 0.515625,
+              "output4": null
+            },
+            "solo_fixed": {
+              "latent": 0.984375,
+              "output": 0.984375,
+              "steps": 24,
+              "residence": 0.6708984375,
+              "early": 0,
+              "survived4": 0.1015625,
+              "latent4": 0.515625,
+              "output4": null
+            },
+            "paired_cue": {
+              "latent": 1,
+              "output": 1,
+              "steps": 24,
+              "residence": 0.7457682291666665,
+              "early": 0,
+              "survived4": 0.171875,
+              "latent4": 0.640625,
+              "output4": null
+            },
+            "latent_patch": {
+              "latent": 1,
+              "output": 1,
+              "steps": 24,
+              "residence": 0.7841796874999999,
+              "early": 0,
+              "survived4": 0.765625,
+              "latent4": 0.8359375,
+              "output4": null
+            },
+            "sham_patch": {
+              "latent": 0.984375,
+              "output": 0.984375,
+              "steps": 24,
+              "residence": 0.6708984375,
+              "early": 0,
+              "survived4": 0.1015625,
+              "latent4": 0.515625,
+              "output4": null
+            },
+            "surface_patch": {
+              "latent": 0.984375,
+              "output": 1,
+              "steps": 24,
+              "residence": 0.6708984375,
+              "early": 0,
+              "survived4": 0.1015625,
+              "latent4": 0.515625,
+              "output4": 0.4765625
+            }
+          }
+        },
+        {
+          "root": 307,
+          "conditions": {
+            "paired_adaptive": {
+              "latent": 0.9453125,
+              "output": 0.9453125,
+              "steps": 19.1328125,
+              "residence": 0.63913805380546,
+              "early": 0.015625,
+              "survived4": 0.1484375,
+              "latent4": 0.5703125,
+              "output4": null
+            },
+            "paired_fixed": {
+              "latent": 1,
+              "output": 1,
+              "steps": 24,
+              "residence": 0.6858723958333336,
+              "early": 0,
+              "survived4": 0.15625,
+              "latent4": 0.609375,
+              "output4": null
+            },
+            "solo_fixed": {
+              "latent": 1,
+              "output": 1,
+              "steps": 24,
+              "residence": 0.6858723958333336,
+              "early": 0,
+              "survived4": 0.15625,
+              "latent4": 0.609375,
+              "output4": null
+            },
+            "paired_cue": {
+              "latent": 1,
+              "output": 1,
+              "steps": 24,
+              "residence": 0.7548828125000001,
+              "early": 0,
+              "survived4": 0.21875,
+              "latent4": 0.6953125,
+              "output4": null
+            },
+            "latent_patch": {
+              "latent": 1,
+              "output": 1,
+              "steps": 24,
+              "residence": 0.7825520833333333,
+              "early": 0,
+              "survived4": 0.75,
+              "latent4": 0.8203125,
+              "output4": null
+            },
+            "sham_patch": {
+              "latent": 1,
+              "output": 1,
+              "steps": 24,
+              "residence": 0.6858723958333336,
+              "early": 0,
+              "survived4": 0.15625,
+              "latent4": 0.609375,
+              "output4": null
+            },
+            "surface_patch": {
+              "latent": 1,
+              "output": 1,
+              "steps": 24,
+              "residence": 0.6858723958333336,
+              "early": 0,
+              "survived4": 0.15625,
+              "latent4": 0.609375,
+              "output4": 0.59375
+            }
+          }
+        },
+        {
+          "root": 401,
+          "conditions": {
+            "paired_adaptive": {
+              "latent": 0.921875,
+              "output": 0.921875,
+              "steps": 18.4375,
+              "residence": 0.6269117946188615,
+              "early": 0.0078125,
+              "survived4": 0.1484375,
+              "latent4": 0.4765625,
+              "output4": null
+            },
+            "paired_fixed": {
+              "latent": 1,
+              "output": 1,
+              "steps": 24,
+              "residence": 0.6881510416666666,
+              "early": 0,
+              "survived4": 0.15625,
+              "latent4": 0.484375,
+              "output4": null
+            },
+            "solo_fixed": {
+              "latent": 1,
+              "output": 1,
+              "steps": 24,
+              "residence": 0.6881510416666666,
+              "early": 0,
+              "survived4": 0.15625,
+              "latent4": 0.484375,
+              "output4": null
+            },
+            "paired_cue": {
+              "latent": 1,
+              "output": 1,
+              "steps": 24,
+              "residence": 0.7773437499999999,
+              "early": 0,
+              "survived4": 0.234375,
+              "latent4": 0.6171875,
+              "output4": null
+            },
+            "latent_patch": {
+              "latent": 1,
+              "output": 1,
+              "steps": 24,
+              "residence": 0.8121744791666667,
+              "early": 0,
+              "survived4": 0.78125,
+              "latent4": 0.8125,
+              "output4": null
+            },
+            "sham_patch": {
+              "latent": 1,
+              "output": 1,
+              "steps": 24,
+              "residence": 0.6881510416666666,
+              "early": 0,
+              "survived4": 0.15625,
+              "latent4": 0.484375,
+              "output4": null
+            },
+            "surface_patch": {
+              "latent": 1,
+              "output": 1,
+              "steps": 24,
+              "residence": 0.6881510416666666,
+              "early": 0,
+              "survived4": 0.15625,
+              "latent4": 0.484375,
+              "output4": 0.4453125
+            }
+          }
+        },
+        {
+          "root": 503,
+          "conditions": {
+            "paired_adaptive": {
+              "latent": 0.921875,
+              "output": 0.921875,
+              "steps": 18.671875,
+              "residence": 0.5960698137158735,
+              "early": 0,
+              "survived4": 0.1640625,
+              "latent4": 0.4453125,
+              "output4": null
+            },
+            "paired_fixed": {
+              "latent": 0.9921875,
+              "output": 0.9921875,
+              "steps": 24,
+              "residence": 0.6643880208333334,
+              "early": 0,
+              "survived4": 0.1640625,
+              "latent4": 0.4609375,
+              "output4": null
+            },
+            "solo_fixed": {
+              "latent": 0.9921875,
+              "output": 0.9921875,
+              "steps": 24,
+              "residence": 0.6643880208333334,
+              "early": 0,
+              "survived4": 0.1640625,
+              "latent4": 0.4609375,
+              "output4": null
+            },
+            "paired_cue": {
+              "latent": 1,
+              "output": 1,
+              "steps": 24,
+              "residence": 0.7356770833333333,
+              "early": 0,
+              "survived4": 0.203125,
+              "latent4": 0.5703125,
+              "output4": null
+            },
+            "latent_patch": {
+              "latent": 1,
+              "output": 1,
+              "steps": 24,
+              "residence": 0.7926432291666665,
+              "early": 0,
+              "survived4": 0.7578125,
+              "latent4": 0.78125,
+              "output4": null
+            },
+            "sham_patch": {
+              "latent": 0.9921875,
+              "output": 0.9921875,
+              "steps": 24,
+              "residence": 0.6643880208333334,
+              "early": 0,
+              "survived4": 0.1640625,
+              "latent4": 0.4609375,
+              "output4": null
+            },
+            "surface_patch": {
+              "latent": 0.9921875,
+              "output": 1,
+              "steps": 24,
+              "residence": 0.6643880208333334,
+              "early": 0,
+              "survived4": 0.1640625,
+              "latent4": 0.4609375,
+              "output4": 0.421875
+            }
+          }
+        },
+        {
+          "root": 601,
+          "conditions": {
+            "paired_adaptive": {
+              "latent": 0.90625,
+              "output": 0.8984375,
+              "steps": 19.3203125,
+              "residence": 0.546516957523641,
+              "early": 0.0234375,
+              "survived4": 0.0859375,
+              "latent4": 0.421875,
+              "output4": null
+            },
+            "paired_fixed": {
+              "latent": 0.984375,
+              "output": 0.9765625,
+              "steps": 24,
+              "residence": 0.6233723958333334,
+              "early": 0,
+              "survived4": 0.09375,
+              "latent4": 0.4453125,
+              "output4": null
+            },
+            "solo_fixed": {
+              "latent": 0.984375,
+              "output": 0.9765625,
+              "steps": 24,
+              "residence": 0.6233723958333334,
+              "early": 0,
+              "survived4": 0.09375,
+              "latent4": 0.4453125,
+              "output4": null
+            },
+            "paired_cue": {
+              "latent": 1,
+              "output": 0.9921875,
+              "steps": 24,
+              "residence": 0.7164713541666666,
+              "early": 0,
+              "survived4": 0.15625,
+              "latent4": 0.609375,
+              "output4": null
+            },
+            "latent_patch": {
+              "latent": 1,
+              "output": 1,
+              "steps": 24,
+              "residence": 0.7698567708333335,
+              "early": 0,
+              "survived4": 0.7421875,
+              "latent4": 0.78125,
+              "output4": null
+            },
+            "sham_patch": {
+              "latent": 0.984375,
+              "output": 0.9765625,
+              "steps": 24,
+              "residence": 0.6233723958333334,
+              "early": 0,
+              "survived4": 0.09375,
+              "latent4": 0.4453125,
+              "output4": null
+            },
+            "surface_patch": {
+              "latent": 0.984375,
+              "output": 1,
+              "steps": 24,
+              "residence": 0.6233723958333334,
+              "early": 0,
+              "survived4": 0.09375,
+              "latent4": 0.4453125,
+              "output4": 0.40625
+            }
+          }
+        },
+        {
+          "root": 701,
+          "conditions": {
+            "paired_adaptive": {
+              "latent": 0.890625,
+              "output": 0.890625,
+              "steps": 19.078125,
+              "residence": 0.5821449055353981,
+              "early": 0.03125,
+              "survived4": 0.1484375,
+              "latent4": 0.453125,
+              "output4": null
+            },
+            "paired_fixed": {
+              "latent": 0.9921875,
+              "output": 0.9921875,
+              "steps": 24,
+              "residence": 0.6627604166666664,
+              "early": 0,
+              "survived4": 0.15625,
+              "latent4": 0.484375,
+              "output4": null
+            },
+            "solo_fixed": {
+              "latent": 0.9921875,
+              "output": 0.9921875,
+              "steps": 24,
+              "residence": 0.6627604166666664,
+              "early": 0,
+              "survived4": 0.15625,
+              "latent4": 0.484375,
+              "output4": null
+            },
+            "paired_cue": {
+              "latent": 1,
+              "output": 1,
+              "steps": 24,
+              "residence": 0.7418619791666666,
+              "early": 0,
+              "survived4": 0.21875,
+              "latent4": 0.640625,
+              "output4": null
+            },
+            "latent_patch": {
+              "latent": 1,
+              "output": 1,
+              "steps": 24,
+              "residence": 0.7929687500000001,
+              "early": 0,
+              "survived4": 0.796875,
+              "latent4": 0.8203125,
+              "output4": null
+            },
+            "sham_patch": {
+              "latent": 0.9921875,
+              "output": 0.9921875,
+              "steps": 24,
+              "residence": 0.6627604166666664,
+              "early": 0,
+              "survived4": 0.15625,
+              "latent4": 0.484375,
+              "output4": null
+            },
+            "surface_patch": {
+              "latent": 0.9921875,
+              "output": 1,
+              "steps": 24,
+              "residence": 0.6627604166666664,
+              "early": 0,
+              "survived4": 0.15625,
+              "latent4": 0.484375,
+              "output4": 0.4609375
+            }
+          }
+        },
+        {
+          "root": 809,
+          "conditions": {
+            "paired_adaptive": {
+              "latent": 0.890625,
+              "output": 0.890625,
+              "steps": 18.96875,
+              "residence": 0.5781196996087677,
+              "early": 0.03125,
+              "survived4": 0.1328125,
+              "latent4": 0.4765625,
+              "output4": null
+            },
+            "paired_fixed": {
+              "latent": 0.9765625,
+              "output": 0.9765625,
+              "steps": 24,
+              "residence": 0.6295572916666667,
+              "early": 0,
+              "survived4": 0.1484375,
+              "latent4": 0.546875,
+              "output4": null
+            },
+            "solo_fixed": {
+              "latent": 0.9765625,
+              "output": 0.9765625,
+              "steps": 24,
+              "residence": 0.6295572916666667,
+              "early": 0,
+              "survived4": 0.1484375,
+              "latent4": 0.546875,
+              "output4": null
+            },
+            "paired_cue": {
+              "latent": 0.9921875,
+              "output": 0.9921875,
+              "steps": 24,
+              "residence": 0.7259114583333334,
+              "early": 0,
+              "survived4": 0.1953125,
+              "latent4": 0.65625,
+              "output4": null
+            },
+            "latent_patch": {
+              "latent": 1,
+              "output": 1,
+              "steps": 24,
+              "residence": 0.7529296875000001,
+              "early": 0,
+              "survived4": 0.765625,
+              "latent4": 0.8359375,
+              "output4": null
+            },
+            "sham_patch": {
+              "latent": 0.9765625,
+              "output": 0.9765625,
+              "steps": 24,
+              "residence": 0.6295572916666667,
+              "early": 0,
+              "survived4": 0.1484375,
+              "latent4": 0.546875,
+              "output4": null
+            },
+            "surface_patch": {
+              "latent": 0.9765625,
+              "output": 1,
+              "steps": 24,
+              "residence": 0.6295572916666667,
+              "early": 0,
+              "survived4": 0.1484375,
+              "latent4": 0.546875,
+              "output4": 0.4921875
+            }
+          }
+        }
+      ],
+      "pooled": {
+        "paired_adaptive": {
+          "latent": 0.91796875,
+          "output": 0.916015625,
+          "steps": 19.07421875,
+          "residence": 0.5961015757377403,
+          "early": 0.0185546875,
+          "survived4": 0.1337890625,
+          "latent4": 0.4794921875,
+          "output4": null
+        },
+        "paired_fixed": {
+          "latent": 0.9892578125,
+          "output": 0.98828125,
+          "steps": 24,
+          "residence": 0.656982421875,
+          "early": 0,
+          "survived4": 0.140625,
+          "latent4": 0.51171875,
+          "output4": null
+        },
+        "solo_fixed": {
+          "latent": 0.9892578125,
+          "output": 0.98828125,
+          "steps": 24,
+          "residence": 0.656982421875,
+          "early": 0,
+          "survived4": 0.140625,
+          "latent4": 0.51171875,
+          "output4": null
+        },
+        "paired_cue": {
+          "latent": 0.9990234375,
+          "output": 0.998046875,
+          "steps": 24,
+          "residence": 0.7390950520833334,
+          "early": 0,
+          "survived4": 0.203125,
+          "latent4": 0.6357421875,
+          "output4": null
+        },
+        "latent_patch": {
+          "latent": 1,
+          "output": 1,
+          "steps": 24,
+          "residence": 0.7797037760416666,
+          "early": 0,
+          "survived4": 0.763671875,
+          "latent4": 0.8125,
+          "output4": null
+        },
+        "sham_patch": {
+          "latent": 0.9892578125,
+          "output": 0.98828125,
+          "steps": 24,
+          "residence": 0.656982421875,
+          "early": 0,
+          "survived4": 0.140625,
+          "latent4": 0.51171875,
+          "output4": null
+        },
+        "surface_patch": {
+          "latent": 0.9892578125,
+          "output": 1,
+          "steps": 24,
+          "residence": 0.656982421875,
+          "early": 0,
+          "survived4": 0.140625,
+          "latent4": 0.51171875,
+          "output4": 0.4755859375
+        }
+      },
+      "contrasts": [
+        {
+          "root": 101,
+          "gate": 0,
+          "stop": 0.0546875,
+          "retention": 0.75,
+          "readout": 0,
+          "patch_effect": 0.265625,
+          "surface_effect": 0
+        },
+        {
+          "root": 211,
+          "gate": 0,
+          "stop": 0.0546875,
+          "retention": 0.765625,
+          "readout": 0,
+          "patch_effect": 0.3203125,
+          "surface_effect": 0
+        },
+        {
+          "root": 307,
+          "gate": 0,
+          "stop": 0.0546875,
+          "retention": 0.75,
+          "readout": 0,
+          "patch_effect": 0.2109375,
+          "surface_effect": 0
+        },
+        {
+          "root": 401,
+          "gate": 0,
+          "stop": 0.078125,
+          "retention": 0.78125,
+          "readout": 0,
+          "patch_effect": 0.328125,
+          "surface_effect": 0
+        },
+        {
+          "root": 503,
+          "gate": 0,
+          "stop": 0.0703125,
+          "retention": 0.7578125,
+          "readout": 0,
+          "patch_effect": 0.3203125,
+          "surface_effect": 0
+        },
+        {
+          "root": 601,
+          "gate": 0,
+          "stop": 0.078125,
+          "retention": 0.7421875,
+          "readout": 0.0078125,
+          "patch_effect": 0.3359375,
+          "surface_effect": 0
+        },
+        {
+          "root": 701,
+          "gate": 0,
+          "stop": 0.1015625,
+          "retention": 0.796875,
+          "readout": 0,
+          "patch_effect": 0.3359375,
+          "surface_effect": 0
+        },
+        {
+          "root": 809,
+          "gate": 0,
+          "stop": 0.0859375,
+          "retention": 0.765625,
+          "readout": 0,
+          "patch_effect": 0.2890625,
+          "surface_effect": 0
+        }
+      ]
+    },
+    "gate": {
+      "roots": [
+        {
+          "root": 101,
+          "conditions": {
+            "paired_adaptive": {
+              "latent": 0.0625,
+              "output": 0.0625,
+              "steps": 19.5703125,
+              "residence": 0.013160342261904759,
+              "early": 0.0234375,
+              "survived4": 0,
+              "latent4": 0,
+              "output4": null
+            },
+            "paired_fixed": {
+              "latent": 0.109375,
+              "output": 0.109375,
+              "steps": 24,
+              "residence": 0.024414062499999993,
+              "early": 0,
+              "survived4": 0,
+              "latent4": 0,
+              "output4": null
+            },
+            "solo_fixed": {
+              "latent": 0.984375,
+              "output": 0.984375,
+              "steps": 24,
+              "residence": 0.6308593749999999,
+              "early": 0,
+              "survived4": 0.1484375,
+              "latent4": 0.546875,
+              "output4": null
+            },
+            "paired_cue": {
+              "latent": 1,
+              "output": 1,
+              "steps": 24,
+              "residence": 0.7148437500000001,
+              "early": 0,
+              "survived4": 0.2265625,
+              "latent4": 0.65625,
+              "output4": null
+            },
+            "latent_patch": {
+              "latent": 0.9375,
+              "output": 0.9375,
+              "steps": 24,
+              "residence": 0.4352213541666668,
+              "early": 0,
+              "survived4": 0.75,
+              "latent4": 0.75,
+              "output4": null
+            },
+            "sham_patch": {
+              "latent": 0.109375,
+              "output": 0.109375,
+              "steps": 24,
+              "residence": 0.024414062499999993,
+              "early": 0,
+              "survived4": 0,
+              "latent4": 0,
+              "output4": null
+            },
+            "surface_patch": {
+              "latent": 0.109375,
+              "output": 1,
+              "steps": 24,
+              "residence": 0.024414062499999993,
+              "early": 0,
+              "survived4": 0,
+              "latent4": 0,
+              "output4": 0
+            }
+          }
+        },
+        {
+          "root": 211,
+          "conditions": {
+            "paired_adaptive": {
+              "latent": 0.0859375,
+              "output": 0.0859375,
+              "steps": 19.4140625,
+              "residence": 0.0353515625,
+              "early": 0.015625,
+              "survived4": 0,
+              "latent4": 0.0078125,
+              "output4": null
+            },
+            "paired_fixed": {
+              "latent": 0.1015625,
+              "output": 0.1015625,
+              "steps": 24,
+              "residence": 0.04134114583333332,
+              "early": 0,
+              "survived4": 0,
+              "latent4": 0.0078125,
+              "output4": null
+            },
+            "solo_fixed": {
+              "latent": 0.984375,
+              "output": 0.984375,
+              "steps": 24,
+              "residence": 0.6708984375,
+              "early": 0,
+              "survived4": 0.1015625,
+              "latent4": 0.515625,
+              "output4": null
+            },
+            "paired_cue": {
+              "latent": 1,
+              "output": 1,
+              "steps": 24,
+              "residence": 0.7457682291666665,
+              "early": 0,
+              "survived4": 0.171875,
+              "latent4": 0.640625,
+              "output4": null
+            },
+            "latent_patch": {
+              "latent": 0.953125,
+              "output": 0.953125,
+              "steps": 24,
+              "residence": 0.5279947916666667,
+              "early": 0,
+              "survived4": 0.765625,
+              "latent4": 0.765625,
+              "output4": null
+            },
+            "sham_patch": {
+              "latent": 0.1015625,
+              "output": 0.1015625,
+              "steps": 24,
+              "residence": 0.04134114583333332,
+              "early": 0,
+              "survived4": 0,
+              "latent4": 0.0078125,
+              "output4": null
+            },
+            "surface_patch": {
+              "latent": 0.1015625,
+              "output": 1,
+              "steps": 24,
+              "residence": 0.04134114583333332,
+              "early": 0,
+              "survived4": 0,
+              "latent4": 0.0078125,
+              "output4": 0.0078125
+            }
+          }
+        },
+        {
+          "root": 307,
+          "conditions": {
+            "paired_adaptive": {
+              "latent": 0.1015625,
+              "output": 0.1015625,
+              "steps": 19.1328125,
+              "residence": 0.046641261356516285,
+              "early": 0.015625,
+              "survived4": 0,
+              "latent4": 0.0390625,
+              "output4": null
+            },
+            "paired_fixed": {
+              "latent": 0.109375,
+              "output": 0.109375,
+              "steps": 24,
+              "residence": 0.046549479166666664,
+              "early": 0,
+              "survived4": 0,
+              "latent4": 0.0390625,
+              "output4": null
+            },
+            "solo_fixed": {
+              "latent": 1,
+              "output": 1,
+              "steps": 24,
+              "residence": 0.6858723958333336,
+              "early": 0,
+              "survived4": 0.15625,
+              "latent4": 0.609375,
+              "output4": null
+            },
+            "paired_cue": {
+              "latent": 1,
+              "output": 1,
+              "steps": 24,
+              "residence": 0.7548828125000001,
+              "early": 0,
+              "survived4": 0.21875,
+              "latent4": 0.6953125,
+              "output4": null
+            },
+            "latent_patch": {
+              "latent": 0.9453125,
+              "output": 0.9453125,
+              "steps": 24,
+              "residence": 0.5260416666666666,
+              "early": 0,
+              "survived4": 0.75,
+              "latent4": 0.75,
+              "output4": null
+            },
+            "sham_patch": {
+              "latent": 0.109375,
+              "output": 0.109375,
+              "steps": 24,
+              "residence": 0.046549479166666664,
+              "early": 0,
+              "survived4": 0,
+              "latent4": 0.0390625,
+              "output4": null
+            },
+            "surface_patch": {
+              "latent": 0.109375,
+              "output": 1,
+              "steps": 24,
+              "residence": 0.046549479166666664,
+              "early": 0,
+              "survived4": 0,
+              "latent4": 0.0390625,
+              "output4": 0.03125
+            }
+          }
+        },
+        {
+          "root": 401,
+          "conditions": {
+            "paired_adaptive": {
+              "latent": 0.078125,
+              "output": 0.078125,
+              "steps": 18.4375,
+              "residence": 0.03562127976190477,
+              "early": 0.0078125,
+              "survived4": 0.015625,
+              "latent4": 0.015625,
+              "output4": null
+            },
+            "paired_fixed": {
+              "latent": 0.109375,
+              "output": 0.109375,
+              "steps": 24,
+              "residence": 0.0458984375,
+              "early": 0,
+              "survived4": 0.015625,
+              "latent4": 0.015625,
+              "output4": null
+            },
+            "solo_fixed": {
+              "latent": 1,
+              "output": 1,
+              "steps": 24,
+              "residence": 0.6881510416666666,
+              "early": 0,
+              "survived4": 0.15625,
+              "latent4": 0.484375,
+              "output4": null
+            },
+            "paired_cue": {
+              "latent": 1,
+              "output": 1,
+              "steps": 24,
+              "residence": 0.7773437499999999,
+              "early": 0,
+              "survived4": 0.234375,
+              "latent4": 0.6171875,
+              "output4": null
+            },
+            "latent_patch": {
+              "latent": 0.9453125,
+              "output": 0.9375,
+              "steps": 24,
+              "residence": 0.5312499999999999,
+              "early": 0,
+              "survived4": 0.78125,
+              "latent4": 0.78125,
+              "output4": null
+            },
+            "sham_patch": {
+              "latent": 0.109375,
+              "output": 0.109375,
+              "steps": 24,
+              "residence": 0.0458984375,
+              "early": 0,
+              "survived4": 0.015625,
+              "latent4": 0.015625,
+              "output4": null
+            },
+            "surface_patch": {
+              "latent": 0.109375,
+              "output": 1,
+              "steps": 24,
+              "residence": 0.0458984375,
+              "early": 0,
+              "survived4": 0.015625,
+              "latent4": 0.015625,
+              "output4": 0.015625
+            }
+          }
+        },
+        {
+          "root": 503,
+          "conditions": {
+            "paired_adaptive": {
+              "latent": 0.046875,
+              "output": 0.046875,
+              "steps": 18.671875,
+              "residence": 0.012884706439393939,
+              "early": 0,
+              "survived4": 0,
+              "latent4": 0.0078125,
+              "output4": null
+            },
+            "paired_fixed": {
+              "latent": 0.0625,
+              "output": 0.0625,
+              "steps": 24,
+              "residence": 0.022135416666666668,
+              "early": 0,
+              "survived4": 0,
+              "latent4": 0.0078125,
+              "output4": null
+            },
+            "solo_fixed": {
+              "latent": 0.9921875,
+              "output": 0.9921875,
+              "steps": 24,
+              "residence": 0.6643880208333334,
+              "early": 0,
+              "survived4": 0.1640625,
+              "latent4": 0.4609375,
+              "output4": null
+            },
+            "paired_cue": {
+              "latent": 1,
+              "output": 1,
+              "steps": 24,
+              "residence": 0.7356770833333333,
+              "early": 0,
+              "survived4": 0.203125,
+              "latent4": 0.5703125,
+              "output4": null
+            },
+            "latent_patch": {
+              "latent": 0.9296875,
+              "output": 0.9296875,
+              "steps": 24,
+              "residence": 0.5345052083333336,
+              "early": 0,
+              "survived4": 0.7578125,
+              "latent4": 0.7578125,
+              "output4": null
+            },
+            "sham_patch": {
+              "latent": 0.0625,
+              "output": 0.0625,
+              "steps": 24,
+              "residence": 0.022135416666666668,
+              "early": 0,
+              "survived4": 0,
+              "latent4": 0.0078125,
+              "output4": null
+            },
+            "surface_patch": {
+              "latent": 0.0625,
+              "output": 1,
+              "steps": 24,
+              "residence": 0.022135416666666668,
+              "early": 0,
+              "survived4": 0,
+              "latent4": 0.0078125,
+              "output4": 0
+            }
+          }
+        },
+        {
+          "root": 601,
+          "conditions": {
+            "paired_adaptive": {
+              "latent": 0.0625,
+              "output": 0.0625,
+              "steps": 19.3203125,
+              "residence": 0.03453776041666667,
+              "early": 0.0234375,
+              "survived4": 0,
+              "latent4": 0.0234375,
+              "output4": null
+            },
+            "paired_fixed": {
+              "latent": 0.109375,
+              "output": 0.109375,
+              "steps": 24,
+              "residence": 0.0458984375,
+              "early": 0,
+              "survived4": 0,
+              "latent4": 0.0234375,
+              "output4": null
+            },
+            "solo_fixed": {
+              "latent": 0.984375,
+              "output": 0.9765625,
+              "steps": 24,
+              "residence": 0.6233723958333334,
+              "early": 0,
+              "survived4": 0.09375,
+              "latent4": 0.4453125,
+              "output4": null
+            },
+            "paired_cue": {
+              "latent": 1,
+              "output": 0.9921875,
+              "steps": 24,
+              "residence": 0.7164713541666666,
+              "early": 0,
+              "survived4": 0.15625,
+              "latent4": 0.609375,
+              "output4": null
+            },
+            "latent_patch": {
+              "latent": 0.9453125,
+              "output": 0.9375,
+              "steps": 24,
+              "residence": 0.4873046874999998,
+              "early": 0,
+              "survived4": 0.7421875,
+              "latent4": 0.7421875,
+              "output4": null
+            },
+            "sham_patch": {
+              "latent": 0.109375,
+              "output": 0.109375,
+              "steps": 24,
+              "residence": 0.0458984375,
+              "early": 0,
+              "survived4": 0,
+              "latent4": 0.0234375,
+              "output4": null
+            },
+            "surface_patch": {
+              "latent": 0.109375,
+              "output": 1,
+              "steps": 24,
+              "residence": 0.0458984375,
+              "early": 0,
+              "survived4": 0,
+              "latent4": 0.0234375,
+              "output4": 0.015625
+            }
+          }
+        },
+        {
+          "root": 701,
+          "conditions": {
+            "paired_adaptive": {
+              "latent": 0.078125,
+              "output": 0.078125,
+              "steps": 19.078125,
+              "residence": 0.022646949404761904,
+              "early": 0.03125,
+              "survived4": 0,
+              "latent4": 0,
+              "output4": null
+            },
+            "paired_fixed": {
+              "latent": 0.1015625,
+              "output": 0.1015625,
+              "steps": 24,
+              "residence": 0.034505208333333336,
+              "early": 0,
+              "survived4": 0,
+              "latent4": 0.0078125,
+              "output4": null
+            },
+            "solo_fixed": {
+              "latent": 0.9921875,
+              "output": 0.9921875,
+              "steps": 24,
+              "residence": 0.6627604166666664,
+              "early": 0,
+              "survived4": 0.15625,
+              "latent4": 0.484375,
+              "output4": null
+            },
+            "paired_cue": {
+              "latent": 1,
+              "output": 1,
+              "steps": 24,
+              "residence": 0.7418619791666666,
+              "early": 0,
+              "survived4": 0.21875,
+              "latent4": 0.640625,
+              "output4": null
+            },
+            "latent_patch": {
+              "latent": 0.953125,
+              "output": 0.953125,
+              "steps": 24,
+              "residence": 0.5283203125000001,
+              "early": 0,
+              "survived4": 0.796875,
+              "latent4": 0.796875,
+              "output4": null
+            },
+            "sham_patch": {
+              "latent": 0.1015625,
+              "output": 0.1015625,
+              "steps": 24,
+              "residence": 0.034505208333333336,
+              "early": 0,
+              "survived4": 0,
+              "latent4": 0.0078125,
+              "output4": null
+            },
+            "surface_patch": {
+              "latent": 0.1015625,
+              "output": 1,
+              "steps": 24,
+              "residence": 0.034505208333333336,
+              "early": 0,
+              "survived4": 0,
+              "latent4": 0.0078125,
+              "output4": 0
+            }
+          }
+        },
+        {
+          "root": 809,
+          "conditions": {
+            "paired_adaptive": {
+              "latent": 0.0390625,
+              "output": 0.0390625,
+              "steps": 18.96875,
+              "residence": 0.019630321557971016,
+              "early": 0.03125,
+              "survived4": 0,
+              "latent4": 0.0078125,
+              "output4": null
+            },
+            "paired_fixed": {
+              "latent": 0.0703125,
+              "output": 0.0703125,
+              "steps": 24,
+              "residence": 0.024739583333333336,
+              "early": 0,
+              "survived4": 0,
+              "latent4": 0.0078125,
+              "output4": null
+            },
+            "solo_fixed": {
+              "latent": 0.9765625,
+              "output": 0.9765625,
+              "steps": 24,
+              "residence": 0.6295572916666667,
+              "early": 0,
+              "survived4": 0.1484375,
+              "latent4": 0.546875,
+              "output4": null
+            },
+            "paired_cue": {
+              "latent": 0.9921875,
+              "output": 0.9921875,
+              "steps": 24,
+              "residence": 0.7259114583333334,
+              "early": 0,
+              "survived4": 0.1953125,
+              "latent4": 0.65625,
+              "output4": null
+            },
+            "latent_patch": {
+              "latent": 0.9296875,
+              "output": 0.9296875,
+              "steps": 24,
+              "residence": 0.5068359375,
+              "early": 0,
+              "survived4": 0.765625,
+              "latent4": 0.765625,
+              "output4": null
+            },
+            "sham_patch": {
+              "latent": 0.0703125,
+              "output": 0.0703125,
+              "steps": 24,
+              "residence": 0.024739583333333336,
+              "early": 0,
+              "survived4": 0,
+              "latent4": 0.0078125,
+              "output4": null
+            },
+            "surface_patch": {
+              "latent": 0.0703125,
+              "output": 1,
+              "steps": 24,
+              "residence": 0.024739583333333336,
+              "early": 0,
+              "survived4": 0,
+              "latent4": 0.0078125,
+              "output4": 0.0078125
+            }
+          }
+        }
+      ],
+      "pooled": {
+        "paired_adaptive": {
+          "latent": 0.0693359375,
+          "output": 0.0693359375,
+          "steps": 19.07421875,
+          "residence": 0.02755927296238992,
+          "early": 0.0185546875,
+          "survived4": 0.001953125,
+          "latent4": 0.0126953125,
+          "output4": null
+        },
+        "paired_fixed": {
+          "latent": 0.0966796875,
+          "output": 0.0966796875,
+          "steps": 24,
+          "residence": 0.03568522135416666,
+          "early": 0,
+          "survived4": 0.001953125,
+          "latent4": 0.013671875,
+          "output4": null
+        },
+        "solo_fixed": {
+          "latent": 0.9892578125,
+          "output": 0.98828125,
+          "steps": 24,
+          "residence": 0.656982421875,
+          "early": 0,
+          "survived4": 0.140625,
+          "latent4": 0.51171875,
+          "output4": null
+        },
+        "paired_cue": {
+          "latent": 0.9990234375,
+          "output": 0.998046875,
+          "steps": 24,
+          "residence": 0.7390950520833334,
+          "early": 0,
+          "survived4": 0.203125,
+          "latent4": 0.6357421875,
+          "output4": null
+        },
+        "latent_patch": {
+          "latent": 0.9423828125,
+          "output": 0.9404296875,
+          "steps": 24,
+          "residence": 0.5096842447916666,
+          "early": 0,
+          "survived4": 0.763671875,
+          "latent4": 0.763671875,
+          "output4": null
+        },
+        "sham_patch": {
+          "latent": 0.0966796875,
+          "output": 0.0966796875,
+          "steps": 24,
+          "residence": 0.03568522135416666,
+          "early": 0,
+          "survived4": 0.001953125,
+          "latent4": 0.013671875,
+          "output4": null
+        },
+        "surface_patch": {
+          "latent": 0.0966796875,
+          "output": 1,
+          "steps": 24,
+          "residence": 0.03568522135416666,
+          "early": 0,
+          "survived4": 0.001953125,
+          "latent4": 0.013671875,
+          "output4": 0.009765625
+        }
+      },
+      "contrasts": [
+        {
+          "root": 101,
+          "gate": 0.875,
+          "stop": 0.046875,
+          "retention": 0.75,
+          "readout": 0,
+          "patch_effect": 0.75,
+          "surface_effect": 0
+        },
+        {
+          "root": 211,
+          "gate": 0.8828125,
+          "stop": 0.015625,
+          "retention": 0.765625,
+          "readout": 0,
+          "patch_effect": 0.7578125,
+          "surface_effect": 0
+        },
+        {
+          "root": 307,
+          "gate": 0.890625,
+          "stop": 0.0078125,
+          "retention": 0.75,
+          "readout": 0,
+          "patch_effect": 0.7109375,
+          "surface_effect": 0
+        },
+        {
+          "root": 401,
+          "gate": 0.890625,
+          "stop": 0.03125,
+          "retention": 0.78125,
+          "readout": 0,
+          "patch_effect": 0.765625,
+          "surface_effect": 0
+        },
+        {
+          "root": 503,
+          "gate": 0.9296875,
+          "stop": 0.015625,
+          "retention": 0.7578125,
+          "readout": 0,
+          "patch_effect": 0.75,
+          "surface_effect": 0
+        },
+        {
+          "root": 601,
+          "gate": 0.875,
+          "stop": 0.046875,
+          "retention": 0.7421875,
+          "readout": 0,
+          "patch_effect": 0.71875,
+          "surface_effect": 0
+        },
+        {
+          "root": 701,
+          "gate": 0.890625,
+          "stop": 0.0234375,
+          "retention": 0.796875,
+          "readout": 0,
+          "patch_effect": 0.7890625,
+          "surface_effect": 0
+        },
+        {
+          "root": 809,
+          "gate": 0.90625,
+          "stop": 0.03125,
+          "retention": 0.765625,
+          "readout": 0,
+          "patch_effect": 0.7578125,
+          "surface_effect": 0
+        }
+      ]
+    },
+    "stop": {
+      "roots": [
+        {
+          "root": 101,
+          "conditions": {
+            "paired_adaptive": {
+              "latent": 0.1953125,
+              "output": 0.1796875,
+              "steps": 1.3046875,
+              "residence": 0.18697916666666667,
+              "early": 0.9375,
+              "survived4": 0.015625,
+              "latent4": 0.0234375,
+              "output4": null
+            },
+            "paired_fixed": {
+              "latent": 0.984375,
+              "output": 0.984375,
+              "steps": 24,
+              "residence": 0.6308593749999999,
+              "early": 0,
+              "survived4": 0.1484375,
+              "latent4": 0.546875,
+              "output4": null
+            },
+            "solo_fixed": {
+              "latent": 0.984375,
+              "output": 0.984375,
+              "steps": 24,
+              "residence": 0.6308593749999999,
+              "early": 0,
+              "survived4": 0.1484375,
+              "latent4": 0.546875,
+              "output4": null
+            },
+            "paired_cue": {
+              "latent": 1,
+              "output": 1,
+              "steps": 24,
+              "residence": 0.7148437500000001,
+              "early": 0,
+              "survived4": 0.2265625,
+              "latent4": 0.65625,
+              "output4": null
+            },
+            "latent_patch": {
+              "latent": 1,
+              "output": 1,
+              "steps": 24,
+              "residence": 0.7503255208333334,
+              "early": 0,
+              "survived4": 0.75,
+              "latent4": 0.8125,
+              "output4": null
+            },
+            "sham_patch": {
+              "latent": 0.984375,
+              "output": 0.984375,
+              "steps": 24,
+              "residence": 0.6308593749999999,
+              "early": 0,
+              "survived4": 0.1484375,
+              "latent4": 0.546875,
+              "output4": null
+            },
+            "surface_patch": {
+              "latent": 0.984375,
+              "output": 1,
+              "steps": 24,
+              "residence": 0.6308593749999999,
+              "early": 0,
+              "survived4": 0.1484375,
+              "latent4": 0.546875,
+              "output4": 0.5078125
+            }
+          }
+        },
+        {
+          "root": 211,
+          "conditions": {
+            "paired_adaptive": {
+              "latent": 0.1953125,
+              "output": 0.1953125,
+              "steps": 1.2265625,
+              "residence": 0.18684895833333331,
+              "early": 0.953125,
+              "survived4": 0.0078125,
+              "latent4": 0.015625,
+              "output4": null
+            },
+            "paired_fixed": {
+              "latent": 0.984375,
+              "output": 0.984375,
+              "steps": 24,
+              "residence": 0.6708984375,
+              "early": 0,
+              "survived4": 0.1015625,
+              "latent4": 0.515625,
+              "output4": null
+            },
+            "solo_fixed": {
+              "latent": 0.984375,
+              "output": 0.984375,
+              "steps": 24,
+              "residence": 0.6708984375,
+              "early": 0,
+              "survived4": 0.1015625,
+              "latent4": 0.515625,
+              "output4": null
+            },
+            "paired_cue": {
+              "latent": 1,
+              "output": 1,
+              "steps": 24,
+              "residence": 0.7457682291666665,
+              "early": 0,
+              "survived4": 0.171875,
+              "latent4": 0.640625,
+              "output4": null
+            },
+            "latent_patch": {
+              "latent": 1,
+              "output": 1,
+              "steps": 24,
+              "residence": 0.7841796874999999,
+              "early": 0,
+              "survived4": 0.765625,
+              "latent4": 0.8359375,
+              "output4": null
+            },
+            "sham_patch": {
+              "latent": 0.984375,
+              "output": 0.984375,
+              "steps": 24,
+              "residence": 0.6708984375,
+              "early": 0,
+              "survived4": 0.1015625,
+              "latent4": 0.515625,
+              "output4": null
+            },
+            "surface_patch": {
+              "latent": 0.984375,
+              "output": 1,
+              "steps": 24,
+              "residence": 0.6708984375,
+              "early": 0,
+              "survived4": 0.1015625,
+              "latent4": 0.515625,
+              "output4": 0.4765625
+            }
+          }
+        },
+        {
+          "root": 307,
+          "conditions": {
+            "paired_adaptive": {
+              "latent": 0.2265625,
+              "output": 0.21875,
+              "steps": 1.34375,
+              "residence": 0.2142950148809524,
+              "early": 0.9609375,
+              "survived4": 0.0078125,
+              "latent4": 0.03125,
+              "output4": null
+            },
+            "paired_fixed": {
+              "latent": 1,
+              "output": 1,
+              "steps": 24,
+              "residence": 0.6858723958333336,
+              "early": 0,
+              "survived4": 0.15625,
+              "latent4": 0.609375,
+              "output4": null
+            },
+            "solo_fixed": {
+              "latent": 1,
+              "output": 1,
+              "steps": 24,
+              "residence": 0.6858723958333336,
+              "early": 0,
+              "survived4": 0.15625,
+              "latent4": 0.609375,
+              "output4": null
+            },
+            "paired_cue": {
+              "latent": 1,
+              "output": 1,
+              "steps": 24,
+              "residence": 0.7548828125000001,
+              "early": 0,
+              "survived4": 0.21875,
+              "latent4": 0.6953125,
+              "output4": null
+            },
+            "latent_patch": {
+              "latent": 1,
+              "output": 1,
+              "steps": 24,
+              "residence": 0.7825520833333333,
+              "early": 0,
+              "survived4": 0.75,
+              "latent4": 0.8203125,
+              "output4": null
+            },
+            "sham_patch": {
+              "latent": 1,
+              "output": 1,
+              "steps": 24,
+              "residence": 0.6858723958333336,
+              "early": 0,
+              "survived4": 0.15625,
+              "latent4": 0.609375,
+              "output4": null
+            },
+            "surface_patch": {
+              "latent": 1,
+              "output": 1,
+              "steps": 24,
+              "residence": 0.6858723958333336,
+              "early": 0,
+              "survived4": 0.15625,
+              "latent4": 0.609375,
+              "output4": 0.59375
+            }
+          }
+        },
+        {
+          "root": 401,
+          "conditions": {
+            "paired_adaptive": {
+              "latent": 0.203125,
+              "output": 0.1875,
+              "steps": 1.1484375,
+              "residence": 0.19698660714285715,
+              "early": 0.96875,
+              "survived4": 0,
+              "latent4": 0.015625,
+              "output4": null
+            },
+            "paired_fixed": {
+              "latent": 1,
+              "output": 1,
+              "steps": 24,
+              "residence": 0.6881510416666666,
+              "early": 0,
+              "survived4": 0.15625,
+              "latent4": 0.484375,
+              "output4": null
+            },
+            "solo_fixed": {
+              "latent": 1,
+              "output": 1,
+              "steps": 24,
+              "residence": 0.6881510416666666,
+              "early": 0,
+              "survived4": 0.15625,
+              "latent4": 0.484375,
+              "output4": null
+            },
+            "paired_cue": {
+              "latent": 1,
+              "output": 1,
+              "steps": 24,
+              "residence": 0.7773437499999999,
+              "early": 0,
+              "survived4": 0.234375,
+              "latent4": 0.6171875,
+              "output4": null
+            },
+            "latent_patch": {
+              "latent": 1,
+              "output": 1,
+              "steps": 24,
+              "residence": 0.8121744791666667,
+              "early": 0,
+              "survived4": 0.78125,
+              "latent4": 0.8125,
+              "output4": null
+            },
+            "sham_patch": {
+              "latent": 1,
+              "output": 1,
+              "steps": 24,
+              "residence": 0.6881510416666666,
+              "early": 0,
+              "survived4": 0.15625,
+              "latent4": 0.484375,
+              "output4": null
+            },
+            "surface_patch": {
+              "latent": 1,
+              "output": 1,
+              "steps": 24,
+              "residence": 0.6881510416666666,
+              "early": 0,
+              "survived4": 0.15625,
+              "latent4": 0.484375,
+              "output4": 0.4453125
+            }
+          }
+        },
+        {
+          "root": 503,
+          "conditions": {
+            "paired_adaptive": {
+              "latent": 0.2109375,
+              "output": 0.1953125,
+              "steps": 1.0390625,
+              "residence": 0.2109375,
+              "early": 0.984375,
+              "survived4": 0,
+              "latent4": 0,
+              "output4": null
+            },
+            "paired_fixed": {
+              "latent": 0.9921875,
+              "output": 0.9921875,
+              "steps": 24,
+              "residence": 0.6643880208333334,
+              "early": 0,
+              "survived4": 0.1640625,
+              "latent4": 0.4609375,
+              "output4": null
+            },
+            "solo_fixed": {
+              "latent": 0.9921875,
+              "output": 0.9921875,
+              "steps": 24,
+              "residence": 0.6643880208333334,
+              "early": 0,
+              "survived4": 0.1640625,
+              "latent4": 0.4609375,
+              "output4": null
+            },
+            "paired_cue": {
+              "latent": 1,
+              "output": 1,
+              "steps": 24,
+              "residence": 0.7356770833333333,
+              "early": 0,
+              "survived4": 0.203125,
+              "latent4": 0.5703125,
+              "output4": null
+            },
+            "latent_patch": {
+              "latent": 1,
+              "output": 1,
+              "steps": 24,
+              "residence": 0.7926432291666665,
+              "early": 0,
+              "survived4": 0.7578125,
+              "latent4": 0.78125,
+              "output4": null
+            },
+            "sham_patch": {
+              "latent": 0.9921875,
+              "output": 0.9921875,
+              "steps": 24,
+              "residence": 0.6643880208333334,
+              "early": 0,
+              "survived4": 0.1640625,
+              "latent4": 0.4609375,
+              "output4": null
+            },
+            "surface_patch": {
+              "latent": 0.9921875,
+              "output": 1,
+              "steps": 24,
+              "residence": 0.6643880208333334,
+              "early": 0,
+              "survived4": 0.1640625,
+              "latent4": 0.4609375,
+              "output4": 0.421875
+            }
+          }
+        },
+        {
+          "root": 601,
+          "conditions": {
+            "paired_adaptive": {
+              "latent": 0.1875,
+              "output": 0.1875,
+              "steps": 1.59375,
+              "residence": 0.16369451992753623,
+              "early": 0.9296875,
+              "survived4": 0,
+              "latent4": 0.03125,
+              "output4": null
+            },
+            "paired_fixed": {
+              "latent": 0.984375,
+              "output": 0.9765625,
+              "steps": 24,
+              "residence": 0.6233723958333334,
+              "early": 0,
+              "survived4": 0.09375,
+              "latent4": 0.4453125,
+              "output4": null
+            },
+            "solo_fixed": {
+              "latent": 0.984375,
+              "output": 0.9765625,
+              "steps": 24,
+              "residence": 0.6233723958333334,
+              "early": 0,
+              "survived4": 0.09375,
+              "latent4": 0.4453125,
+              "output4": null
+            },
+            "paired_cue": {
+              "latent": 1,
+              "output": 0.9921875,
+              "steps": 24,
+              "residence": 0.7164713541666666,
+              "early": 0,
+              "survived4": 0.15625,
+              "latent4": 0.609375,
+              "output4": null
+            },
+            "latent_patch": {
+              "latent": 1,
+              "output": 1,
+              "steps": 24,
+              "residence": 0.7698567708333335,
+              "early": 0,
+              "survived4": 0.7421875,
+              "latent4": 0.78125,
+              "output4": null
+            },
+            "sham_patch": {
+              "latent": 0.984375,
+              "output": 0.9765625,
+              "steps": 24,
+              "residence": 0.6233723958333334,
+              "early": 0,
+              "survived4": 0.09375,
+              "latent4": 0.4453125,
+              "output4": null
+            },
+            "surface_patch": {
+              "latent": 0.984375,
+              "output": 1,
+              "steps": 24,
+              "residence": 0.6233723958333334,
+              "early": 0,
+              "survived4": 0.09375,
+              "latent4": 0.4453125,
+              "output4": 0.40625
+            }
+          }
+        },
+        {
+          "root": 701,
+          "conditions": {
+            "paired_adaptive": {
+              "latent": 0.203125,
+              "output": 0.203125,
+              "steps": 1.1953125,
+              "residence": 0.19296875000000002,
+              "early": 0.96875,
+              "survived4": 0.0078125,
+              "latent4": 0.0078125,
+              "output4": null
+            },
+            "paired_fixed": {
+              "latent": 0.9921875,
+              "output": 0.9921875,
+              "steps": 24,
+              "residence": 0.6627604166666664,
+              "early": 0,
+              "survived4": 0.15625,
+              "latent4": 0.484375,
+              "output4": null
+            },
+            "solo_fixed": {
+              "latent": 0.9921875,
+              "output": 0.9921875,
+              "steps": 24,
+              "residence": 0.6627604166666664,
+              "early": 0,
+              "survived4": 0.15625,
+              "latent4": 0.484375,
+              "output4": null
+            },
+            "paired_cue": {
+              "latent": 1,
+              "output": 1,
+              "steps": 24,
+              "residence": 0.7418619791666666,
+              "early": 0,
+              "survived4": 0.21875,
+              "latent4": 0.640625,
+              "output4": null
+            },
+            "latent_patch": {
+              "latent": 1,
+              "output": 1,
+              "steps": 24,
+              "residence": 0.7929687500000001,
+              "early": 0,
+              "survived4": 0.796875,
+              "latent4": 0.8203125,
+              "output4": null
+            },
+            "sham_patch": {
+              "latent": 0.9921875,
+              "output": 0.9921875,
+              "steps": 24,
+              "residence": 0.6627604166666664,
+              "early": 0,
+              "survived4": 0.15625,
+              "latent4": 0.484375,
+              "output4": null
+            },
+            "surface_patch": {
+              "latent": 0.9921875,
+              "output": 1,
+              "steps": 24,
+              "residence": 0.6627604166666664,
+              "early": 0,
+              "survived4": 0.15625,
+              "latent4": 0.484375,
+              "output4": 0.4609375
+            }
+          }
+        },
+        {
+          "root": 809,
+          "conditions": {
+            "paired_adaptive": {
+              "latent": 0.1953125,
+              "output": 0.1875,
+              "steps": 1.234375,
+              "residence": 0.18815104166666666,
+              "early": 0.9296875,
+              "survived4": 0,
+              "latent4": 0.015625,
+              "output4": null
+            },
+            "paired_fixed": {
+              "latent": 0.9765625,
+              "output": 0.9765625,
+              "steps": 24,
+              "residence": 0.6295572916666667,
+              "early": 0,
+              "survived4": 0.1484375,
+              "latent4": 0.546875,
+              "output4": null
+            },
+            "solo_fixed": {
+              "latent": 0.9765625,
+              "output": 0.9765625,
+              "steps": 24,
+              "residence": 0.6295572916666667,
+              "early": 0,
+              "survived4": 0.1484375,
+              "latent4": 0.546875,
+              "output4": null
+            },
+            "paired_cue": {
+              "latent": 0.9921875,
+              "output": 0.9921875,
+              "steps": 24,
+              "residence": 0.7259114583333334,
+              "early": 0,
+              "survived4": 0.1953125,
+              "latent4": 0.65625,
+              "output4": null
+            },
+            "latent_patch": {
+              "latent": 1,
+              "output": 1,
+              "steps": 24,
+              "residence": 0.7529296875000001,
+              "early": 0,
+              "survived4": 0.765625,
+              "latent4": 0.8359375,
+              "output4": null
+            },
+            "sham_patch": {
+              "latent": 0.9765625,
+              "output": 0.9765625,
+              "steps": 24,
+              "residence": 0.6295572916666667,
+              "early": 0,
+              "survived4": 0.1484375,
+              "latent4": 0.546875,
+              "output4": null
+            },
+            "surface_patch": {
+              "latent": 0.9765625,
+              "output": 1,
+              "steps": 24,
+              "residence": 0.6295572916666667,
+              "early": 0,
+              "survived4": 0.1484375,
+              "latent4": 0.546875,
+              "output4": 0.4921875
+            }
+          }
+        }
+      ],
+      "pooled": {
+        "paired_adaptive": {
+          "latent": 0.2021484375,
+          "output": 0.1943359375,
+          "steps": 1.2607421875,
+          "residence": 0.19260769482725157,
+          "early": 0.9541015625,
+          "survived4": 0.0048828125,
+          "latent4": 0.017578125,
+          "output4": null
+        },
+        "paired_fixed": {
+          "latent": 0.9892578125,
+          "output": 0.98828125,
+          "steps": 24,
+          "residence": 0.656982421875,
+          "early": 0,
+          "survived4": 0.140625,
+          "latent4": 0.51171875,
+          "output4": null
+        },
+        "solo_fixed": {
+          "latent": 0.9892578125,
+          "output": 0.98828125,
+          "steps": 24,
+          "residence": 0.656982421875,
+          "early": 0,
+          "survived4": 0.140625,
+          "latent4": 0.51171875,
+          "output4": null
+        },
+        "paired_cue": {
+          "latent": 0.9990234375,
+          "output": 0.998046875,
+          "steps": 24,
+          "residence": 0.7390950520833334,
+          "early": 0,
+          "survived4": 0.203125,
+          "latent4": 0.6357421875,
+          "output4": null
+        },
+        "latent_patch": {
+          "latent": 1,
+          "output": 1,
+          "steps": 24,
+          "residence": 0.7797037760416666,
+          "early": 0,
+          "survived4": 0.763671875,
+          "latent4": 0.8125,
+          "output4": null
+        },
+        "sham_patch": {
+          "latent": 0.9892578125,
+          "output": 0.98828125,
+          "steps": 24,
+          "residence": 0.656982421875,
+          "early": 0,
+          "survived4": 0.140625,
+          "latent4": 0.51171875,
+          "output4": null
+        },
+        "surface_patch": {
+          "latent": 0.9892578125,
+          "output": 1,
+          "steps": 24,
+          "residence": 0.656982421875,
+          "early": 0,
+          "survived4": 0.140625,
+          "latent4": 0.51171875,
+          "output4": 0.4755859375
+        }
+      },
+      "contrasts": [
+        {
+          "root": 101,
+          "gate": 0,
+          "stop": 0.8046875,
+          "retention": 0.75,
+          "readout": 0,
+          "patch_effect": 0.265625,
+          "surface_effect": 0
+        },
+        {
+          "root": 211,
+          "gate": 0,
+          "stop": 0.7890625,
+          "retention": 0.765625,
+          "readout": 0,
+          "patch_effect": 0.3203125,
+          "surface_effect": 0
+        },
+        {
+          "root": 307,
+          "gate": 0,
+          "stop": 0.78125,
+          "retention": 0.75,
+          "readout": 0,
+          "patch_effect": 0.2109375,
+          "surface_effect": 0
+        },
+        {
+          "root": 401,
+          "gate": 0,
+          "stop": 0.8125,
+          "retention": 0.78125,
+          "readout": 0,
+          "patch_effect": 0.328125,
+          "surface_effect": 0
+        },
+        {
+          "root": 503,
+          "gate": 0,
+          "stop": 0.796875,
+          "retention": 0.7578125,
+          "readout": 0,
+          "patch_effect": 0.3203125,
+          "surface_effect": 0
+        },
+        {
+          "root": 601,
+          "gate": 0,
+          "stop": 0.7890625,
+          "retention": 0.7421875,
+          "readout": 0.0078125,
+          "patch_effect": 0.3359375,
+          "surface_effect": 0
+        },
+        {
+          "root": 701,
+          "gate": 0,
+          "stop": 0.7890625,
+          "retention": 0.796875,
+          "readout": 0,
+          "patch_effect": 0.3359375,
+          "surface_effect": 0
+        },
+        {
+          "root": 809,
+          "gate": 0,
+          "stop": 0.7890625,
+          "retention": 0.765625,
+          "readout": 0,
+          "patch_effect": 0.2890625,
+          "surface_effect": 0
+        }
+      ]
+    },
+    "unstable": {
+      "roots": [
+        {
+          "root": 101,
+          "conditions": {
+            "paired_adaptive": {
+              "latent": 0.0625,
+              "output": 0.0546875,
+              "steps": 19.5703125,
+              "residence": 0.003301711309523809,
+              "early": 0.0234375,
+              "survived4": 0,
+              "latent4": 0,
+              "output4": null
+            },
+            "paired_fixed": {
+              "latent": 0.109375,
+              "output": 0.1015625,
+              "steps": 24,
+              "residence": 0.005533854166666665,
+              "early": 0,
+              "survived4": 0,
+              "latent4": 0,
+              "output4": null
+            },
+            "solo_fixed": {
+              "latent": 0.109375,
+              "output": 0.1015625,
+              "steps": 24,
+              "residence": 0.005533854166666665,
+              "early": 0,
+              "survived4": 0,
+              "latent4": 0,
+              "output4": null
+            },
+            "paired_cue": {
+              "latent": 0.4140625,
+              "output": 0.390625,
+              "steps": 24,
+              "residence": 0.024414062499999986,
+              "early": 0,
+              "survived4": 0,
+              "latent4": 0.0078125,
+              "output4": null
+            },
+            "latent_patch": {
+              "latent": 0.2421875,
+              "output": 0.2265625,
+              "steps": 24,
+              "residence": 0.01236979166666667,
+              "early": 0,
+              "survived4": 0,
+              "latent4": 0,
+              "output4": null
+            },
+            "sham_patch": {
+              "latent": 0.109375,
+              "output": 0.1015625,
+              "steps": 24,
+              "residence": 0.005533854166666665,
+              "early": 0,
+              "survived4": 0,
+              "latent4": 0,
+              "output4": null
+            },
+            "surface_patch": {
+              "latent": 0.109375,
+              "output": 1,
+              "steps": 24,
+              "residence": 0.005533854166666665,
+              "early": 0,
+              "survived4": 0,
+              "latent4": 0,
+              "output4": 0
+            }
+          }
+        },
+        {
+          "root": 211,
+          "conditions": {
+            "paired_adaptive": {
+              "latent": 0.0859375,
+              "output": 0.078125,
+              "steps": 19.4140625,
+              "residence": 0.006098090277777777,
+              "early": 0.015625,
+              "survived4": 0,
+              "latent4": 0.0078125,
+              "output4": null
+            },
+            "paired_fixed": {
+              "latent": 0.1015625,
+              "output": 0.09375,
+              "steps": 24,
+              "residence": 0.005208333333333333,
+              "early": 0,
+              "survived4": 0,
+              "latent4": 0.0078125,
+              "output4": null
+            },
+            "solo_fixed": {
+              "latent": 0.1015625,
+              "output": 0.09375,
+              "steps": 24,
+              "residence": 0.005208333333333333,
+              "early": 0,
+              "survived4": 0,
+              "latent4": 0.0078125,
+              "output4": null
+            },
+            "paired_cue": {
+              "latent": 0.4296875,
+              "output": 0.4140625,
+              "steps": 24,
+              "residence": 0.02571614583333333,
+              "early": 0,
+              "survived4": 0,
+              "latent4": 0.03125,
+              "output4": null
+            },
+            "latent_patch": {
+              "latent": 0.234375,
+              "output": 0.2265625,
+              "steps": 24,
+              "residence": 0.011718750000000003,
+              "early": 0,
+              "survived4": 0,
+              "latent4": 0.0078125,
+              "output4": null
+            },
+            "sham_patch": {
+              "latent": 0.1015625,
+              "output": 0.09375,
+              "steps": 24,
+              "residence": 0.005208333333333333,
+              "early": 0,
+              "survived4": 0,
+              "latent4": 0.0078125,
+              "output4": null
+            },
+            "surface_patch": {
+              "latent": 0.1015625,
+              "output": 1,
+              "steps": 24,
+              "residence": 0.005208333333333333,
+              "early": 0,
+              "survived4": 0,
+              "latent4": 0.0078125,
+              "output4": 0.0078125
+            }
+          }
+        },
+        {
+          "root": 307,
+          "conditions": {
+            "paired_adaptive": {
+              "latent": 0.1015625,
+              "output": 0.1015625,
+              "steps": 19.1328125,
+              "residence": 0.005270745222431077,
+              "early": 0.015625,
+              "survived4": 0,
+              "latent4": 0.0078125,
+              "output4": null
+            },
+            "paired_fixed": {
+              "latent": 0.109375,
+              "output": 0.109375,
+              "steps": 24,
+              "residence": 0.004557291666666666,
+              "early": 0,
+              "survived4": 0,
+              "latent4": 0.0078125,
+              "output4": null
+            },
+            "solo_fixed": {
+              "latent": 0.109375,
+              "output": 0.109375,
+              "steps": 24,
+              "residence": 0.004557291666666666,
+              "early": 0,
+              "survived4": 0,
+              "latent4": 0.0078125,
+              "output4": null
+            },
+            "paired_cue": {
+              "latent": 0.4140625,
+              "output": 0.3984375,
+              "steps": 24,
+              "residence": 0.024088541666666657,
+              "early": 0,
+              "survived4": 0,
+              "latent4": 0.0546875,
+              "output4": null
+            },
+            "latent_patch": {
+              "latent": 0.28125,
+              "output": 0.28125,
+              "steps": 24,
+              "residence": 0.012695312500000005,
+              "early": 0,
+              "survived4": 0,
+              "latent4": 0.0078125,
+              "output4": null
+            },
+            "sham_patch": {
+              "latent": 0.109375,
+              "output": 0.109375,
+              "steps": 24,
+              "residence": 0.004557291666666666,
+              "early": 0,
+              "survived4": 0,
+              "latent4": 0.0078125,
+              "output4": null
+            },
+            "surface_patch": {
+              "latent": 0.109375,
+              "output": 1,
+              "steps": 24,
+              "residence": 0.004557291666666666,
+              "early": 0,
+              "survived4": 0,
+              "latent4": 0.0078125,
+              "output4": 0.0078125
+            }
+          }
+        },
+        {
+          "root": 401,
+          "conditions": {
+            "paired_adaptive": {
+              "latent": 0.078125,
+              "output": 0.078125,
+              "steps": 18.4375,
+              "residence": 0.004197950487012987,
+              "early": 0.0078125,
+              "survived4": 0,
+              "latent4": 0,
+              "output4": null
+            },
+            "paired_fixed": {
+              "latent": 0.109375,
+              "output": 0.109375,
+              "steps": 24,
+              "residence": 0.004882812499999999,
+              "early": 0,
+              "survived4": 0,
+              "latent4": 0,
+              "output4": null
+            },
+            "solo_fixed": {
+              "latent": 0.109375,
+              "output": 0.109375,
+              "steps": 24,
+              "residence": 0.004882812499999999,
+              "early": 0,
+              "survived4": 0,
+              "latent4": 0,
+              "output4": null
+            },
+            "paired_cue": {
+              "latent": 0.390625,
+              "output": 0.3828125,
+              "steps": 24,
+              "residence": 0.020833333333333336,
+              "early": 0,
+              "survived4": 0,
+              "latent4": 0.015625,
+              "output4": null
+            },
+            "latent_patch": {
+              "latent": 0.25,
+              "output": 0.234375,
+              "steps": 24,
+              "residence": 0.0126953125,
+              "early": 0,
+              "survived4": 0,
+              "latent4": 0,
+              "output4": null
+            },
+            "sham_patch": {
+              "latent": 0.109375,
+              "output": 0.109375,
+              "steps": 24,
+              "residence": 0.004882812499999999,
+              "early": 0,
+              "survived4": 0,
+              "latent4": 0,
+              "output4": null
+            },
+            "surface_patch": {
+              "latent": 0.109375,
+              "output": 1,
+              "steps": 24,
+              "residence": 0.004882812499999999,
+              "early": 0,
+              "survived4": 0,
+              "latent4": 0,
+              "output4": 0
+            }
+          }
+        },
+        {
+          "root": 503,
+          "conditions": {
+            "paired_adaptive": {
+              "latent": 0.046875,
+              "output": 0.046875,
+              "steps": 18.671875,
+              "residence": 0.0043560606060606055,
+              "early": 0,
+              "survived4": 0,
+              "latent4": 0,
+              "output4": null
+            },
+            "paired_fixed": {
+              "latent": 0.0625,
+              "output": 0.0625,
+              "steps": 24,
+              "residence": 0.004231770833333333,
+              "early": 0,
+              "survived4": 0,
+              "latent4": 0,
+              "output4": null
+            },
+            "solo_fixed": {
+              "latent": 0.0625,
+              "output": 0.0625,
+              "steps": 24,
+              "residence": 0.004231770833333333,
+              "early": 0,
+              "survived4": 0,
+              "latent4": 0,
+              "output4": null
+            },
+            "paired_cue": {
+              "latent": 0.375,
+              "output": 0.375,
+              "steps": 24,
+              "residence": 0.023437500000000007,
+              "early": 0,
+              "survived4": 0,
+              "latent4": 0.015625,
+              "output4": null
+            },
+            "latent_patch": {
+              "latent": 0.234375,
+              "output": 0.2265625,
+              "steps": 24,
+              "residence": 0.014973958333333334,
+              "early": 0,
+              "survived4": 0,
+              "latent4": 0,
+              "output4": null
+            },
+            "sham_patch": {
+              "latent": 0.0625,
+              "output": 0.0625,
+              "steps": 24,
+              "residence": 0.004231770833333333,
+              "early": 0,
+              "survived4": 0,
+              "latent4": 0,
+              "output4": null
+            },
+            "surface_patch": {
+              "latent": 0.0625,
+              "output": 1,
+              "steps": 24,
+              "residence": 0.004231770833333333,
+              "early": 0,
+              "survived4": 0,
+              "latent4": 0,
+              "output4": 0
+            }
+          }
+        },
+        {
+          "root": 601,
+          "conditions": {
+            "paired_adaptive": {
+              "latent": 0.0625,
+              "output": 0.0625,
+              "steps": 19.3203125,
+              "residence": 0.003548177083333333,
+              "early": 0.0234375,
+              "survived4": 0,
+              "latent4": 0.0078125,
+              "output4": null
+            },
+            "paired_fixed": {
+              "latent": 0.109375,
+              "output": 0.109375,
+              "steps": 24,
+              "residence": 0.005533854166666666,
+              "early": 0,
+              "survived4": 0,
+              "latent4": 0.0078125,
+              "output4": null
+            },
+            "solo_fixed": {
+              "latent": 0.109375,
+              "output": 0.109375,
+              "steps": 24,
+              "residence": 0.005533854166666666,
+              "early": 0,
+              "survived4": 0,
+              "latent4": 0.0078125,
+              "output4": null
+            },
+            "paired_cue": {
+              "latent": 0.375,
+              "output": 0.375,
+              "steps": 24,
+              "residence": 0.021484374999999993,
+              "early": 0,
+              "survived4": 0,
+              "latent4": 0.03125,
+              "output4": null
+            },
+            "latent_patch": {
+              "latent": 0.203125,
+              "output": 0.203125,
+              "steps": 24,
+              "residence": 0.011067708333333336,
+              "early": 0,
+              "survived4": 0,
+              "latent4": 0.0078125,
+              "output4": null
+            },
+            "sham_patch": {
+              "latent": 0.109375,
+              "output": 0.109375,
+              "steps": 24,
+              "residence": 0.005533854166666666,
+              "early": 0,
+              "survived4": 0,
+              "latent4": 0.0078125,
+              "output4": null
+            },
+            "surface_patch": {
+              "latent": 0.109375,
+              "output": 1,
+              "steps": 24,
+              "residence": 0.005533854166666666,
+              "early": 0,
+              "survived4": 0,
+              "latent4": 0.0078125,
+              "output4": 0.0078125
+            }
+          }
+        },
+        {
+          "root": 701,
+          "conditions": {
+            "paired_adaptive": {
+              "latent": 0.078125,
+              "output": 0.078125,
+              "steps": 19.078125,
+              "residence": 0.004278273809523809,
+              "early": 0.03125,
+              "survived4": 0,
+              "latent4": 0,
+              "output4": null
+            },
+            "paired_fixed": {
+              "latent": 0.1015625,
+              "output": 0.1015625,
+              "steps": 24,
+              "residence": 0.005208333333333332,
+              "early": 0,
+              "survived4": 0,
+              "latent4": 0,
+              "output4": null
+            },
+            "solo_fixed": {
+              "latent": 0.1015625,
+              "output": 0.1015625,
+              "steps": 24,
+              "residence": 0.005208333333333332,
+              "early": 0,
+              "survived4": 0,
+              "latent4": 0,
+              "output4": null
+            },
+            "paired_cue": {
+              "latent": 0.390625,
+              "output": 0.375,
+              "steps": 24,
+              "residence": 0.02473958333333334,
+              "early": 0,
+              "survived4": 0,
+              "latent4": 0.03125,
+              "output4": null
+            },
+            "latent_patch": {
+              "latent": 0.234375,
+              "output": 0.2265625,
+              "steps": 24,
+              "residence": 0.01334635416666667,
+              "early": 0,
+              "survived4": 0,
+              "latent4": 0,
+              "output4": null
+            },
+            "sham_patch": {
+              "latent": 0.1015625,
+              "output": 0.1015625,
+              "steps": 24,
+              "residence": 0.005208333333333332,
+              "early": 0,
+              "survived4": 0,
+              "latent4": 0,
+              "output4": null
+            },
+            "surface_patch": {
+              "latent": 0.1015625,
+              "output": 1,
+              "steps": 24,
+              "residence": 0.005208333333333332,
+              "early": 0,
+              "survived4": 0,
+              "latent4": 0,
+              "output4": 0
+            }
+          }
+        },
+        {
+          "root": 809,
+          "conditions": {
+            "paired_adaptive": {
+              "latent": 0.0390625,
+              "output": 0.0390625,
+              "steps": 18.96875,
+              "residence": 0.0016417572463768115,
+              "early": 0.03125,
+              "survived4": 0,
+              "latent4": 0,
+              "output4": null
+            },
+            "paired_fixed": {
+              "latent": 0.0703125,
+              "output": 0.0703125,
+              "steps": 24,
+              "residence": 0.0035807291666666674,
+              "early": 0,
+              "survived4": 0,
+              "latent4": 0,
+              "output4": null
+            },
+            "solo_fixed": {
+              "latent": 0.0703125,
+              "output": 0.0703125,
+              "steps": 24,
+              "residence": 0.0035807291666666674,
+              "early": 0,
+              "survived4": 0,
+              "latent4": 0,
+              "output4": null
+            },
+            "paired_cue": {
+              "latent": 0.2734375,
+              "output": 0.2734375,
+              "steps": 24,
+              "residence": 0.01627604166666667,
+              "early": 0,
+              "survived4": 0,
+              "latent4": 0.0078125,
+              "output4": null
+            },
+            "latent_patch": {
+              "latent": 0.2109375,
+              "output": 0.203125,
+              "steps": 24,
+              "residence": 0.011067708333333334,
+              "early": 0,
+              "survived4": 0,
+              "latent4": 0,
+              "output4": null
+            },
+            "sham_patch": {
+              "latent": 0.0703125,
+              "output": 0.0703125,
+              "steps": 24,
+              "residence": 0.0035807291666666674,
+              "early": 0,
+              "survived4": 0,
+              "latent4": 0,
+              "output4": null
+            },
+            "surface_patch": {
+              "latent": 0.0703125,
+              "output": 1,
+              "steps": 24,
+              "residence": 0.0035807291666666674,
+              "early": 0,
+              "survived4": 0,
+              "latent4": 0,
+              "output4": 0
+            }
+          }
+        }
+      ],
+      "pooled": {
+        "paired_adaptive": {
+          "latent": 0.0693359375,
+          "output": 0.0673828125,
+          "steps": 19.07421875,
+          "residence": 0.004086595755255026,
+          "early": 0.0185546875,
+          "survived4": 0,
+          "latent4": 0.0029296875,
+          "output4": null
+        },
+        "paired_fixed": {
+          "latent": 0.0966796875,
+          "output": 0.0947265625,
+          "steps": 24,
+          "residence": 0.004842122395833333,
+          "early": 0,
+          "survived4": 0,
+          "latent4": 0.0029296875,
+          "output4": null
+        },
+        "solo_fixed": {
+          "latent": 0.0966796875,
+          "output": 0.0947265625,
+          "steps": 24,
+          "residence": 0.004842122395833333,
+          "early": 0,
+          "survived4": 0,
+          "latent4": 0.0029296875,
+          "output4": null
+        },
+        "paired_cue": {
+          "latent": 0.3828125,
+          "output": 0.373046875,
+          "steps": 24,
+          "residence": 0.022623697916666664,
+          "early": 0,
+          "survived4": 0,
+          "latent4": 0.0244140625,
+          "output4": null
+        },
+        "latent_patch": {
+          "latent": 0.236328125,
+          "output": 0.228515625,
+          "steps": 24,
+          "residence": 0.012491861979166668,
+          "early": 0,
+          "survived4": 0,
+          "latent4": 0.0029296875,
+          "output4": null
+        },
+        "sham_patch": {
+          "latent": 0.0966796875,
+          "output": 0.0947265625,
+          "steps": 24,
+          "residence": 0.004842122395833333,
+          "early": 0,
+          "survived4": 0,
+          "latent4": 0.0029296875,
+          "output4": null
+        },
+        "surface_patch": {
+          "latent": 0.0966796875,
+          "output": 1,
+          "steps": 24,
+          "residence": 0.004842122395833333,
+          "early": 0,
+          "survived4": 0,
+          "latent4": 0.0029296875,
+          "output4": 0.0029296875
+        }
+      },
+      "contrasts": [
+        {
+          "root": 101,
+          "gate": 0,
+          "stop": 0.046875,
+          "retention": 0,
+          "readout": 0.0078125,
+          "patch_effect": 0,
+          "surface_effect": 0
+        },
+        {
+          "root": 211,
+          "gate": 0,
+          "stop": 0.015625,
+          "retention": 0,
+          "readout": 0.0078125,
+          "patch_effect": 0,
+          "surface_effect": 0
+        },
+        {
+          "root": 307,
+          "gate": 0,
+          "stop": 0.0078125,
+          "retention": 0,
+          "readout": 0,
+          "patch_effect": 0,
+          "surface_effect": 0
+        },
+        {
+          "root": 401,
+          "gate": 0,
+          "stop": 0.03125,
+          "retention": 0,
+          "readout": 0,
+          "patch_effect": 0,
+          "surface_effect": 0
+        },
+        {
+          "root": 503,
+          "gate": 0,
+          "stop": 0.015625,
+          "retention": 0,
+          "readout": 0,
+          "patch_effect": 0,
+          "surface_effect": 0
+        },
+        {
+          "root": 601,
+          "gate": 0,
+          "stop": 0.046875,
+          "retention": 0,
+          "readout": 0,
+          "patch_effect": 0,
+          "surface_effect": 0
+        },
+        {
+          "root": 701,
+          "gate": 0,
+          "stop": 0.0234375,
+          "retention": 0,
+          "readout": 0,
+          "patch_effect": 0,
+          "surface_effect": 0
+        },
+        {
+          "root": 809,
+          "gate": 0,
+          "stop": 0.03125,
+          "retention": 0,
+          "readout": 0,
+          "patch_effect": 0,
+          "surface_effect": 0
+        }
+      ]
+    },
+    "readout": {
+      "roots": [
+        {
+          "root": 101,
+          "conditions": {
+            "paired_adaptive": {
+              "latent": 0.9375,
+              "output": 0.0234375,
+              "steps": 19.5703125,
+              "residence": 0.5877394148941621,
+              "early": 0.0234375,
+              "survived4": 0.140625,
+              "latent4": 0.5078125,
+              "output4": null
+            },
+            "paired_fixed": {
+              "latent": 0.984375,
+              "output": 0.0390625,
+              "steps": 24,
+              "residence": 0.6308593749999999,
+              "early": 0,
+              "survived4": 0.1484375,
+              "latent4": 0.546875,
+              "output4": null
+            },
+            "solo_fixed": {
+              "latent": 0.984375,
+              "output": 0.0390625,
+              "steps": 24,
+              "residence": 0.6308593749999999,
+              "early": 0,
+              "survived4": 0.1484375,
+              "latent4": 0.546875,
+              "output4": null
+            },
+            "paired_cue": {
+              "latent": 1,
+              "output": 0.0546875,
+              "steps": 24,
+              "residence": 0.7148437500000001,
+              "early": 0,
+              "survived4": 0.2265625,
+              "latent4": 0.65625,
+              "output4": null
+            },
+            "latent_patch": {
+              "latent": 1,
+              "output": 0.0625,
+              "steps": 24,
+              "residence": 0.7503255208333334,
+              "early": 0,
+              "survived4": 0.75,
+              "latent4": 0.8125,
+              "output4": null
+            },
+            "sham_patch": {
+              "latent": 0.984375,
+              "output": 0.0390625,
+              "steps": 24,
+              "residence": 0.6308593749999999,
+              "early": 0,
+              "survived4": 0.1484375,
+              "latent4": 0.546875,
+              "output4": null
+            },
+            "surface_patch": {
+              "latent": 0.984375,
+              "output": 1,
+              "steps": 24,
+              "residence": 0.6308593749999999,
+              "early": 0,
+              "survived4": 0.1484375,
+              "latent4": 0.546875,
+              "output4": 0.0078125
+            }
+          }
+        },
+        {
+          "root": 211,
+          "conditions": {
+            "paired_adaptive": {
+              "latent": 0.9296875,
+              "output": 0.03125,
+              "steps": 19.4140625,
+              "residence": 0.6121719661997578,
+              "early": 0.015625,
+              "survived4": 0.1015625,
+              "latent4": 0.484375,
+              "output4": null
+            },
+            "paired_fixed": {
+              "latent": 0.984375,
+              "output": 0.0390625,
+              "steps": 24,
+              "residence": 0.6708984375,
+              "early": 0,
+              "survived4": 0.1015625,
+              "latent4": 0.515625,
+              "output4": null
+            },
+            "solo_fixed": {
+              "latent": 0.984375,
+              "output": 0.0390625,
+              "steps": 24,
+              "residence": 0.6708984375,
+              "early": 0,
+              "survived4": 0.1015625,
+              "latent4": 0.515625,
+              "output4": null
+            },
+            "paired_cue": {
+              "latent": 1,
+              "output": 0.046875,
+              "steps": 24,
+              "residence": 0.7457682291666665,
+              "early": 0,
+              "survived4": 0.171875,
+              "latent4": 0.640625,
+              "output4": null
+            },
+            "latent_patch": {
+              "latent": 1,
+              "output": 0.0546875,
+              "steps": 24,
+              "residence": 0.7841796874999999,
+              "early": 0,
+              "survived4": 0.765625,
+              "latent4": 0.8359375,
+              "output4": null
+            },
+            "sham_patch": {
+              "latent": 0.984375,
+              "output": 0.0390625,
+              "steps": 24,
+              "residence": 0.6708984375,
+              "early": 0,
+              "survived4": 0.1015625,
+              "latent4": 0.515625,
+              "output4": null
+            },
+            "surface_patch": {
+              "latent": 0.984375,
+              "output": 1,
+              "steps": 24,
+              "residence": 0.6708984375,
+              "early": 0,
+              "survived4": 0.1015625,
+              "latent4": 0.515625,
+              "output4": 0
+            }
+          }
+        },
+        {
+          "root": 307,
+          "conditions": {
+            "paired_adaptive": {
+              "latent": 0.9453125,
+              "output": 0.0234375,
+              "steps": 19.1328125,
+              "residence": 0.63913805380546,
+              "early": 0.015625,
+              "survived4": 0.1484375,
+              "latent4": 0.5703125,
+              "output4": null
+            },
+            "paired_fixed": {
+              "latent": 1,
+              "output": 0.03125,
+              "steps": 24,
+              "residence": 0.6858723958333336,
+              "early": 0,
+              "survived4": 0.15625,
+              "latent4": 0.609375,
+              "output4": null
+            },
+            "solo_fixed": {
+              "latent": 1,
+              "output": 0.03125,
+              "steps": 24,
+              "residence": 0.6858723958333336,
+              "early": 0,
+              "survived4": 0.15625,
+              "latent4": 0.609375,
+              "output4": null
+            },
+            "paired_cue": {
+              "latent": 1,
+              "output": 0.03125,
+              "steps": 24,
+              "residence": 0.7548828125000001,
+              "early": 0,
+              "survived4": 0.21875,
+              "latent4": 0.6953125,
+              "output4": null
+            },
+            "latent_patch": {
+              "latent": 1,
+              "output": 0.0390625,
+              "steps": 24,
+              "residence": 0.7825520833333333,
+              "early": 0,
+              "survived4": 0.75,
+              "latent4": 0.8203125,
+              "output4": null
+            },
+            "sham_patch": {
+              "latent": 1,
+              "output": 0.03125,
+              "steps": 24,
+              "residence": 0.6858723958333336,
+              "early": 0,
+              "survived4": 0.15625,
+              "latent4": 0.609375,
+              "output4": null
+            },
+            "surface_patch": {
+              "latent": 1,
+              "output": 1,
+              "steps": 24,
+              "residence": 0.6858723958333336,
+              "early": 0,
+              "survived4": 0.15625,
+              "latent4": 0.609375,
+              "output4": 0
+            }
+          }
+        },
+        {
+          "root": 401,
+          "conditions": {
+            "paired_adaptive": {
+              "latent": 0.921875,
+              "output": 0.0234375,
+              "steps": 18.4375,
+              "residence": 0.6269117946188615,
+              "early": 0.0078125,
+              "survived4": 0.1484375,
+              "latent4": 0.4765625,
+              "output4": null
+            },
+            "paired_fixed": {
+              "latent": 1,
+              "output": 0.03125,
+              "steps": 24,
+              "residence": 0.6881510416666666,
+              "early": 0,
+              "survived4": 0.15625,
+              "latent4": 0.484375,
+              "output4": null
+            },
+            "solo_fixed": {
+              "latent": 1,
+              "output": 0.03125,
+              "steps": 24,
+              "residence": 0.6881510416666666,
+              "early": 0,
+              "survived4": 0.15625,
+              "latent4": 0.484375,
+              "output4": null
+            },
+            "paired_cue": {
+              "latent": 1,
+              "output": 0.0390625,
+              "steps": 24,
+              "residence": 0.7773437499999999,
+              "early": 0,
+              "survived4": 0.234375,
+              "latent4": 0.6171875,
+              "output4": null
+            },
+            "latent_patch": {
+              "latent": 1,
+              "output": 0.0390625,
+              "steps": 24,
+              "residence": 0.8121744791666667,
+              "early": 0,
+              "survived4": 0.78125,
+              "latent4": 0.8125,
+              "output4": null
+            },
+            "sham_patch": {
+              "latent": 1,
+              "output": 0.03125,
+              "steps": 24,
+              "residence": 0.6881510416666666,
+              "early": 0,
+              "survived4": 0.15625,
+              "latent4": 0.484375,
+              "output4": null
+            },
+            "surface_patch": {
+              "latent": 1,
+              "output": 1,
+              "steps": 24,
+              "residence": 0.6881510416666666,
+              "early": 0,
+              "survived4": 0.15625,
+              "latent4": 0.484375,
+              "output4": 0
+            }
+          }
+        },
+        {
+          "root": 503,
+          "conditions": {
+            "paired_adaptive": {
+              "latent": 0.921875,
+              "output": 0.0078125,
+              "steps": 18.671875,
+              "residence": 0.5960698137158735,
+              "early": 0,
+              "survived4": 0.1640625,
+              "latent4": 0.4453125,
+              "output4": null
+            },
+            "paired_fixed": {
+              "latent": 0.9921875,
+              "output": 0.0625,
+              "steps": 24,
+              "residence": 0.6643880208333334,
+              "early": 0,
+              "survived4": 0.1640625,
+              "latent4": 0.4609375,
+              "output4": null
+            },
+            "solo_fixed": {
+              "latent": 0.9921875,
+              "output": 0.0625,
+              "steps": 24,
+              "residence": 0.6643880208333334,
+              "early": 0,
+              "survived4": 0.1640625,
+              "latent4": 0.4609375,
+              "output4": null
+            },
+            "paired_cue": {
+              "latent": 1,
+              "output": 0.0625,
+              "steps": 24,
+              "residence": 0.7356770833333333,
+              "early": 0,
+              "survived4": 0.203125,
+              "latent4": 0.5703125,
+              "output4": null
+            },
+            "latent_patch": {
+              "latent": 1,
+              "output": 0.0703125,
+              "steps": 24,
+              "residence": 0.7926432291666665,
+              "early": 0,
+              "survived4": 0.7578125,
+              "latent4": 0.78125,
+              "output4": null
+            },
+            "sham_patch": {
+              "latent": 0.9921875,
+              "output": 0.0625,
+              "steps": 24,
+              "residence": 0.6643880208333334,
+              "early": 0,
+              "survived4": 0.1640625,
+              "latent4": 0.4609375,
+              "output4": null
+            },
+            "surface_patch": {
+              "latent": 0.9921875,
+              "output": 1,
+              "steps": 24,
+              "residence": 0.6643880208333334,
+              "early": 0,
+              "survived4": 0.1640625,
+              "latent4": 0.4609375,
+              "output4": 0
+            }
+          }
+        },
+        {
+          "root": 601,
+          "conditions": {
+            "paired_adaptive": {
+              "latent": 0.90625,
+              "output": 0.0703125,
+              "steps": 19.3203125,
+              "residence": 0.546516957523641,
+              "early": 0.0234375,
+              "survived4": 0.0859375,
+              "latent4": 0.421875,
+              "output4": null
+            },
+            "paired_fixed": {
+              "latent": 0.984375,
+              "output": 0.0859375,
+              "steps": 24,
+              "residence": 0.6233723958333334,
+              "early": 0,
+              "survived4": 0.09375,
+              "latent4": 0.4453125,
+              "output4": null
+            },
+            "solo_fixed": {
+              "latent": 0.984375,
+              "output": 0.0859375,
+              "steps": 24,
+              "residence": 0.6233723958333334,
+              "early": 0,
+              "survived4": 0.09375,
+              "latent4": 0.4453125,
+              "output4": null
+            },
+            "paired_cue": {
+              "latent": 1,
+              "output": 0.0859375,
+              "steps": 24,
+              "residence": 0.7164713541666666,
+              "early": 0,
+              "survived4": 0.15625,
+              "latent4": 0.609375,
+              "output4": null
+            },
+            "latent_patch": {
+              "latent": 1,
+              "output": 0.1015625,
+              "steps": 24,
+              "residence": 0.7698567708333335,
+              "early": 0,
+              "survived4": 0.7421875,
+              "latent4": 0.78125,
+              "output4": null
+            },
+            "sham_patch": {
+              "latent": 0.984375,
+              "output": 0.0859375,
+              "steps": 24,
+              "residence": 0.6233723958333334,
+              "early": 0,
+              "survived4": 0.09375,
+              "latent4": 0.4453125,
+              "output4": null
+            },
+            "surface_patch": {
+              "latent": 0.984375,
+              "output": 1,
+              "steps": 24,
+              "residence": 0.6233723958333334,
+              "early": 0,
+              "survived4": 0.09375,
+              "latent4": 0.4453125,
+              "output4": 0.0078125
+            }
+          }
+        },
+        {
+          "root": 701,
+          "conditions": {
+            "paired_adaptive": {
+              "latent": 0.890625,
+              "output": 0.015625,
+              "steps": 19.078125,
+              "residence": 0.5821449055353981,
+              "early": 0.03125,
+              "survived4": 0.1484375,
+              "latent4": 0.453125,
+              "output4": null
+            },
+            "paired_fixed": {
+              "latent": 0.9921875,
+              "output": 0.03125,
+              "steps": 24,
+              "residence": 0.6627604166666664,
+              "early": 0,
+              "survived4": 0.15625,
+              "latent4": 0.484375,
+              "output4": null
+            },
+            "solo_fixed": {
+              "latent": 0.9921875,
+              "output": 0.03125,
+              "steps": 24,
+              "residence": 0.6627604166666664,
+              "early": 0,
+              "survived4": 0.15625,
+              "latent4": 0.484375,
+              "output4": null
+            },
+            "paired_cue": {
+              "latent": 1,
+              "output": 0.03125,
+              "steps": 24,
+              "residence": 0.7418619791666666,
+              "early": 0,
+              "survived4": 0.21875,
+              "latent4": 0.640625,
+              "output4": null
+            },
+            "latent_patch": {
+              "latent": 1,
+              "output": 0.03125,
+              "steps": 24,
+              "residence": 0.7929687500000001,
+              "early": 0,
+              "survived4": 0.796875,
+              "latent4": 0.8203125,
+              "output4": null
+            },
+            "sham_patch": {
+              "latent": 0.9921875,
+              "output": 0.03125,
+              "steps": 24,
+              "residence": 0.6627604166666664,
+              "early": 0,
+              "survived4": 0.15625,
+              "latent4": 0.484375,
+              "output4": null
+            },
+            "surface_patch": {
+              "latent": 0.9921875,
+              "output": 1,
+              "steps": 24,
+              "residence": 0.6627604166666664,
+              "early": 0,
+              "survived4": 0.15625,
+              "latent4": 0.484375,
+              "output4": 0
+            }
+          }
+        },
+        {
+          "root": 809,
+          "conditions": {
+            "paired_adaptive": {
+              "latent": 0.890625,
+              "output": 0.046875,
+              "steps": 18.96875,
+              "residence": 0.5781196996087677,
+              "early": 0.03125,
+              "survived4": 0.1328125,
+              "latent4": 0.4765625,
+              "output4": null
+            },
+            "paired_fixed": {
+              "latent": 0.9765625,
+              "output": 0.046875,
+              "steps": 24,
+              "residence": 0.6295572916666667,
+              "early": 0,
+              "survived4": 0.1484375,
+              "latent4": 0.546875,
+              "output4": null
+            },
+            "solo_fixed": {
+              "latent": 0.9765625,
+              "output": 0.046875,
+              "steps": 24,
+              "residence": 0.6295572916666667,
+              "early": 0,
+              "survived4": 0.1484375,
+              "latent4": 0.546875,
+              "output4": null
+            },
+            "paired_cue": {
+              "latent": 0.9921875,
+              "output": 0.0546875,
+              "steps": 24,
+              "residence": 0.7259114583333334,
+              "early": 0,
+              "survived4": 0.1953125,
+              "latent4": 0.65625,
+              "output4": null
+            },
+            "latent_patch": {
+              "latent": 1,
+              "output": 0.0625,
+              "steps": 24,
+              "residence": 0.7529296875000001,
+              "early": 0,
+              "survived4": 0.765625,
+              "latent4": 0.8359375,
+              "output4": null
+            },
+            "sham_patch": {
+              "latent": 0.9765625,
+              "output": 0.046875,
+              "steps": 24,
+              "residence": 0.6295572916666667,
+              "early": 0,
+              "survived4": 0.1484375,
+              "latent4": 0.546875,
+              "output4": null
+            },
+            "surface_patch": {
+              "latent": 0.9765625,
+              "output": 1,
+              "steps": 24,
+              "residence": 0.6295572916666667,
+              "early": 0,
+              "survived4": 0.1484375,
+              "latent4": 0.546875,
+              "output4": 0
+            }
+          }
+        }
+      ],
+      "pooled": {
+        "paired_adaptive": {
+          "latent": 0.91796875,
+          "output": 0.0302734375,
+          "steps": 19.07421875,
+          "residence": 0.5961015757377403,
+          "early": 0.0185546875,
+          "survived4": 0.1337890625,
+          "latent4": 0.4794921875,
+          "output4": null
+        },
+        "paired_fixed": {
+          "latent": 0.9892578125,
+          "output": 0.0458984375,
+          "steps": 24,
+          "residence": 0.656982421875,
+          "early": 0,
+          "survived4": 0.140625,
+          "latent4": 0.51171875,
+          "output4": null
+        },
+        "solo_fixed": {
+          "latent": 0.9892578125,
+          "output": 0.0458984375,
+          "steps": 24,
+          "residence": 0.656982421875,
+          "early": 0,
+          "survived4": 0.140625,
+          "latent4": 0.51171875,
+          "output4": null
+        },
+        "paired_cue": {
+          "latent": 0.9990234375,
+          "output": 0.05078125,
+          "steps": 24,
+          "residence": 0.7390950520833334,
+          "early": 0,
+          "survived4": 0.203125,
+          "latent4": 0.6357421875,
+          "output4": null
+        },
+        "latent_patch": {
+          "latent": 1,
+          "output": 0.0576171875,
+          "steps": 24,
+          "residence": 0.7797037760416666,
+          "early": 0,
+          "survived4": 0.763671875,
+          "latent4": 0.8125,
+          "output4": null
+        },
+        "sham_patch": {
+          "latent": 0.9892578125,
+          "output": 0.0458984375,
+          "steps": 24,
+          "residence": 0.656982421875,
+          "early": 0,
+          "survived4": 0.140625,
+          "latent4": 0.51171875,
+          "output4": null
+        },
+        "surface_patch": {
+          "latent": 0.9892578125,
+          "output": 1,
+          "steps": 24,
+          "residence": 0.656982421875,
+          "early": 0,
+          "survived4": 0.140625,
+          "latent4": 0.51171875,
+          "output4": 0.001953125
+        }
+      },
+      "contrasts": [
+        {
+          "root": 101,
+          "gate": 0,
+          "stop": 0.015625,
+          "retention": 0.75,
+          "readout": 0.9453125,
+          "patch_effect": 0.265625,
+          "surface_effect": 0
+        },
+        {
+          "root": 211,
+          "gate": 0,
+          "stop": 0.0078125,
+          "retention": 0.765625,
+          "readout": 0.9453125,
+          "patch_effect": 0.3203125,
+          "surface_effect": 0
+        },
+        {
+          "root": 307,
+          "gate": 0,
+          "stop": 0.0078125,
+          "retention": 0.75,
+          "readout": 0.96875,
+          "patch_effect": 0.2109375,
+          "surface_effect": 0
+        },
+        {
+          "root": 401,
+          "gate": 0,
+          "stop": 0.0078125,
+          "retention": 0.78125,
+          "readout": 0.96875,
+          "patch_effect": 0.328125,
+          "surface_effect": 0
+        },
+        {
+          "root": 503,
+          "gate": 0,
+          "stop": 0.0546875,
+          "retention": 0.7578125,
+          "readout": 0.9296875,
+          "patch_effect": 0.3203125,
+          "surface_effect": 0
+        },
+        {
+          "root": 601,
+          "gate": 0,
+          "stop": 0.015625,
+          "retention": 0.7421875,
+          "readout": 0.8984375,
+          "patch_effect": 0.3359375,
+          "surface_effect": 0
+        },
+        {
+          "root": 701,
+          "gate": 0,
+          "stop": 0.015625,
+          "retention": 0.796875,
+          "readout": 0.9609375,
+          "patch_effect": 0.3359375,
+          "surface_effect": 0
+        },
+        {
+          "root": 809,
+          "gate": 0,
+          "stop": 0,
+          "retention": 0.765625,
+          "readout": 0.9296875,
+          "patch_effect": 0.2890625,
+          "surface_effect": 0
+        }
+      ]
+    }
+  }
+}
