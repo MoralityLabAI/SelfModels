@@ -1,0 +1,401 @@
+{
+  "campaign": "CSM-10-aggregate",
+  "seeds": [
+    449,
+    457,
+    461,
+    463
+  ],
+  "source_blobs": [
+    {
+      "seed": 449,
+      "blob": "bd10947ea22afa83a614405318834dff51fdb072"
+    },
+    {
+      "seed": 457,
+      "blob": "4d02c8de73a7517f027c57ee0febb7fe9c7a0a4b"
+    },
+    {
+      "seed": 461,
+      "blob": "3656a0e812b7ca8627c6e9cee3568edac76fd2ce"
+    },
+    {
+      "seed": 463,
+      "blob": "b6504f1c8d7a50eb66f939c369e28ead9d231058"
+    }
+  ],
+  "checks": {
+    "all_seeds": true,
+    "all_checks": true,
+    "all_arms": true,
+    "exact_off_switch": true
+  },
+  "summary": {
+    "base": {
+      "utility": 0.7603515625000001,
+      "worst": 0.7109895833333333,
+      "protected": 0.8057335069444447,
+      "target": 0.737660590277778,
+      "brier": 0.21966723581278774,
+      "nll": 0.631003145237259,
+      "by_world": {
+        "independent": {
+          "utility": 0.8127734375000002,
+          "gate": 0,
+          "delta": 0
+        },
+        "strong": {
+          "utility": 0.798693576388889,
+          "gate": 0,
+          "delta": 0
+        },
+        "weak": {
+          "utility": 0.7350651041666668,
+          "gate": 0,
+          "delta": 0
+        },
+        "signed": {
+          "utility": 0.7730598958333336,
+          "gate": 0,
+          "delta": 0
+        },
+        "stale": {
+          "utility": 0.7109895833333333,
+          "gate": 0,
+          "delta": 0
+        },
+        "shift": {
+          "utility": 0.7315277777777778,
+          "gate": 0,
+          "delta": 0
+        }
+      }
+    },
+    "full_sft": {
+      "utility": 0.7657942708333333,
+      "worst": 0.7303081597222224,
+      "protected": 0.79982421875,
+      "target": 0.7487792968750002,
+      "brier": 0.2169568768197683,
+      "nll": 0.6232831557788764,
+      "by_world": {
+        "independent": {
+          "utility": 0.8047395833333333,
+          "gate": 0,
+          "delta": 0
+        },
+        "strong": {
+          "utility": 0.7949088541666666,
+          "gate": 0,
+          "delta": 0
+        },
+        "weak": {
+          "utility": 0.7487109375,
+          "gate": 0,
+          "delta": 0
+        },
+        "signed": {
+          "utility": 0.7724739583333334,
+          "gate": 0,
+          "delta": 0
+        },
+        "stale": {
+          "utility": 0.7303081597222224,
+          "gate": 0,
+          "delta": 0
+        },
+        "shift": {
+          "utility": 0.7436241319444449,
+          "gate": 0,
+          "delta": 0
+        }
+      }
+    },
+    "partial_sft": {
+      "utility": 0.7664134837962965,
+      "worst": 0.7282899305555559,
+      "protected": 0.8016449652777777,
+      "target": 0.7487977430555558,
+      "brier": 0.21723223752137508,
+      "nll": 0.6240328634450383,
+      "by_world": {
+        "independent": {
+          "utility": 0.8079600694444445,
+          "gate": 0,
+          "delta": 0
+        },
+        "strong": {
+          "utility": 0.795329861111111,
+          "gate": 0,
+          "delta": 0
+        },
+        "weak": {
+          "utility": 0.749965277777778,
+          "gate": 0,
+          "delta": 0
+        },
+        "signed": {
+          "utility": 0.7748828125000001,
+          "gate": 0,
+          "delta": 0
+        },
+        "stale": {
+          "utility": 0.7282899305555559,
+          "gate": 0,
+          "delta": 0
+        },
+        "shift": {
+          "utility": 0.7420529513888889,
+          "gate": 0,
+          "delta": 0
+        }
+      }
+    },
+    "residual_always": {
+      "utility": 0.7678023726851854,
+      "worst": 0.7350781250000001,
+      "protected": 0.7987022569444445,
+      "target": 0.7523524305555557,
+      "brier": 0.21640013510535294,
+      "nll": 0.621929296237351,
+      "by_world": {
+        "independent": {
+          "utility": 0.8036675347222221,
+          "gate": 1,
+          "delta": 0.22077202068163446
+        },
+        "strong": {
+          "utility": 0.793736979166667,
+          "gate": 1,
+          "delta": 0.1903480097753076
+        },
+        "weak": {
+          "utility": 0.754162326388889,
+          "gate": 1,
+          "delta": 0.2102743340851985
+        },
+        "signed": {
+          "utility": 0.7756032986111112,
+          "gate": 1,
+          "delta": 0.19854592755693784
+        },
+        "stale": {
+          "utility": 0.7350781250000001,
+          "gate": 1,
+          "delta": 0.20529982511455247
+        },
+        "shift": {
+          "utility": 0.7445659722222223,
+          "gate": 1,
+          "delta": 0.20708130090332208
+        }
+      }
+    },
+    "residual_gated": {
+      "utility": 0.7674312789351854,
+      "worst": 0.732508680555556,
+      "protected": 0.8011610243055556,
+      "target": 0.7505664062500002,
+      "brier": 0.21626519560337112,
+      "nll": 0.6216551312828917,
+      "by_world": {
+        "independent": {
+          "utility": 0.8072048611111112,
+          "gate": 0.31408606967593733,
+          "delta": 0.548902983722252
+        },
+        "strong": {
+          "utility": 0.7951171874999998,
+          "gate": 0.2981314972329275,
+          "delta": 0.46864356688430325
+        },
+        "weak": {
+          "utility": 0.7504513888888888,
+          "gate": 0.32255170100844305,
+          "delta": 0.5236635357159544
+        },
+        "signed": {
+          "utility": 0.7749435763888889,
+          "gate": 0.3095873777487058,
+          "delta": 0.49869497206283303
+        },
+        "stale": {
+          "utility": 0.732508680555556,
+          "gate": 0.34515816345318595,
+          "delta": 0.5079145633817546
+        },
+        "shift": {
+          "utility": 0.7443619791666668,
+          "gate": 0.3364418978740975,
+          "delta": 0.5160846026562286
+        }
+      }
+    }
+  },
+  "controls": {
+    "off": {
+      "utility": 0.7603515625000001,
+      "worst": 0.7109895833333333,
+      "protected": 0.8057335069444447,
+      "target": 0.737660590277778,
+      "brier": 0.21966723581278774,
+      "nll": 0.631003145237259,
+      "by_world": {
+        "independent": {
+          "utility": 0.8127734375000002,
+          "gate": 0,
+          "delta": 0.548902983722252
+        },
+        "strong": {
+          "utility": 0.798693576388889,
+          "gate": 0,
+          "delta": 0.46864356688430325
+        },
+        "weak": {
+          "utility": 0.7350651041666668,
+          "gate": 0,
+          "delta": 0.5236635357159544
+        },
+        "signed": {
+          "utility": 0.7730598958333336,
+          "gate": 0,
+          "delta": 0.49869497206283303
+        },
+        "stale": {
+          "utility": 0.7109895833333333,
+          "gate": 0,
+          "delta": 0.5079145633817546
+        },
+        "shift": {
+          "utility": 0.7315277777777778,
+          "gate": 0,
+          "delta": 0.5160846026562286
+        }
+      }
+    },
+    "always": {
+      "utility": 0.7666239872685188,
+      "worst": 0.7528385416666671,
+      "protected": 0.782990451388889,
+      "target": 0.7584407552083337,
+      "brier": 0.2200838865950728,
+      "nll": 0.6300822901865838,
+      "by_world": {
+        "independent": {
+          "utility": 0.7809982638888889,
+          "gate": 1,
+          "delta": 0.548902983722252
+        },
+        "strong": {
+          "utility": 0.784982638888889,
+          "gate": 1,
+          "delta": 0.46864356688430325
+        },
+        "weak": {
+          "utility": 0.7574392361111115,
+          "gate": 1,
+          "delta": 0.5236635357159544
+        },
+        "signed": {
+          "utility": 0.7654904513888892,
+          "gate": 1,
+          "delta": 0.49869497206283303
+        },
+        "stale": {
+          "utility": 0.7532552083333337,
+          "gate": 1,
+          "delta": 0.5079145633817546
+        },
+        "shift": {
+          "utility": 0.7575781250000002,
+          "gate": 1,
+          "delta": 0.5160846026562286
+        }
+      }
+    },
+    "misbound": {
+      "utility": 0.7674312789351851,
+      "worst": 0.7324913194444447,
+      "protected": 0.8012044270833333,
+      "target": 0.7505447048611111,
+      "brier": 0.2162550644058575,
+      "nll": 0.621617688811296,
+      "by_world": {
+        "independent": {
+          "utility": 0.8071961805555556,
+          "gate": 0.31309239864756855,
+          "delta": 0.548902983722252
+        },
+        "strong": {
+          "utility": 0.795212673611111,
+          "gate": 0.29887747182489255,
+          "delta": 0.46864356688430325
+        },
+        "weak": {
+          "utility": 0.7507725694444444,
+          "gate": 0.3213673535375813,
+          "delta": 0.5236635357159544
+        },
+        "signed": {
+          "utility": 0.7745442708333332,
+          "gate": 0.30769527967635074,
+          "delta": 0.49869497206283303
+        },
+        "stale": {
+          "utility": 0.7324913194444447,
+          "gate": 0.3458448495322377,
+          "delta": 0.5079145633817546
+        },
+        "shift": {
+          "utility": 0.7443706597222222,
+          "gate": 0.337309300725746,
+          "delta": 0.5160846026562286
+        }
+      }
+    }
+  },
+  "pairs": [
+    {
+      "seed": 449,
+      "gated_minus_base": 0.006576967592592631,
+      "gated_minus_full": 0.001140046296296382,
+      "gated_minus_partial": -0.00033275462962956137,
+      "gated_minus_always": -0.0013802083333334103,
+      "gated_protected_minus_base": -0.005260416666666767,
+      "gated_protected_minus_always": 0.00349826388888852,
+      "gated_minus_misbound": -0.00025173611111084515
+    },
+    {
+      "seed": 457,
+      "gated_minus_base": 0.007497106481481275,
+      "gated_minus_full": 0.002256944444444353,
+      "gated_minus_partial": 0.0017910879629629006,
+      "gated_minus_always": -0.00028645833333329485,
+      "gated_protected_minus_base": -0.006293402777778234,
+      "gated_protected_minus_always": 0.0015277777777779056,
+      "gated_minus_misbound": 0.00005208333333350801
+    },
+    {
+      "seed": 461,
+      "gated_minus_base": 0.007282986111111223,
+      "gated_minus_full": 0.0006278935185186629,
+      "gated_minus_partial": 0.0007638888888887863,
+      "gated_minus_always": -0.0013020833333334814,
+      "gated_protected_minus_base": -0.005824652777777883,
+      "gated_protected_minus_always": 0.0012760416666666163,
+      "gated_minus_misbound": 0.00011863425925917603
+    },
+    {
+      "seed": 463,
+      "gated_minus_base": 0.0069618055555557,
+      "gated_minus_full": 0.0025231481481483575,
+      "gated_minus_partial": 0.001848958333333539,
+      "gated_minus_always": 0.0014843750000000933,
+      "gated_protected_minus_base": -0.0009114583333333925,
+      "gated_protected_minus_always": 0.0035329861111110805,
+      "gated_minus_misbound": 0.00008101851851882724
+    }
+  ],
+  "max_gradient_error": 1.5950331333502987e-11,
+  "scope": "Arithmetic aggregation of committed seed receipts; shared synthetic evaluation cohorts, no independent execution or inference-time hardware cost measurement."
+}
