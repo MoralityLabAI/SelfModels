@@ -1,0 +1,427 @@
+{
+  "campaign": "CSM-13-audit",
+  "workflow_run": 46528310740,
+  "source_commit": "3601af5f680401c004e2c0a7a00040ada7506833",
+  "artifacts": [
+    {
+      "seed": 503,
+      "job": 142235191397,
+      "artifact": [
+        "SHA256 digest of uploaded artifact zip is 9a85eb98016cc16d91f902ec410485e44a426717ca83f0ab9ca7a113f9631283",
+        "Artifact download URL: https://github.com/MoralityLabAI/SelfModels/actions/runs/46528310740/artifacts/15429623002"
+      ]
+    },
+    {
+      "seed": 509,
+      "job": 142235190802,
+      "artifact": [
+        "SHA256 digest of uploaded artifact zip is 26b15bd728b7abf8b99c2cca3dc2279e7779feedba4c50bff243ebff2edb5732",
+        "Artifact download URL: https://github.com/MoralityLabAI/SelfModels/actions/runs/46528310740/artifacts/15429439274"
+      ]
+    },
+    {
+      "seed": 521,
+      "job": 142235191385,
+      "artifact": [
+        "SHA256 digest of uploaded artifact zip is f56cb6ef781da5d6ba266ebd248500ae304eb783234b29522a69c0b56f458011",
+        "Artifact download URL: https://github.com/MoralityLabAI/SelfModels/actions/runs/46528310740/artifacts/15429319656"
+      ]
+    },
+    {
+      "seed": 523,
+      "job": 142235191269,
+      "artifact": [
+        "SHA256 digest of uploaded artifact zip is 3671aa1552a18dc4633aae1599bbbc5a4273c1c8e9bfdfef1c8fa4fdf00af525",
+        "Artifact download URL: https://github.com/MoralityLabAI/SelfModels/actions/runs/46528310740/artifacts/15430971611"
+      ]
+    }
+  ],
+  "seeds": [
+    {
+      "seed": 503,
+      "arms": [
+        {
+          "arm": "clamped_hop",
+          "status": "completed",
+          "competence": 0.9895833134651184,
+          "train": {
+            "updates": 1800,
+            "presentations": 57600,
+            "executed_training_visits": 172800,
+            "parameters": 14504,
+            "first_loss": 2.2226507663726807,
+            "last_loss": 0.0008655909332446754,
+            "cpu_seconds": 14.919363966999999
+          },
+          "selection": {
+            "confidence": 1.01,
+            "sequential": 0.025
+          }
+        },
+        {
+          "arm": "anytime",
+          "status": "HOLD_competence",
+          "competence": 0.5520833134651184,
+          "train": {
+            "updates": 1800,
+            "presentations": 57600,
+            "executed_training_visits": 172800,
+            "parameters": 14504,
+            "first_loss": 2.3193647861480713,
+            "last_loss": 0.9786034226417542,
+            "cpu_seconds": 14.418977794000003
+          }
+        },
+        {
+          "arm": "mixed",
+          "status": "HOLD_competence",
+          "competence": 0.5729166865348816,
+          "train": {
+            "updates": 1800,
+            "presentations": 57600,
+            "executed_training_visits": 172800,
+            "parameters": 14504,
+            "first_loss": 2.271007776260376,
+            "last_loss": 0.9274396896362305,
+            "cpu_seconds": 14.545431549
+          }
+        }
+      ]
+    },
+    {
+      "seed": 509,
+      "arms": [
+        {
+          "arm": "clamped_hop",
+          "status": "completed",
+          "competence": 1,
+          "train": {
+            "updates": 1800,
+            "presentations": 57600,
+            "executed_training_visits": 172800,
+            "parameters": 14504,
+            "first_loss": 2.1562206745147705,
+            "last_loss": 0.0009547810186631978,
+            "cpu_seconds": 11.259091553
+          },
+          "selection": {
+            "confidence": 1.01,
+            "sequential": -0.05
+          }
+        },
+        {
+          "arm": "anytime",
+          "status": "HOLD_competence",
+          "competence": 0.5104166865348816,
+          "train": {
+            "updates": 1800,
+            "presentations": 57600,
+            "executed_training_visits": 172800,
+            "parameters": 14504,
+            "first_loss": 2.2063753604888916,
+            "last_loss": 0.9853631854057312,
+            "cpu_seconds": 10.983182193
+          }
+        },
+        {
+          "arm": "mixed",
+          "status": "HOLD_competence",
+          "competence": 0.625,
+          "train": {
+            "updates": 1800,
+            "presentations": 57600,
+            "executed_training_visits": 172800,
+            "parameters": 14504,
+            "first_loss": 2.181298017501831,
+            "last_loss": 0.6651228666305542,
+            "cpu_seconds": 11.171153860999997
+          }
+        }
+      ]
+    },
+    {
+      "seed": 521,
+      "arms": [
+        {
+          "arm": "clamped_hop",
+          "status": "completed",
+          "competence": 1,
+          "train": {
+            "updates": 1800,
+            "presentations": 57600,
+            "executed_training_visits": 172800,
+            "parameters": 14504,
+            "first_loss": 2.1661298274993896,
+            "last_loss": 0.0007110961596481502,
+            "cpu_seconds": 21.11004337
+          },
+          "selection": {
+            "confidence": 1.01,
+            "sequential": 0
+          }
+        },
+        {
+          "arm": "anytime",
+          "status": "HOLD_competence",
+          "competence": 0.34375,
+          "train": {
+            "updates": 1800,
+            "presentations": 57600,
+            "executed_training_visits": 172800,
+            "parameters": 14504,
+            "first_loss": 2.2161645889282227,
+            "last_loss": 1.4855109453201294,
+            "cpu_seconds": 20.501196294
+          }
+        },
+        {
+          "arm": "mixed",
+          "status": "HOLD_competence",
+          "competence": 0.4635416567325592,
+          "train": {
+            "updates": 1800,
+            "presentations": 57600,
+            "executed_training_visits": 172800,
+            "parameters": 14504,
+            "first_loss": 2.1911470890045166,
+            "last_loss": 1.0881540775299072,
+            "cpu_seconds": 20.680742322
+          }
+        }
+      ]
+    },
+    {
+      "seed": 523,
+      "arms": [
+        {
+          "arm": "clamped_hop",
+          "status": "completed",
+          "competence": 0.9947916865348816,
+          "train": {
+            "updates": 1800,
+            "presentations": 57600,
+            "executed_training_visits": 172800,
+            "parameters": 14504,
+            "first_loss": 2.3053085803985596,
+            "last_loss": 0.001079078414477408,
+            "cpu_seconds": 15.145984219
+          },
+          "selection": {
+            "confidence": 1.01,
+            "sequential": 0.05
+          }
+        },
+        {
+          "arm": "anytime",
+          "status": "HOLD_competence",
+          "competence": 0.546875,
+          "train": {
+            "updates": 1800,
+            "presentations": 57600,
+            "executed_training_visits": 172800,
+            "parameters": 14504,
+            "first_loss": 2.3324625492095947,
+            "last_loss": 0.5041099190711975,
+            "cpu_seconds": 14.542036459999998
+          }
+        },
+        {
+          "arm": "mixed",
+          "status": "completed",
+          "competence": 0.7708333134651184,
+          "train": {
+            "updates": 1800,
+            "presentations": 57600,
+            "executed_training_visits": 172800,
+            "parameters": 14504,
+            "first_loss": 2.318885326385498,
+            "last_loss": 0.5263134837150574,
+            "cpu_seconds": 14.718447192
+          },
+          "selection": {
+            "confidence": 0.9,
+            "sequential": 0.05
+          }
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "clamped_hop": {
+      "qualified": 4,
+      "policies": {
+        "fixed_1": {
+          "accuracy": 0.4305555671453476,
+          "mean_visits": 1,
+          "utility": 0.4305555671453476,
+          "oracle_utility": 0.931093767285347
+        },
+        "fixed_2": {
+          "accuracy": 0.7016059085726738,
+          "mean_visits": 2,
+          "utility": 0.6216059085726738,
+          "oracle_utility": 0.931093767285347
+        },
+        "dense": {
+          "accuracy": 0.995876744389534,
+          "mean_visits": 3,
+          "utility": 0.835876744389534,
+          "oracle_utility": 0.931093767285347
+        },
+        "query_depth": {
+          "accuracy": 0.996961809694767,
+          "mean_visits": 2,
+          "utility": 0.916961809694767,
+          "oracle_utility": 0.931093767285347
+        },
+        "confidence": {
+          "accuracy": 0.995876744389534,
+          "mean_visits": 3,
+          "utility": 0.835876744389534,
+          "oracle_utility": 0.931093767285347
+        },
+        "prefix": {
+          "accuracy": 0.9960937574505806,
+          "mean_visits": 1.994140625,
+          "utility": 0.9165625074505805,
+          "oracle_utility": 0.931093767285347
+        },
+        "sequential": {
+          "accuracy": 0.995876744389534,
+          "mean_visits": 1.9926215261220932,
+          "utility": 0.9164670222997666,
+          "oracle_utility": 0.931093767285347
+        }
+      },
+      "timing": {
+        "1": {
+          "dense": 0.0007022207500000377,
+          "query_depth": 0.00039864287499979945,
+          "confidence": 0.002137257124999792,
+          "sequential": 0.0007114589999996923
+        },
+        "32": {
+          "dense": 0.0021495506249999963,
+          "query_depth": 0.0023273467499997924,
+          "confidence": 0.0036818172499994972,
+          "sequential": 0.0033469757499993147
+        },
+        "384": {
+          "dense": 0.01349955512500034,
+          "query_depth": 0.010208591375000076,
+          "confidence": 0.01715359075000067,
+          "sequential": 0.012473617624999989
+        }
+      },
+      "paired": [
+        {
+          "seed": 503,
+          "sequential_minus_query": 0.0004861068725585671,
+          "sequential_minus_confidence": 0.08135415911674504
+        },
+        {
+          "seed": 509,
+          "sequential_minus_query": 0.00020833492279048738,
+          "sequential_minus_confidence": 0.08107638716697696
+        },
+        {
+          "seed": 521,
+          "sequential_minus_query": -0.0020486056804657204,
+          "sequential_minus_confidence": 0.07881944656372075
+        },
+        {
+          "seed": 523,
+          "sequential_minus_query": -0.0006249856948853383,
+          "sequential_minus_confidence": 0.08111111879348754
+        }
+      ],
+      "sequential_screen": false
+    },
+    "anytime": {
+      "qualified": 0
+    },
+    "mixed": {
+      "qualified": 1,
+      "policies": {
+        "fixed_1": {
+          "accuracy": 0.4348958432674408,
+          "mean_visits": 1,
+          "utility": 0.4348958432674408,
+          "oracle_utility": 0.7509028017520905
+        },
+        "fixed_2": {
+          "accuracy": 0.644097238779068,
+          "mean_visits": 2,
+          "utility": 0.564097238779068,
+          "oracle_utility": 0.7509028017520905
+        },
+        "dense": {
+          "accuracy": 0.7135416567325592,
+          "mean_visits": 3,
+          "utility": 0.5535416567325592,
+          "oracle_utility": 0.7509028017520905
+        },
+        "query_depth": {
+          "accuracy": 0.761284738779068,
+          "mean_visits": 2,
+          "utility": 0.681284738779068,
+          "oracle_utility": 0.7509028017520905
+        },
+        "confidence": {
+          "accuracy": 0.7378472089767456,
+          "mean_visits": 2.048611104488373,
+          "utility": 0.6539583206176758,
+          "oracle_utility": 0.7509028017520905
+        },
+        "prefix": {
+          "accuracy": 0.75,
+          "mean_visits": 1.7491319179534912,
+          "utility": 0.6900694465637207,
+          "oracle_utility": 0.7509028017520905
+        },
+        "sequential": {
+          "accuracy": 0.7395833432674408,
+          "mean_visits": 1.6814236044883728,
+          "utility": 0.6850694549083709,
+          "oracle_utility": 0.7509028017520905
+        }
+      },
+      "timing": {
+        "1": {
+          "dense": 0.0009238555000017357,
+          "query_depth": 0.0002090934999969818,
+          "confidence": 0.00036981949999770336,
+          "sequential": 0.0003822209999988502
+        },
+        "32": {
+          "dense": 0.0019706634999998585,
+          "query_depth": 0.001992244500002016,
+          "confidence": 0.003070530000002236,
+          "sequential": 0.0035703010000034396
+        },
+        "384": {
+          "dense": 0.013811647499998969,
+          "query_depth": 0.010150786999997052,
+          "confidence": 0.01286177000000066,
+          "sequential": 0.011080546500000565
+        }
+      },
+      "paired": [
+        {
+          "seed": 523,
+          "sequential_minus_query": 0.0037847161293028675,
+          "sequential_minus_confidence": 0.03111113429069512
+        }
+      ],
+      "sequential_screen": false
+    }
+  },
+  "anytime_pairs": [],
+  "anytime_screen": false,
+  "checks": {
+    "all_registered_seeds": true,
+    "matched_core_training_budget": true,
+    "all_completed_execution_and_timing_identities": true
+  },
+  "scope": "Independent arithmetic audit of four native CPU receipts; public fixed graph cohorts; no promotion."
+}
