@@ -13,3 +13,7 @@ The manuscript and evidence are maintained together in SelfModels PR #15. This i
 - [CSM-09 signed learned communication gates](../../research/causal_self_model/csm09_report.json)
 - [CSM-06A curriculum selection](../../research/causal_self_model/csm06a_report.json)
 - [CSM-09/06A paired receipt audit](../../research/causal_self_model/csm09_audit.json)
+- [CSM-06B isolated measured gain targets](../../research/causal_self_model/csm06b_meta.json)
+- [CSM-06B transfer results](../../research/causal_self_model/csm06b_report.json)
+- [CSM-06B development replay](../../research/causal_self_model/csm06b_dev_audit.json)
+- [CSM-06C multi-law curriculum results](../../research/causal_self_model/csm06c_report.json)
