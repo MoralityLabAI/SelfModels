@@ -1,0 +1,27 @@
+name: Goose GDK research app
+on:
+  pull_request:
+    paths:
+      - 'apps/goose-gdk/**'
+      - 'smtk_moral_patient_repo/**'
+      - '.github/workflows/goose-gdk.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  bridge:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest discover -s apps/goose-gdk/tests -v
+      - run: python apps/goose-gdk/bridge.py --scenario missed --steps 6 --out /tmp/evidence.json
+  native:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - run: rustup toolchain install 1.94.1 --profile minimal
+      - run: cargo +1.94.1 test --manifest-path apps/goose-gdk/Cargo.toml
