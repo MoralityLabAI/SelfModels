@@ -1,0 +1,1240 @@
+{
+  "campaign": "CSM-06A",
+  "scope": "actual synthetic supervised continuation using matched root pools, verifier loss and finite removal of peer evidence as a mechanistic proxy; no native BPD basis; all arms incur diagnostics equally; no cheaper-arm reinvestment, public holdout, no independent confirmation",
+  "cfg": {
+    "actors": 3,
+    "H": 3,
+    "X": 16,
+    "T": 24,
+    "trainRoots": 192,
+    "evalRoots": 96,
+    "epochs": 14,
+    "seeds": [
+      251,
+      257,
+      263,
+      269
+    ],
+    "lr": 0.004,
+    "fallback": 0.76,
+    "decay": 0.9,
+    "auditRate": 0.38,
+    "curriculumRounds": 48,
+    "pool": 8,
+    "selected": 4
+  },
+  "checks": {
+    "matched_updates": true,
+    "matched_forward_calls": true,
+    "matched_backward_calls": true,
+    "disjoint_observable_histories": true
+  },
+  "summary": {
+    "uniform": {
+      "utility": 0.7962478298611113,
+      "brier": 0.1845460552844541,
+      "selected_effect": 0.024172965200120487,
+      "per_world": {
+        "independent": 0.8632552083333338,
+        "strong": 0.8333420138888893,
+        "weak": 0.7508072916666668,
+        "signed": 0.8115017361111111,
+        "stale": 0.7591623263888888,
+        "shift": 0.759418402777778
+      }
+    },
+    "loss": {
+      "utility": 0.791767939814815,
+      "brier": 0.18732191019649172,
+      "selected_effect": 0.013626615206001247,
+      "per_world": {
+        "independent": 0.8344184027777778,
+        "strong": 0.8210894097222222,
+        "weak": 0.766684027777778,
+        "signed": 0.8024001736111112,
+        "stale": 0.7637282986111112,
+        "shift": 0.7622873263888889
+      }
+    },
+    "mechanistic": {
+      "utility": 0.7919741030092593,
+      "brier": 0.18720855588273674,
+      "selected_effect": 0.015728642739426105,
+      "per_world": {
+        "independent": 0.8345355902777778,
+        "strong": 0.8213541666666667,
+        "weak": 0.7664236111111115,
+        "signed": 0.8026736111111111,
+        "stale": 0.7642144097222223,
+        "shift": 0.7626432291666667
+      }
+    },
+    "shuffled": {
+      "utility": 0.7914337384259259,
+      "brier": 0.18739102107124836,
+      "selected_effect": 0.013642129448880411,
+      "per_world": {
+        "independent": 0.8337890625,
+        "strong": 0.8207942708333333,
+        "weak": 0.7668142361111113,
+        "signed": 0.8018489583333335,
+        "stale": 0.7631727430555557,
+        "shift": 0.7621831597222222
+      }
+    }
+  },
+  "fits": [
+    {
+      "seed": 251,
+      "arm": "uniform",
+      "cost": {
+        "updates": 192,
+        "forwards": 1344,
+        "backwards": 576
+      },
+      "mean_selected_effect": 0.026235134356008414,
+      "evals": {
+        "independent": {
+          "utility": 0.8694444444444445,
+          "brier": 0.11534615899459966,
+          "accuracy": 0.8511284722222223,
+          "peer_effect": 0.05000560239321206,
+          "peer_action_change": 0.1753472222222223,
+          "relation": 0.4777222977883244,
+          "diagnostic": 0.8233969915394753,
+          "post_utility": 0.8806597222222218
+        },
+        "strong": {
+          "utility": 0.8335763888888891,
+          "brier": 0.14938994964910762,
+          "accuracy": 0.798611111111111,
+          "peer_effect": 0.0665431142032204,
+          "peer_action_change": 0.2213541666666667,
+          "relation": 0.6141805330365077,
+          "diagnostic": 0.8367155560094574,
+          "post_utility": 0.8417708333333332
+        },
+        "weak": {
+          "utility": 0.7411631944444448,
+          "brier": 0.23391402724171415,
+          "accuracy": 0.6319444444444446,
+          "peer_effect": 0.05155714170592779,
+          "peer_action_change": 0.12630208333333331,
+          "relation": 0.3952410630120606,
+          "diagnostic": 0.8335824433295472,
+          "post_utility": 0.7448263888888893
+        },
+        "signed": {
+          "utility": 0.8075347222222224,
+          "brier": 0.17386590067455684,
+          "accuracy": 0.7395833333333335,
+          "peer_effect": 0.05440797073572253,
+          "peer_action_change": 0.16319444444444448,
+          "relation": 0.4728652549302606,
+          "diagnostic": 0.81965731419487,
+          "post_utility": 0.8120833333333332
+        },
+        "stale": {
+          "utility": 0.7629166666666666,
+          "brier": 0.21725290935611732,
+          "accuracy": 0.6644965277777776,
+          "peer_effect": 0.05790608760823216,
+          "peer_action_change": 0.15321180555555555,
+          "relation": 0.4790907270136087,
+          "diagnostic": 0.680776695822643,
+          "post_utility": 0.7687152777777776
+        },
+        "shift": {
+          "utility": 0.7594618055555555,
+          "brier": 0.22093346910535047,
+          "accuracy": 0.6558159722222223,
+          "peer_effect": 0.05186968811897085,
+          "peer_action_change": 0.14019097222222224,
+          "relation": 0.40504091965265987,
+          "diagnostic": 0.706547266112172,
+          "post_utility": 0.726215277777778
+        }
+      }
+    },
+    {
+      "seed": 251,
+      "arm": "loss",
+      "cost": {
+        "updates": 192,
+        "forwards": 1344,
+        "backwards": 576
+      },
+      "mean_selected_effect": 0.01409658313062988,
+      "evals": {
+        "independent": {
+          "utility": 0.8421006944444445,
+          "brier": 0.12918272222589824,
+          "accuracy": 0.8428819444444445,
+          "peer_effect": 0.04958332513921435,
+          "peer_action_change": 0.1623263888888889,
+          "relation": 0.4706125282709475,
+          "diagnostic": 0.8158710829265367,
+          "post_utility": 0.8561111111111108
+        },
+        "strong": {
+          "utility": 0.824375,
+          "brier": 0.1526426503087476,
+          "accuracy": 0.8020833333333331,
+          "peer_effect": 0.06372774275090874,
+          "peer_action_change": 0.21354166666666663,
+          "relation": 0.6109489699109559,
+          "diagnostic": 0.8296737001579739,
+          "post_utility": 0.831875
+        },
+        "weak": {
+          "utility": 0.7645312500000002,
+          "brier": 0.2221712121935853,
+          "accuracy": 0.6414930555555556,
+          "peer_effect": 0.04440924192617767,
+          "peer_action_change": 0.09809027777777778,
+          "relation": 0.391908799973604,
+          "diagnostic": 0.8264520503323339,
+          "post_utility": 0.7692361111111109
+        },
+        "signed": {
+          "utility": 0.8065104166666669,
+          "brier": 0.17408678050275564,
+          "accuracy": 0.743923611111111,
+          "peer_effect": 0.05102137818782423,
+          "peer_action_change": 0.1493055555555556,
+          "relation": 0.4644235183660514,
+          "diagnostic": 0.8119774087546324,
+          "post_utility": 0.8123958333333334
+        },
+        "stale": {
+          "utility": 0.7642534722222222,
+          "brier": 0.21778644891659504,
+          "accuracy": 0.6506076388888886,
+          "peer_effect": 0.051977703197467966,
+          "peer_action_change": 0.1228298611111111,
+          "relation": 0.4702169121355164,
+          "diagnostic": 0.6688794432811433,
+          "post_utility": 0.7679513888888888
+        },
+        "shift": {
+          "utility": 0.7636805555555554,
+          "brier": 0.2184415053264934,
+          "accuracy": 0.6484375000000003,
+          "peer_effect": 0.04639413076199575,
+          "peer_action_change": 0.10677083333333331,
+          "relation": 0.398369511888907,
+          "diagnostic": 0.695783735099711,
+          "post_utility": 0.7500000000000001
+        }
+      }
+    },
+    {
+      "seed": 251,
+      "arm": "mechanistic",
+      "cost": {
+        "updates": 192,
+        "forwards": 1344,
+        "backwards": 576
+      },
+      "mean_selected_effect": 0.01586537841750944,
+      "evals": {
+        "independent": {
+          "utility": 0.8423958333333333,
+          "brier": 0.12946554211426745,
+          "accuracy": 0.8428819444444446,
+          "peer_effect": 0.05087560016099446,
+          "peer_action_change": 0.16927083333333326,
+          "relation": 0.47462213929160085,
+          "diagnostic": 0.816568762542797,
+          "post_utility": 0.8561111111111108
+        },
+        "strong": {
+          "utility": 0.8248958333333333,
+          "brier": 0.15247609113388352,
+          "accuracy": 0.802517361111111,
+          "peer_effect": 0.06567573439072258,
+          "peer_action_change": 0.21657986111111108,
+          "relation": 0.62221430883024,
+          "diagnostic": 0.8302750110354911,
+          "post_utility": 0.8316666666666667
+        },
+        "weak": {
+          "utility": 0.7636805555555558,
+          "brier": 0.22221589334244732,
+          "accuracy": 0.6406249999999999,
+          "peer_effect": 0.04606091929683099,
+          "peer_action_change": 0.10286458333333331,
+          "relation": 0.40002709822417176,
+          "diagnostic": 0.8270589841607953,
+          "post_utility": 0.7692708333333331
+        },
+        "signed": {
+          "utility": 0.8058506944444446,
+          "brier": 0.1744450930524141,
+          "accuracy": 0.7447916666666666,
+          "peer_effect": 0.05222431496359337,
+          "peer_action_change": 0.1506076388888889,
+          "relation": 0.466619388391845,
+          "diagnostic": 0.8127296153907902,
+          "post_utility": 0.8117361111111112
+        },
+        "stale": {
+          "utility": 0.7634722222222222,
+          "brier": 0.21752695435674682,
+          "accuracy": 0.6519097222222222,
+          "peer_effect": 0.05370058270798142,
+          "peer_action_change": 0.12586805555555558,
+          "relation": 0.4719371661641696,
+          "diagnostic": 0.6708305285867401,
+          "post_utility": 0.7665972222222223
+        },
+        "shift": {
+          "utility": 0.7634722222222224,
+          "brier": 0.21874434144039126,
+          "accuracy": 0.6467013888888892,
+          "peer_effect": 0.047836928664848725,
+          "peer_action_change": 0.10807291666666664,
+          "relation": 0.4017236649545033,
+          "diagnostic": 0.6974443862413313,
+          "post_utility": 0.7495833333333334
+        }
+      }
+    },
+    {
+      "seed": 251,
+      "arm": "shuffled",
+      "cost": {
+        "updates": 192,
+        "forwards": 1344,
+        "backwards": 576
+      },
+      "mean_selected_effect": 0.014184599705438214,
+      "evals": {
+        "independent": {
+          "utility": 0.8420833333333334,
+          "brier": 0.12904310297719293,
+          "accuracy": 0.844184027777778,
+          "peer_effect": 0.04838406549533127,
+          "peer_action_change": 0.16145833333333334,
+          "relation": 0.46699451286297644,
+          "diagnostic": 0.8190837124325189,
+          "post_utility": 0.8554513888888886
+        },
+        "strong": {
+          "utility": 0.8243750000000002,
+          "brier": 0.15289457397316134,
+          "accuracy": 0.8012152777777777,
+          "peer_effect": 0.06294487073458571,
+          "peer_action_change": 0.20789930555555555,
+          "relation": 0.6152194722495404,
+          "diagnostic": 0.8327103015783046,
+          "post_utility": 0.8314583333333334
+        },
+        "weak": {
+          "utility": 0.7648784722222225,
+          "brier": 0.22248402282882504,
+          "accuracy": 0.640625,
+          "peer_effect": 0.04407479286054583,
+          "peer_action_change": 0.09939236111111112,
+          "relation": 0.3944128203766584,
+          "diagnostic": 0.8294871991242095,
+          "post_utility": 0.7701388888888888
+        },
+        "signed": {
+          "utility": 0.8051041666666668,
+          "brier": 0.1746443767365522,
+          "accuracy": 0.7417534722222223,
+          "peer_effect": 0.04971040554683797,
+          "peer_action_change": 0.14453124999999997,
+          "relation": 0.45862147490918986,
+          "diagnostic": 0.8152826318379972,
+          "post_utility": 0.811076388888889
+        },
+        "stale": {
+          "utility": 0.7633854166666668,
+          "brier": 0.21769163606554365,
+          "accuracy": 0.6519097222222221,
+          "peer_effect": 0.05064286301827171,
+          "peer_action_change": 0.11762152777777779,
+          "relation": 0.46361317288971926,
+          "diagnostic": 0.674270340534716,
+          "post_utility": 0.7655555555555554
+        },
+        "shift": {
+          "utility": 0.7635763888888888,
+          "brier": 0.21836578129897954,
+          "accuracy": 0.6501736111111115,
+          "peer_effect": 0.04538722804939713,
+          "peer_action_change": 0.10546874999999996,
+          "relation": 0.39480196257338385,
+          "diagnostic": 0.7006382224366905,
+          "post_utility": 0.75
+        }
+      }
+    },
+    {
+      "seed": 257,
+      "arm": "uniform",
+      "cost": {
+        "updates": 192,
+        "forwards": 1344,
+        "backwards": 576
+      },
+      "mean_selected_effect": 0.022046231775583635,
+      "evals": {
+        "independent": {
+          "utility": 0.8617881944444452,
+          "brier": 0.12119997047833114,
+          "accuracy": 0.845920138888889,
+          "peer_effect": 0.05270091672597949,
+          "peer_action_change": 0.19835069444444453,
+          "relation": 0.5403109170272856,
+          "diagnostic": 0.8421869712817686,
+          "post_utility": 0.8719444444444441
+        },
+        "strong": {
+          "utility": 0.8356597222222226,
+          "brier": 0.14966458381056083,
+          "accuracy": 0.7968750000000001,
+          "peer_effect": 0.06723155908692495,
+          "peer_action_change": 0.21875000000000003,
+          "relation": 0.6592471926124176,
+          "diagnostic": 0.8549238216277645,
+          "post_utility": 0.8434722222222218
+        },
+        "weak": {
+          "utility": 0.753090277777778,
+          "brier": 0.22553870816035845,
+          "accuracy": 0.6471354166666665,
+          "peer_effect": 0.04980286751251426,
+          "peer_action_change": 0.1271701388888889,
+          "relation": 0.43607854252155726,
+          "diagnostic": 0.8518231024199591,
+          "post_utility": 0.758020833333333
+        },
+        "signed": {
+          "utility": 0.8146180555555557,
+          "brier": 0.17165638479756862,
+          "accuracy": 0.7413194444444446,
+          "peer_effect": 0.058768337119552705,
+          "peer_action_change": 0.18663194444444442,
+          "relation": 0.5404991018305411,
+          "diagnostic": 0.8386065284905612,
+          "post_utility": 0.8193055555555557
+        },
+        "stale": {
+          "utility": 0.7552777777777778,
+          "brier": 0.22075275743007683,
+          "accuracy": 0.6614583333333334,
+          "peer_effect": 0.061423524596533996,
+          "peer_action_change": 0.16536458333333334,
+          "relation": 0.5506559880982168,
+          "diagnostic": 0.7047325992944383,
+          "post_utility": 0.7590972222222224
+        },
+        "shift": {
+          "utility": 0.7596180555555558,
+          "brier": 0.2190669974567989,
+          "accuracy": 0.6614583333333333,
+          "peer_effect": 0.054537828409378625,
+          "peer_action_change": 0.14843750000000003,
+          "relation": 0.46424863757955515,
+          "diagnostic": 0.729003425392166,
+          "post_utility": 0.7350694444444449
+        }
+      }
+    },
+    {
+      "seed": 257,
+      "arm": "loss",
+      "cost": {
+        "updates": 192,
+        "forwards": 1344,
+        "backwards": 576
+      },
+      "mean_selected_effect": 0.01334601006299098,
+      "evals": {
+        "independent": {
+          "utility": 0.8276909722222223,
+          "brier": 0.13882000631188632,
+          "accuracy": 0.8355034722222227,
+          "peer_effect": 0.04678110982381536,
+          "peer_action_change": 0.14453125000000003,
+          "relation": 0.528959070314317,
+          "diagnostic": 0.8407228985998675,
+          "post_utility": 0.8411458333333335
+        },
+        "strong": {
+          "utility": 0.8172916666666666,
+          "brier": 0.15680935433751703,
+          "accuracy": 0.799045138888889,
+          "peer_effect": 0.0580259311182539,
+          "peer_action_change": 0.17013888888888895,
+          "relation": 0.6492556063951249,
+          "diagnostic": 0.8534010937039104,
+          "post_utility": 0.8248958333333332
+        },
+        "weak": {
+          "utility": 0.7685937500000003,
+          "brier": 0.21832854217803233,
+          "accuracy": 0.6510416666666664,
+          "peer_effect": 0.03804562210442924,
+          "peer_action_change": 0.0720486111111111,
+          "relation": 0.42703274462401514,
+          "diagnostic": 0.8502048007037039,
+          "post_utility": 0.7745833333333331
+        },
+        "signed": {
+          "utility": 0.7997222222222223,
+          "brier": 0.17647625164825728,
+          "accuracy": 0.7400173611111112,
+          "peer_effect": 0.04849979505064494,
+          "peer_action_change": 0.12022569444444449,
+          "relation": 0.5286125916135973,
+          "diagnostic": 0.8373175202634867,
+          "post_utility": 0.808958333333333
+        },
+        "stale": {
+          "utility": 0.7650520833333335,
+          "brier": 0.22299135969357797,
+          "accuracy": 0.6380208333333334,
+          "peer_effect": 0.04641037052596859,
+          "peer_action_change": 0.1002604166666667,
+          "relation": 0.5383300342023545,
+          "diagnostic": 0.707070713718185,
+          "post_utility": 0.767048611111111
+        },
+        "shift": {
+          "utility": 0.7645659722222226,
+          "brier": 0.219153594743815,
+          "accuracy": 0.6480034722222222,
+          "peer_effect": 0.041245863173813055,
+          "peer_action_change": 0.09461805555555554,
+          "relation": 0.4534149311578195,
+          "diagnostic": 0.730726604683785,
+          "post_utility": 0.7475694444444444
+        }
+      }
+    },
+    {
+      "seed": 257,
+      "arm": "mechanistic",
+      "cost": {
+        "updates": 192,
+        "forwards": 1344,
+        "backwards": 576
+      },
+      "mean_selected_effect": 0.01579051469956183,
+      "evals": {
+        "independent": {
+          "utility": 0.8270833333333335,
+          "brier": 0.13879098199636022,
+          "accuracy": 0.8363715277777781,
+          "peer_effect": 0.04900458983461694,
+          "peer_action_change": 0.15711805555555555,
+          "relation": 0.5345063034576375,
+          "diagnostic": 0.8316410389089334,
+          "post_utility": 0.8404166666666666
+        },
+        "strong": {
+          "utility": 0.8172916666666664,
+          "brier": 0.15676598953539675,
+          "accuracy": 0.7981770833333336,
+          "peer_effect": 0.061168892805992574,
+          "peer_action_change": 0.19140625,
+          "relation": 0.6578392587622811,
+          "diagnostic": 0.844933601588325,
+          "post_utility": 0.8247569444444444
+        },
+        "weak": {
+          "utility": 0.769652777777778,
+          "brier": 0.21888655782375221,
+          "accuracy": 0.6480034722222218,
+          "peer_effect": 0.040072476706219155,
+          "peer_action_change": 0.07638888888888891,
+          "relation": 0.4336503292954179,
+          "diagnostic": 0.8417502963703689,
+          "post_utility": 0.7767708333333334
+        },
+        "signed": {
+          "utility": 0.8001215277777778,
+          "brier": 0.17680012501583822,
+          "accuracy": 0.7382812500000001,
+          "peer_effect": 0.05086412628885741,
+          "peer_action_change": 0.13151041666666666,
+          "relation": 0.5335433193245988,
+          "diagnostic": 0.8278869089111321,
+          "post_utility": 0.809583333333333
+        },
+        "stale": {
+          "utility": 0.7664236111111115,
+          "brier": 0.22147778854438838,
+          "accuracy": 0.6423611111111113,
+          "peer_effect": 0.04845385870651122,
+          "peer_action_change": 0.109375,
+          "relation": 0.5431764326370284,
+          "diagnostic": 0.6888483112901457,
+          "post_utility": 0.7676736111111109
+        },
+        "shift": {
+          "utility": 0.7665798611111114,
+          "brier": 0.217462941380703,
+          "accuracy": 0.6532118055555557,
+          "peer_effect": 0.04343243436096821,
+          "peer_action_change": 0.11024305555555557,
+          "relation": 0.4583800180652415,
+          "diagnostic": 0.7144945119390137,
+          "post_utility": 0.749861111111111
+        }
+      }
+    },
+    {
+      "seed": 257,
+      "arm": "shuffled",
+      "cost": {
+        "updates": 192,
+        "forwards": 1344,
+        "backwards": 576
+      },
+      "mean_selected_effect": 0.013405368146724684,
+      "evals": {
+        "independent": {
+          "utility": 0.8263368055555556,
+          "brier": 0.13946848448873322,
+          "accuracy": 0.8350694444444448,
+          "peer_effect": 0.04762547824528134,
+          "peer_action_change": 0.1501736111111111,
+          "relation": 0.531878660867327,
+          "diagnostic": 0.8340248774626623,
+          "post_utility": 0.8396875000000001
+        },
+        "strong": {
+          "utility": 0.8167881944444443,
+          "brier": 0.15615452447722658,
+          "accuracy": 0.7964409722222224,
+          "peer_effect": 0.05998069210572981,
+          "peer_action_change": 0.17664930555555555,
+          "relation": 0.6666998087338092,
+          "diagnostic": 0.8471753601147437,
+          "post_utility": 0.8243055555555555
+        },
+        "weak": {
+          "utility": 0.7684548611111112,
+          "brier": 0.21811204308207952,
+          "accuracy": 0.6510416666666662,
+          "peer_effect": 0.03950464732657142,
+          "peer_action_change": 0.07638888888888888,
+          "relation": 0.4390410619881335,
+          "diagnostic": 0.8440047709299975,
+          "post_utility": 0.7744791666666665
+        },
+        "signed": {
+          "utility": 0.800434027777778,
+          "brier": 0.17668083250282773,
+          "accuracy": 0.7391493055555555,
+          "peer_effect": 0.048797218135601735,
+          "peer_action_change": 0.12543402777777776,
+          "relation": 0.5283546251293947,
+          "diagnostic": 0.8303303456193033,
+          "post_utility": 0.8107638888888887
+        },
+        "stale": {
+          "utility": 0.7644618055555558,
+          "brier": 0.22195116499090986,
+          "accuracy": 0.6414930555555555,
+          "peer_effect": 0.04711677518094809,
+          "peer_action_change": 0.0959201388888889,
+          "relation": 0.5366823022481302,
+          "diagnostic": 0.6928180070001964,
+          "post_utility": 0.7664583333333331
+        },
+        "shift": {
+          "utility": 0.7633680555555556,
+          "brier": 0.21951159523706368,
+          "accuracy": 0.6475694444444444,
+          "peer_effect": 0.042270346577547115,
+          "peer_action_change": 0.0946180555555556,
+          "relation": 0.45508334722950106,
+          "diagnostic": 0.7180720741960255,
+          "post_utility": 0.7476736111111112
+        }
+      }
+    },
+    {
+      "seed": 263,
+      "arm": "uniform",
+      "cost": {
+        "updates": 192,
+        "forwards": 1344,
+        "backwards": 576
+      },
+      "mean_selected_effect": 0.02597092189548306,
+      "evals": {
+        "independent": {
+          "utility": 0.8561284722222225,
+          "brier": 0.12375301094443775,
+          "accuracy": 0.8424479166666666,
+          "peer_effect": 0.05335485559989684,
+          "peer_action_change": 0.20269097222222218,
+          "relation": 0.4892290250810993,
+          "diagnostic": 0.8588267318889806,
+          "post_utility": 0.867534722222222
+        },
+        "strong": {
+          "utility": 0.8333854166666671,
+          "brier": 0.14926578964612916,
+          "accuracy": 0.7973090277777778,
+          "peer_effect": 0.0695212325468356,
+          "peer_action_change": 0.2560763888888888,
+          "relation": 0.617166169035798,
+          "diagnostic": 0.8703140773639845,
+          "post_utility": 0.8378472222222221
+        },
+        "weak": {
+          "utility": 0.7575347222222222,
+          "brier": 0.22550128411278206,
+          "accuracy": 0.6406249999999999,
+          "peer_effect": 0.050149882700915784,
+          "peer_action_change": 0.12890624999999997,
+          "relation": 0.39883441204218606,
+          "diagnostic": 0.8677016509483281,
+          "post_utility": 0.7685763888888887
+        },
+        "signed": {
+          "utility": 0.812517361111111,
+          "brier": 0.171936527930542,
+          "accuracy": 0.7356770833333336,
+          "peer_effect": 0.058429670641254434,
+          "peer_action_change": 0.1792534722222223,
+          "relation": 0.4865033630829753,
+          "diagnostic": 0.855345075187009,
+          "post_utility": 0.8165277777777774
+        },
+        "stale": {
+          "utility": 0.7602083333333333,
+          "brier": 0.21503104469978016,
+          "accuracy": 0.6631944444444442,
+          "peer_effect": 0.05717987211120781,
+          "peer_action_change": 0.1540798611111111,
+          "relation": 0.49401688926963533,
+          "diagnostic": 0.7281445715919972,
+          "post_utility": 0.765520833333333
+        },
+        "shift": {
+          "utility": 0.7592881944444446,
+          "brier": 0.21948745615762053,
+          "accuracy": 0.6493055555555555,
+          "peer_effect": 0.051535992126682056,
+          "peer_action_change": 0.14843749999999997,
+          "relation": 0.41593421767432587,
+          "diagnostic": 0.7504825534889233,
+          "post_utility": 0.7362500000000004
+        }
+      }
+    },
+    {
+      "seed": 263,
+      "arm": "loss",
+      "cost": {
+        "updates": 192,
+        "forwards": 1344,
+        "backwards": 576
+      },
+      "mean_selected_effect": 0.014036747654922374,
+      "evals": {
+        "independent": {
+          "utility": 0.8238020833333332,
+          "brier": 0.139734310789305,
+          "accuracy": 0.8420138888888888,
+          "peer_effect": 0.04116630856927163,
+          "peer_action_change": 0.12152777777777785,
+          "relation": 0.47252977562830006,
+          "diagnostic": 0.8534189579387195,
+          "post_utility": 0.8356944444444445
+        },
+        "strong": {
+          "utility": 0.8161284722222222,
+          "brier": 0.15760184152747347,
+          "accuracy": 0.7981770833333331,
+          "peer_effect": 0.054844808095866816,
+          "peer_action_change": 0.1584201388888889,
+          "relation": 0.6119537570933885,
+          "diagnostic": 0.8651921645246577,
+          "post_utility": 0.821388888888889
+        },
+        "weak": {
+          "utility": 0.7707638888888892,
+          "brier": 0.21933328723111142,
+          "accuracy": 0.6501736111111109,
+          "peer_effect": 0.03701009154920488,
+          "peer_action_change": 0.05468749999999999,
+          "relation": 0.3926811001880723,
+          "diagnostic": 0.8625748740171771,
+          "post_utility": 0.7778472222222218
+        },
+        "signed": {
+          "utility": 0.7992534722222224,
+          "brier": 0.17694481432895812,
+          "accuracy": 0.738715277777778,
+          "peer_effect": 0.04340542132369871,
+          "peer_action_change": 0.09982638888888888,
+          "relation": 0.46652842193963445,
+          "diagnostic": 0.8498059665234488,
+          "post_utility": 0.8024305555555552
+        },
+        "stale": {
+          "utility": 0.7626736111111114,
+          "brier": 0.2204100395535061,
+          "accuracy": 0.6558159722222221,
+          "peer_effect": 0.04231142379571302,
+          "peer_action_change": 0.06597222222222222,
+          "relation": 0.47256482467059446,
+          "diagnostic": 0.7189030017043273,
+          "post_utility": 0.7648263888888885
+        },
+        "shift": {
+          "utility": 0.7637499999999996,
+          "brier": 0.21871551132927589,
+          "accuracy": 0.6519097222222222,
+          "peer_effect": 0.0381193173381414,
+          "peer_action_change": 0.06467013888888888,
+          "relation": 0.40011563008109247,
+          "diagnostic": 0.7420814384487556,
+          "post_utility": 0.7495486111111113
+        }
+      }
+    },
+    {
+      "seed": 263,
+      "arm": "mechanistic",
+      "cost": {
+        "updates": 192,
+        "forwards": 1344,
+        "backwards": 576
+      },
+      "mean_selected_effect": 0.015598463743037035,
+      "evals": {
+        "independent": {
+          "utility": 0.8236631944444445,
+          "brier": 0.13999010792288313,
+          "accuracy": 0.8424479166666666,
+          "peer_effect": 0.04223416039682451,
+          "peer_action_change": 0.1276041666666668,
+          "relation": 0.4773741487942859,
+          "diagnostic": 0.8543152545313343,
+          "post_utility": 0.8352430555555553
+        },
+        "strong": {
+          "utility": 0.8172569444444445,
+          "brier": 0.15737239367120015,
+          "accuracy": 0.7955729166666665,
+          "peer_effect": 0.0562982247904699,
+          "peer_action_change": 0.16579861111111108,
+          "relation": 0.6205974399168072,
+          "diagnostic": 0.8660360679275629,
+          "post_utility": 0.8228472222222223
+        },
+        "weak": {
+          "utility": 0.7707465277777782,
+          "brier": 0.2194860480661511,
+          "accuracy": 0.6453993055555552,
+          "peer_effect": 0.03827945996585389,
+          "peer_action_change": 0.05902777777777778,
+          "relation": 0.399124694993056,
+          "diagnostic": 0.8634018887735957,
+          "post_utility": 0.7776041666666664
+        },
+        "signed": {
+          "utility": 0.7994618055555557,
+          "brier": 0.17720553431957153,
+          "accuracy": 0.7369791666666666,
+          "peer_effect": 0.04439332008722665,
+          "peer_action_change": 0.10156250000000001,
+          "relation": 0.47051988729860206,
+          "diagnostic": 0.8507489880079695,
+          "post_utility": 0.802222222222222
+        },
+        "stale": {
+          "utility": 0.7636111111111111,
+          "brier": 0.22082747087562224,
+          "accuracy": 0.6545138888888888,
+          "peer_effect": 0.0436123284280056,
+          "peer_action_change": 0.07204861111111112,
+          "relation": 0.4763912358590292,
+          "diagnostic": 0.7209481503773562,
+          "post_utility": 0.7654513888888888
+        },
+        "shift": {
+          "utility": 0.7632812499999995,
+          "brier": 0.21860952591405677,
+          "accuracy": 0.6519097222222223,
+          "peer_effect": 0.03929837186571722,
+          "peer_action_change": 0.06944444444444446,
+          "relation": 0.40436695942026096,
+          "diagnostic": 0.7438958858250647,
+          "post_utility": 0.747777777777778
+        }
+      }
+    },
+    {
+      "seed": 263,
+      "arm": "shuffled",
+      "cost": {
+        "updates": 192,
+        "forwards": 1344,
+        "backwards": 576
+      },
+      "mean_selected_effect": 0.013944029224707053,
+      "evals": {
+        "independent": {
+          "utility": 0.8234374999999999,
+          "brier": 0.13950502251304361,
+          "accuracy": 0.8428819444444443,
+          "peer_effect": 0.04039488461112364,
+          "peer_action_change": 0.12369791666666678,
+          "relation": 0.47006990079701255,
+          "diagnostic": 0.8543935289086059,
+          "post_utility": 0.8339236111111111
+        },
+        "strong": {
+          "utility": 0.8152777777777777,
+          "brier": 0.15836608997715035,
+          "accuracy": 0.7929687499999999,
+          "peer_effect": 0.05351740054675514,
+          "peer_action_change": 0.15842013888888898,
+          "relation": 0.6021749738510547,
+          "diagnostic": 0.8660473899794646,
+          "post_utility": 0.821423611111111
+        },
+        "weak": {
+          "utility": 0.7710763888888893,
+          "brier": 0.2199120801730912,
+          "accuracy": 0.6467013888888887,
+          "peer_effect": 0.035968205091757396,
+          "peer_action_change": 0.057725694444444454,
+          "relation": 0.3859120218500116,
+          "diagnostic": 0.8634511592905615,
+          "post_utility": 0.7789236111111107
+        },
+        "signed": {
+          "utility": 0.7978298611111114,
+          "brier": 0.17719906351086065,
+          "accuracy": 0.7361111111111112,
+          "peer_effect": 0.0427680603756046,
+          "peer_action_change": 0.0993923611111111,
+          "relation": 0.46573886935490266,
+          "diagnostic": 0.8508286311129453,
+          "post_utility": 0.8009027777777776
+        },
+        "stale": {
+          "utility": 0.7623090277777779,
+          "brier": 0.2207212166438063,
+          "accuracy": 0.6519097222222222,
+          "peer_effect": 0.04174754177062289,
+          "peer_action_change": 0.06987847222222222,
+          "relation": 0.4723571698420843,
+          "diagnostic": 0.7213068319763566,
+          "post_utility": 0.7634722222222218
+        },
+        "shift": {
+          "utility": 0.7642708333333329,
+          "brier": 0.21802766805369753,
+          "accuracy": 0.6501736111111112,
+          "peer_effect": 0.03741117129620505,
+          "peer_action_change": 0.06597222222222222,
+          "relation": 0.39815464643639803,
+          "diagnostic": 0.7441791959070808,
+          "post_utility": 0.7503819444444445
+        }
+      }
+    },
+    {
+      "seed": 269,
+      "arm": "uniform",
+      "cost": {
+        "updates": 192,
+        "forwards": 1344,
+        "backwards": 576
+      },
+      "mean_selected_effect": 0.022439572773406847,
+      "evals": {
+        "independent": {
+          "utility": 0.8656597222222228,
+          "brier": 0.11828630373532302,
+          "accuracy": 0.845920138888889,
+          "peer_effect": 0.047533425891474614,
+          "peer_action_change": 0.171875,
+          "relation": 0.4653612898561766,
+          "diagnostic": 0.8391960415328077,
+          "post_utility": 0.8779166666666666
+        },
+        "strong": {
+          "utility": 0.8307465277777782,
+          "brier": 0.151117467776093,
+          "accuracy": 0.7916666666666662,
+          "peer_effect": 0.062384025496221795,
+          "peer_action_change": 0.22222222222222224,
+          "relation": 0.5621524866383608,
+          "diagnostic": 0.8520825945518965,
+          "post_utility": 0.8372916666666669
+        },
+        "weak": {
+          "utility": 0.7514409722222223,
+          "brier": 0.22703592959364552,
+          "accuracy": 0.642361111111111,
+          "peer_effect": 0.045326839774454265,
+          "peer_action_change": 0.1080729166666667,
+          "relation": 0.36301454656715887,
+          "diagnostic": 0.8491141061313935,
+          "post_utility": 0.7589236111111113
+        },
+        "signed": {
+          "utility": 0.8113368055555553,
+          "brier": 0.17190756417654085,
+          "accuracy": 0.7352430555555557,
+          "peer_effect": 0.05366740178128122,
+          "peer_action_change": 0.16145833333333334,
+          "relation": 0.4691513642765597,
+          "diagnostic": 0.8353778030938068,
+          "post_utility": 0.8171875000000001
+        },
+        "stale": {
+          "utility": 0.7582465277777776,
+          "brier": 0.2173871896748409,
+          "accuracy": 0.6644965277777778,
+          "peer_effect": 0.05607752229172753,
+          "peer_action_change": 0.1475694444444445,
+          "relation": 0.47807503164133197,
+          "diagnostic": 0.6967534769656057,
+          "post_utility": 0.7623958333333333
+        },
+        "shift": {
+          "utility": 0.7593055555555556,
+          "brier": 0.21981394122402256,
+          "accuracy": 0.6614583333333335,
+          "peer_effect": 0.048120602580327326,
+          "peer_action_change": 0.1345486111111111,
+          "relation": 0.3970040524039347,
+          "diagnostic": 0.7220445382950772,
+          "post_utility": 0.7288888888888887
+        }
+      }
+    },
+    {
+      "seed": 269,
+      "arm": "loss",
+      "cost": {
+        "updates": 192,
+        "forwards": 1344,
+        "backwards": 576
+      },
+      "mean_selected_effect": 0.013027119975461757,
+      "evals": {
+        "independent": {
+          "utility": 0.844079861111111,
+          "brier": 0.12854048232007328,
+          "accuracy": 0.842013888888889,
+          "peer_effect": 0.04296586791353956,
+          "peer_action_change": 0.14887152777777776,
+          "relation": 0.4595845420494495,
+          "diagnostic": 0.8500405693559192,
+          "post_utility": 0.8565625000000002
+        },
+        "strong": {
+          "utility": 0.8265625000000001,
+          "brier": 0.1523414431512728,
+          "accuracy": 0.7938368055555559,
+          "peer_effect": 0.058174017060784095,
+          "peer_action_change": 0.20225694444444442,
+          "relation": 0.5995125001490981,
+          "diagnostic": 0.861866504465338,
+          "post_utility": 0.8326041666666667
+        },
+        "weak": {
+          "utility": 0.7628472222222223,
+          "brier": 0.22189248900687228,
+          "accuracy": 0.6384548611111108,
+          "peer_effect": 0.0407494374047313,
+          "peer_action_change": 0.0954861111111111,
+          "relation": 0.3830085918498469,
+          "diagnostic": 0.8590159525005056,
+          "post_utility": 0.7718055555555554
+        },
+        "signed": {
+          "utility": 0.804114583333333,
+          "brier": 0.17353668685079635,
+          "accuracy": 0.7395833333333331,
+          "peer_effect": 0.04539009736626981,
+          "peer_action_change": 0.12630208333333331,
+          "relation": 0.4531982934001768,
+          "diagnostic": 0.8467113971893925,
+          "post_utility": 0.8066666666666666
+        },
+        "stale": {
+          "utility": 0.762934027777778,
+          "brier": 0.21870952323918758,
+          "accuracy": 0.6506076388888884,
+          "peer_effect": 0.04688496776110399,
+          "peer_action_change": 0.11675347222222221,
+          "relation": 0.4586030573792286,
+          "diagnostic": 0.7214172605683996,
+          "post_utility": 0.7688541666666663
+        },
+        "shift": {
+          "utility": 0.7571527777777778,
+          "brier": 0.22107498700080738,
+          "accuracy": 0.6432291666666666,
+          "peer_effect": 0.04191320078407121,
+          "peer_action_change": 0.10546874999999996,
+          "relation": 0.38841319389150947,
+          "diagnostic": 0.7437923656136657,
+          "post_utility": 0.7333333333333334
+        }
+      }
+    },
+    {
+      "seed": 269,
+      "arm": "mechanistic",
+      "cost": {
+        "updates": 192,
+        "forwards": 1344,
+        "backwards": 576
+      },
+      "mean_selected_effect": 0.015660214097596117,
+      "evals": {
+        "independent": {
+          "utility": 0.8449999999999998,
+          "brier": 0.12830320339613935,
+          "accuracy": 0.8407118055555555,
+          "peer_effect": 0.04534891064050466,
+          "peer_action_change": 0.15842013888888887,
+          "relation": 0.46789121182010524,
+          "diagnostic": 0.8450105404167837,
+          "post_utility": 0.8567708333333335
+        },
+        "strong": {
+          "utility": 0.8259722222222224,
+          "brier": 0.15224696758496292,
+          "accuracy": 0.7942708333333336,
+          "peer_effect": 0.06029626355968351,
+          "peer_action_change": 0.20963541666666666,
+          "relation": 0.6009607377119489,
+          "diagnostic": 0.857218148196659,
+          "post_utility": 0.8314583333333334
+        },
+        "weak": {
+          "utility": 0.7616145833333338,
+          "brier": 0.22219489041511023,
+          "accuracy": 0.6384548611111109,
+          "peer_effect": 0.042490264911845106,
+          "peer_action_change": 0.1011284722222222,
+          "relation": 0.38505738026982145,
+          "diagnostic": 0.8543730912492147,
+          "post_utility": 0.7693402777777775
+        },
+        "signed": {
+          "utility": 0.8052604166666666,
+          "brier": 0.17332019640260002,
+          "accuracy": 0.7365451388888888,
+          "peer_effect": 0.04824461646490157,
+          "peer_action_change": 0.1384548611111111,
+          "relation": 0.4634436287368455,
+          "diagnostic": 0.8414627405154042,
+          "post_utility": 0.8085763888888887
+        },
+        "stale": {
+          "utility": 0.7633506944444446,
+          "brier": 0.2177135916092864,
+          "accuracy": 0.6553819444444439,
+          "peer_effect": 0.049710768863391507,
+          "peer_action_change": 0.12109375,
+          "relation": 0.46973942339813207,
+          "diagnostic": 0.7102139159757459,
+          "post_utility": 0.7686458333333329
+        },
+        "shift": {
+          "utility": 0.7572395833333333,
+          "brier": 0.22067711127150938,
+          "accuracy": 0.6440972222222222,
+          "peer_effect": 0.04422481411988438,
+          "peer_action_change": 0.11067708333333331,
+          "relation": 0.39619146035405395,
+          "diagnostic": 0.7337720679505023,
+          "post_utility": 0.7330902777777779
+        }
+      }
+    },
+    {
+      "seed": 269,
+      "arm": "shuffled",
+      "cost": {
+        "updates": 192,
+        "forwards": 1344,
+        "backwards": 576
+      },
+      "mean_selected_effect": 0.013034520718651693,
+      "evals": {
+        "independent": {
+          "utility": 0.843298611111111,
+          "brier": 0.1288344597387035,
+          "accuracy": 0.8428819444444442,
+          "peer_effect": 0.0434024634950805,
+          "peer_action_change": 0.13932291666666669,
+          "relation": 0.46178358797660435,
+          "diagnostic": 0.8494965173307975,
+          "post_utility": 0.8564583333333333
+        },
+        "strong": {
+          "utility": 0.8267361111111112,
+          "brier": 0.15264721204379686,
+          "accuracy": 0.7947048611111115,
+          "peer_effect": 0.058126963747263505,
+          "peer_action_change": 0.19921874999999992,
+          "relation": 0.595555634418426,
+          "diagnostic": 0.8613178412051412,
+          "post_utility": 0.8326736111111113
+        },
+        "weak": {
+          "utility": 0.7628472222222223,
+          "brier": 0.22157858293293867,
+          "accuracy": 0.6414930555555555,
+          "peer_effect": 0.040493044905093915,
+          "peer_action_change": 0.09505208333333333,
+          "relation": 0.3806668777000583,
+          "diagnostic": 0.8584792753857174,
+          "post_utility": 0.770694444444444
+        },
+        "signed": {
+          "utility": 0.8040277777777777,
+          "brier": 0.17350958609714642,
+          "accuracy": 0.7369791666666666,
+          "peer_effect": 0.046069913771363,
+          "peer_action_change": 0.1302083333333333,
+          "relation": 0.45696084671611953,
+          "diagnostic": 0.8461621056774103,
+          "post_utility": 0.8062847222222221
+        },
+        "stale": {
+          "utility": 0.7625347222222225,
+          "brier": 0.2190860500860752,
+          "accuracy": 0.6519097222222219,
+          "peer_effect": 0.04735292520898224,
+          "peer_action_change": 0.11284722222222222,
+          "relation": 0.46300392968786325,
+          "diagnostic": 0.7207795177889308,
+          "post_utility": 0.7673611111111107
+        },
+        "shift": {
+          "utility": 0.7575173611111112,
+          "brier": 0.2209953352805553,
+          "accuracy": 0.6432291666666666,
+          "peer_effect": 0.042173287296395905,
+          "peer_action_change": 0.10720486111111109,
+          "relation": 0.3906246331862278,
+          "diagnostic": 0.7431756123071044,
+          "post_utility": 0.7344444444444446
+        }
+      }
+    }
+  ]
+}
