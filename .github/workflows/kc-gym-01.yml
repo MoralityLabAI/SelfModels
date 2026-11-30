@@ -1,0 +1,27 @@
+name: KC-GYM-01 exact gym smoke
+on:
+  pull_request:
+    paths:
+      - 'research/kernel_compactification/gym/**'
+      - '.github/workflows/kc-gym-01.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Reproduce reference and corruption checks
+        run: |
+          node research/kernel_compactification/gym/gym.mjs smoke /tmp/smoke.json
+          cmp /tmp/smoke.json research/kernel_compactification/gym/smoke.json
+          node research/kernel_compactification/gym/gym.mjs generate dev /tmp/dev.jsonl
+          node research/kernel_compactification/gym/gym.mjs solve /tmp/dev.jsonl /tmp/answers.jsonl
+          node research/kernel_compactification/gym/gym.mjs score /tmp/dev.jsonl /tmp/answers.jsonl /tmp/score.json
+          node -e 'const r=require("/tmp/score.json"); if(r.correct!==r.total)process.exit(1)'
+          node research/kernel_compactification/gym/gym.mjs export-train /tmp/train-sft.jsonl
