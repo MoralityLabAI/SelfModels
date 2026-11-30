@@ -513,3 +513,31 @@ Recurrent-minus-current paired utility is -.012474, -.010951, -.002036, -.018802
 ### Next objective
 
 Learn a belief over candidate transition/observation laws from permitted observations and verification failures, using separate model-fitting and decision cohorts. Compare it to the static score table and matched fixed-law models. Consider a verifier-trained action value rather than a success-probability threshold, since the value of checking depends on what continued search can achieve. Preserve the exact acceptance condition and compare all controllers under the same paid action budget. Model-based planning and candidate verification remain within a fixed simulator.
+
+## CSM-14B: Fitted latent-law beliefs and approximate value-aware verification
+
+[Executable](../../research/causal_self_model/csm14b_belief.mjs), [complete fitted-model and evaluation receipt](../../research/causal_self_model/csm14b_report.json), [CSM-14/14B arithmetic audit](../../research/causal_self_model/csm14_audit.json).
+
+The preceding search experiment leaves a difference between the calibrated ordinal threshold and the privileged correct-law planner. CSM-14B estimates a compact latent law from complete verifier-scored offline logs, while the deployed simulated actor can access only current candidate category and previously paid verification outcomes. Five stationary-family two-state HMMs and a pooled HMM are fitted by scaled forward-backward EM (32 iterations, three initializations per model). Offline family metadata partitions the fit data; hidden regime labels are never supplied. The final likelihood used to rank restarts is the score before the last M-step. State labels are canonicalized by fitted successful-emission rate, not inferred as uniquely identifiable physical regimes.
+
+This is a fresh public exploratory comparison with 640 model-fitting roots (128 per stationary family), 768 development roots, and 1,536 final roots, new law parameters and unique root IDs. The within-episode shift family is excluded from model fitting. Learned models share the same scored training tape; only the law-informed reference receives the final law and shift schedule at inference. This experiment has one fitted model bank with three training restarts per member; these restarts are not independent evaluation replications. An independent verifier gates all successful stops. No false acceptances occur under the implemented exact check; no claim about external authentication, malicious evaluators, or a general proof system follows.
+
+The policy maintains joint probabilities over law and regime. Each candidate's observable category updates the belief, and a paid unsuccessful verification updates it again. The fixed-mixture control keeps equal law masses while updating regime beliefs within each law; the posterior mixture also updates law mass. The switching mixture adds a uniform redistribution of law mass before a visit and preserves the canonical regime index. Choose switching hazard from {0,.02,.05,.10,.20,.40} on development utility. At every decision, use the posterior-weighted single-law continuation values on a 161-point belief grid. This is a QMDP-style approximation: future continuation values assume law-specific planning, so they can be optimistic about information availability. It is not an exact Bayes-adaptive POMDP solver. The known-law reference is likewise grid-approximated and its realized utility is not a finite-sample upper bound.
+
+| Policy | Net utility | Success | Mean visits | Mean checks |
+|---|---:|---:|---:|---:|
+| Verify every eligible | .448945 | .901693 | 4.505208 | 3.080078 |
+| Calibrated threshold | .534714 | .876302 | 4.979167 | 2.118490 |
+| Nominal law | .519694 | .825521 | 5.576823 | 1.822917 |
+| Fitted nominal law | .526709 | .845703 | 5.517578 | 1.894531 |
+| Pooled fitted HMM | .535677 | .878255 | 4.976563 | 2.122396 |
+| Fixed mixture | .534115 | .876953 | 4.986979 | 2.125651 |
+| Posterior mixture | .535977 | .876302 | 5.028646 | 2.097656 |
+| Switching mixture | .534919 | .877604 | 4.998047 | 2.120443 |
+| Law-informed reference | .558558 | .844401 | 4.913411 | 1.747396 |
+
+The adaptive posterior mixture improves macro utility over the threshold by .001263, the pooled fitted HMM by .000299, and the fixed mixture by .001862. The development-selected switching rate .40 slightly worsens transfer versus the static-law posterior mixture. Posterior adaptation improves the misleading-signal family (.472148 vs .426543 for the threshold) but harms weak-signal utility (.525781 vs .559219). No incremental advantage of law-adaptive recurrence over a cheap pooled model is established. The remaining gap to the law-informed reference is .022581. Independent arithmetic audit checks all per-law payoff identities, all recorded certificate outcomes, the six-law aggregates, and the four negative recurrent-minus-current paired contrasts from CSM-14.
+
+### Consequences for CSM-15
+
+Treat exact termination certificates and forecast-conditioned resource allocation as separate interfaces. The next gym should increase the value of identifying the hidden mechanism in a fixed bounded decision problem: provide a short diagnostic action whose expected information can change subsequent verification decisions, with independent verifier truth and explicitly charged cost. Compare a fitted pooled belief, a calibrated static policy, a finite-horizon active information planner, and a learned controller with equal access and measured decision compute. Test whether selective information acquisition earns its cost under unseen laws. Native BPD should enter only as a matched diagnostic candidate after this opportunity screen and core competence pass. Neither CSM-14 nor 14B establishes native transformer training, an incremental BPD signal, hardware savings, or independent confirmation.
