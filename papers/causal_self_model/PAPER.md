@@ -259,3 +259,48 @@ Worst-two exceeds no-update macro and worst-family utility on every seed. Mean a
 A mechanistic predictor should be evaluated for *incremental transfer value* after cheap gradients and loss are supplied. Local gain is nearly predictable by the first-order Taylor term when updates are small and a fixed smooth objective is used. A curator can exploit that fact and still select a poor curriculum for the actual transfer distribution. The evaluation problem therefore needs explicit law coverage, protected core capabilities, independent root custody, and cost-normalized competing baselines.
 
 For the next run, keep simple loss and uniform reinvestment as mandatory controls. Measure multi-update gains, cross-family regressions, longer-depth extrapolation, and the incremental value of native BPD effects after conditioning on gradient alignment and loss. Use a distinct externally governed confirmation set with frozen effect floors and no mid-run tuning. Current evidence remains synthetic, public, unreplicated on a pretrained SLM, and unmatched in wall-clock cost. No model promotion is justified.
+
+## CSM-06D: Finite-horizon gain, residual prediction and exact lookahead
+
+[Executable](../../research/causal_self_model/csm06d.mjs), [meta-calibration](../../research/causal_self_model/csm06d_meta.json), [aggregate and paired audit](../../research/causal_self_model/csm06d_aggregate.json). Full seed receipts: [401](../../research/causal_self_model/csm06d_seed401.json), [409](../../research/causal_self_model/csm06d_seed409.json), [419](../../research/causal_self_model/csm06d_seed419.json), [421](../../research/causal_self_model/csm06d_seed421.json).
+
+The target extends CSM-06B to four sequential norm-clipped SGD updates at step size .20, recomputing the supervised gradient at each successive checkpoint. Each candidate block has four distinct histories. A predictor estimates the residual between measured change in smooth verifier utility and summed first-order alignment at the initial checkpoint. Inputs are mean supervised loss, gradient norm, initial development alignment, forecast uncertainty and the norm coherence of the summed clipped gradients. Two extra features measure the signed loss effect and forecast displacement under direct peer-evidence removal. A shuffled-feature control preserves feature marginals. These are synthetic causal proxies, not native BPD factors.
+
+Meta-calibration uses three seeds (379,383,389), two warm checkpoints per seed and twelve blocks per checkpoint, giving 72 measured blocks containing 288 distinct candidate histories. The base learner is never mutated during a fork trial. Thirty-four measured targets are positive and 38 negative. The meta warm histories, calibration histories, selection-development histories, predictive audit, continuation candidates and final evaluation histories are distinct by exact observed-history key. The calibration and selection pools each contain four histories from each of six development laws. Fresh final-law parameters differ from both development and previous CSM-06C evaluation. The four evaluation initialization seeds are 401,409,419,421. All seeds share their fixed public evaluation cohorts (64 histories per final law); there is no concealed confirmation.
+
+The frozen continuation protocol runs twelve rounds of four candidate blocks. Every non-reinvested selector pays for all four actual candidate forks and commits only one fork in the simulation. This intentionally pads cheaper selectors, enabling a matched diagnostic comparison and an exact-development-lookahead control. Per seed and selector: 192 executed optimizer updates, 48 committed updates, 2,976 forward sequence calls, 1,440 backward sequence calls. The uniform reinvestment control uses 480 updates and 1,440 forward/backward calls each. Shared warm-up, meta-training, ranking audit and final evaluation are additional overheads. These are sequence counts, not wall-clock or FLOP matches. Exact lookahead is a local development oracle, not a transfer oracle. No actual deployment or checkpoint promotion occurs.
+
+### Prediction audit
+
+Sixteen new four-update blocks per evaluation seed (64 total), disjoint from continuation candidates. Mean of seed-level metrics:
+
+| Predictor | Gain RMSE | Pearson correlation | Pairwise order accuracy |
+|---|---:|---:|---:|
+| Summed first order | .00227249 | .80275 | .82917 |
+| Learned basic residual | .00121557 | .89143 | .79375 |
+| Learned causal residual | .00121855 | .89308 | .78958 |
+| Shuffled causal residual | .00119833 | .89494 | .79583 |
+
+A fitted residual reduces numerical error by roughly 46% relative to the first-order prediction, but does not improve ranking. Correctly attributed causal features do not add resolved predictive value over the basic or shuffled control.
+
+### Continuation and transfer
+
+| Selector | Hard transfer macro | Mean per-seed worst-law utility | Smooth transfer macro | Selection-dev smooth utility |
+|---|---:|---:|---:|---:|
+| No update | .771696 | .723027 | .739399 | .758267 |
+| Uniform | .769192 | .716797 | .738610 | .756988 |
+| Loss | .775094 | .735983 | .739860 | .756307 |
+| First-order alignment | .770017 | .711966 | .739159 | .760710 |
+| Basic residual | .771028 | .716751 | .739162 | .760102 |
+| Causal residual | .771033 | .717227 | .739239 | .759953 |
+| Shuffled residual | .768046 | .704655 | .738368 | .760758 |
+| Exact dev lookahead | .769670 | .709863 | .739052 | .761685 |
+| Uniform reinvestment | .769530 | .710781 | .738350 | .759721 |
+
+Loss selection exceeds the unchanged learner in hard transfer macro utility on all four seeds. Exact lookahead improves smooth development utility on all four seeds, yet decreases hard transfer on three; its mean smooth transfer utility also falls. The causal-minus-basic transfer differences are +.000326, 0, 0 and -.000304; two final weight vectors are exactly identical. This does not justify a mechanism-specific training claim. The ranking and cost results also do not justify replacing cheap loss selection with the expensive fork-based curator.
+
+### Next architectural hypothesis
+
+CSM-06B through 06D reveal an objective-transfer problem even with measured finite-horizon gain and multi-law development evaluation. Consider a checkpoint-local *generalization envelope*: candidate benefits must survive separate development subgroups and regression checks, with abstention/no-update available. Compare an independently calibrated lower-confidence bound, family-balanced loss and uniform reinvestment. Freeze the candidate bank and acceptance criteria before evaluation, use separate task-law and episode roots, and account for every diagnostic, verifier and training call. The candidate gain predictor must establish incremental benefit beyond ordinary gradients; native BPD measurements require a competent pinned looped core and matched physical-dose controls. An improved synthetic development score confers no permission to modify an external model or evaluator.
+
+CSM-06D remains a public synthetic development experiment using manually constructed laws, shared evaluation cohorts and full diagnostic padding. A separate Node/CI execution, native-model comparison, wall-clock matching and independent confirmation remain outstanding.
