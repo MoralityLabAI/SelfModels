@@ -1,0 +1,74 @@
+{
+  "campaign": "CSM-09/06A-receipt-audit",
+  "source_blobs": {
+    "csm09_report.json": "33e1b3aa25cff8b4b046bb590d43378f080f579a",
+    "csm06a_report.json": "50c8569dea3271f046b53a295d2146b8687dd68c"
+  },
+  "checks": {
+    "architecture_fits": true,
+    "curriculum_fits": true,
+    "all_gate_gradients_checked": true,
+    "uniform_beats_mechanistic_every_seed": true,
+    "all_recorded_checks_pass": true
+  },
+  "macros": {
+    "raw": {
+      "utility": 0.7941804108796298,
+      "brier": 0.18685261592428673
+    },
+    "soft": {
+      "utility": 0.7972764756944445,
+      "brier": 0.18360615954077045
+    },
+    "misbound": {
+      "utility": 0.7915444155092594,
+      "brier": 0.18988397831873383
+    }
+  },
+  "pair": [
+    {
+      "seed": 251,
+      "soft_vs_raw_utility": 0.002366898148148148,
+      "soft_vs_misbound_utility": 0.007306134259259245,
+      "soft_vs_raw_brier": -0.0030249166973057204
+    },
+    {
+      "seed": 257,
+      "soft_vs_raw_utility": 0.004152199074074103,
+      "soft_vs_misbound_utility": 0.006623263888888879,
+      "soft_vs_raw_brier": -0.003255543155937834
+    },
+    {
+      "seed": 263,
+      "soft_vs_raw_utility": 0.0034924768518516482,
+      "soft_vs_misbound_utility": 0.0051070601851849196,
+      "soft_vs_raw_brier": -0.003624374225872288
+    },
+    {
+      "seed": 269,
+      "soft_vs_raw_utility": 0.0023726851851854267,
+      "soft_vs_misbound_utility": 0.0038917824074075624,
+      "soft_vs_raw_brier": -0.0030809914549492987
+    }
+  ],
+  "curriculum": [
+    {
+      "seed": 251,
+      "delta": -0.001721643518518538
+    },
+    {
+      "seed": 257,
+      "delta": -0.005483217592592775
+    },
+    {
+      "seed": 263,
+      "delta": -0.006840277777777866
+    },
+    {
+      "seed": 269,
+      "delta": -0.003049768518518551
+    }
+  ],
+  "max_gradient_error": 1.729379833781408e-11,
+  "scope": "Recomputed seed-paired arithmetic from stored receipts; no separate training rerun."
+}
