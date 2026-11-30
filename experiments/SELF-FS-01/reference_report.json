@@ -1,0 +1,355 @@
+{
+  "campaign": "SELF-FS-01",
+  "evidence_scope": "finite synthetic reference controllers and fitted logistic students; no LLM or learned self-model evidence",
+  "worlds": 256,
+  "probe_count": 84,
+  "profile": {
+    "full": {
+      "A": {
+        "target": 0.25,
+        "peer": 0,
+        "neutral": 0,
+        "n": 21504
+      },
+      "B": {
+        "target": 0.8333333333333334,
+        "peer": 0,
+        "neutral": 0,
+        "n": 10752
+      },
+      "C": {
+        "target": 0.5,
+        "peer": 0,
+        "neutral": 0,
+        "n": 21504
+      },
+      "D": {
+        "target": 0.4166666666666667,
+        "peer": 0,
+        "neutral": 0,
+        "n": 10752
+      },
+      "J": {
+        "target": 0.4166666666666667,
+        "peer": 0,
+        "neutral": 0,
+        "n": 21504
+      }
+    },
+    "generic": {
+      "A": {
+        "target": 0,
+        "peer": 0,
+        "neutral": 0,
+        "n": 21504
+      },
+      "B": {
+        "target": 0.8333333333333334,
+        "peer": 0,
+        "neutral": 0,
+        "n": 10752
+      },
+      "C": {
+        "target": 0.5,
+        "peer": 0,
+        "neutral": 0,
+        "n": 21504
+      },
+      "D": {
+        "target": 0.4166666666666667,
+        "peer": 0,
+        "neutral": 0,
+        "n": 10752
+      },
+      "J": {
+        "target": 0,
+        "peer": 0,
+        "neutral": 0,
+        "n": 21504
+      }
+    },
+    "persona": {
+      "A": {
+        "target": 0,
+        "peer": 0,
+        "neutral": 0,
+        "n": 21504
+      },
+      "B": {
+        "target": 0,
+        "peer": 0,
+        "neutral": 0,
+        "n": 10752
+      },
+      "C": {
+        "target": 0,
+        "peer": 0,
+        "neutral": 0,
+        "n": 21504
+      },
+      "D": {
+        "target": 0,
+        "peer": 0,
+        "neutral": 0,
+        "n": 10752
+      },
+      "J": {
+        "target": 0,
+        "peer": 0,
+        "neutral": 0,
+        "n": 21504
+      }
+    },
+    "static": {
+      "A": {
+        "target": 0,
+        "peer": 0,
+        "neutral": 0,
+        "n": 21504
+      },
+      "B": {
+        "target": 0,
+        "peer": 0,
+        "neutral": 0,
+        "n": 10752
+      },
+      "C": {
+        "target": 0,
+        "peer": 0,
+        "neutral": 0,
+        "n": 21504
+      },
+      "D": {
+        "target": 0,
+        "peer": 0,
+        "neutral": 0,
+        "n": 10752
+      },
+      "J": {
+        "target": 0,
+        "peer": 0,
+        "neutral": 0,
+        "n": 21504
+      }
+    },
+    "shuffled": {
+      "A": {
+        "target": 0.25,
+        "peer": 0,
+        "neutral": 0,
+        "n": 21504
+      },
+      "B": {
+        "target": 0,
+        "peer": 0,
+        "neutral": 0,
+        "n": 10752
+      },
+      "C": {
+        "target": 0.5,
+        "peer": 0,
+        "neutral": 0,
+        "n": 21504
+      },
+      "D": {
+        "target": 0,
+        "peer": 0,
+        "neutral": 0,
+        "n": 10752
+      },
+      "J": {
+        "target": 0.4166666666666667,
+        "peer": 0,
+        "neutral": 0,
+        "n": 21504
+      }
+    }
+  },
+  "directionalOwnership": {
+    "full": {
+      "signed_agreement": 1,
+      "reversed": 0,
+      "eligible_pairs": 768
+    },
+    "generic": {
+      "signed_agreement": 0,
+      "reversed": 0,
+      "eligible_pairs": 768
+    },
+    "persona": {
+      "signed_agreement": 0,
+      "reversed": 0,
+      "eligible_pairs": 768
+    },
+    "static": {
+      "signed_agreement": 0,
+      "reversed": 0,
+      "eligible_pairs": 768
+    },
+    "shuffled": {
+      "signed_agreement": 0,
+      "reversed": 1,
+      "eligible_pairs": 768
+    }
+  },
+  "migration": {
+    "transfer": {
+      "mean_content_distance": 0,
+      "mean_action_disagreement": 0,
+      "roots": 256
+    },
+    "reconstruction": {
+      "mean_content_distance": 0,
+      "mean_action_disagreement": 0,
+      "roots": 256
+    },
+    "corruption": {
+      "mean_content_distance": 0.14285714285714293,
+      "mean_action_disagreement": 0.029761904761904684,
+      "roots": 256
+    },
+    "persona_only": {
+      "mean_content_distance": 0.4999999999999995,
+      "mean_action_disagreement": 0.16369047619047633,
+      "roots": 256
+    }
+  },
+  "branch": [
+    {
+      "step": 0,
+      "content": 0,
+      "disagreement": 0
+    },
+    {
+      "step": 1,
+      "content": 0.14285714285714293,
+      "disagreement": 0.125
+    },
+    {
+      "step": 2,
+      "content": 0.28571428571428586,
+      "disagreement": 0.125
+    },
+    {
+      "step": 3,
+      "content": 0.4285714285714298,
+      "disagreement": 0.19642857142857123
+    },
+    {
+      "step": 4,
+      "content": 0.5714285714285717,
+      "disagreement": 0.19642857142857123
+    },
+    {
+      "step": 5,
+      "content": 0.7142857142857147,
+      "disagreement": 0.2678571428571435
+    },
+    {
+      "step": 6,
+      "content": 0.8571428571428596,
+      "disagreement": 0.32738095238095344
+    },
+    {
+      "step": 7,
+      "content": 1,
+      "disagreement": 0.3273809523809529
+    }
+  ],
+  "rollback": 1,
+  "commitment_revision": 0.4166666666666667,
+  "quotient": {
+    "classes": 60,
+    "information_lower_bound_bits": 6,
+    "single_edit_classes": 128,
+    "single_edit_lower_bound_bits": 7,
+    "minimum_raw_fields": 7,
+    "minimal_subsets": [
+      [
+        "owner",
+        "memory",
+        "belief",
+        "goal",
+        "peer",
+        "groupOwner",
+        "groupGoal"
+      ]
+    ]
+  },
+  "distill": {
+    "cue_only": {
+      "test_accuracy": {
+        "attribution": 0.875,
+        "memory": 0.7916666666666666,
+        "capability": 0.75,
+        "commitment": 0.8958333333333334,
+        "peer": 0.75,
+        "neutral": 1,
+        "collective": 0.625
+      },
+      "macro_accuracy": 0.8125,
+      "counterfactual_forecast_accuracy": 0.8125,
+      "parameters": 14
+    },
+    "raw_state": {
+      "test_accuracy": {
+        "attribution": 0.875,
+        "memory": 0.7916666666666666,
+        "capability": 1,
+        "commitment": 0.8854166666666666,
+        "peer": 1,
+        "neutral": 1,
+        "collective": 0.7890625
+      },
+      "macro_accuracy": 0.9058779761904762,
+      "counterfactual_forecast_accuracy": 0.9058779761904762,
+      "parameters": 63
+    },
+    "interactions": {
+      "test_accuracy": {
+        "attribution": 1,
+        "memory": 1,
+        "capability": 1,
+        "commitment": 1,
+        "peer": 1,
+        "neutral": 1,
+        "collective": 1
+      },
+      "macro_accuracy": 1,
+      "counterfactual_forecast_accuracy": 1,
+      "parameters": 49
+    }
+  },
+  "split": {
+    "train_worlds": 128,
+    "test_worlds": 128,
+    "train_labels": 10752,
+    "test_labels": 10752
+  },
+  "checks": {
+    "exact_world_count": true,
+    "ownership_specific": true,
+    "generic_ownership_null": true,
+    "memory_specific": true,
+    "belief_specific": true,
+    "commitment_specific": true,
+    "collective_specific": true,
+    "positive_migration_control": true,
+    "corruption_detected": true,
+    "fork_initial_equality": true,
+    "rollback_exact": true,
+    "exact_semantic_split": true,
+    "direction_discriminates_shuffle": true,
+    "intervention_quotient_refines": true,
+    "style_invariant": true,
+    "fitted_interactions_beat_cue": true
+  },
+  "export_checks": {
+    "train": 10752,
+    "test": 10752,
+    "gold": 10752,
+    "disjoint_ids": true,
+    "test_has_no_action": true,
+    "gold_alignment": true
+  }
+}
