@@ -10,3 +10,6 @@ The manuscript and evidence are maintained together in SelfModels PR #15. This i
 - [CSM-01 predictive self-state](../../research/causal_self_model/csm01_report.json)
 - [CSM-02/03 matched recurrent communication and quantization](../../research/causal_self_model/csm02_report.json)
 - [CSM-08A untagged diagnostic calibration](../../research/causal_self_model/csm08a_report.json)
+- [CSM-09 signed learned communication gates](../../research/causal_self_model/csm09_report.json)
+- [CSM-06A curriculum selection](../../research/causal_self_model/csm06a_report.json)
+- [CSM-09/06A paired receipt audit](../../research/causal_self_model/csm09_audit.json)
