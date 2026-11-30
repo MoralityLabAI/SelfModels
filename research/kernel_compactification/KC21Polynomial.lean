@@ -39,7 +39,7 @@ theorem mono_var (i x : Nat) : mono (2^i) x = x.testBit i := by
   rw [mono_true]
   constructor
   · intro h
-    exact h i (Nat.testBit_two_pow_self i)
+    exact h i (Nat.testBit_two_pow_self (n := i))
   · intro h j hj
     have he : i = j := by simpa [Nat.testBit_two_pow] using hj
     simpa [← he] using h
