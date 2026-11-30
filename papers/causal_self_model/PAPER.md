@@ -153,3 +153,53 @@ These results justify studying verifier-calibrated, scoped beliefs about diagnos
 Replace the binary communication mask with an uncertain, externally bounded association model. Preserve actor-specific state as the default and allow shared evidence through a calibrated relation estimator. Track diagnostic reliability as a belief conditional on checkpoint, site, pass, actor and task law, with change-point or mixture updates when verified predictions fail. Treat conflicting evidence as uncertainty. The persistent event ledger remains the source of identity and authorized commitments.
 
 The next preregistered experiment should compare a memory- and CPU-matched single adaptive recurrent cell against expert mixtures, exact candidate-law filtering and a generic controller. Vary coupling strength continuously, distinguish informative from misleading peer evidence, and audit selective report/action interventions on fresh roots. For CSM-06, freeze a human-specified gym bank, independent verifier, resource budget and untouched transfer cohort; let a bounded curator choose train-only task samples. Measure actual downstream learner uplift relative to uniform, loss, gradient, shuffled-diagnostic and competence-aware controls. Keep model promotion, checkpoint replacement and any external side effects outside the learner. Native BPD work should use the pinned fitted-factor receipts and dose-matched controls already specified in BPD PR #212.
+
+## CSM-09: Learned signed association and diagnostic gates
+
+Source commit [8d81aef](https://github.com/MoralityLabAI/SelfModels/commit/8d81aef9363275e792857cbd25fc47838b3f060a). [Executable](../../research/causal_self_model/csm09.mjs), [architecture receipt](../../research/causal_self_model/csm09_report.json), [paired audit](../../research/causal_self_model/csm09_audit.json).
+
+CSM-02 exposed the weakness of a binary coupling category. CSM-09 removes that category from the predictor's inputs. A delayed joint audit provides previous-time verified states for all actors, and a preceding diagnostic can be matched to its corresponding audit. Exponentially discounted signed agreement and effective observation counts form separate estimates of actor association and diagnostic reliability. These statistics use only already released evidence. They are additional persistent state, not included in the nine neural recurrent coordinates.
+
+For queried actor i and peer j, let c_ij and n_ij be the discounted signed association estimate and normalized count, and let r_j and m_j be the diagnostic reliability estimate and count. Learned gates are
+
+    s_ij = tanh(theta_0 + theta_1 c_ij + theta_2 n_ij)
+    d_j  = tanh(phi_0 + phi_1 r_j + phi_2 m_j).
+
+Own evidence has association gate one. Peer diagnostics are multiplied by s_ij d_j, while peer audit feedback is multiplied by s_ij. The same six gate parameters are shared across actor-relative slots. The recurrent cell also sees the underlying summary statistics. A raw-evidence control uses its six additional parameters in an additive forecast readout; a misbound control permutes the statistics used by the gate. These models have equal allocated parameter count (121), persistent neural coordinates (9) and optimizer budgets, but different mathematical operations and effective evidence access. They are not wall-clock- or FLOP-matched.
+
+Four initialization seeds cross three arms (12 actual fitted gated RNNs). Each fit uses 192 public training histories with 24 steps, three actors, continuously varied transition and reliability laws, and 14 epochs (2,688 Adam updates). Six held-out environments contain 96 new histories each. A separate 384-root train-only candidate bank is reserved for CSM-06A. Exact observable-history overlap is checked across the pools. Finite-difference checks on eight selected parameter coordinates per fit give maximum absolute gradient error 1.73e-11. This is a sampled derivative check, not an exhaustive proof.
+
+| Environment | Raw evidence | Learned gates | Misbound gates |
+|---|---:|---:|---:|
+| Independent | .85824 | .85712 | .85558 |
+| Strong coupling | .83188 | .83458 | .82364 |
+| Weak coupling | .75489 | .75565 | .75241 |
+| Signed coupling | .80513 | .81073 | .79651 |
+| Stale diagnostics | .75652 | .76274 | .75765 |
+| Hidden coupling shift | .75842 | .76284 | .76348 |
+| Equal-environment macro | .79418 | .79728 | .79154 |
+
+Macro Brier scores are .18685, .18361 and .18988 respectively. The learned-gate macro utility exceeds the raw and misbound controls on all four shared model-initialization seeds. The mean absolute utility advantage over raw is only .00310. These are development estimates over shared synthetic task cohorts, not independent replications or a significance claim.
+
+The mean absolute peer gate is .667 under strong coupling versus .507 under independence and .435 under weak coupling; the mean absolute diagnostic gate falls from .814 in strong coupling to .634 under stale diagnostics. Gate magnitude is a property of the learned predictor, not itself an identified causal association coefficient. In independent worlds, removing direct peer evidence changes the forecast by .04785 on average in the learned-gate arm, compared with .03218 in the raw arm. Summary statistics remain available during this intervention; it is a direct-evidence ablation rather than a complete peer-information removal. The architectural isolation problem remains unresolved. No native BPD measurements, action-dependent observation dynamics, verified changes to external models, or concealed confirmation are present.
+
+## CSM-06A: Does mechanistic curriculum selection improve the learner?
+
+[Complete training receipt](../../research/causal_self_model/csm06a_report.json).
+
+This experiment initializes each of four arms from the same seven-epoch CSM-09 warm start per seed. The gym curator receives 48 shared eight-root candidate pools and selects four roots from each pool. The four arms are uniform, highest verifier loss, loss plus a finite mechanistic proxy, and loss plus a permuted proxy. The proxy is the positive increase in the acting-actor's verified log loss after removing direct peer evidence over the candidate history. All arms perform both clean and ablated forecasts on every candidate, then receive exactly 192 optimizer updates, 1,344 forward calls and 576 backward calls. Repeated candidate exposure is possible; these are optimizer presentations rather than distinct admitted corpus roots. No cheaper-arm reinvestment or measured wall-cost comparison is supplied.
+
+| Selector | Equal-environment macro utility | Brier | Selected mean mechanism effect |
+|---|---:|---:|---:|
+| Uniform | .79625 | .18455 | .02417 |
+| Loss | .79177 | .18732 | .01363 |
+| Mechanistic + loss | .79197 | .18721 | .01573 |
+| Shuffled mechanism + loss | .79143 | .18739 | .01364 |
+
+Uniform exceeds the mechanistic selector on all four seeds. The mean mechanistic-minus-uniform utility difference is -.00427; the difference against loss alone is +.00021. This is a negative result for the chosen proxy and selection policy, and is consistent with previous BPD pilot limitations. It does not establish that mechanistic curriculum selection generally fails. The proxy is synthetic, not a fitted native BPD basis. All evaluation roots remain outside the candidate pools.
+
+### Revised gym objective
+
+The curator should estimate the value of a training action through its effect on a separately evaluated learner. Define prospective learning gain for a training candidate e as U_dev(theta after a bounded update on e) minus U_dev(theta before the update), less the measured cost of the update and evaluation. Mechanistic features are potential predictors of this quantity, alongside loss, gradient norm, difficulty, diversity and calibration error. Train any gain predictor on a disjoint collection of actual bounded update receipts and evaluate it against uniform, loss, gradient and matched shuffled-feature controls. Include a no-update control, an equal-wall-cost uniform reinvestment arm, and a completely untouched task-law transfer cohort. Keep the candidate pool and allowed actions human-specified and the evaluator immutable. Any promotion of checkpoints remains a separate authorized review.
+
+The proposed next architecture uses shrinkage-aware signed association estimates, and treats diagnostic reliability and predictive uncertainty as distinct. CSM-09 gives a small matched-budget engineering result for such gates, with the stated effective-capacity limitation. A stronger experiment must account for all persistent statistics and compare a calibrated single-cell controller against equal-total-state Bayesian and generic controls; it should test whether communication is necessary before optimizing it. No unrestricted self-modification or deployment is part of this research.
