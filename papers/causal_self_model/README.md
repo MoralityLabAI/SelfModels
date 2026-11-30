@@ -26,3 +26,4 @@ The manuscript and evidence are maintained together in SelfModels PR #15. This i
 - [CSM-12 offline BPD depth-head protocol](../../research/causal_self_model/CSM12_PROTOCOL.md)
 - [CSM-12 executed results and audit](../../research/causal_self_model/csm12_aggregate.json)
 - [CSM-13 anytime supervision and sequential depth protocol](../../research/causal_self_model/CSM13_PROTOCOL.md)
+- [CSM-13 executed anytime comparison and timing audit](../../research/causal_self_model/csm13_aggregate.json)
