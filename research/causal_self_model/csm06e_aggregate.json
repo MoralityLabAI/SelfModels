@@ -1,0 +1,327 @@
+{
+  "campaign": "CSM-06E-aggregate",
+  "seeds": [
+    431,
+    433,
+    439,
+    443
+  ],
+  "source_blobs": [
+    {
+      "seed": 431,
+      "blob": "8a1b56f5f4104209a279768ad4d61ffcd8eda73e"
+    },
+    {
+      "seed": 433,
+      "blob": "c43e6159edd59abae2b0da17d21068c96ab2abb6"
+    },
+    {
+      "seed": 439,
+      "blob": "ee45630a3971a4ee5f534a8ae86404af7b25f637"
+    },
+    {
+      "seed": 443,
+      "blob": "06b73f11a50ba31b5cf6b8ac4c7f8df8ce0cfa53"
+    }
+  ],
+  "checks": {
+    "all_registered_seeds": true,
+    "all_checks": true,
+    "all_arms": true
+  },
+  "summary": {
+    "no_update": {
+      "hard": 0.7575629340277777,
+      "worst": 0.7158463541666668,
+      "soft": 0.7273719357907903,
+      "dev": 0.7413274126959133,
+      "brier": 0.22224469934819346,
+      "accepted_blocks": 0,
+      "committed_mean": 0,
+      "cost": {
+        "updates": 0,
+        "forwards": 0,
+        "backwards": 0
+      },
+      "per_world": {
+        "independent": 0.8136067708333334,
+        "strong": 0.8002473958333335,
+        "weak": 0.726540798611111,
+        "signed": 0.7625434027777775,
+        "stale": 0.7158463541666668,
+        "shift": 0.7265928819444444
+      }
+    },
+    "uniform": {
+      "hard": 0.7599696180555556,
+      "worst": 0.7209852430555556,
+      "soft": 0.7277481110963938,
+      "dev": 0.7413282451603651,
+      "brier": 0.22168730012305074,
+      "accepted_blocks": 48,
+      "committed_mean": 48,
+      "cost": {
+        "updates": 192,
+        "forwards": 4080,
+        "backwards": 576
+      },
+      "per_world": {
+        "independent": 0.8097656249999999,
+        "strong": 0.7992230902777778,
+        "weak": 0.7329991319444444,
+        "signed": 0.7661284722222224,
+        "stale": 0.7209852430555556,
+        "shift": 0.7307161458333336
+      }
+    },
+    "loss": {
+      "hard": 0.7688874421296299,
+      "worst": 0.7438802083333337,
+      "soft": 0.7305515139424996,
+      "dev": 0.7422816463307504,
+      "brier": 0.21830969155418503,
+      "accepted_blocks": 48,
+      "committed_mean": 48,
+      "cost": {
+        "updates": 192,
+        "forwards": 4080,
+        "backwards": 576
+      },
+      "per_world": {
+        "independent": 0.8019965277777782,
+        "strong": 0.7927126736111113,
+        "weak": 0.7546571180555557,
+        "signed": 0.7694574652777779,
+        "stale": 0.7438802083333337,
+        "shift": 0.7506206597222224
+      }
+    },
+    "balanced_loss": {
+      "hard": 0.7615863715277779,
+      "worst": 0.7246874999999999,
+      "soft": 0.7281346399412855,
+      "dev": 0.7409531870787129,
+      "brier": 0.22100591048021287,
+      "accepted_blocks": 48,
+      "committed_mean": 48,
+      "cost": {
+        "updates": 192,
+        "forwards": 4080,
+        "backwards": 576
+      },
+      "per_world": {
+        "independent": 0.8083637152777778,
+        "strong": 0.7993836805555555,
+        "weak": 0.736818576388889,
+        "signed": 0.7671831597222221,
+        "stale": 0.7246874999999999,
+        "shift": 0.7330815972222223
+      }
+    },
+    "exact_dev": {
+      "hard": 0.7640227141203705,
+      "worst": 0.7266406249999999,
+      "soft": 0.7286920307574362,
+      "dev": 0.744300469263088,
+      "brier": 0.2202988494775676,
+      "accepted_blocks": 48,
+      "committed_mean": 48,
+      "cost": {
+        "updates": 192,
+        "forwards": 4080,
+        "backwards": 576
+      },
+      "per_world": {
+        "independent": 0.8103645833333334,
+        "strong": 0.7985416666666667,
+        "weak": 0.7413802083333333,
+        "signed": 0.7699696180555556,
+        "stale": 0.7266406249999999,
+        "shift": 0.7372395833333335
+      }
+    },
+    "guard_loss_mean": {
+      "hard": 0.7678682002314816,
+      "worst": 0.7373263888888891,
+      "soft": 0.7304314844966093,
+      "dev": 0.742073079799621,
+      "brier": 0.21838373221892865,
+      "accepted_blocks": 20,
+      "committed_mean": 20,
+      "cost": {
+        "updates": 192,
+        "forwards": 4080,
+        "backwards": 576
+      },
+      "per_world": {
+        "independent": 0.8070876736111111,
+        "strong": 0.7977907986111111,
+        "weak": 0.7506987847222221,
+        "signed": 0.7681944444444443,
+        "stale": 0.7373263888888891,
+        "shift": 0.7461111111111113
+      }
+    },
+    "guard_loss_lcb": {
+      "hard": 0.7601699942129628,
+      "worst": 0.720134548611111,
+      "soft": 0.7279410709812676,
+      "dev": 0.7420730956706564,
+      "brier": 0.22146292045578558,
+      "accepted_blocks": 3,
+      "committed_mean": 3,
+      "cost": {
+        "updates": 192,
+        "forwards": 4080,
+        "backwards": 576
+      },
+      "per_world": {
+        "independent": 0.8129166666666667,
+        "strong": 0.7997265625,
+        "weak": 0.7324348958333333,
+        "signed": 0.7652343749999999,
+        "stale": 0.720134548611111,
+        "shift": 0.7305729166666667
+      }
+    },
+    "guard_balanced_lcb": {
+      "hard": 0.7601699942129628,
+      "worst": 0.720134548611111,
+      "soft": 0.7279410709812676,
+      "dev": 0.7420730956706564,
+      "brier": 0.22146292045578558,
+      "accepted_blocks": 3,
+      "committed_mean": 3,
+      "cost": {
+        "updates": 192,
+        "forwards": 4080,
+        "backwards": 576
+      },
+      "per_world": {
+        "independent": 0.8129166666666667,
+        "strong": 0.7997265625,
+        "weak": 0.7324348958333333,
+        "signed": 0.7652343749999999,
+        "stale": 0.720134548611111,
+        "shift": 0.7305729166666667
+      }
+    },
+    "guard_exact_lcb": {
+      "hard": 0.7608449074074074,
+      "worst": 0.7205859375,
+      "soft": 0.7280472767348133,
+      "dev": 0.7424566938675592,
+      "brier": 0.2213115610274576,
+      "accepted_blocks": 4,
+      "committed_mean": 4,
+      "cost": {
+        "updates": 192,
+        "forwards": 4080,
+        "backwards": 576
+      },
+      "per_world": {
+        "independent": 0.8129210069444446,
+        "strong": 0.7993315972222222,
+        "weak": 0.7342534722222221,
+        "signed": 0.7669053819444444,
+        "stale": 0.7205859375,
+        "shift": 0.7310720486111111
+      }
+    },
+    "uniform_reinvest": {
+      "hard": 0.7585575810185184,
+      "worst": 0.7173394097222222,
+      "soft": 0.7269197301114565,
+      "dev": 0.7389939731294877,
+      "brier": 0.2225770823674867,
+      "accepted_blocks": 192,
+      "committed_mean": 192,
+      "cost": {
+        "updates": 192,
+        "forwards": 576,
+        "backwards": 576
+      },
+      "per_world": {
+        "independent": 0.8100607638888889,
+        "strong": 0.7982986111111111,
+        "weak": 0.7296961805555554,
+        "signed": 0.7679253472222223,
+        "stale": 0.7183376736111111,
+        "shift": 0.7270269097222224
+      }
+    }
+  },
+  "pairs": [
+    {
+      "seed": 431,
+      "loss_minus_unchanged": 0.01615451388888922,
+      "mean_guard_minus_loss": -0.002028356481481808,
+      "lcb_guard_minus_loss": -0.01615451388888922,
+      "guard_exact_minus_exact": -0.006701388888888937,
+      "mean_guard_worst_minus_loss": -0.007447916666666887
+    },
+    {
+      "seed": 433,
+      "loss_minus_unchanged": 0.007364004629629717,
+      "mean_guard_minus_loss": -0.0003848379629630694,
+      "lcb_guard_minus_loss": -0.00030092592592601,
+      "guard_exact_minus_exact": 0.001585648148147989,
+      "mean_guard_worst_minus_loss": -0.0016145833333334192
+    },
+    {
+      "seed": 439,
+      "loss_minus_unchanged": 0.012960069444444833,
+      "mean_guard_minus_loss": -0.0013454861111111827,
+      "lcb_guard_minus_loss": -0.012960069444444833,
+      "guard_exact_minus_exact": -0.00248842592592613,
+      "mean_guard_worst_minus_loss": -0.012135416666666732
+    },
+    {
+      "seed": 443,
+      "loss_minus_unchanged": 0.008819444444444713,
+      "mean_guard_minus_loss": -0.00031828703703729033,
+      "lcb_guard_minus_loss": -0.005454282407407751,
+      "guard_exact_minus_exact": -0.005107060185185142,
+      "mean_guard_worst_minus_loss": -0.005017361111111174
+    }
+  ],
+  "guard": {
+    "guard_loss_mean": {
+      "attempts": 48,
+      "accepted": 20,
+      "positive_mean": 20,
+      "positive_lcb": 2,
+      "group_floor_pass": 26,
+      "protected_pass": 48,
+      "conservative_pass": 2
+    },
+    "guard_loss_lcb": {
+      "attempts": 48,
+      "accepted": 3,
+      "positive_mean": 23,
+      "positive_lcb": 3,
+      "group_floor_pass": 27,
+      "protected_pass": 47,
+      "conservative_pass": 3
+    },
+    "guard_balanced_lcb": {
+      "attempts": 48,
+      "accepted": 3,
+      "positive_mean": 24,
+      "positive_lcb": 3,
+      "group_floor_pass": 27,
+      "protected_pass": 47,
+      "conservative_pass": 3
+    },
+    "guard_exact_lcb": {
+      "attempts": 48,
+      "accepted": 4,
+      "positive_mean": 26,
+      "positive_lcb": 4,
+      "group_floor_pass": 33,
+      "protected_pass": 47,
+      "conservative_pass": 4
+    }
+  },
+  "scope": "Arithmetic aggregation of committed development receipts; fresh guard histories within runs, common public cohorts across initialization seeds, no independent model rerun or significance claim."
+}
