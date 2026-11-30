@@ -1,5 +1,7 @@
 # KERNEL-COMP-01: policy-relative recurrent state compactification
 
+**Campaign completed through KC27.** See the [campaign closeout](CAMPAIGN_CLOSEOUT.md) and [evidence manifest](campaign_manifest.json) for the complete research series, qualification status and limitations. The original KC01 report is retained below.
+
 **Scope:** offline, abstract synthetic permission events only. No kernel integration, actual secrets, network actions, system calls, offensive workflows, or production authorization. The project is inspired by [eBPF-Jev](https://github.com/alesha-pro/llm.asm/tree/main/05-ebpf-jev); this is an independent toy model, with no upstream code copied.
 
 ## Formal model
@@ -43,7 +45,7 @@ Mean across three matched seeds (held-out):
 | 32 | 8 | 88.80% | 92.45% | 14.84% |
 | 32 | 16 | 88.93% | 92.45% | 14.58% |
 
-## Next experiments
+## Historical next experiments (KC01 planning notes)
 
 1. Add latent policy families and partial observation. Measure irreducible observation aliasing before changing model capacity.
 2. Add matched-compute adaptive depth, state pruning, and quotient-supervised auxiliary losses. Freeze a new prospective split before experiments.
