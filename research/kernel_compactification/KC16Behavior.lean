@@ -112,7 +112,7 @@ theorem strict_cone :
       (KC13.support [2]) (KC13.support [1,2]) := by
   intro h
   have hc : KC15.Cone [1] singleQ 1 1 :=
-    Or.inr ⟨1, by simp, by decide⟩
+    Or.inr ⟨1, by simp, by change (1 + 1 : Nat) = 2; rfl⟩
   have he := h 1 hc
   have hn : (KC13.support [2]).testBit 1 ≠
       (KC13.support [1,2]).testBit 1 := by decide
