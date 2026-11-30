@@ -2,7 +2,7 @@
 import {writeFileSync} from "node:fs";
 import {pathToFileURL} from "node:url";
 export function kernelComp24(){
- const widths=[8,12,16],depths=[32,128,1024,4096],families=[
+ const widths=[8,12,16],depths=[31,32,127,128,1023,1024,4095,4096,4097],families=[
   {name:"affine-xor",p:["xorL1"]},{name:"union-expansion",p:["orL1"]},{name:"intersection-expansion",p:["andL1"]},
   {name:"union-commutation",p:["orL1","orL2"]},{name:"mixed-nonlinear",p:["orL1","xorR2","andL1"]},{name:"rotation",p:["rotL2"]}
  ];

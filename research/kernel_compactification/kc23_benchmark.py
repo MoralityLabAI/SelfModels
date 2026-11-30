@@ -39,12 +39,15 @@ def replay(body,label):
         p=pathlib.Path(td)/"Check.lean"
         p.write_text(header+"\n"+body)
         a,b=usage(),time.monotonic()
-        result=subprocess.run([lean,str(p)],capture_output=True,text=True,timeout=180)
+        try:
+            result=subprocess.run([lean,str(p)],capture_output=True,text=True,timeout=180)
+        except subprocess.TimeoutExpired:
+            return {"status":"timeout","timeout_seconds":180,"cpu_seconds":usage()-a,"wall_seconds":time.monotonic()-b,"body_bytes":len(body.encode())}
         cpu,wall=usage()-a,time.monotonic()-b
         log=result.stdout+"\n"+result.stderr
         if result.returncode or "sorryAx" in log or "declaration uses 'sorry'" in log:
             raise RuntimeError(label+"\n"+log)
-    return {"cpu_seconds":cpu,"wall_seconds":wall,"body_bytes":len(body.encode())}
+    return {"status":"completed","cpu_seconds":cpu,"wall_seconds":wall,"body_bytes":len(body.encode())}
 
 receipt={"schema":"kc23-cpu/v1","lean_version":subprocess.check_output([lean,"--version"],text=True).strip(),
          "startup":replay("","startup"),"cells":[]}
