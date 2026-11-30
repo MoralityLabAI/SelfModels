@@ -123,7 +123,7 @@ def row_norm(x):
 
 
 @torch.no_grad()
-def diagnostic_bank(core, bpd, trainer, head, x, components, seed):
+def diagnostic_bank(core, bpd, trainer, head, x, components, rotation_seed, shuffle_seed):
     """True native add-alpha and per-root matched random-read perturbations.
 
     The null uses a fixed random read direction orthogonal to the fitted V,
@@ -163,7 +163,7 @@ def diagnostic_bank(core, bpd, trainer, head, x, components, seed):
         raise AssertionError("zero-dose sham mismatch")
     true_now, true_later, null_now, null_later = [], [], [], []
     receipts = []
-    rng = torch.Generator().manual_seed(seed)
+    rng = torch.Generator().manual_seed(rotation_seed)
     for pass_idx in (0, 1):
         for ci in components:
             v, u = w.V[:, ci].detach(), w.U[ci].detach()
@@ -234,7 +234,7 @@ def diagnostic_bank(core, bpd, trainer, head, x, components, seed):
     now, later, rn, rl = [torch.cat(a, dim=1) for a in (true_now,true_later,null_now,null_later)]
     if not bool(torch.isfinite(torch.cat((clean_features, now, later, rn, rl),1)).all()):
         raise AssertionError("nonfinite router features")
-    perm = torch.randperm(len(x), generator=torch.Generator().manual_seed(seed + 2000))
+    perm = torch.randperm(len(x), generator=torch.Generator().manual_seed(shuffle_seed))
     features = {"clean": clean_features}
     for name, extra in (("native_now",now),("native_later",later),("rotated_now",rn),
                         ("rotated_later",rl),("shuffled_later",later[perm]),
@@ -244,7 +244,8 @@ def diagnostic_bank(core, bpd, trainer, head, x, components, seed):
             "diagnostics":{"clean_parity":parity,"sham_error":sham_error,"site_doses":receipts,
                            "base_cpu_seconds":base_time,"diagnostic_cpu_seconds":time.process_time()-begin,
                            "base_row_visits":len(x)*PASSES,
-                           "diagnostic_row_visits":len(x)*PASSES*(2+8)}}
+                           "diagnostic_row_visits":len(x)*PASSES*(2+8),
+                           "rotation_seed":rotation_seed,"shuffle_seed":shuffle_seed}}
 
 
 def targets(bank, y):
@@ -332,7 +333,7 @@ def run(checkout, seed):
     result["component_ids"]=components
     def bank(name,k):
         xx,_,_,_=pools[name]
-        return diagnostic_bank(core,bpd,trainer,head,xx,components,seed+3000+k)
+        return diagnostic_bank(core,bpd,trainer,head,xx,components,seed+3000,seed+5000+k)
     tr,dv=bank("router_train",0),bank("router_dev",1)
     ty,dy=pools["router_train"][1],pools["router_dev"][1]
     constant=max(range(len(STRENGTHS)),key=lambda k:(metrics(dv,dy,torch.full((len(dy),),k,dtype=torch.long))["accuracy"],-k))
