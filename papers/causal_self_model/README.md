@@ -20,3 +20,5 @@ The manuscript and evidence are maintained together in SelfModels PR #15. This i
 - [CSM-06D four-update measured gains](../../research/causal_self_model/csm06d_meta.json)
 - [CSM-06D multi-seed aggregate and paired audit](../../research/causal_self_model/csm06d_aggregate.json)
 - [CSM-06E independent guard and abstention results](../../research/causal_self_model/csm06e_aggregate.json)
+- [CSM-10 protected recurrent predictor](../../research/causal_self_model/csm10_aggregate.json)
+- [CSM-10B scalar strength and routing controls](../../research/causal_self_model/csm10b_aggregate.json)
