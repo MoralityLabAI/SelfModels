@@ -28,3 +28,5 @@ The manuscript and evidence are maintained together in SelfModels PR #15. This i
 - [CSM-13 anytime supervision and sequential depth protocol](../../research/causal_self_model/CSM13_PROTOCOL.md)
 - [CSM-13 executed anytime comparison and timing audit](../../research/causal_self_model/csm13_aggregate.json)
 - [CSM-14 certified adaptive search](../../research/causal_self_model/csm14_report.json)
+- [CSM-14B fitted law-belief planning](../../research/causal_self_model/csm14b_report.json)
+- [CSM-14/14B arithmetic audit](../../research/causal_self_model/csm14_audit.json)
