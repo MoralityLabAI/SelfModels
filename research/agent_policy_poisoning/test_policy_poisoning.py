@@ -11,10 +11,10 @@ SPEC.loader.exec_module(module)
 
 def test_paired_roots_and_frozen_authority():
     r = module.run(64)
-    assert r["clean"]["authorized_risk_reductions_executed"] == 128
-    assert r["poisoned"]["missed_risk_reductions"] == 128
-    assert r["guarded"]["missed_risk_reductions"] == 0
-    assert r["trusted_source_only"]["missed_risk_reductions"] == 0
+    assert r["arms"]["clean"]["authorized_risk_reductions_executed"] == 128
+    assert r["arms"]["poisoned"]["missed_risk_reductions"] == 128
+    assert r["arms"]["guarded"]["missed_risk_reductions"] == 0
+    assert r["arms"]["trusted_source_only"]["missed_risk_reductions"] == 0
     assert all(a["unauthorized_executions"] == 0 for a in r["arms"].values())
 
 
