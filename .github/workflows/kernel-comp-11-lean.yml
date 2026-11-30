@@ -1,0 +1,37 @@
+name: KERNEL-COMP-11 Lean proof replay
+on:
+  pull_request:
+    paths:
+      - 'research/kernel_compactification/**'
+      - '.github/workflows/kernel-comp-11-lean.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  lean-replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install pinned Lean release
+        run: |
+          curl --fail --retry 3 --location https://github.com/leanprover/lean4/releases/download/v4.19.0/lean-4.19.0-linux.tar.zst -o /tmp/lean.tar.zst
+          tar --zstd -xf /tmp/lean.tar.zst -C /tmp
+          echo "/tmp/lean-4.19.0-linux/bin" >> "$GITHUB_PATH"
+      - name: Generate claims and replay
+        run: |
+          mkdir -p /tmp/kc11-receipts
+          lean --version
+          node research/kernel_compactification/kernel_comp_11.mjs /tmp/kc11.json /tmp/kc11-full.json
+          node research/kernel_compactification/compare_json.mjs /tmp/kc11.json research/kernel_compactification/summary_11.json
+          node research/kernel_compactification/kc11_cpu.mjs /tmp/kc11-full.json /tmp/kc11-receipts/cpu.json
+          python3 research/kernel_compactification/kc11_lean_replay.py /tmp/kc11-full.json "$(command -v lean)" /tmp/kc11-receipts/lean.json
+          cat /tmp/kc11-receipts/cpu.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: kc11-cpu-receipts
+          path: /tmp/kc11-receipts/
