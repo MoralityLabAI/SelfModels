@@ -59,9 +59,10 @@ theorem region_exact (next : Nat → List Nat) (o : Nat → Nat)
   · intro hm y hy
     exact checked_invariant next o s label h x y hm hy
   · intro hsafe
-    by_contra hm
-    obtain ⟨y, hy, hn⟩ := hbad x hx hm
-    exact hn (hsafe y hy)
+    by_cases hm : x ∈ s
+    · exact hm
+    · obtain ⟨y, hy, hn⟩ := hbad x hx hm
+      exact False.elim (hn (hsafe y hy))
 
 def pathCheck (next : Nat → List Nat) (x : Nat) : List Nat → Nat → Bool
   | [], y => x == y
