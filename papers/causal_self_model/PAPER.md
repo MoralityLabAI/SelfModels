@@ -104,3 +104,52 @@ The initial comparison motivates a compositional representation of capability st
 A mechanistic signal can inform an outcome predictor or a corrected control variate. It must earn its role through matched causal controls and independent task outcomes. The native BPD experiments cited above already warn that reduced gradient variance need not produce resource-adjusted downstream improvement.
 
 This manuscript remains a living draft; new experiments and negative results will be added as separate sections with immutable source and receipt links.
+
+## CSM-02/03: Conditional communication and matched recurrent capacity
+
+Source commit [b371294](https://github.com/MoralityLabAI/SelfModels/commit/b371294f87c17c4f9a6dd822f8e71395b54b704b). [Executable](../../research/causal_self_model/csm02.mjs) and [full receipt](../../research/causal_self_model/csm02_report.json).
+
+The follow-up introduces common latent capability regimes. Independent actors follow separate two-state Markov chains. Coupled actors receive state-specific deviations from a common binary Markov regime. The training mixture has 96 independent and 96 coupled roots, each 20 steps. Diagnostics and previous-time verifier feedback are actor indexed. A public coupling category is supplied to all model arms. Six initialization seeds and four recurrent arms yield 24 fitted models, each with 79 allocated parameters, nine persistent recurrent coordinates and 2,688 Adam steps. Both the absolute and relative query-conditioned arms have invertibly related observations with the actor ID. Local and scoped masks reduce access to peer evidence by design and therefore differ in effective feature capacity; the allocated parameter and recurrent coordinate counts are equal. No FLOP or wall-cost parity claim is made.
+
+| Arm | Independent utility | Coupled utility | Weak coupling | Stale coupled diagnostic |
+|---|---:|---:|---:|---:|
+| Absolute identifiers | .81650 | .84328 | .73493 | .73888 |
+| Relative identifiers | .87616 | .84676 | .74397 | .73236 |
+| Scoped communication | .88093 | .85543 | .72616 | .74454 |
+| Isolated slots | .88098 | .80676 | .74188 | .72537 |
+| Known-law exact Bayesian reference | .88347 | .86176 | .78804 | .81032 |
+
+Each held-out condition has 144 public roots, shared across initializations. The generator checks exact observed-history disjointness. The known-law reference enumerates joint states and conditions on delayed observations; the realized sample utility is not a guaranteed upper bound on every finite test sample.
+
+Scoped communication improves coupled utility over isolated slots by .04867 and has negligible difference in independent utility. Its mean absolute peer-probe intervention effect is zero for independent actors by construction, and .12399 for coupled actors. A coupled peer-probe intervention changes the selected action in .29653 of evaluated prefixes. These edits are sensitivity checks, including insertion of a previously absent probe; they do not identify a native BPD mechanism. Cyclic actor renaming is approximately, not exactly, invariant because the actor ID remains in the learned inputs. Mean absolute renaming errors are .01939 and .01243 in the respective conditions.
+
+At inference, uniform quantization is applied after **every** recurrent transition, including feedback updates. The scoped model's one-bit-per-coordinate code has nine persistent bits for all three actor slots (three bits per queried actor), excluding model parameters, actor metadata, inputs and workspace. It retains independent/coupled utility .86564/.85116; two-bit coordinates yield .87842/.85353. This is post-training quantization, not a minimality proof.
+
+The weak-coupling result is a substantive failure of the scoped prior: the public category alone does not tell the model how informative peer observations actually are. The learned self-state also suffers from stale and reversed diagnostic laws. This motivates calibration of uncertainty about the coupling law rather than merely a binary communication mask.
+
+## CSM-08A: Untagged calibration with endogenous outcome feedback
+
+Source commit [93aea6d](https://github.com/MoralityLabAI/SelfModels/commit/93aea6d7212fc8253a293d11b25a7de0816fe87b). [Executable](../../research/causal_self_model/csm08a.mjs) and [full receipt](../../research/causal_self_model/csm08a_report.json).
+
+This reduced development pilot reuses three frozen CSM-02 scoped checkpoints. Six hypotheses cross local/full communication with diagnostic sign scales +1, 0 and -1. Each policy runs the same six predictive hypotheses, carrying 54 recurrent coordinates, plus hypothesis weights and delayed-feedback bookkeeping. A leaky online log-score update uses only the verifier result released from the preceding time step. Feedback has a fixed audit opportunity, otherwise it comes from the selected specialist action. Fallback supplies no hidden-regime label. In the decoy arm, expert weights update using a different actor's prediction against the available feedback; the predictor's input feedback remains correctly attributed. This isolates an error in expert-credit attribution. The adaptive policies do not receive the true regime label.
+
+An initial larger pilot exceeded the execution limit and produced no receipt. The smaller executed configuration uses 12 development and 32 evaluation roots per environment, 40 steps, and seven environments, including five hidden transitions after step 20. The fixed robust expert is selected on development roots; all three choose the nominal full-communication expert. The same exogenous hidden-state tapes are used for each policy. Chosen actions alter the future observation/feedback sequence; they do not change the physical regime dynamics. The initializations share these roots.
+
+| Policy | Post-shift utility (five environments) | Post-shift Brier | Stable-world utility |
+|---|---:|---:|---:|
+| Fixed nominal / dev-selected | .74971 | .21945 | .81837 |
+| Static uniform mixture | .77381 | .21088 | .78256 |
+| Decoy attribution | .78927 | .19456 | .80383 |
+| Adaptive, fixed audits only | .79430 | .18920 | .81615 |
+| Adaptive, all available verified feedback | .79623 | .18626 | .82040 |
+| Privileged scope selection | .82563 | .15473 | .86424 |
+
+The adaptive mixture gains .02241 post-shift utility over the static mixture and .04652 over the fixed expert. The gain over the audit-only control is only .00192. The decoy attribution control reaches .78927, indicating that the experiment has not isolated a strong ownership-specific benefit. In the weak-coupling world, adaptive post-shift utility is .74131, slightly below the static mixture's .74537. Under reversed diagnostics, adaptive utility is .78835 versus .60302 for the fixed nominal calibration; the decoy reaches .80346. The privileged scope policy is given the simulator's regime category and selects a corresponding bank member. It is not an exact Bayes oracle for the weak-coupling world.
+
+These results justify studying verifier-calibrated, scoped beliefs about diagnostic reliability. They do not qualify a promotion gate: the experiment is small, public, selected after an execution timeout, and the hypothesis bank increases recurrent memory and compute. Feedback availability is policy-dependent. No core weights or external artifacts are changed by the evaluated learner. No native BPD component intervention, active experiment selection, or autonomous curriculum benefit is established.
+
+## Revised architecture and next experiments
+
+Replace the binary communication mask with an uncertain, externally bounded association model. Preserve actor-specific state as the default and allow shared evidence through a calibrated relation estimator. Track diagnostic reliability as a belief conditional on checkpoint, site, pass, actor and task law, with change-point or mixture updates when verified predictions fail. Treat conflicting evidence as uncertainty. The persistent event ledger remains the source of identity and authorized commitments.
+
+The next preregistered experiment should compare a memory- and CPU-matched single adaptive recurrent cell against expert mixtures, exact candidate-law filtering and a generic controller. Vary coupling strength continuously, distinguish informative from misleading peer evidence, and audit selective report/action interventions on fresh roots. For CSM-06, freeze a human-specified gym bank, independent verifier, resource budget and untouched transfer cohort; let a bounded curator choose train-only task samples. Measure actual downstream learner uplift relative to uniform, loss, gradient, shuffled-diagnostic and competence-aware controls. Keep model promotion, checkpoint replacement and any external side effects outside the learner. Native BPD work should use the pinned fitted-factor receipts and dose-matched controls already specified in BPD PR #212.
