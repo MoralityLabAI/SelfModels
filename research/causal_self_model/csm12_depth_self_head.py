@@ -209,7 +209,10 @@ def timing(core,heads,x):
         names=list(controls)
         for name in names if i%2==0 else reversed(names):
             t=time.process_time()
-            dispatch(core,controls[name],x,PRIMARY_COST,2 if name=="fixed_3" else None)
+            if name=="fixed_3":
+                core.readout(core(x,PASSES)[-1]).argmax(-1)
+            else:
+                dispatch(core,controls[name],x,PRIMARY_COST)
             samples[name].append(time.process_time()-t)
     return samples
 
