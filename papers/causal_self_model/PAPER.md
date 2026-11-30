@@ -203,3 +203,59 @@ Uniform exceeds the mechanistic selector on all four seeds. The mean mechanistic
 The curator should estimate the value of a training action through its effect on a separately evaluated learner. Define prospective learning gain for a training candidate e as U_dev(theta after a bounded update on e) minus U_dev(theta before the update), less the measured cost of the update and evaluation. Mechanistic features are potential predictors of this quantity, alongside loss, gradient norm, difficulty, diversity and calibration error. Train any gain predictor on a disjoint collection of actual bounded update receipts and evaluate it against uniform, loss, gradient and matched shuffled-feature controls. Include a no-update control, an equal-wall-cost uniform reinvestment arm, and a completely untouched task-law transfer cohort. Keep the candidate pool and allowed actions human-specified and the evaluator immutable. Any promotion of checkpoints remains a separate authorized review.
 
 The proposed next architecture uses shrinkage-aware signed association estimates, and treats diagnostic reliability and predictive uncertainty as distinct. CSM-09 gives a small matched-budget engineering result for such gates, with the stated effective-capacity limitation. A stronger experiment must account for all persistent statistics and compare a calibrated single-cell controller against equal-total-state Bayesian and generic controls; it should test whether communication is necessary before optimizing it. No unrestricted self-modification or deployment is part of this research.
+
+## CSM-06B: Measured local learning gain and transfer failure
+
+[Source](../../research/causal_self_model/csm06b.mjs), [144 measured fork targets](../../research/causal_self_model/csm06b_meta.json), [continuation receipt](../../research/causal_self_model/csm06b_report.json), [posthoc development replay](../../research/causal_self_model/csm06b_dev_audit.json).
+
+The curator predicts the actual change in smooth external task utility after a single norm-clipped SGD update (step size .08). The smooth decision policy uses a softmax over the two forecasted specialist success probabilities and fixed fallback utility .76, at temperature .12. Its expected return is computed against verifier labels. Hard argmax/fallback decisions are scored separately at transfer. Calibration trains on three learner seeds at two checkpoints, 24 distinct candidate histories per checkpoint, for 144 isolated fork trials. The parent model remains unchanged. The target is positive in 66 trials, negative in 78. A ridge regressor sees candidate loss, gradient norm, first-order development utility alignment and forecast uncertainty. A full variant adds two matched peer-removal features; a shuffled variant permutes them. The feature is a synthetic direct-evidence ablation, not native BPD.
+
+Four other initialization seeds supply a prospective 16-candidate-per-seed ranking audit and matched continuation comparison. Calibration histories, candidate pools, meta-development, selection-development, ranking-audit histories and final histories are separate (exact observable histories checked). The selection-development pool contains 12 histories from the training-law generator. The six public transfer laws differ from CSM-09's laws and from the calibration distribution. Each continuation chooses one of six candidates in 48 rounds. All six selectors use 48 actual updates, 2,016 forward sequence calls and 1,440 backward sequence calls; the reinvested uniform arm uses 480 updates and 1,440 calls in each direction. These are sequence counts rather than hardware timings. Shared warm starts, meta-training, forecast audit and final scoring have additional costs. No-update has zero continuation cost.
+
+| Local gain predictor | Pair ordering accuracy | Gain RMSE |
+|---|---:|---:|
+| Exact first-order alignment | .99167 | .00006045 |
+| Learned basic | .97917 | .00005650 |
+| Learned causal features | .97708 | .00005717 |
+| Shuffled causal features | .97708 | .00005720 |
+| Training loss ranking | .39583 | n/a (different units) |
+
+| Continuation | Hard transfer macro utility | Smooth transfer macro utility |
+|---|---:|---:|
+| No update | .774608 | .742935 |
+| Uniform | .774553 | .742931 |
+| Loss | .776603 | .742686 |
+| First-order alignment | .758970 | .735862 |
+| Learned basic | .756182 | .734456 |
+| Learned causal | .756182 | .734456 |
+| Shuffled causal | .756152 | .734449 |
+| Uniform reinvestment | .773219 | .742793 |
+
+Basic and causal-feature predictors produce bitwise identical final weight arrays on all four seeds. The local ranking result provides no evidence of additional causal-feature value. The saved-weight development replay shows that causal-feature selection raises smooth selection-development utility from .780231 to .790926, while hard transfer drops from .774608 to .756182. All four seeds show that sign reversal. The smooth transfer objective declines too, so the result cannot be explained solely by hard policy thresholds. This is evidence of development-objective mismatch in this fixture, not a general impossibility theorem about gain prediction.
+
+## CSM-06C: Multi-law calibration and robust selection
+
+[Source](../../research/causal_self_model/csm06c.mjs), [full paired receipt](../../research/causal_self_model/csm06c_report.json).
+
+Following the CSM-06B negative result, a separate exploratory comparison uses four new initialization seeds, new final law parameters and new histories. The candidate bank expands to include diverse development-law examples. Six development families cover independence, strong/weak/signed coupling, stale diagnostics and a hidden shift, with six roots per family; all final families use distinct parameters. Nominal alignment sees 36 training-law development roots. Other selectors receive the same number of sequence gradients from the six-family development pool. Diverse mean ranks candidates by average first-order gain. Worst-two averages gradients of the two currently lowest-utility development groups. Maximin ranks the minimum predicted improvement across all six groups. Ordinary uniform and loss controls perform the same diagnostic/gradient work without using it.
+
+Each non-reinvesting training arm gets 36 actual updates, 2,376 forward sequence calls and 1,944 backward sequence calls. Uniform reinvestment gets 648 updates at 1,944 calls in each direction. Four seeds share each fixed public evaluation cohort (64 roots per family).
+
+| Selector | Hard transfer macro | Mean per-seed worst-family utility | Smooth transfer macro |
+|---|---:|---:|---:|
+| No update | .767789 | .715182 | .738027 |
+| Uniform | .768780 | .717702 | .738340 |
+| Loss | .775154 | .738867 | .740328 |
+| Nominal alignment | .768788 | .716452 | .736592 |
+| Diverse mean | .771701 | .726178 | .738464 |
+| Worst-two | .774692 | .737057 | .738975 |
+| Maximin | .769755 | .717702 | .738370 |
+| Uniform reinvestment | .772418 | .723132 | .740923 |
+
+Worst-two exceeds no-update macro and worst-family utility on every seed. Mean absolute improvements are .00690 and .02188. Ordinary loss remains descriptively better in hard utility and worst-family utility; uniform reinvestment leads the smooth transfer score. The two follow-ups are different experiments, so the CSM-06C uplift cannot be attributed exclusively to the objective change: the candidate bank, roots, law parameters, seeds and budgets changed too. Within CSM-06C the arms share the same expanded bank and fixed budget, giving a meaningful internal comparison.
+
+### Implications for the self-improvement gym
+
+A mechanistic predictor should be evaluated for *incremental transfer value* after cheap gradients and loss are supplied. Local gain is nearly predictable by the first-order Taylor term when updates are small and a fixed smooth objective is used. A curator can exploit that fact and still select a poor curriculum for the actual transfer distribution. The evaluation problem therefore needs explicit law coverage, protected core capabilities, independent root custody, and cost-normalized competing baselines.
+
+For the next run, keep simple loss and uniform reinvestment as mandatory controls. Measure multi-update gains, cross-family regressions, longer-depth extrapolation, and the incremental value of native BPD effects after conditioning on gradient alignment and loss. Use a distinct externally governed confirmation set with frozen effect floors and no mid-run tuning. Current evidence remains synthetic, public, unreplicated on a pretrained SLM, and unmatched in wall-clock cost. No model promotion is justified.
