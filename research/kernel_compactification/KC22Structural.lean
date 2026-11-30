@@ -43,7 +43,7 @@ def weight (w m : Nat) : Nat :=
   ((List.range w).filter (fun i => m.testBit i)).length
 
 def within (w deps d m : Nat) : Bool :=
-  decide (m < 2^w) && ((m &&& deps) == m) && decide (weight w m ≤ d)
+  (decide (m < 2^w) && ((m &&& deps) == m)) && decide (weight w m ≤ d)
 
 def boundCheck (w deps d : Nat) (p : List Nat) : Bool :=
   p.all (within w deps d)
@@ -51,6 +51,7 @@ def boundCheck (w deps d : Nat) (p : List Nat) : Bool :=
 theorem bound_check_sound (w deps d : Nat) (p : List Nat)
     (h : boundCheck w deps d p = true) (m : Nat) (hm : m ∈ p) :
     m < 2^w ∧ m &&& deps = m ∧ weight w m ≤ d := by
+  unfold boundCheck at h
   have he := List.all_eq_true.mp h m hm
   simp only [within, Bool.and_eq_true_iff, decide_eq_true_eq,
     beq_iff_eq] at he
@@ -112,6 +113,7 @@ theorem span_zero (p : List Nat) (s : Spec) (probes : List Nat)
   | cons m ms =>
     have hm : m ∈ s.dict := hs m (by simp)
     have hh : m ∉ ms := by simpa [headUnique] using hu
+    unfold spanCheck at hc
     have hc' := List.all_eq_true.mp hc m hm
     have hparts := Bool.and_eq_true_iff.mp hc'
     let rs := lookup m s.witnesses
@@ -176,7 +178,8 @@ theorem program_probe_sound (w : Nat) (p q : List KC20.Instr)
   intro j
   rw [← KC21.program_expr_sound w p x j hx, ← KC21.program_expr_sound w q x j hx]
   by_cases hj : j < w
-  · have hc := List.all_eq_true.mp h j (List.mem_range.mpr hj)
+  · unfold programProbeCheck at h
+    have hc := List.all_eq_true.mp h j (List.mem_range.mpr hj)
     have he := bit_check_sound w _ _ (s j) probes hc x
     simpa only [KC21.normalize_sound] using he
   · have hp : KC21.programExpr w p j = .zero :=

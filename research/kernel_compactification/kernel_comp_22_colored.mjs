@@ -15,6 +15,7 @@ export function color22(original){
   if(b.some(x=>x===null))return null;
   return d.map((m,k)=>{let r=1n<<BigInt(k),c=0n;for(let j=d.length-1;j>=0;j--)if((r>>BigInt(j))&1n){r^=b[j].r;c^=b[j].c}check(!r,"pivot");const rs=probes.filter((_,j)=>(c>>BigInt(j))&1n);check(rs.reduce((a,x)=>a^row(d,x),0n)===(1n<<BigInt(k)),"witness");return [m,rs]});
  }
+ function evalp(w,p,x){const M=2**w-1;for(const op of p){switch(op){case "orL1":x=x|(x<<1);break;case "orL2":x=x|(x<<2);break;case "orR1":x=x|(x>>>1);break;case "xorL1":x=x^(x<<1);break;case "xorR2":x=x^(x>>>2);break;case "andL1":x=x&(x<<1);break;case "andR1":x=x&(x>>>1);break;case "rotL1":x=(x<<1)|(x>>>(w-1));break;case "rotL2":x=(x<<2)|(x>>>(w-2));break;case "invert":x=x^M;break;default:throw Error(op)}x&=M}return x}
  function design(w,c,i){
   const left=meta(w,c.l),right=meta(w,c.r),ds=left.map((a,j)=>Array.from(new Set([...dict(a),...dict(right[j])])).sort((a,b)=>a-b)),deps=left.map((a,j)=>a.deps|right[j].deps),lb=Math.max(...ds.map(d=>d.length));
   check(lb===c.dimension_lower_bound&&new Set(ds.flat()).size===c.local_probes,"metadata mismatch");
@@ -36,7 +37,9 @@ export function color22(original){
   }
   const p=best.slice().sort((a,b)=>a-b),specs=ds.map((d,j)=>({dict:d,witnesses:witnesses(d,p),leftDeps:left[j].deps,leftDegree:left[j].degree,rightDeps:right[j].deps,rightDegree:right[j].degree}));
   check(specs.every(s=>s.witnesses!==null),"rank lost");
-  return {...c,colors:k,color_masks:cm,unpruned_color_probes:colorRows.length,color_probe_count:p.length,optimal_by_dimension:p.length===lb,greedy_rank_probes:c.rank_probes,probes:p,specs,prune_attempts:attempts}
+  const colored_counterexample=p.find(x=>evalp(w,c.l,x)!==evalp(w,c.r,x))??null;
+  check((colored_counterexample===null)===c.equal,"colored probe decision");
+  return {...c,colors:k,color_masks:cm,unpruned_color_probes:colorRows.length,color_probe_count:p.length,optimal_by_dimension:p.length===lb,greedy_rank_probes:c.rank_probes,probes:p,specs,prune_attempts:attempts,colored_counterexample}
  }
  return {schema:"kernel-comp-22-colored/v1",scope:"periodic coloring and rank witnesses on frozen KC22 families",domains:original.domains.map(d=>({width:d.width,universe:d.universe,cases:d.cases.map((c,i)=>design(d.width,c,i))}))}
 }

@@ -69,7 +69,7 @@ for d in data["domains"]:
             replay(gen(w,c,"rank-probe"),f"qualify-{w}-{c['name']}")
         else:
             p,q=prog(c["l"]),prog(c["r"])
-            x=c["counterexample"]
+            x=c.get("colored_counterexample",c["counterexample"])
             replay(f"example : KC20.execute {w} {p} {x} ≠ KC20.execute {w} {q} {x} := by decide\n",f"negative-{w}-{c['name']}")
 out.write_text(json.dumps(receipt,indent=2)+"\n")
 print("KC22_RECEIPT "+json.dumps(receipt,separators=(",",":")),flush=True)

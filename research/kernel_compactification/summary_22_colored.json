@@ -36,7 +36,8 @@
           "unpruned_color_probes": 2,
           "color_probe_count": 2,
           "greedy_rank_probes": 2,
-          "prune_attempts": 0
+          "prune_attempts": 0,
+          "colored_counterexample": null
         },
         {
           "name": "rotation-square",
@@ -70,7 +71,8 @@
           "unpruned_color_probes": 2,
           "color_probe_count": 2,
           "greedy_rank_probes": 2,
-          "prune_attempts": 0
+          "prune_attempts": 0,
+          "colored_counterexample": null
         },
         {
           "name": "union-shift-commute",
@@ -122,7 +124,8 @@
           "unpruned_color_probes": 16,
           "color_probe_count": 16,
           "greedy_rank_probes": 16,
-          "prune_attempts": 0
+          "prune_attempts": 0,
+          "colored_counterexample": null
         },
         {
           "name": "union-intersection",
@@ -176,7 +179,8 @@
           "unpruned_color_probes": 16,
           "color_probe_count": 16,
           "greedy_rank_probes": 16,
-          "prune_attempts": 0
+          "prune_attempts": 0,
+          "colored_counterexample": null
         },
         {
           "name": "three-composition",
@@ -248,7 +252,8 @@
           "unpruned_color_probes": 31,
           "color_probe_count": 31,
           "greedy_rank_probes": 31,
-          "prune_attempts": 0
+          "prune_attempts": 0,
+          "colored_counterexample": null
         },
         {
           "name": "union-vs-xor",
@@ -284,7 +289,8 @@
           "unpruned_color_probes": 4,
           "color_probe_count": 4,
           "greedy_rank_probes": 4,
-          "prune_attempts": 0
+          "prune_attempts": 0,
+          "colored_counterexample": 63
         },
         {
           "name": "intersection-direction",
@@ -323,7 +329,8 @@
           "unpruned_color_probes": 7,
           "color_probe_count": 6,
           "greedy_rank_probes": 6,
-          "prune_attempts": 4
+          "prune_attempts": 4,
+          "colored_counterexample": 27
         }
       ]
     },
@@ -361,7 +368,8 @@
           "unpruned_color_probes": 2,
           "color_probe_count": 2,
           "greedy_rank_probes": 2,
-          "prune_attempts": 0
+          "prune_attempts": 0,
+          "colored_counterexample": null
         },
         {
           "name": "rotation-square",
@@ -395,7 +403,8 @@
           "unpruned_color_probes": 2,
           "color_probe_count": 2,
           "greedy_rank_probes": 2,
-          "prune_attempts": 0
+          "prune_attempts": 0,
+          "colored_counterexample": null
         },
         {
           "name": "union-shift-commute",
@@ -447,7 +456,8 @@
           "unpruned_color_probes": 16,
           "color_probe_count": 16,
           "greedy_rank_probes": 17,
-          "prune_attempts": 0
+          "prune_attempts": 0,
+          "colored_counterexample": null
         },
         {
           "name": "union-intersection",
@@ -501,7 +511,8 @@
           "unpruned_color_probes": 16,
           "color_probe_count": 16,
           "greedy_rank_probes": 17,
-          "prune_attempts": 0
+          "prune_attempts": 0,
+          "colored_counterexample": null
         },
         {
           "name": "three-composition",
@@ -573,7 +584,8 @@
           "unpruned_color_probes": 31,
           "color_probe_count": 31,
           "greedy_rank_probes": 34,
-          "prune_attempts": 0
+          "prune_attempts": 0,
+          "colored_counterexample": null
         },
         {
           "name": "union-vs-xor",
@@ -609,7 +621,8 @@
           "unpruned_color_probes": 4,
           "color_probe_count": 4,
           "greedy_rank_probes": 4,
-          "prune_attempts": 0
+          "prune_attempts": 0,
+          "colored_counterexample": 255
         },
         {
           "name": "intersection-direction",
@@ -648,7 +661,8 @@
           "unpruned_color_probes": 7,
           "color_probe_count": 6,
           "greedy_rank_probes": 7,
-          "prune_attempts": 6
+          "prune_attempts": 6,
+          "colored_counterexample": 109
         }
       ]
     },
@@ -686,7 +700,8 @@
           "unpruned_color_probes": 2,
           "color_probe_count": 2,
           "greedy_rank_probes": 3,
-          "prune_attempts": 0
+          "prune_attempts": 0,
+          "colored_counterexample": null
         },
         {
           "name": "rotation-square",
@@ -720,7 +735,8 @@
           "unpruned_color_probes": 2,
           "color_probe_count": 2,
           "greedy_rank_probes": 3,
-          "prune_attempts": 0
+          "prune_attempts": 0,
+          "colored_counterexample": null
         },
         {
           "name": "union-shift-commute",
@@ -772,7 +788,8 @@
           "unpruned_color_probes": 16,
           "color_probe_count": 16,
           "greedy_rank_probes": 19,
-          "prune_attempts": 0
+          "prune_attempts": 0,
+          "colored_counterexample": null
         },
         {
           "name": "union-intersection",
@@ -826,7 +843,8 @@
           "unpruned_color_probes": 16,
           "color_probe_count": 16,
           "greedy_rank_probes": 19,
-          "prune_attempts": 0
+          "prune_attempts": 0,
+          "colored_counterexample": null
         },
         {
           "name": "three-composition",
@@ -898,7 +916,8 @@
           "unpruned_color_probes": 31,
           "color_probe_count": 31,
           "greedy_rank_probes": 41,
-          "prune_attempts": 0
+          "prune_attempts": 0,
+          "colored_counterexample": null
         },
         {
           "name": "union-vs-xor",
@@ -934,7 +953,8 @@
           "unpruned_color_probes": 4,
           "color_probe_count": 4,
           "greedy_rank_probes": 4,
-          "prune_attempts": 0
+          "prune_attempts": 0,
+          "colored_counterexample": 1023
         },
         {
           "name": "intersection-direction",
@@ -973,7 +993,8 @@
           "unpruned_color_probes": 7,
           "color_probe_count": 6,
           "greedy_rank_probes": 7,
-          "prune_attempts": 5
+          "prune_attempts": 5,
+          "colored_counterexample": 438
         }
       ]
     },
@@ -1011,7 +1032,8 @@
           "unpruned_color_probes": 2,
           "color_probe_count": 2,
           "greedy_rank_probes": 3,
-          "prune_attempts": 0
+          "prune_attempts": 0,
+          "colored_counterexample": null
         },
         {
           "name": "rotation-square",
@@ -1045,7 +1067,8 @@
           "unpruned_color_probes": 2,
           "color_probe_count": 2,
           "greedy_rank_probes": 3,
-          "prune_attempts": 0
+          "prune_attempts": 0,
+          "colored_counterexample": null
         },
         {
           "name": "union-shift-commute",
@@ -1097,7 +1120,8 @@
           "unpruned_color_probes": 16,
           "color_probe_count": 16,
           "greedy_rank_probes": 21,
-          "prune_attempts": 0
+          "prune_attempts": 0,
+          "colored_counterexample": null
         },
         {
           "name": "union-intersection",
@@ -1151,7 +1175,8 @@
           "unpruned_color_probes": 16,
           "color_probe_count": 16,
           "greedy_rank_probes": 21,
-          "prune_attempts": 0
+          "prune_attempts": 0,
+          "colored_counterexample": null
         },
         {
           "name": "three-composition",
@@ -1223,7 +1248,8 @@
           "unpruned_color_probes": 31,
           "color_probe_count": 31,
           "greedy_rank_probes": 42,
-          "prune_attempts": 0
+          "prune_attempts": 0,
+          "colored_counterexample": null
         },
         {
           "name": "union-vs-xor",
@@ -1259,7 +1285,8 @@
           "unpruned_color_probes": 4,
           "color_probe_count": 4,
           "greedy_rank_probes": 5,
-          "prune_attempts": 0
+          "prune_attempts": 0,
+          "colored_counterexample": 4095
         },
         {
           "name": "intersection-direction",
@@ -1298,7 +1325,8 @@
           "unpruned_color_probes": 7,
           "color_probe_count": 6,
           "greedy_rank_probes": 7,
-          "prune_attempts": 1
+          "prune_attempts": 1,
+          "colored_counterexample": 1755
         }
       ]
     },
@@ -1336,7 +1364,8 @@
           "unpruned_color_probes": 2,
           "color_probe_count": 2,
           "greedy_rank_probes": 3,
-          "prune_attempts": 0
+          "prune_attempts": 0,
+          "colored_counterexample": null
         },
         {
           "name": "rotation-square",
@@ -1370,7 +1399,8 @@
           "unpruned_color_probes": 2,
           "color_probe_count": 2,
           "greedy_rank_probes": 3,
-          "prune_attempts": 0
+          "prune_attempts": 0,
+          "colored_counterexample": null
         },
         {
           "name": "union-shift-commute",
@@ -1422,7 +1452,8 @@
           "unpruned_color_probes": 16,
           "color_probe_count": 16,
           "greedy_rank_probes": 24,
-          "prune_attempts": 0
+          "prune_attempts": 0,
+          "colored_counterexample": null
         },
         {
           "name": "union-intersection",
@@ -1476,7 +1507,8 @@
           "unpruned_color_probes": 16,
           "color_probe_count": 16,
           "greedy_rank_probes": 24,
-          "prune_attempts": 0
+          "prune_attempts": 0,
+          "colored_counterexample": null
         },
         {
           "name": "three-composition",
@@ -1548,7 +1580,8 @@
           "unpruned_color_probes": 31,
           "color_probe_count": 31,
           "greedy_rank_probes": 49,
-          "prune_attempts": 0
+          "prune_attempts": 0,
+          "colored_counterexample": null
         },
         {
           "name": "union-vs-xor",
@@ -1584,7 +1617,8 @@
           "unpruned_color_probes": 4,
           "color_probe_count": 4,
           "greedy_rank_probes": 6,
-          "prune_attempts": 0
+          "prune_attempts": 0,
+          "colored_counterexample": 65535
         },
         {
           "name": "intersection-direction",
@@ -1623,7 +1657,8 @@
           "unpruned_color_probes": 7,
           "color_probe_count": 6,
           "greedy_rank_probes": 8,
-          "prune_attempts": 2
+          "prune_attempts": 2,
+          "colored_counterexample": 28086
         }
       ]
     }
