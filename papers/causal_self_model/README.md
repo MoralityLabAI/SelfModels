@@ -23,3 +23,4 @@ The manuscript and evidence are maintained together in SelfModels PR #15. This i
 - [CSM-10 protected recurrent predictor](../../research/causal_self_model/csm10_aggregate.json)
 - [CSM-10B scalar strength and routing controls](../../research/causal_self_model/csm10b_aggregate.json)
 - [CSM-11 native BPD residual routing and dose-matched audit](../../research/causal_self_model/csm11_aggregate.json)
+- [CSM-12 offline BPD depth-head protocol (execution pending)](../../research/causal_self_model/CSM12_PROTOCOL.md)
