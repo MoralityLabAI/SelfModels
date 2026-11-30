@@ -139,7 +139,7 @@ export function kernelComp26(){
 }
 if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
  const a=kernelComp25(),b=kernelComp26();
- if(process.argv[2])writeFileSync(process.argv[2],JSON.stringify(a,null,2)+"\n");
- if(process.argv[3])writeFileSync(process.argv[3],JSON.stringify(b,null,2)+"\n");
+ if(process.argv[2])writeFileSync(process.argv[2],JSON.stringify(a)+"\n");
+ if(process.argv[3])writeFileSync(process.argv[3],JSON.stringify(b)+"\n");
  console.log(JSON.stringify({kc25:a.families.map(f=>({name:f.name,means:f.means.filter(m=>m.budget===32&&m.depth===256)})),kc26:b.families.map(f=>({name:f.name,policies:f.policies.map(p=>({name:p.name,exact:p.exact.safe,robust:p.robust.safe,one_step_false:p.exact.one_step_false,four_step_false:p.exact.four_step_false}))}))},null,2));
 }
