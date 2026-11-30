@@ -1,0 +1,46 @@
+name: KERNEL-COMP-23 recurrent certificate propagation
+on:
+  pull_request:
+    paths:
+      - 'research/kernel_compactification/KC20Finite.lean'
+      - 'research/kernel_compactification/KC21Polynomial.lean'
+      - 'research/kernel_compactification/KC23*.lean'
+      - 'research/kernel_compactification/kernel_comp_23.mjs'
+      - 'research/kernel_compactification/summary_23.json'
+      - 'research/kernel_compactification/kc23_benchmark.py'
+      - '.github/workflows/kernel-comp-23.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Reproduce recurrent algebraic diagnostics
+        run: |
+          node research/kernel_compactification/kernel_comp_23.mjs /tmp/kc23.json
+          cmp /tmp/kc23.json research/kernel_compactification/summary_23.json
+      - name: Install pinned Lean
+        run: |
+          curl --fail --retry 3 --location https://github.com/leanprover/lean4/releases/download/v4.19.0/lean-4.19.0-linux.tar.zst -o /tmp/lean.tar.zst
+          tar --zstd -xf /tmp/lean.tar.zst -C /tmp
+          echo "/tmp/lean-4.19.0-linux/bin" >> "$GITHUB_PATH"
+      - name: Check arbitrary-depth recurrence theorems
+        run: |
+          mkdir -p /tmp/kc23-receipts
+          cat research/kernel_compactification/KC20Finite.lean research/kernel_compactification/KC21Polynomial.lean research/kernel_compactification/KC23Recurrent.lean research/kernel_compactification/KC23Receipts.lean > /tmp/KC23.lean
+          set -o pipefail
+          lean /tmp/KC23.lean 2>&1 | tee /tmp/kc23-receipts/axioms.log
+          if grep -Ei 'sorryAx|declaration uses .sorry.|error:' /tmp/kc23-receipts/axioms.log; then exit 1; fi
+      - name: Matched CPU benchmark
+        run: python3 research/kernel_compactification/kc23_benchmark.py /tmp/kc23.json "$(command -v lean)" /tmp/kc23-receipts/cpu.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: kc23-receipts
+          path: /tmp/kc23-receipts/
