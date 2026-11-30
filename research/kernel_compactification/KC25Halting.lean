@@ -35,7 +35,10 @@ theorem traj_add (f : Nat → Nat) (x t n : Nat) :
     traj f x (t+n) = traj f (traj f x t) n := by
   induction n with
   | zero => rfl
-  | succ n ih => simp only [Nat.add_succ, traj, ih]
+  | succ n ih =>
+    rw [Nat.add_succ]
+    change f (traj f x (t+n)) = f (traj f (traj f x t) n)
+    exact congrArg f ih
 
 theorem error_step (D A B eps E E' : Nat) (f g : Nat → Nat) (x z : Nat)
     (hD : 0 < D)

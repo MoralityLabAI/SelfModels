@@ -49,11 +49,11 @@ theorem robust_invariant (actual abstract : Nat → List Nat) (o : Nat → Nat)
 
 -- If every omitted state has a counterexample, a closed region is exact.
 theorem region_exact (next : Nat → List Nat) (o : Nat → Nat)
-    (s universe : List Nat) (label : Nat)
+    (s domain : List Nat) (label : Nat)
     (h : checkInvariant next o s label = true)
-    (hbad : ∀ x, x ∈ universe → x ∉ s →
+    (hbad : ∀ x, x ∈ domain → x ∉ s →
       ∃ y, Reach next x y ∧ o y ≠ label)
-    (x : Nat) (hx : x ∈ universe) :
+    (x : Nat) (hx : x ∈ domain) :
     x ∈ s ↔ ∀ y, Reach next x y → o y = label := by
   constructor
   · intro hm y hy
