@@ -1,4 +1,4 @@
-name: KERNEL-COMP-11 Lean proof replay
+name: KERNEL-COMP-11/12 Lean verification
 on:
   pull_request:
     paths:
@@ -21,6 +21,11 @@ jobs:
           curl --fail --retry 3 --location https://github.com/leanprover/lean4/releases/download/v4.19.0/lean-4.19.0-linux.tar.zst -o /tmp/lean.tar.zst
           tar --zstd -xf /tmp/lean.tar.zst -C /tmp
           echo "/tmp/lean-4.19.0-linux/bin" >> "$GITHUB_PATH"
+      - name: Check KC12 certificate algebra
+        run: |
+          set -o pipefail
+          lean research/kernel_compactification/KC12Certificate.lean 2>&1 | tee /tmp/kc12-lean.log
+          if grep -Ei 'declaration uses .sorry.|error:' /tmp/kc12-lean.log; then exit 1; fi
       - name: Generate claims and replay
         run: |
           mkdir -p /tmp/kc11-receipts
