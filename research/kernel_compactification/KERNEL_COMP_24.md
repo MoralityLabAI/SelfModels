@@ -31,7 +31,7 @@ For depth n, reduce to n when n<mu, otherwise mu+(n-mu) mod p. Exact-state certi
 
 Generic local state period propagates through any further iteration. A global observation period requires equality at mu and mu+p for all states in an invariant bounded domain. The checker uses an exhaustive finite equality certificate for that premise. Both theorems establish modular reduction for arbitrary natural depth; observing one equal pair of readouts is insufficient. 12 concrete global finite certificates (width8, full/low policies, bounded periods), 90 local state certificates on frozen roots across widths. The JS graph implementation itself is not formally verified. Pinned Lean CI required.
 
-Matched benchmark checks four identical concrete output claims per width/depth, root 1, four fixed operators, direct evaluation versus local period certificate plus reduced computation. Cycle witness cost and common header/startup included. CPU timings pending CI.
+Matched benchmark checks four identical concrete output claims per width/depth, root 1, four fixed operators, direct evaluation versus local period certificate plus reduced computation. Cycle witness cost and common header/startup included. Initial CI passed general theorems and all 102 concrete period certificates; direct proof at width8/depth1024 then hit Lean stack overflow, while the cycle proof completed (2.307 CPU s). Partial receipts are preserved. Benchmark now records stack-overflow and timeout cells as resource failures, continues to remaining cells, and treats other Lean errors as fatal. These cells are not successful proof timings.
 
 Reproduce:
 ```sh
