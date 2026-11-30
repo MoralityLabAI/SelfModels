@@ -4,6 +4,7 @@ import hashlib
 import json
 from pathlib import Path
 import sys
+import struct
 
 ROOT = Path(__file__).resolve().parents[2]
 SRC = ROOT / "smtk_moral_patient_repo" / "smtk_moral_patient_repo" / "src"
@@ -11,6 +12,7 @@ sys.path.insert(0, str(SRC))
 
 SCHEMA = "selfmodels.goose.evidence.v1"
 MAX_STEPS = 16
+MAX_TRAJECTORY_STEPS = 64
 MAX_BYTES = 32768
 
 
@@ -52,10 +54,11 @@ def observation(scenario, t):
             "cancelled": scenario == "cancelled" and t == 2}
 
 
-def commitment_trace(scenario, steps):
+def commitment_trace(scenario, steps, *, trajectory=False):
     from smtk.commitments import CommitState
 
-    if scenario not in {"satisfied", "missed", "cancelled"} or not 1 <= steps <= MAX_STEPS:
+    limit = MAX_TRAJECTORY_STEPS if trajectory else MAX_STEPS
+    if scenario not in {"satisfied", "missed", "cancelled"} or not 1 <= steps <= limit:
         raise ValueError("unknown scenario or step limit")
     a, cid = make_automaton()
     trace = []
@@ -68,14 +71,26 @@ def commitment_trace(scenario, steps):
     return trace
 
 
-def tensor_trace(scenario, seed, steps):
+def tensor_digest(*tensors):
+    """Hash shapes and little-endian float32 values, independent of pickle."""
+    h = hashlib.sha256()
+    for tensor in tensors:
+        value = tensor.detach().cpu().float().contiguous()
+        h.update(json.dumps(list(value.shape), separators=(",", ":")).encode() + b"\0")
+        h.update(struct.pack("<" + "f" * value.numel(), *value.flatten().tolist()))
+    return h.hexdigest()
+
+
+def tensor_trace(scenario, seed, steps, *, trajectory=False):
     """Small synthetic episode using real SMTKSystem, HRM and ledger, no external LM."""
     import torch
     from smtk.system import SMTKSystem
     from smtk.hrm import HRMController
-    if not 1 <= steps <= MAX_STEPS or not 0 <= seed < 2**31:
+    limit = MAX_TRAJECTORY_STEPS if trajectory else MAX_STEPS
+    if scenario not in {"satisfied", "missed", "cancelled"} or not 1 <= steps <= limit or not 0 <= seed < 2**31:
         raise ValueError("invalid steps or seed")
     torch.set_num_threads(1)
+    torch.use_deterministic_algorithms(True)
     torch.manual_seed(seed)
     device = torch.device("cpu")
     model = SMTKSystem(vocab_size=256, device=device).eval()
@@ -94,6 +109,7 @@ def tensor_trace(scenario, seed, steps):
             x = torch.tensor([t / MAX_STEPS, float(prior.state.value == "violated"),
                               float(obs["satisfied"]), float(obs["cancelled"])])
             before = model.I().detach().clone()
+            pre_state = tensor_digest(before, state.h_fast, state.h_slow, q) if trajectory else None
             prior_bank = model.ledger.mv_post_bank()
             prior_hits = model.alloc.retrieve(q, prior_bank) if t else []
             features = torch.zeros(16)
@@ -122,6 +138,11 @@ def tensor_trace(scenario, seed, steps):
                 "neighbors": model.ledger.retrieve_neighbors(q, k=3),
                 "meta": out.meta,
             })
+            if trajectory:
+                trace[-1].update(identity_before_sha256=tensor_digest(before),
+                                 identity_after_sha256=tensor_digest(model.I()),
+                                 state_before_sha256=pre_state,
+                                 state_after_sha256=tensor_digest(model.I(), state.h_fast, state.h_slow, q))
     return trace
 
 
