@@ -1,0 +1,36 @@
+name: KERNEL-COMP-15 policy-relative support
+on:
+  pull_request:
+    paths:
+      - 'research/kernel_compactification/KC13SubsetSum.lean'
+      - 'research/kernel_compactification/KC15Cone.lean'
+      - 'research/kernel_compactification/kernel_comp_15.mjs'
+      - 'research/kernel_compactification/summary_15.json'
+      - '.github/workflows/kernel-comp-15.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Reproduce exact cone DAG checks
+        run: |
+          node research/kernel_compactification/kernel_comp_15.mjs /tmp/kc15.json
+          cmp /tmp/kc15.json research/kernel_compactification/summary_15.json
+      - name: Install pinned Lean
+        run: |
+          curl --fail --retry 3 --location https://github.com/leanprover/lean4/releases/download/v4.19.0/lean-4.19.0-linux.tar.zst -o /tmp/lean.tar.zst
+          tar --zstd -xf /tmp/lean.tar.zst -C /tmp
+          echo "/tmp/lean-4.19.0-linux/bin" >> "$GITHUB_PATH"
+      - name: Check universal cone theorems
+        run: |
+          cat research/kernel_compactification/KC13SubsetSum.lean research/kernel_compactification/KC15Cone.lean > /tmp/KC15.lean
+          set -o pipefail
+          lean /tmp/KC15.lean 2>&1 | tee /tmp/kc15-axioms.log
+          if grep -Ei 'sorryAx|declaration uses .sorry.|error:' /tmp/kc15-axioms.log; then exit 1; fi
