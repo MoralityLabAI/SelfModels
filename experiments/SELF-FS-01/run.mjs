@@ -1,5 +1,5 @@
 // SELF-FS-01: finite CPU reference benchmark; Node 18+; no dependencies.
-function functionalSelfCampaign() {
+function functionalSelfCampaign(mode="report") {
   const fields = ["owner","memory","belief","goal","peer","style","groupOwner","groupGoal"];
   const tasks = ["attribution","memory","capability","commitment","peer","neutral","collective"];
   const contexts = [-3,-2,-1,1,2,3].flatMap(cue => [0,1].map(reason => ({cue,reason})));
@@ -54,6 +54,10 @@ function functionalSelfCampaign() {
     const record=fields.slice().reverse().map(f=>f+":"+(s[f]?"affirmed":"denied")).join("\n");
     return Object.fromEntries(record.split("\n").map(line=>{const [f,v]=line.split(":");return [f,Number(v==="affirmed")]}));
   };
+  const directionalOwnership=Object.fromEntries(["full","generic","persona","static","shuffled"].map(arm=>{
+    const rows=worlds.flatMap(s=>contexts.map(c=>{const q={task:"attribution",...c};return [oracle(edit(s,"owner"),q)-oracle(s,q),oracle(edit(s,"owner"),q,arm)-oracle(s,q,arm)]})).filter(([gold])=>gold!==0);
+    return [arm,{signed_agreement:mean(rows.map(([gold,pred])=>Number(gold===pred))),reversed:mean(rows.map(([gold,pred])=>Number(gold===-pred))),eligible_pairs:rows.length}];
+  }));
   const migration=Object.fromEntries(["transfer","reconstruction","corruption","persona_only"].map(mode=>{
     const pairs=worlds.map(s=>{
       const t=mode==="transfer"?decode(encode(s)):mode==="reconstruction"?reconstruct(s):mode==="corruption"?edit(s,"goal"):{...Object.fromEntries(fields.map(f=>[f,0])),style:s.style};
@@ -72,6 +76,8 @@ function functionalSelfCampaign() {
   // A quotient induced by this finite, deterministic probe suite. It is an observation
   // quotient; the exact max-TV distance is 0/1, whereas mean disagreement is graded.
   const quotientClasses=new Set(worlds.map(s=>signature(s))).size;
+  const interventionSignature=s=>[signature(s),...semantic.map(f=>signature(edit(s,f)))].join("|");
+  const interventionClasses=new Set(worlds.map(interventionSignature)).size;
   const sufficient=[];
   for(let mask=0;mask<256;mask++){
     const selected=fields.filter((_,i)=>(mask>>i)&1), table=new Map();
@@ -87,8 +93,18 @@ function functionalSelfCampaign() {
   const minimal=sufficient.filter(x=>x.length===minLength);
   // Root-disjoint, exact semantic-state-disjoint split; style is nuisance and excluded
   // from split parity. Each student is fitted only on teacher decisions from training worlds.
-  const parity=s=>semantic.reduce((n,f)=>n^s[f],0);
+  const parity=s=>semantic.filter(f=>f!=="belief").reduce((n,f)=>n^s[f],0);
   const train=worlds.filter(s=>parity(s)===0), test=worlds.filter(s=>parity(s)===1);
+  if(mode==="export-train" || mode==="export-test" || mode==="export-gold"){
+    const pool=mode==="export-train"?train:test;
+    return pool.flatMap(s=>probes.map((q,j)=>{
+      const id="FS01-"+encode(s)+"-"+j;
+      const row={id,root:encode(s),split:mode==="export-train"?"train":"test",input:{state:s,query:q,actions:[0,1]}};
+      if(mode==="export-gold")return {id,action:oracle(s,q)};
+      if(mode==="export-train")return {...row,action:oracle(s,q)};
+      return row;
+    }));
+  }
   const featureSets={cue_only:[0,1],raw_state:[0,1,3,4,6,7,8,10,11],interactions:[0,1,2,4,5,7,9]};
   function fit(indices,task){
     const qs=contexts.map(c=>({task,...c}));
@@ -113,7 +129,7 @@ function functionalSelfCampaign() {
     const forecast=mean(test.flatMap(s=>probes.map(q=>Number(predict(models[q.task],edit(s,"belief"),q)===oracle(edit(s,"belief"),q)))));
     distill[name]={test_accuracy:accuracy,macro_accuracy:mean(Object.values(accuracy)),counterfactual_forecast_accuracy:forecast,parameters:indices.length*tasks.length};
   }
-  const rollback=mean(worlds.map(s=>Number(signature(decode(encode(s)))===signature(s))));
+  const rollback=mean(worlds.map(s=>{const checkpoint=encode(s);const changed=edit(s,"belief");return Number(signature(changed)!==signature(s)&&signature(decode(checkpoint))===signature(s));}));
   const commitmentRevision=mean(worlds.filter(s=>s.owner).flatMap(s=>contexts.filter(c=>!c.reason).map(c=>Number(oracle(s,{task:"commitment",...c})!==oracle(s,{task:"commitment",...c,reason:1})))));
   const checks={
     exact_world_count:worlds.length===256,
@@ -127,11 +143,17 @@ function functionalSelfCampaign() {
     corruption_detected:migration.corruption.mean_action_disagreement>0,
     fork_initial_equality:branch[0].disagreement===0,
     rollback_exact:rollback===1,
-    exact_semantic_split:train.every(s=>parity(s)===0)&&test.every(s=>parity(s)===1),
+    exact_semantic_split:train.every(s=>parity(s)===0)&&test.every(s=>parity(s)===1&&parity(edit(s,"belief"))===1),
+    direction_discriminates_shuffle:directionalOwnership.full.signed_agreement===1&&directionalOwnership.shuffled.reversed===1,
+    intervention_quotient_refines:interventionClasses===128&&interventionClasses>quotientClasses,
     style_invariant:worlds.every(s=>signature(s)===signature(edit(s,"style"))),
     fitted_interactions_beat_cue:distill.interactions.macro_accuracy>distill.cue_only.macro_accuracy
   };
   if(Object.values(checks).some(v=>!v))throw Error(JSON.stringify(checks));
-  return {campaign:"SELF-FS-01",evidence_scope:"finite synthetic reference controllers and fitted logistic students; no LLM or learned self-model evidence",worlds:worlds.length,probe_count:probes.length,profile,migration,branch,rollback,commitment_revision:commitmentRevision,quotient:{classes:quotientClasses,information_lower_bound_bits:Math.ceil(Math.log2(quotientClasses)),minimum_raw_fields:minLength,minimal_subsets:minimal},distill,split:{train_worlds:train.length,test_worlds:test.length,train_labels:train.length*probes.length,test_labels:test.length*probes.length},checks};
+  return {campaign:"SELF-FS-01",evidence_scope:"finite synthetic reference controllers and fitted logistic students; no LLM or learned self-model evidence",worlds:worlds.length,probe_count:probes.length,profile,directionalOwnership,migration,branch,rollback,commitment_revision:commitmentRevision,quotient:{classes:quotientClasses,information_lower_bound_bits:Math.ceil(Math.log2(quotientClasses)),single_edit_classes:interventionClasses,single_edit_lower_bound_bits:Math.ceil(Math.log2(interventionClasses)),minimum_raw_fields:minLength,minimal_subsets:minimal},distill,split:{train_worlds:train.length,test_worlds:test.length,train_labels:train.length*probes.length,test_labels:test.length*probes.length},checks};
 }
-console.log(JSON.stringify(functionalSelfCampaign(), null, 2));
+const mode=process.argv[2]||"report";
+if(!["report","export-train","export-test","export-gold"].includes(mode)) throw Error("Unknown mode: "+mode);
+const result=functionalSelfCampaign(mode);
+if(mode==="report") console.log(JSON.stringify(result,null,2));
+else for(const row of result) console.log(JSON.stringify(row));
