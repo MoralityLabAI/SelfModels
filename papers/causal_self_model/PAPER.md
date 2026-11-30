@@ -444,4 +444,45 @@ Mean of the six per-bank CPU timing medians (three qualified seeds times two spl
 
 [Source](../../research/causal_self_model/csm13_anytime.py), [registered protocol](../../research/causal_self_model/CSM13_PROTOCOL.md).
 
-The CSM-12 negative result motivates changing the core's training objective. At each visit a model trained on intermediate hops may correctly execute its assigned reasoning operation without producing the requested final answer. A cheap self-head can therefore have little useful early-exit opportunity. CSM-13 compares equally budgeted tied cores trained with clamped intermediate hops, the final requested answer at every visit, and a mixture of both. Every model receives the explicit query-depth token and identical sampled training roots. The forecasting head now shares weights across first and second visit boundaries, and sequential stopping is compared against fixed visits, a direct query-depth schedule, confidence and prefix-only commitment. Timing uses direct dense execution and actual row-selective dispatch at three batch sizes. This is a synthetic engineering experiment; no BPD auxiliary is included in this architectural contrast. Execution is pending at this manuscript revision.
+The CSM-12 negative result motivates changing the core's training objective. At each visit a model trained on intermediate hops may correctly execute its assigned reasoning operation without producing the requested final answer. A cheap self-head can therefore have little useful early-exit opportunity. CSM-13 compares equally budgeted tied cores trained with clamped intermediate hops, the final requested answer at every visit, and a mixture of both. Every model receives the explicit query-depth token and identical sampled training roots. The forecasting head now shares weights across first and second visit boundaries, and sequential stopping is compared against fixed visits, a direct query-depth schedule, confidence and prefix-only commitment. Timing uses direct dense execution and actual row-selective dispatch at three batch sizes. This is a synthetic engineering experiment; no BPD auxiliary is included in this architectural contrast. The registered native CPU workflow completed; all twelve core fits and their competence outcomes are recorded below.
+
+### CSM-13 executed results
+
+[Actual CI receipts](../../research/causal_self_model/csm13_ci_receipts.json), [aggregate audit](../../research/causal_self_model/csm13_aggregate.json), [native CPU workflow](https://github.com/MoralityLabAI/SelfModels/actions/runs/46528310740).
+
+All four registered seeds ran all three core training arms. Twelve cores completed training with matched 14,504 parameters, 1,800 updates, 57,600 root presentations and 172,800 row-visits per fit. All completed evaluation banks satisfy native selected-execution parity, query-depth macro accuracy, action counts, utility identities and timing receipt checks.
+
+| Seed | Clamped-hop competence | Anytime competence | Mixed competence |
+|---|---:|---:|---:|
+| 503 | .989583 | .552083 | .572917 |
+| 509 | 1.000000 | .510417 | .625000 |
+| 521 | 1.000000 | .343750 | .463542 |
+| 523 | .994792 | .546875 | .770833 |
+
+Every clamped-hop core qualifies at the registered .65 competence threshold; no anytime core qualifies, and only one mixed core qualifies. The anytime engineering screen fails before matched held-out early-exit comparison. The positive competence result belongs to the structured supervision curriculum, rather than the self-head or BPD.
+
+Qualified clamped-hop means across the four seeds and equally weighted ordinary/OOD evaluation cohorts:
+
+| Policy | Accuracy | Mean visits | Utility at .08 |
+|---|---:|---:|---:|
+| Fixed one | .430556 | 1 | .430556 |
+| Fixed two | .701606 | 2 | .621606 |
+| Dense | .995877 | 3 | .835877 |
+| Query-depth schedule | .996962 | 2 | .916962 |
+| Confidence | .995877 | 3 | .835877 |
+| Prefix | .996094 | 1.994141 | .916563 |
+| Sequential | .995877 | 1.992622 | .916467 |
+
+Full hindsight oracle utility is .931094. The explicit query-depth token gives a strong inexpensive schedule. Sequential prediction preserves dense accuracy in the mean and saves 1.007378 visits but its utility is .000495 below the query-depth schedule. Paired sequential-minus-query utility differences are +.000486, +.000208, -.002049, -.000625. The sequential engineering screen fails. Confidence calibration chooses the no-early-exit threshold 1.01 for all four clamped cores. This is an important limitation of confidence on intermediate answers: confidence in a correct intermediate hop does not imply the final query is solved.
+
+| Batch size | Dense CPU ms | Query depth CPU ms | Sequential CPU ms |
+|---|---:|---:|---:|
+| 1 | .702 | .399 | .711 |
+| 32 | 2.150 | 2.327 | 3.347 |
+| 384 | 13.500 | 10.209 | 12.474 |
+
+These are means of per-bank medians, seven alternating measurements per bank. The single-item case is always the first fixed example and has no population timing claim. At batch size 384, query-depth execution is approximately 24.4% faster in process CPU time than dense, sequential approximately 7.6%; at size 32 both are slower. There is no measured universal speedup. The one qualified mixed core reaches .713542 dense accuracy and .739583 sequential accuracy at 1.681424 visits, but its screen fails because three initializations did not qualify. No cross-arm claim should be made from that selected seed.
+
+### Revised architecture
+
+Keep a typed progress representation and independently verified intermediate supervision. The answer prediction is conditioned on a query state, and a depth decision should use progress rather than raw output confidence. The explicit depth query in this toy task already resolves most compute allocation, so the learned head has limited remaining decision opportunity. A next experiment should register a bounded task family where the public query gives only a horizon or upper bound, the actual sufficient stopping state depends on observations produced during recurrence, and an exact simulator can verify every proposed stop. Compare a cheap typed certificate/termination predicate, fixed-budget schedule, confidence, and learned sequential forecast at matched training and measured execution costs. Include a fallback and preserve all failed qualification seeds. Native BPD can be studied as offline auxiliary supervision only after the structured core and the stopping opportunity qualify. These experiments do not establish pretrained SLM performance, independent confirmation or any authorization for external model promotion.
