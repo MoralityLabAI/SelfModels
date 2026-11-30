@@ -57,7 +57,7 @@ for d in data["domains"]:
         body="".join(gen(w,c,arm) for c in cases)
         r={"width":w,"arm":arm,"pairs":[c["name"] for c in cases],"source_pairs":len(cases),
            "individual_obligations":w*len(cases) if arm=="rank-probe" else len(cases),
-           "logical_probes":sum(c["rank_probes"] for c in cases) if arm=="rank-probe" else len(cases)*(2**w) if arm=="exhaustive" else 0,
+           "logical_probes":sum(c.get("color_probe_count",c["rank_probes"]) for c in cases) if arm=="rank-probe" else len(cases)*(2**w) if arm=="exhaustive" else 0,
            **replay(body,f"w{w}-{arm}")}
         receipt["cells"].append(r)
         print(json.dumps(r),flush=True)
