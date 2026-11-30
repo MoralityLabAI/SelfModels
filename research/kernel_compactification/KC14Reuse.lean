@@ -3,25 +3,25 @@ This source is checked after KC13SubsetSum.lean in the same Lean module.
 -/
 namespace KC14
 
-def extend (prefix : List Nat) (mask : Nat) : Nat :=
-  match prefix with
+def extend (pre : List Nat) (mask : Nat) : Nat :=
+  match pre with
   | [] => mask
   | a :: as =>
     let s := extend as mask
     s ||| (s <<< a)
 
-theorem extend_correct (prefix suffix : List Nat) :
-    KC13.support (prefix ++ suffix) =
-      extend prefix (KC13.support suffix) := by
-  induction prefix with
+theorem extend_correct (pre suffix : List Nat) :
+    KC13.support (pre ++ suffix) =
+      extend pre (KC13.support suffix) := by
+  induction pre with
   | nil => rfl
   | cons a as ih =>
     simp only [List.cons_append, KC13.support, extend, ih]
 
-theorem transport_support (prefix suffix : List Nat) (m n : Nat)
+theorem transport_support (pre suffix : List Nat) (m n : Nat)
     (h : KC13.support suffix = m)
-    (hstep : extend prefix m = n) :
-    KC13.support (prefix ++ suffix) = n := by
+    (hstep : extend pre m = n) :
+    KC13.support (pre ++ suffix) = n := by
   rw [extend_correct, h]
   exact hstep
 
