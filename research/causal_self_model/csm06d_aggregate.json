@@ -1,0 +1,203 @@
+{
+  "campaign": "CSM-06D-aggregate",
+  "seeds": [
+    401,
+    409,
+    419,
+    421
+  ],
+  "source_blobs": [
+    {
+      "seed": 401,
+      "blob": "693b9b5a3cf2bb7684cb36f53049095739617bd0"
+    },
+    {
+      "seed": 409,
+      "blob": "a0165a2bdd0e7dc5d85381b147438c3a9aa8f0df"
+    },
+    {
+      "seed": 419,
+      "blob": "c2132a68556eb3403f783a9a97d02e5e457b7d23"
+    },
+    {
+      "seed": 421,
+      "blob": "af6f784d7737d6f71ba0581dd986b496610cfb30"
+    }
+  ],
+  "checks": {
+    "all_registered_seeds": true,
+    "all_checks": true,
+    "all_arms": true
+  },
+  "scope": "Independent aggregate of committed per-seed receipts; shared public evaluation cohorts, no new model execution",
+  "summary": {
+    "no_update": {
+      "hard_utility": 0.7716959635416667,
+      "worst_utility": 0.72302734375,
+      "soft_utility": 0.7393988938596026,
+      "dev": 0.7582673555897304,
+      "cost": {
+        "updates": 0,
+        "forwards": 0,
+        "backwards": 0
+      },
+      "committed": 0
+    },
+    "uniform": {
+      "hard_utility": 0.7691916232638889,
+      "worst_utility": 0.7167968749999999,
+      "soft_utility": 0.73860998509827,
+      "dev": 0.7569883223635382,
+      "cost": {
+        "updates": 192,
+        "forwards": 2976,
+        "backwards": 1440
+      },
+      "committed": 48
+    },
+    "loss": {
+      "hard_utility": 0.7750944010416667,
+      "worst_utility": 0.7359830729166668,
+      "soft_utility": 0.7398599409615331,
+      "dev": 0.7563067866302033,
+      "cost": {
+        "updates": 192,
+        "forwards": 2976,
+        "backwards": 1440
+      },
+      "committed": 48
+    },
+    "alignment": {
+      "hard_utility": 0.7700173611111112,
+      "worst_utility": 0.7119661458333333,
+      "soft_utility": 0.7391585048593171,
+      "dev": 0.7607098499798071,
+      "cost": {
+        "updates": 192,
+        "forwards": 2976,
+        "backwards": 1440
+      },
+      "committed": 48
+    },
+    "gain_basic": {
+      "hard_utility": 0.7710275607638889,
+      "worst_utility": 0.7167513020833334,
+      "soft_utility": 0.7391624295199971,
+      "dev": 0.7601021619016392,
+      "cost": {
+        "updates": 192,
+        "forwards": 2976,
+        "backwards": 1440
+      },
+      "committed": 48
+    },
+    "gain_full": {
+      "hard_utility": 0.7710329861111112,
+      "worst_utility": 0.7172265624999999,
+      "soft_utility": 0.7392391011764655,
+      "dev": 0.7599532677386543,
+      "cost": {
+        "updates": 192,
+        "forwards": 2976,
+        "backwards": 1440
+      },
+      "committed": 48
+    },
+    "gain_shuffled": {
+      "hard_utility": 0.7680457899305555,
+      "worst_utility": 0.7046549479166666,
+      "soft_utility": 0.7383678883536784,
+      "dev": 0.760757884422554,
+      "cost": {
+        "updates": 192,
+        "forwards": 2976,
+        "backwards": 1440
+      },
+      "committed": 48
+    },
+    "exact_dev": {
+      "hard_utility": 0.7696701388888889,
+      "worst_utility": 0.70986328125,
+      "soft_utility": 0.7390524369517275,
+      "dev": 0.7616845572043194,
+      "cost": {
+        "updates": 192,
+        "forwards": 2976,
+        "backwards": 1440
+      },
+      "committed": 48
+    },
+    "uniform_reinvest": {
+      "hard_utility": 0.7695301649305556,
+      "worst_utility": 0.7107812499999999,
+      "soft_utility": 0.738349874047526,
+      "dev": 0.7597211154518602,
+      "cost": {
+        "updates": 480,
+        "forwards": 1440,
+        "backwards": 1440
+      },
+      "committed": 480
+    }
+  },
+  "audit": {
+    "alignment": {
+      "rmse": 0.0022724912226053918,
+      "correlation": 0.8027531641674461,
+      "pair_order_accuracy": 0.8291666666666667
+    },
+    "basic": {
+      "rmse": 0.0012155693851466324,
+      "correlation": 0.8914257735546919,
+      "pair_order_accuracy": 0.79375
+    },
+    "full": {
+      "rmse": 0.0012185493955915892,
+      "correlation": 0.8930808859460483,
+      "pair_order_accuracy": 0.7895833333333333
+    },
+    "shuffled": {
+      "rmse": 0.0011983337589312893,
+      "correlation": 0.8949426041008639,
+      "pair_order_accuracy": 0.7958333333333334
+    }
+  },
+  "pairs": [
+    {
+      "seed": 401,
+      "causal_minus_basic": 0.00032552083333337034,
+      "causal_minus_no_update": 0.00032552083333337034,
+      "loss_minus_no_update": 0.005815972222222077,
+      "exact_minus_no_update": -0.0008723958333334281,
+      "exact_dev_gain": 0.004171245966190784,
+      "full_basic_identical": false
+    },
+    {
+      "seed": 409,
+      "causal_minus_basic": 0,
+      "causal_minus_no_update": 0.0016015624999998757,
+      "loss_minus_no_update": 0.004865451388888942,
+      "exact_minus_no_update": 0.0014843750000000933,
+      "exact_dev_gain": 0.0031976830661459843,
+      "full_basic_identical": true
+    },
+    {
+      "seed": 419,
+      "causal_minus_basic": 0,
+      "causal_minus_no_update": -0.000950520833333357,
+      "loss_minus_no_update": 0.0009375000000001465,
+      "exact_minus_no_update": -0.0020703124999998934,
+      "exact_dev_gain": 0.0032699830414414377,
+      "full_basic_identical": true
+    },
+    {
+      "seed": 421,
+      "causal_minus_basic": -0.0003038194444444642,
+      "causal_minus_no_update": -0.003628472222222179,
+      "loss_minus_no_update": 0.001974826388889017,
+      "exact_minus_no_update": -0.0066449652777778034,
+      "exact_dev_gain": 0.0030298943845783466,
+      "full_basic_identical": false
+    }
+  ]
+}
