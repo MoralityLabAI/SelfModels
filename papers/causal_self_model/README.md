@@ -17,3 +17,5 @@ The manuscript and evidence are maintained together in SelfModels PR #15. This i
 - [CSM-06B transfer results](../../research/causal_self_model/csm06b_report.json)
 - [CSM-06B development replay](../../research/causal_self_model/csm06b_dev_audit.json)
 - [CSM-06C multi-law curriculum results](../../research/causal_self_model/csm06c_report.json)
+- [CSM-06D four-update measured gains](../../research/causal_self_model/csm06d_meta.json)
+- [CSM-06D multi-seed aggregate and paired audit](../../research/causal_self_model/csm06d_aggregate.json)
