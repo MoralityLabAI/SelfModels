@@ -49,3 +49,7 @@ lean /tmp/KC27.lean
 ```
 
 Audited evidence snapshot: ef05cd1449800f3b39cd604d18372423140a452c. Final manifest records files as they existed in that snapshot; the closeout files themselves are added afterward. PR #11 remains draft.
+
+## Subsequent qualification and gym handoff
+
+KC25–27 passed the complete numerical reproduction and Lean workflow at commit ad6cf2a ([CI run 46396879132](https://github.com/MoralityLabAI/SelfModels/actions/runs/46396879132)). The final fix replaced an unavailable tactic in the KC26 maximality proof with explicit cases. This supersedes the earlier pending qualification snapshot. See [qualification_25_27.json](qualification_25_27.json). The executable [KC-GYM-01](gym/README.md) packages nine task families and frozen public splits, with 1,944 reference acceptances and 1,944 corruption rejections in the authoring receipt. No learned-model rollouts or training ingestion have been performed.
