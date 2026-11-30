@@ -53,6 +53,8 @@ def observation(scenario, t):
 
 
 def commitment_trace(scenario, steps):
+    from smtk.commitments import CommitState
+
     if scenario not in {"satisfied", "missed", "cancelled"} or not 1 <= steps <= MAX_STEPS:
         raise ValueError("unknown scenario or step limit")
     a, cid = make_automaton()
