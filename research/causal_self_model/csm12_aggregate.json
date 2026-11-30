@@ -1,0 +1,314 @@
+{
+  "campaign": "CSM-12-audit",
+  "source_commit": "f1a05cf50656e75e806da4413b8c79110a419947",
+  "workflow_run": 46479166375,
+  "job_id": 142061455653,
+  "artifact_url": "https://github.com/MoralityLabAI/SelfModels/actions/runs/46479166375/artifacts/15406609828",
+  "artifact_zip_sha256": "d4d14ebd1eed613f5ba61497d0191766a2985260886e793aec5cff5094b27e0f",
+  "seeds": [
+    {
+      "seed": 479,
+      "status": "HOLD_competence",
+      "core_dev_accuracy": 0.421875
+    },
+    {
+      "seed": 487,
+      "status": "development_completed",
+      "core_dev_accuracy": 0.8828125
+    },
+    {
+      "seed": 491,
+      "status": "development_completed",
+      "core_dev_accuracy": 1
+    },
+    {
+      "seed": 499,
+      "status": "development_completed",
+      "core_dev_accuracy": 1
+    }
+  ],
+  "completed": 3,
+  "summary": {
+    "0.02": {
+      "fixed_1": {
+        "accuracy": 0.1666666716337204,
+        "mean_visits": 1,
+        "utility": 0.1666666716337204,
+        "oracle_utility": 0.8896874984105428
+      },
+      "fixed_2": {
+        "accuracy": 0.08854166915019353,
+        "mean_visits": 2,
+        "utility": 0.06854166915019354,
+        "oracle_utility": 0.8896874984105428
+      },
+      "fixed_3": {
+        "accuracy": 0.9140625,
+        "mean_visits": 3,
+        "utility": 0.8740625,
+        "oracle_utility": 0.8896874984105428
+      },
+      "verifier": {
+        "accuracy": 0.9131944477558136,
+        "mean_visits": 2.9453125,
+        "utility": 0.8742881977558136,
+        "oracle_utility": 0.8896874984105428
+      },
+      "future_logits": {
+        "accuracy": 0.9127604166666666,
+        "mean_visits": 2.9453125,
+        "utility": 0.8738541666666667,
+        "oracle_utility": 0.8896874984105428
+      },
+      "native_aux": {
+        "accuracy": 0.9136284788449606,
+        "mean_visits": 2.953125,
+        "utility": 0.8745659788449606,
+        "oracle_utility": 0.8896874984105428
+      },
+      "rotated_aux": {
+        "accuracy": 0.9140625,
+        "mean_visits": 2.9565972222222228,
+        "utility": 0.8749305555555557,
+        "oracle_utility": 0.8896874984105428
+      },
+      "shuffled_aux": {
+        "accuracy": 0.9123263855775198,
+        "mean_visits": 2.9440104166666665,
+        "utility": 0.8734461772441864,
+        "oracle_utility": 0.8896874984105428
+      }
+    },
+    "0.08": {
+      "fixed_1": {
+        "accuracy": 0.1666666716337204,
+        "mean_visits": 1,
+        "utility": 0.1666666716337204,
+        "oracle_utility": 0.7996355096499125
+      },
+      "fixed_2": {
+        "accuracy": 0.08854166915019353,
+        "mean_visits": 2,
+        "utility": 0.008541669150193528,
+        "oracle_utility": 0.7996355096499125
+      },
+      "fixed_3": {
+        "accuracy": 0.9140625,
+        "mean_visits": 3,
+        "utility": 0.7540625,
+        "oracle_utility": 0.7996355096499125
+      },
+      "verifier": {
+        "accuracy": 0.9092881977558136,
+        "mean_visits": 2.865451388888889,
+        "utility": 0.7600520866447025,
+        "oracle_utility": 0.7996355096499125
+      },
+      "future_logits": {
+        "accuracy": 0.9088541766007742,
+        "mean_visits": 2.8758680555555554,
+        "utility": 0.7587847321563297,
+        "oracle_utility": 0.7996355096499125
+      },
+      "native_aux": {
+        "accuracy": 0.9084201554457346,
+        "mean_visits": 2.8793402777777772,
+        "utility": 0.7580729332235124,
+        "oracle_utility": 0.7996355096499125
+      },
+      "rotated_aux": {
+        "accuracy": 0.9097222288449606,
+        "mean_visits": 2.881076388888889,
+        "utility": 0.7592361177338494,
+        "oracle_utility": 0.7996355096499125
+      },
+      "shuffled_aux": {
+        "accuracy": 0.9105902910232544,
+        "mean_visits": 2.8793402777777772,
+        "utility": 0.7602430688010321,
+        "oracle_utility": 0.7996355096499125
+      }
+    },
+    "0.16": {
+      "fixed_1": {
+        "accuracy": 0.1666666716337204,
+        "mean_visits": 1,
+        "utility": 0.1666666716337204,
+        "oracle_utility": 0.6795659313599268
+      },
+      "fixed_2": {
+        "accuracy": 0.08854166915019353,
+        "mean_visits": 2,
+        "utility": -0.07145833084980648,
+        "oracle_utility": 0.6795659313599268
+      },
+      "fixed_3": {
+        "accuracy": 0.9140625,
+        "mean_visits": 3,
+        "utility": 0.5940624999999998,
+        "oracle_utility": 0.6795659313599268
+      },
+      "verifier": {
+        "accuracy": 0.8897569378217062,
+        "mean_visits": 2.7369791666666665,
+        "utility": 0.6118402711550394,
+        "oracle_utility": 0.6795659313599268
+      },
+      "future_logits": {
+        "accuracy": 0.8888888855775198,
+        "mean_visits": 2.7421875,
+        "utility": 0.6101388855775197,
+        "oracle_utility": 0.6795659313599268
+      },
+      "native_aux": {
+        "accuracy": 0.8893229266007742,
+        "mean_visits": 2.745659722222222,
+        "utility": 0.6100173710452186,
+        "oracle_utility": 0.6795659313599268
+      },
+      "rotated_aux": {
+        "accuracy": 0.8880208432674408,
+        "mean_visits": 2.7387152777777772,
+        "utility": 0.6098263988229964,
+        "oracle_utility": 0.6795659313599268
+      },
+      "shuffled_aux": {
+        "accuracy": 0.8871527711550394,
+        "mean_visits": 2.741319444444444,
+        "utility": 0.6085416600439283,
+        "oracle_utility": 0.6795659313599268
+      }
+    }
+  },
+  "primary_split_means": {
+    "test": {
+      "fixed_1": {
+        "accuracy": 0.3333333432674408,
+        "mean_visits": 1,
+        "utility": 0.3333333432674408
+      },
+      "fixed_2": {
+        "accuracy": 0.17187500496705374,
+        "mean_visits": 2,
+        "utility": 0.09187500496705374
+      },
+      "fixed_3": {
+        "accuracy": 0.9409722288449606,
+        "mean_visits": 3,
+        "utility": 0.7809722288449605
+      },
+      "verifier": {
+        "accuracy": 0.9357638955116272,
+        "mean_visits": 2.763888888888889,
+        "utility": 0.7946527844005161
+      },
+      "future_logits": {
+        "accuracy": 0.9348958532015482,
+        "mean_visits": 2.779513888888889,
+        "utility": 0.7925347420904371
+      },
+      "native_aux": {
+        "accuracy": 0.9348958532015482,
+        "mean_visits": 2.789930555555556,
+        "utility": 0.7917014087571038
+      },
+      "rotated_aux": {
+        "accuracy": 0.936631957689921,
+        "mean_visits": 2.796875,
+        "utility": 0.792881957689921
+      },
+      "shuffled_aux": {
+        "accuracy": 0.937500019868215,
+        "mean_visits": 2.782986111111111,
+        "utility": 0.7948611309793261
+      }
+    },
+    "ood": {
+      "fixed_1": {
+        "accuracy": 0,
+        "mean_visits": 1,
+        "utility": 0
+      },
+      "fixed_2": {
+        "accuracy": 0.005208333333333333,
+        "mean_visits": 2,
+        "utility": -0.07479166666666666
+      },
+      "fixed_3": {
+        "accuracy": 0.8871527711550394,
+        "mean_visits": 3,
+        "utility": 0.7271527711550395
+      },
+      "verifier": {
+        "accuracy": 0.8828125,
+        "mean_visits": 2.967013888888889,
+        "utility": 0.7254513888888888
+      },
+      "future_logits": {
+        "accuracy": 0.8828125,
+        "mean_visits": 2.972222222222222,
+        "utility": 0.7250347222222221
+      },
+      "native_aux": {
+        "accuracy": 0.881944457689921,
+        "mean_visits": 2.96875,
+        "utility": 0.724444457689921
+      },
+      "rotated_aux": {
+        "accuracy": 0.8828125,
+        "mean_visits": 2.9652777777777772,
+        "utility": 0.7255902777777777
+      },
+      "shuffled_aux": {
+        "accuracy": 0.8836805621782938,
+        "mean_visits": 2.975694444444444,
+        "utility": 0.7256250066227383
+      }
+    }
+  },
+  "pairs": [
+    {
+      "seed": 487,
+      "verifier": -0.0036457935969034794,
+      "future_logits": -0.0019270634651183949,
+      "rotated_aux": -0.0036978868643442464,
+      "shuffled_aux": -0.005052073399225865
+    },
+    {
+      "seed": 491,
+      "verifier": -0.001041666666666663,
+      "future_logits": -0.0002083333333333659,
+      "rotated_aux": 0.0004166666666666763,
+      "shuffled_aux": -0.0008333333333333526
+    },
+    {
+      "seed": 499,
+      "verifier": -0.0012500000000000289,
+      "future_logits": 0,
+      "rotated_aux": -0.0002083333333333104,
+      "shuffled_aux": -0.0006249999999999867
+    }
+  ],
+  "timing_mean_of_bank_medians_cpu_seconds": {
+    "fixed_3": 0.013510822833332862,
+    "verifier": 0.01464286249999939,
+    "future_logits": 0.014771774166666418,
+    "native_aux": 0.01462386166666659,
+    "rotated_aux": 0.014307901999999354,
+    "shuffled_aux": 0.014615393333332468
+  },
+  "native_screen": false,
+  "deployment_screen": {
+    "verifier": false,
+    "future_logits": false,
+    "native_aux": false,
+    "rotated_aux": false,
+    "shuffled_aux": false
+  },
+  "checks": {
+    "all_registered_seeds": true,
+    "all_completed_checkpoint_and_execution_checks": true,
+    "all_action_count_and_utility_identities": true
+  },
+  "scope": "Independent arithmetic audit of native CPU run; qualified seed means, shared public roots, no native pretrained SLM or concealed confirmation."
+}
