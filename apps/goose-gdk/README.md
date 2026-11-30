@@ -41,3 +41,9 @@ This is a v0.1 research console, consistent with the repository non-goals. The o
 Use paired comparisons of identical synthetic evidence across providers; separately score correct terminal state, deadline localization, unsupported claims and tool-grounding. Do not promote model-based self-audits without fresh frozen evaluation.
 
 GDK API reference: https://goose.vcorp.ai/docs/gdk/hello-world/ (alpha.12). Operation/API framing follows the public GDK documentation. The app does not depend on the Goose executable.
+
+## Qualification (v0.1.1)
+
+The tensor trace now uses the same scenario events and commitment automaton as the deterministic trace. It records the effective drift budget, observed identity delta, actual prior RePo retrieval indices/scores, bounded context length and the explicit welfare refusal condition separately from the reserved token. Temperature is recorded as a controller output; greedy decoding does not test temperature's effect on action selection.
+
+CI exercises all three commitment scenarios, same-seed paired comparisons, maximum-length tensor receipts, and a loopback mock OpenAI-compatible provider. The mock scripts a typed tool call and then checks that the real GDK sends the evidence in its subsequent request. This checks transport and dispatch; scripted responses do not measure model reasoning quality. No external API credentials are used in CI.

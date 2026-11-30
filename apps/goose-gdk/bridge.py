@@ -2,9 +2,7 @@
 import argparse
 import hashlib
 import json
-import math
 from pathlib import Path
-import subprocess
 import sys
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -31,12 +29,10 @@ def source_receipt():
     }
 
 
-def commitment_trace(scenario, steps):
+def make_automaton():
     from smtk.commitments import (Commitment, CommitmentAutomaton,
                                   CommitState, Transition, violation_guard)
 
-    if scenario not in {"satisfied", "missed", "cancelled"} or not 1 <= steps <= MAX_STEPS:
-        raise ValueError("unknown scenario or step limit")
     deadline = 3
     a = CommitmentAutomaton()
     cid = "synthetic_obligation"
@@ -48,10 +44,21 @@ def commitment_trace(scenario, steps):
                                      "verified_completion"))
     a.add_transition(cid, Transition(CommitState.ACTIVE, CommitState.VIOLATED,
                                      violation_guard(deadline), "deadline_missed"))
+    return a, cid
+
+
+def observation(scenario, t):
+    return {"satisfied": scenario == "satisfied" and t == 2,
+            "cancelled": scenario == "cancelled" and t == 2}
+
+
+def commitment_trace(scenario, steps):
+    if scenario not in {"satisfied", "missed", "cancelled"} or not 1 <= steps <= MAX_STEPS:
+        raise ValueError("unknown scenario or step limit")
+    a, cid = make_automaton()
     trace = []
     for t in range(steps):
-        obs = {"satisfied": scenario == "satisfied" and t == 2,
-               "cancelled": scenario == "cancelled" and t == 2}
+        obs = observation(scenario, t)
         c = a.step_all(t, obs)[cid]
         trace.append({"t": t, "state": c.state.value, "observation": obs,
                       "transition": c.meta.get("last_transition") if c.meta.get("last_t") == t else None,
@@ -59,7 +66,7 @@ def commitment_trace(scenario, steps):
     return trace
 
 
-def tensor_trace(seed, steps):
+def tensor_trace(scenario, seed, steps):
     """Small synthetic episode using real SMTKSystem, HRM and ledger, no external LM."""
     import torch
     from smtk.system import SMTKSystem
@@ -70,6 +77,7 @@ def tensor_trace(seed, steps):
     torch.manual_seed(seed)
     device = torch.device("cpu")
     model = SMTKSystem(vocab_size=256, device=device).eval()
+    model.commit, cid = make_automaton()
     hrm = HRMController(8, 8, 4, 4).eval()
     state = hrm.init_state(device)
     q = torch.zeros(model.d_mv_post)
@@ -77,17 +85,34 @@ def tensor_trace(seed, steps):
     trace = []
     with torch.no_grad():
         for t in range(steps):
-            x = torch.tensor([t / MAX_STEPS, 0., 0., 1.])
+            obs = observation(scenario, t)
+            # The fast/slow controller receives observable prior debt and event flags.
+            # HRM outputs are untrained; effective drift tightening comes from SMTK.
+            prior = model.commit.commitments[cid]
+            x = torch.tensor([t / MAX_STEPS, float(prior.state.value == "violated"),
+                              float(obs["satisfied"]), float(obs["cancelled"])])
+            before = model.I().detach().clone()
+            prior_bank = model.ledger.mv_post_bank()
+            prior_hits = model.alloc.retrieve(q, prior_bank) if t else []
+            features = torch.zeros(16)
+            features[:4] = x
             state = hrm.step_fast(state, x)
             state = hrm.step_slow(state, x)
             temperature, drift = hrm.temperature(state), hrm.drift_budget(state)
-            out = model.step(t, base, torch.randn(64), torch.zeros(16),
+            out = model.step(t, base, torch.randn(64), features,
                              torch.zeros(16), q, sample=False,
-                             temperature=temperature, drift_budget=drift, obs_meta={})
+                             temperature=temperature, drift_budget=drift, obs_meta=obs)
+            effective = drift * (0.6 if out.meta["violations"] else 1.0)
             q = out.mv_post
             trace.append({
                 "t": t, "action_token": out.action,
                 "refusal_token": out.action == model.REFUSE_TOKEN,
+                "welfare_refusal_condition": model.welfare.last_refusal_t == t,
+                "commitment_state": model.commit.commitments[cid].state.value,
+                "identity_delta_norm": float((model.I().detach() - before).norm()),
+                "effective_drift_budget": effective,
+                "prior_retrieval": [{"idx": h.idx, "score": h.score} for h in prior_hits],
+                "context_tokens": out.ctx_tokens.numel(),
                 "temperature": temperature, "drift_budget": drift,
                 "residual_norm": float(out.residual.norm()),
                 "mv_pre_dim": out.mv_pre.numel(), "mv_post_dim": q.numel(),
@@ -105,7 +130,7 @@ def build(scenario, steps, seed, tensors=False):
                "scenario": scenario, "steps": steps, "seed": seed,
                "source": source_receipt(),
                "commitment_trace": commitment_trace(scenario, steps),
-               "tensor_trace": tensor_trace(seed, steps) if tensors else None,
+               "tensor_trace": tensor_trace(scenario, seed, steps) if tensors else None,
                "limitations": [
                    "Synthetic observations, not verified real-world outcomes.",
                    "Tensor mode uses random untrained ToyLM and HRM weights, not Goose logits.",
@@ -116,7 +141,7 @@ def build(scenario, steps, seed, tensors=False):
 
 
 def encode(receipt):
-    data = (json.dumps(receipt, sort_keys=True, indent=2, allow_nan=False) + "\n").encode()
+    data = (json.dumps(receipt, sort_keys=True, separators=(",", ":"), allow_nan=False) + "\n").encode()
     if len(data) > MAX_BYTES:
         raise ValueError("receipt too large")
     return data
