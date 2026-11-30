@@ -107,7 +107,8 @@ theorem blocks_checked (w : Nat) (ps qs : List (List KC20.Instr))
     | cons q qs =>
       have hh : KC21.programCheck w p q = true ∧ checkBlocks w ps qs = true :=
         Bool.and_eq_true_iff.mp h
-      exact compose_agree w _ _ _ _ (program_preserves w p)
+      exact compose_agree w (KC20.execute w p) (KC20.execute w q)
+        (runBlocks w ps) (runBlocks w qs) (program_preserves w p)
         (fun x hx => KC21.program_check_sound w p q hh.1 x hx) (ih qs hh.2)
 
 #print axioms program_preserves
