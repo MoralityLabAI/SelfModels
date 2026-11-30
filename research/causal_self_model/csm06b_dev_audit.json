@@ -1,0 +1,73 @@
+{
+  "campaign": "CSM-06B-posthoc",
+  "source_report_blob": "306983859194929ebb184b01617ac1a9e6d7a936",
+  "scope": "Posthoc replay of saved final weights on pre-existing development pools. No additional model updates, no claim of independent confirmation.",
+  "dev": {
+    "no_update": {
+      "selection_dev_soft_utility": 0.7802308741505866,
+      "meta_dev_soft_utility": 0.7682875852399885,
+      "selection_dev_hard_utility": 0.8219791666666667
+    },
+    "uniform": {
+      "selection_dev_soft_utility": 0.7812825092613499,
+      "meta_dev_soft_utility": 0.7684859789730091,
+      "selection_dev_hard_utility": 0.8198263888888889
+    },
+    "loss": {
+      "selection_dev_soft_utility": 0.7737495028815522,
+      "meta_dev_soft_utility": 0.7632407722448544,
+      "selection_dev_hard_utility": 0.8067361111111112
+    },
+    "alignment": {
+      "selection_dev_soft_utility": 0.7907536929633222,
+      "meta_dev_soft_utility": 0.7724496876196267,
+      "selection_dev_hard_utility": 0.8270138888888889
+    },
+    "gain_basic": {
+      "selection_dev_soft_utility": 0.7909264334539531,
+      "meta_dev_soft_utility": 0.7727502892913438,
+      "selection_dev_hard_utility": 0.8249305555555557
+    },
+    "gain_full": {
+      "selection_dev_soft_utility": 0.7909264334539531,
+      "meta_dev_soft_utility": 0.7727502892913438,
+      "selection_dev_hard_utility": 0.8249305555555557
+    },
+    "gain_shuffled": {
+      "selection_dev_soft_utility": 0.7909339364047275,
+      "meta_dev_soft_utility": 0.772754744671327,
+      "selection_dev_hard_utility": 0.8249305555555557
+    },
+    "uniform_reinvest": {
+      "selection_dev_soft_utility": 0.780190865388298,
+      "meta_dev_soft_utility": 0.7655406882358105,
+      "selection_dev_hard_utility": 0.8163888888888889
+    }
+  },
+  "pairs": [
+    {
+      "seed": 331,
+      "gain_full_minus_no_update_dev": 0.011852102999311498,
+      "gain_full_minus_no_update_transfer": -0.0188324652777776,
+      "gain_full_vs_basic_identical_weights": true
+    },
+    {
+      "seed": 337,
+      "gain_full_minus_no_update_dev": 0.010602556651090556,
+      "gain_full_minus_no_update_transfer": -0.01875868055555563,
+      "gain_full_vs_basic_identical_weights": true
+    },
+    {
+      "seed": 347,
+      "gain_full_minus_no_update_dev": 0.009781156402334346,
+      "gain_full_minus_no_update_transfer": -0.015755208333333215,
+      "gain_full_vs_basic_identical_weights": true
+    },
+    {
+      "seed": 349,
+      "gain_full_minus_no_update_dev": 0.01054642116072968,
+      "gain_full_minus_no_update_transfer": -0.020360243055555505,
+      "gain_full_vs_basic_identical_weights": true
+    }
+  ]
+}
