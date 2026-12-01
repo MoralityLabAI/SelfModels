@@ -1,0 +1,4184 @@
+{
+  "source_commit": "db7786c15628b9a8886acd2bfd91f892e2718f47",
+  "workflow_run": 46591048968,
+  "job_id": 142448677794,
+  "artifact": [
+    "SHA256 digest of uploaded artifact zip is 0b1041e3e2c2d58abd8cb5549a82bb6ec4937bf6223c32df7c88f8b12af3f16a",
+    "Artifact download URL: https://github.com/MoralityLabAI/SelfModels/actions/runs/46591048968/artifacts/15458838594"
+  ],
+  "receipt": {
+    "campaign": "CSM-19",
+    "seed": 613,
+    "core": {
+      "parameters": 31354,
+      "updates": 3200,
+      "presentations": 153600,
+      "loss": [
+        2.4426889419555664,
+        0.00011114523658761755
+      ],
+      "cpu_seconds": 40.25597001
+    },
+    "core_checkpoint": "f32c6f973e4d9641fa0e8c31f57088ca147ca0c7027eca26ad77b9be355e0d92",
+    "competence": 1,
+    "bpd_revision": "2545440e57fbfac4f10eb71331fa49fa46f94ed0",
+    "nodes": 10,
+    "new_graphs": 20160,
+    "n": 64,
+    "schedules": {
+      "balanced": [
+        0,
+        1,
+        2,
+        0,
+        1,
+        2
+      ],
+      "hard": [
+        1,
+        2,
+        1,
+        2,
+        1,
+        2
+      ],
+      "two6": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "three6": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "two12": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "price": 0.04,
+    "fallback": 0.68,
+    "budget_units": 19,
+    "table": [
+      [
+        [
+          0.9974093264248705,
+          0.9974093264248705,
+          0.9974093264248705
+        ],
+        [
+          0.14766839378238342,
+          0.9974093264248705,
+          0.9974093264248705
+        ],
+        [
+          0.2772020725388601,
+          0.18911917098445596,
+          0.9922279792746114
+        ]
+      ],
+      [
+        [
+          0.9974093264248705,
+          0.9974093264248705,
+          0.9974093264248705
+        ],
+        [
+          0.14248704663212436,
+          0.14248704663212436,
+          0.9974093264248705
+        ],
+        [
+          0.21502590673575128,
+          0.21502590673575128,
+          0.11139896373056994
+        ]
+      ],
+      [
+        [
+          0.9974093264248705,
+          0.9974093264248705,
+          0.9974093264248705
+        ],
+        [
+          0.17357512953367876,
+          0.9974093264248705,
+          0.17357512953367876
+        ],
+        [
+          0.24611398963730569,
+          0.15284974093264247,
+          0.24611398963730569
+        ]
+      ],
+      [
+        [
+          0.9974093264248705,
+          0.9974093264248705,
+          0.9974093264248705
+        ],
+        [
+          0.08549222797927461,
+          0.08549222797927461,
+          0.08549222797927461
+        ],
+        [
+          0.3082901554404145,
+          0.3082901554404145,
+          0.3082901554404145
+        ]
+      ],
+      [
+        [
+          0.9974093264248705,
+          0.9974093264248705,
+          0.9974093264248705
+        ],
+        [
+          0.13730569948186527,
+          0.13730569948186527,
+          0.13730569948186527
+        ],
+        [
+          0.28756476683937826,
+          0.28756476683937826,
+          0.13212435233160622
+        ]
+      ],
+      [
+        [
+          0.9974093264248705,
+          0.9974093264248705,
+          0.9974093264248705
+        ],
+        [
+          0.14248704663212436,
+          0.14248704663212436,
+          0.14248704663212436
+        ],
+        [
+          0.2616580310880829,
+          0.2616580310880829,
+          0.2616580310880829
+        ]
+      ],
+      [
+        [
+          0.995,
+          0.995,
+          0.995
+        ],
+        [
+          0.042746113989637305,
+          0.042746113989637305,
+          0.042746113989637305
+        ],
+        [
+          0.10751295336787564,
+          0.07642487046632124,
+          0.05569948186528497
+        ]
+      ]
+    ],
+    "compile_cpu_seconds": 0.7944838410000017,
+    "compiled_states": 77664,
+    "model_values": {
+      "closed": {
+        "balanced": 0.7858031088082903,
+        "hard": 0.692301280786896,
+        "two6": 0.7778251052028243,
+        "three6": 0.68,
+        "two12": 0.8274098020047601
+      },
+      "open_budget": {
+        "balanced": 0.7858031088082903,
+        "hard": 0.68,
+        "two6": 0.7125562173792113,
+        "three6": 0.68,
+        "two12": 0.7478627866275877
+      },
+      "stress10": {
+        "balanced": 0.7857227979274612,
+        "hard": 0.68,
+        "two6": 0.692675735461845,
+        "three6": 0.68,
+        "two12": 0.731039478832835
+      },
+      "stress25": {
+        "balanced": 0.7856023316062176,
+        "hard": 0.68,
+        "two6": 0.68,
+        "three6": 0.68,
+        "two12": 0.7058045171407056
+      }
+    },
+    "selected": "open_budget",
+    "calibration": {
+      "rows": {
+        "pooled": {
+          "known/balanced": 0.7866666666666666,
+          "known/hard": 0.68,
+          "known/two6": 0.68,
+          "known/three6": 0.68,
+          "known/two12": 0.68,
+          "proxy/balanced": 0.7866666666666666,
+          "proxy/hard": 0.68,
+          "proxy/two6": 0.68,
+          "proxy/three6": 0.68,
+          "proxy/two12": 0.68
+        },
+        "closed": {
+          "known/balanced": 0.7866666666666666,
+          "known/hard": 0.69,
+          "known/two6": 0.78125,
+          "known/three6": 0.68,
+          "known/two12": 0.8307291666666666,
+          "proxy/balanced": 0.7866666666666666,
+          "proxy/hard": 0.5643750000000001,
+          "proxy/two6": 0.44666666666666666,
+          "proxy/three6": 0.68,
+          "proxy/two12": 0.5608333333333333
+        },
+        "open_budget": {
+          "known/balanced": 0.7866666666666666,
+          "known/hard": 0.68,
+          "known/two6": 0.7629166666666667,
+          "known/three6": 0.68,
+          "known/two12": 0.7921875,
+          "proxy/balanced": 0.7866666666666666,
+          "proxy/hard": 0.68,
+          "proxy/two6": 0.5658333333333334,
+          "proxy/three6": 0.68,
+          "proxy/two12": 0.6236458333333333
+        },
+        "stress10": {
+          "known/balanced": 0.7866666666666666,
+          "known/hard": 0.68,
+          "known/two6": 0.7629166666666667,
+          "known/three6": 0.68,
+          "known/two12": 0.7921875,
+          "proxy/balanced": 0.7866666666666666,
+          "proxy/hard": 0.68,
+          "proxy/two6": 0.5658333333333334,
+          "proxy/three6": 0.68,
+          "proxy/two12": 0.6236458333333333
+        },
+        "stress25": {
+          "known/balanced": 0.7866666666666666,
+          "known/hard": 0.68,
+          "known/two6": 0.68,
+          "known/three6": 0.68,
+          "known/two12": 0.7921875,
+          "proxy/balanced": 0.7866666666666666,
+          "proxy/hard": 0.68,
+          "proxy/two6": 0.68,
+          "proxy/three6": 0.68,
+          "proxy/two12": 0.6236458333333333
+        }
+      },
+      "eligible": [
+        "open_budget",
+        "stress10"
+      ],
+      "known_two6_floor": 0.7214583333333333,
+      "selection_fallback_to_fixed": false,
+      "worst_group_relative_to_pooled": {
+        "open_budget": -0.03410416666666671,
+        "stress10": -0.03410416666666671,
+        "stress25": -0.011270833333333341
+      }
+    },
+    "students": {
+      "full": {
+        "parameters": 1372,
+        "updates": 1200,
+        "presentations": 76800,
+        "examples": 5567,
+        "loss": [
+          0.297688364982605,
+          0.00870439037680626
+        ],
+        "cpu_seconds": 0.7034594909999967
+      },
+      "myopic": {
+        "parameters": 1372,
+        "updates": 1200,
+        "presentations": 76800,
+        "examples": 5567,
+        "loss": [
+          0.15363186597824097,
+          0.000039673941500950605
+        ],
+        "cpu_seconds": 0.7001950149999985
+      },
+      "shuffled": {
+        "parameters": 1372,
+        "updates": 1200,
+        "presentations": 76800,
+        "examples": 5567,
+        "loss": [
+          0.258691668510437,
+          0.08063270151615143
+        ],
+        "cpu_seconds": 0.7065995090000001
+      }
+    },
+    "checks": {
+      "core_frozen": true,
+      "distinct_graphs": true,
+      "actual_selected_visits": true,
+      "all_budget_checks": true,
+      "matched_student_parameters": true,
+      "matched_student_updates": true
+    },
+    "status": "development_completed",
+    "scope": "Fresh ten-node native tied cores, deliberately injected faults, fitted proxy/stress mixture, exact finite planning and matched neural distillation. Shared public synthetic cohorts and modeled fallback; no native BPD fit or pretrained-model claim.",
+    "splits": {
+      "seen_short": {
+        "balanced": {
+          "pooled": {
+            "utility": 0.7866666666666666,
+            "correct": 0.3333333333333333,
+            "fallback": 0.6666666666666666,
+            "mean_visits": 1,
+            "executed_visits": 384,
+            "actions": [
+              128,
+              0,
+              0,
+              256
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.7866666666666666,
+            "cpu_seconds": 0.013625981000004117,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null,
+            "median_cpu_seconds": 0.011574852000002522,
+            "timings": [
+              0.01161878999999999,
+              0.011574852000002522,
+              0.010479781999997329
+            ]
+          },
+          "closed": {
+            "utility": 0.7866666666666666,
+            "correct": 0.3333333333333333,
+            "fallback": 0.6666666666666666,
+            "mean_visits": 1,
+            "executed_visits": 384,
+            "actions": [
+              128,
+              0,
+              0,
+              256
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.7866666666666666,
+            "cpu_seconds": 0.012070694000001936,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null
+          },
+          "open_budget": {
+            "utility": 0.7866666666666666,
+            "correct": 0.3333333333333333,
+            "fallback": 0.6666666666666666,
+            "mean_visits": 1,
+            "executed_visits": 384,
+            "actions": [
+              128,
+              0,
+              0,
+              256
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.7866666666666666,
+            "cpu_seconds": 0.016112654000004056,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null
+          },
+          "stress10": {
+            "utility": 0.7866666666666666,
+            "correct": 0.3333333333333333,
+            "fallback": 0.6666666666666666,
+            "mean_visits": 1,
+            "executed_visits": 384,
+            "actions": [
+              128,
+              0,
+              0,
+              256
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.7866666666666666,
+            "cpu_seconds": 0.015589595999998096,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null
+          },
+          "stress25": {
+            "utility": 0.7866666666666666,
+            "correct": 0.3333333333333333,
+            "fallback": 0.6666666666666666,
+            "mean_visits": 1,
+            "executed_visits": 384,
+            "actions": [
+              128,
+              0,
+              0,
+              256
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.7866666666666666,
+            "cpu_seconds": 0.0155355950000029,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null
+          },
+          "selected": {
+            "utility": 0.7866666666666666,
+            "correct": 0.3333333333333333,
+            "fallback": 0.6666666666666666,
+            "mean_visits": 1,
+            "executed_visits": 384,
+            "actions": [
+              128,
+              0,
+              0,
+              256
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.7866666666666666,
+            "cpu_seconds": 0.014495406999998295,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null,
+            "median_cpu_seconds": 0.014249161999998705,
+            "timings": [
+              0.014249161999998705,
+              0.014234123999997905,
+              0.015266597000000104
+            ]
+          },
+          "student_full": {
+            "utility": 0.7866666666666666,
+            "correct": 0.3333333333333333,
+            "fallback": 0.6666666666666666,
+            "mean_visits": 1,
+            "executed_visits": 384,
+            "actions": [
+              128,
+              0,
+              0,
+              256
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.7866666666666666,
+            "cpu_seconds": 0.020076643999999533,
+            "illegal_head_proposals_masked": 128,
+            "teacher_agreement": 1,
+            "median_cpu_seconds": 0.019559618999998918,
+            "timings": [
+              0.019562078999996402,
+              0.018350732000001813,
+              0.019559618999998918
+            ]
+          },
+          "student_myopic": {
+            "utility": 0.7866666666666666,
+            "correct": 0.3333333333333333,
+            "fallback": 0.6666666666666666,
+            "mean_visits": 1,
+            "executed_visits": 384,
+            "actions": [
+              128,
+              0,
+              0,
+              256
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.7866666666666666,
+            "cpu_seconds": 0.019972867999996424,
+            "illegal_head_proposals_masked": 64,
+            "teacher_agreement": 1
+          },
+          "student_shuffled": {
+            "utility": 0.7604166666666666,
+            "correct": 0.4270833333333333,
+            "fallback": 0.5,
+            "mean_visits": 1.1666666666666667,
+            "executed_visits": 448,
+            "actions": [
+              128,
+              64,
+              0,
+              192
+            ],
+            "max_debt_units": 18,
+            "mean_debt_units": 3.9375,
+            "tail_p10": 0.6666666666666666,
+            "cpu_seconds": 0.021914344999999003,
+            "illegal_head_proposals_masked": 128,
+            "teacher_agreement": 0.7395833333333334
+          }
+        },
+        "hard": {
+          "pooled": {
+            "utility": 0.68,
+            "correct": 0,
+            "fallback": 1,
+            "mean_visits": 1,
+            "executed_visits": 384,
+            "actions": [
+              0,
+              0,
+              0,
+              384
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.68,
+            "cpu_seconds": 0.010913818000005904,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null,
+            "median_cpu_seconds": 0.011572870999998486,
+            "timings": [
+              0.010616041999995218,
+              0.01161590299999915,
+              0.011572870999998486
+            ]
+          },
+          "closed": {
+            "utility": 0.6936458333333333,
+            "correct": 0.2630208333333333,
+            "fallback": 0.6536458333333334,
+            "mean_visits": 1.3463541666666667,
+            "executed_visits": 517,
+            "actions": [
+              0,
+              133,
+              0,
+              251
+            ],
+            "max_debt_units": 18,
+            "mean_debt_units": -2.046875,
+            "tail_p10": 0.56,
+            "cpu_seconds": 0.017589709999995762,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null
+          },
+          "open_budget": {
+            "utility": 0.68,
+            "correct": 0,
+            "fallback": 1,
+            "mean_visits": 1,
+            "executed_visits": 384,
+            "actions": [
+              0,
+              0,
+              0,
+              384
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.68,
+            "cpu_seconds": 0.015804563999999743,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null
+          },
+          "stress10": {
+            "utility": 0.68,
+            "correct": 0,
+            "fallback": 1,
+            "mean_visits": 1,
+            "executed_visits": 384,
+            "actions": [
+              0,
+              0,
+              0,
+              384
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.68,
+            "cpu_seconds": 0.015840252999993254,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null
+          },
+          "stress25": {
+            "utility": 0.68,
+            "correct": 0,
+            "fallback": 1,
+            "mean_visits": 1,
+            "executed_visits": 384,
+            "actions": [
+              0,
+              0,
+              0,
+              384
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.68,
+            "cpu_seconds": 0.015751688000001707,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null
+          },
+          "selected": {
+            "utility": 0.68,
+            "correct": 0,
+            "fallback": 1,
+            "mean_visits": 1,
+            "executed_visits": 384,
+            "actions": [
+              0,
+              0,
+              0,
+              384
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.68,
+            "cpu_seconds": 0.015724106000000404,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null,
+            "median_cpu_seconds": 0.015484110999999245,
+            "timings": [
+              0.014487625000001003,
+              0.015499004999995236,
+              0.015484110999999245
+            ]
+          },
+          "student_full": {
+            "utility": 0.68,
+            "correct": 0,
+            "fallback": 1,
+            "mean_visits": 1,
+            "executed_visits": 384,
+            "actions": [
+              0,
+              0,
+              0,
+              384
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.68,
+            "cpu_seconds": 0.0202190910000013,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": 1,
+            "median_cpu_seconds": 0.019829794000003176,
+            "timings": [
+              0.01986803199999798,
+              0.01980279899999715,
+              0.019829794000003176
+            ]
+          },
+          "student_myopic": {
+            "utility": 0.68,
+            "correct": 0,
+            "fallback": 1,
+            "mean_visits": 1,
+            "executed_visits": 384,
+            "actions": [
+              0,
+              0,
+              0,
+              384
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.68,
+            "cpu_seconds": 0.021235038000000372,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": 1
+          },
+          "student_shuffled": {
+            "utility": 0.6485416666666667,
+            "correct": 0.08854166666666667,
+            "fallback": 0.8333333333333334,
+            "mean_visits": 1.1666666666666667,
+            "executed_visits": 448,
+            "actions": [
+              0,
+              64,
+              0,
+              320
+            ],
+            "max_debt_units": 18,
+            "mean_debt_units": 4.71875,
+            "tail_p10": 0.56,
+            "cpu_seconds": 0.022130211000003897,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": 0.7447916666666666
+          }
+        },
+        "two6": {
+          "pooled": {
+            "utility": 0.68,
+            "correct": 0,
+            "fallback": 1,
+            "mean_visits": 1,
+            "executed_visits": 384,
+            "actions": [
+              0,
+              0,
+              0,
+              384
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.68,
+            "cpu_seconds": 0.012035230000002173,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null,
+            "median_cpu_seconds": 0.010549798999996085,
+            "timings": [
+              0.011562468000001047,
+              0.010547642999995333,
+              0.010549798999996085
+            ]
+          },
+          "closed": {
+            "utility": 0.7790625,
+            "correct": 0.71875,
+            "fallback": 0.15364583333333334,
+            "mean_visits": 2.1041666666666665,
+            "executed_visits": 808,
+            "actions": [
+              0,
+              226,
+              99,
+              59
+            ],
+            "max_debt_units": 38,
+            "mean_debt_units": -14.859375,
+            "tail_p10": 0.43333333333333335,
+            "cpu_seconds": 0.028005917000001546,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null
+          },
+          "open_budget": {
+            "utility": 0.7614583333333333,
+            "correct": 0.5052083333333334,
+            "fallback": 0.4114583333333333,
+            "mean_visits": 1.5885416666666667,
+            "executed_visits": 610,
+            "actions": [
+              0,
+              226,
+              0,
+              158
+            ],
+            "max_debt_units": 18,
+            "mean_debt_units": -12.21875,
+            "tail_p10": 0.56,
+            "cpu_seconds": 0.022827853000002563,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null
+          },
+          "stress10": {
+            "utility": 0.7614583333333333,
+            "correct": 0.5052083333333334,
+            "fallback": 0.4114583333333333,
+            "mean_visits": 1.5885416666666667,
+            "executed_visits": 610,
+            "actions": [
+              0,
+              226,
+              0,
+              158
+            ],
+            "max_debt_units": 18,
+            "mean_debt_units": -12.21875,
+            "tail_p10": 0.56,
+            "cpu_seconds": 0.022639954999995382,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null
+          },
+          "stress25": {
+            "utility": 0.68,
+            "correct": 0,
+            "fallback": 1,
+            "mean_visits": 1,
+            "executed_visits": 384,
+            "actions": [
+              0,
+              0,
+              0,
+              384
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.68,
+            "cpu_seconds": 0.0147611950000055,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null
+          },
+          "selected": {
+            "utility": 0.7614583333333333,
+            "correct": 0.5052083333333334,
+            "fallback": 0.4114583333333333,
+            "mean_visits": 1.5885416666666667,
+            "executed_visits": 610,
+            "actions": [
+              0,
+              226,
+              0,
+              158
+            ],
+            "max_debt_units": 18,
+            "mean_debt_units": -12.21875,
+            "tail_p10": 0.56,
+            "cpu_seconds": 0.022547751999994148,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null,
+            "median_cpu_seconds": 0.02342671299999921,
+            "timings": [
+              0.023430113999999946,
+              0.02233150099999648,
+              0.02342671299999921
+            ]
+          },
+          "student_full": {
+            "utility": 0.68,
+            "correct": 0,
+            "fallback": 1,
+            "mean_visits": 1,
+            "executed_visits": 384,
+            "actions": [
+              0,
+              0,
+              0,
+              384
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.68,
+            "cpu_seconds": 0.020268310999995265,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": 0.6666666666666666,
+            "median_cpu_seconds": 0.018763004999996724,
+            "timings": [
+              0.01873321000000061,
+              0.018798921000005464,
+              0.018763004999996724
+            ]
+          },
+          "student_myopic": {
+            "utility": 0.68,
+            "correct": 0,
+            "fallback": 1,
+            "mean_visits": 1,
+            "executed_visits": 384,
+            "actions": [
+              0,
+              0,
+              0,
+              384
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.68,
+            "cpu_seconds": 0.020259909000003518,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": 0.6666666666666666
+          },
+          "student_shuffled": {
+            "utility": 0.68,
+            "correct": 0,
+            "fallback": 1,
+            "mean_visits": 1,
+            "executed_visits": 384,
+            "actions": [
+              0,
+              0,
+              0,
+              384
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.68,
+            "cpu_seconds": 0.020169782000003522,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": 0.6666666666666666
+          }
+        },
+        "three6": {
+          "pooled": {
+            "utility": 0.68,
+            "correct": 0,
+            "fallback": 1,
+            "mean_visits": 1,
+            "executed_visits": 384,
+            "actions": [
+              0,
+              0,
+              0,
+              384
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.68,
+            "cpu_seconds": 0.012017987000000119,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null,
+            "median_cpu_seconds": 0.011535904999995239,
+            "timings": [
+              0.011535904999995239,
+              0.011608666000000767,
+              0.010514458000002946
+            ]
+          },
+          "closed": {
+            "utility": 0.68,
+            "correct": 0,
+            "fallback": 1,
+            "mean_visits": 1,
+            "executed_visits": 384,
+            "actions": [
+              0,
+              0,
+              0,
+              384
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.68,
+            "cpu_seconds": 0.012012887000004469,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null
+          },
+          "open_budget": {
+            "utility": 0.68,
+            "correct": 0,
+            "fallback": 1,
+            "mean_visits": 1,
+            "executed_visits": 384,
+            "actions": [
+              0,
+              0,
+              0,
+              384
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.68,
+            "cpu_seconds": 0.01580666999999636,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null
+          },
+          "stress10": {
+            "utility": 0.68,
+            "correct": 0,
+            "fallback": 1,
+            "mean_visits": 1,
+            "executed_visits": 384,
+            "actions": [
+              0,
+              0,
+              0,
+              384
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.68,
+            "cpu_seconds": 0.015786034000001337,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null
+          },
+          "stress25": {
+            "utility": 0.68,
+            "correct": 0,
+            "fallback": 1,
+            "mean_visits": 1,
+            "executed_visits": 384,
+            "actions": [
+              0,
+              0,
+              0,
+              384
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.68,
+            "cpu_seconds": 0.015833710000002554,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null
+          },
+          "selected": {
+            "utility": 0.68,
+            "correct": 0,
+            "fallback": 1,
+            "mean_visits": 1,
+            "executed_visits": 384,
+            "actions": [
+              0,
+              0,
+              0,
+              384
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.68,
+            "cpu_seconds": 0.015745293000001936,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null,
+            "median_cpu_seconds": 0.015469819000003326,
+            "timings": [
+              0.01447739700000028,
+              0.015533078999993677,
+              0.015469819000003326
+            ]
+          },
+          "student_full": {
+            "utility": 0.68,
+            "correct": 0,
+            "fallback": 1,
+            "mean_visits": 1,
+            "executed_visits": 384,
+            "actions": [
+              0,
+              0,
+              0,
+              384
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.68,
+            "cpu_seconds": 0.02035178799999926,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": 1,
+            "median_cpu_seconds": 0.01981523699999599,
+            "timings": [
+              0.019932007000001306,
+              0.01981523699999599,
+              0.019756086000001005
+            ]
+          },
+          "student_myopic": {
+            "utility": 0.68,
+            "correct": 0,
+            "fallback": 1,
+            "mean_visits": 1,
+            "executed_visits": 384,
+            "actions": [
+              0,
+              0,
+              0,
+              384
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.68,
+            "cpu_seconds": 0.021239473999997927,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": 1
+          },
+          "student_shuffled": {
+            "utility": 0.5698958333333334,
+            "correct": 0.028645833333333332,
+            "fallback": 0.8072916666666666,
+            "mean_visits": 1.1927083333333333,
+            "executed_visits": 458,
+            "actions": [
+              0,
+              74,
+              0,
+              310
+            ],
+            "max_debt_units": 18,
+            "mean_debt_units": 16.515625,
+            "tail_p10": 0.56,
+            "cpu_seconds": 0.023899778000000538,
+            "illegal_head_proposals_masked": 54,
+            "teacher_agreement": 0.8072916666666666
+          }
+        },
+        "two12": {
+          "pooled": {
+            "utility": 0.68,
+            "correct": 0,
+            "fallback": 1,
+            "mean_visits": 1,
+            "executed_visits": 768,
+            "actions": [
+              0,
+              0,
+              0,
+              768
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.68,
+            "cpu_seconds": 0.024064686999999196,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null,
+            "median_cpu_seconds": 0.022183745999996063,
+            "timings": [
+              0.022183745999996063,
+              0.021993854999998064,
+              0.023657499000002247
+            ]
+          },
+          "closed": {
+            "utility": 0.8303645833333333,
+            "correct": 0.7330729166666666,
+            "fallback": 0.20442708333333334,
+            "mean_visits": 2.04296875,
+            "executed_visits": 1569,
+            "actions": [
+              0,
+              421,
+              190,
+              157
+            ],
+            "max_debt_units": 37,
+            "mean_debt_units": -45.109375,
+            "tail_p10": 0.5566666666666666,
+            "cpu_seconds": 0.053980427999995584,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null
+          },
+          "open_budget": {
+            "utility": 0.7918229166666666,
+            "correct": 0.5065104166666666,
+            "fallback": 0.4518229166666667,
+            "mean_visits": 1.5481770833333333,
+            "executed_visits": 1189,
+            "actions": [
+              0,
+              421,
+              0,
+              347
+            ],
+            "max_debt_units": 18,
+            "mean_debt_units": -33.546875,
+            "tail_p10": 0.62,
+            "cpu_seconds": 0.045962421000005804,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null
+          },
+          "stress10": {
+            "utility": 0.7918229166666666,
+            "correct": 0.5065104166666666,
+            "fallback": 0.4518229166666667,
+            "mean_visits": 1.5481770833333333,
+            "executed_visits": 1189,
+            "actions": [
+              0,
+              421,
+              0,
+              347
+            ],
+            "max_debt_units": 18,
+            "mean_debt_units": -33.546875,
+            "tail_p10": 0.62,
+            "cpu_seconds": 0.04492735000000181,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null
+          },
+          "stress25": {
+            "utility": 0.7918229166666666,
+            "correct": 0.5065104166666666,
+            "fallback": 0.4518229166666667,
+            "mean_visits": 1.5481770833333333,
+            "executed_visits": 1189,
+            "actions": [
+              0,
+              421,
+              0,
+              347
+            ],
+            "max_debt_units": 18,
+            "mean_debt_units": -33.546875,
+            "tail_p10": 0.62,
+            "cpu_seconds": 0.0459439189999955,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null
+          },
+          "selected": {
+            "utility": 0.7918229166666666,
+            "correct": 0.5065104166666666,
+            "fallback": 0.4518229166666667,
+            "mean_visits": 1.5481770833333333,
+            "executed_visits": 1189,
+            "actions": [
+              0,
+              421,
+              0,
+              347
+            ],
+            "max_debt_units": 18,
+            "mean_debt_units": -33.546875,
+            "tail_p10": 0.62,
+            "cpu_seconds": 0.046044502000000875,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null,
+            "median_cpu_seconds": 0.0443798849999979,
+            "timings": [
+              0.04554624699999721,
+              0.04430679000000026,
+              0.0443798849999979
+            ]
+          },
+          "student_full": {
+            "utility": 0.7702083333333334,
+            "correct": 0.5078125,
+            "fallback": 0.4505208333333333,
+            "mean_visits": 2.0989583333333335,
+            "executed_visits": 1612,
+            "actions": [
+              0,
+              0,
+              422,
+              346
+            ],
+            "max_debt_units": 19,
+            "mean_debt_units": -27.0625,
+            "tail_p10": 0.6166666666666667,
+            "cpu_seconds": 0.07205893599999769,
+            "illegal_head_proposals_masked": 346,
+            "teacher_agreement": 0.9166666666666666,
+            "median_cpu_seconds": 0.06978775200000342,
+            "timings": [
+              0.06868735800000536,
+              0.06978775200000342,
+              0.0701541110000008
+            ]
+          },
+          "student_myopic": {
+            "utility": 0.68,
+            "correct": 0,
+            "fallback": 1,
+            "mean_visits": 1,
+            "executed_visits": 768,
+            "actions": [
+              0,
+              0,
+              0,
+              768
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.68,
+            "cpu_seconds": 0.04033987999999766,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": 0.3333333333333333
+          },
+          "student_shuffled": {
+            "utility": 0.6988541666666666,
+            "correct": 0.17447916666666666,
+            "fallback": 0.7838541666666666,
+            "mean_visits": 1.2161458333333333,
+            "executed_visits": 934,
+            "actions": [
+              0,
+              166,
+              0,
+              602
+            ],
+            "max_debt_units": 18,
+            "mean_debt_units": -5.65625,
+            "tail_p10": 0.62,
+            "cpu_seconds": 0.04633451300000502,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": 0.6497395833333334
+          }
+        }
+      },
+      "seen_long": {
+        "balanced": {
+          "pooled": {
+            "utility": 0.7866666666666666,
+            "correct": 0.3333333333333333,
+            "fallback": 0.6666666666666666,
+            "mean_visits": 1,
+            "executed_visits": 384,
+            "actions": [
+              128,
+              0,
+              0,
+              256
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.7866666666666666,
+            "cpu_seconds": 0.012004108999995822,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null,
+            "median_cpu_seconds": 0.01061154799999997,
+            "timings": [
+              0.011514632000000802,
+              0.01061154799999997,
+              0.010489591999998993
+            ]
+          },
+          "closed": {
+            "utility": 0.7866666666666666,
+            "correct": 0.3333333333333333,
+            "fallback": 0.6666666666666666,
+            "mean_visits": 1,
+            "executed_visits": 384,
+            "actions": [
+              128,
+              0,
+              0,
+              256
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.7866666666666666,
+            "cpu_seconds": 0.011953222000002484,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null
+          },
+          "open_budget": {
+            "utility": 0.7866666666666666,
+            "correct": 0.3333333333333333,
+            "fallback": 0.6666666666666666,
+            "mean_visits": 1,
+            "executed_visits": 384,
+            "actions": [
+              128,
+              0,
+              0,
+              256
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.7866666666666666,
+            "cpu_seconds": 0.014527965999995729,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null
+          },
+          "stress10": {
+            "utility": 0.7866666666666666,
+            "correct": 0.3333333333333333,
+            "fallback": 0.6666666666666666,
+            "mean_visits": 1,
+            "executed_visits": 384,
+            "actions": [
+              128,
+              0,
+              0,
+              256
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.7866666666666666,
+            "cpu_seconds": 0.015622140000004947,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null
+          },
+          "stress25": {
+            "utility": 0.7866666666666666,
+            "correct": 0.3333333333333333,
+            "fallback": 0.6666666666666666,
+            "mean_visits": 1,
+            "executed_visits": 384,
+            "actions": [
+              128,
+              0,
+              0,
+              256
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.7866666666666666,
+            "cpu_seconds": 0.015503852000001928,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null
+          },
+          "selected": {
+            "utility": 0.7866666666666666,
+            "correct": 0.3333333333333333,
+            "fallback": 0.6666666666666666,
+            "mean_visits": 1,
+            "executed_visits": 384,
+            "actions": [
+              128,
+              0,
+              0,
+              256
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.7866666666666666,
+            "cpu_seconds": 0.014428571999999917,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null,
+            "median_cpu_seconds": 0.015280995000004793,
+            "timings": [
+              0.015293501999998682,
+              0.01423049099999929,
+              0.015280995000004793
+            ]
+          },
+          "student_full": {
+            "utility": 0.7866666666666666,
+            "correct": 0.3333333333333333,
+            "fallback": 0.6666666666666666,
+            "mean_visits": 1,
+            "executed_visits": 384,
+            "actions": [
+              128,
+              0,
+              0,
+              256
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.7866666666666666,
+            "cpu_seconds": 0.020102578999996012,
+            "illegal_head_proposals_masked": 128,
+            "teacher_agreement": 1,
+            "median_cpu_seconds": 0.019447543000005396,
+            "timings": [
+              0.019447543000005396,
+              0.01838785300000012,
+              0.01950746400000014
+            ]
+          },
+          "student_myopic": {
+            "utility": 0.7866666666666666,
+            "correct": 0.3333333333333333,
+            "fallback": 0.6666666666666666,
+            "mean_visits": 1,
+            "executed_visits": 384,
+            "actions": [
+              128,
+              0,
+              0,
+              256
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.7866666666666666,
+            "cpu_seconds": 0.019956763000003264,
+            "illegal_head_proposals_masked": 64,
+            "teacher_agreement": 1
+          },
+          "student_shuffled": {
+            "utility": 0.75,
+            "correct": 0.4166666666666667,
+            "fallback": 0.5,
+            "mean_visits": 1.1666666666666667,
+            "executed_visits": 448,
+            "actions": [
+              128,
+              64,
+              0,
+              192
+            ],
+            "max_debt_units": 18,
+            "mean_debt_units": 5.5,
+            "tail_p10": 0.6666666666666666,
+            "cpu_seconds": 0.022001241000005223,
+            "illegal_head_proposals_masked": 128,
+            "teacher_agreement": 0.75
+          }
+        },
+        "hard": {
+          "pooled": {
+            "utility": 0.68,
+            "correct": 0,
+            "fallback": 1,
+            "mean_visits": 1,
+            "executed_visits": 384,
+            "actions": [
+              0,
+              0,
+              0,
+              384
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.68,
+            "cpu_seconds": 0.012010048000000495,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null,
+            "median_cpu_seconds": 0.011552834999996264,
+            "timings": [
+              0.011569035999997368,
+              0.011552834999996264,
+              0.010446104999999761
+            ]
+          },
+          "closed": {
+            "utility": 0.69,
+            "correct": 0.25,
+            "fallback": 0.6666666666666666,
+            "mean_visits": 1.3333333333333333,
+            "executed_visits": 512,
+            "actions": [
+              0,
+              128,
+              0,
+              256
+            ],
+            "max_debt_units": 18,
+            "mean_debt_units": -1.5,
+            "tail_p10": 0.56,
+            "cpu_seconds": 0.016207801000000188,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null
+          },
+          "open_budget": {
+            "utility": 0.68,
+            "correct": 0,
+            "fallback": 1,
+            "mean_visits": 1,
+            "executed_visits": 384,
+            "actions": [
+              0,
+              0,
+              0,
+              384
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.68,
+            "cpu_seconds": 0.015672544000004507,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null
+          },
+          "stress10": {
+            "utility": 0.68,
+            "correct": 0,
+            "fallback": 1,
+            "mean_visits": 1,
+            "executed_visits": 384,
+            "actions": [
+              0,
+              0,
+              0,
+              384
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.68,
+            "cpu_seconds": 0.01579562499999554,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null
+          },
+          "stress25": {
+            "utility": 0.68,
+            "correct": 0,
+            "fallback": 1,
+            "mean_visits": 1,
+            "executed_visits": 384,
+            "actions": [
+              0,
+              0,
+              0,
+              384
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.68,
+            "cpu_seconds": 0.015714865999996164,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null
+          },
+          "selected": {
+            "utility": 0.68,
+            "correct": 0,
+            "fallback": 1,
+            "mean_visits": 1,
+            "executed_visits": 384,
+            "actions": [
+              0,
+              0,
+              0,
+              384
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.68,
+            "cpu_seconds": 0.014603208000004031,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null,
+            "median_cpu_seconds": 0.014467011000000696,
+            "timings": [
+              0.014450918000001423,
+              0.015453475999997579,
+              0.014467011000000696
+            ]
+          },
+          "student_full": {
+            "utility": 0.68,
+            "correct": 0,
+            "fallback": 1,
+            "mean_visits": 1,
+            "executed_visits": 384,
+            "actions": [
+              0,
+              0,
+              0,
+              384
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.68,
+            "cpu_seconds": 0.02018218300000285,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": 1,
+            "median_cpu_seconds": 0.01876755299999644,
+            "timings": [
+              0.019708392999994828,
+              0.018632605000000524,
+              0.01876755299999644
+            ]
+          },
+          "student_myopic": {
+            "utility": 0.68,
+            "correct": 0,
+            "fallback": 1,
+            "mean_visits": 1,
+            "executed_visits": 384,
+            "actions": [
+              0,
+              0,
+              0,
+              384
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.68,
+            "cpu_seconds": 0.02009709599999354,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": 1
+          },
+          "student_shuffled": {
+            "utility": 0.6433333333333333,
+            "correct": 0.08333333333333333,
+            "fallback": 0.8333333333333334,
+            "mean_visits": 1.1666666666666667,
+            "executed_visits": 448,
+            "actions": [
+              0,
+              64,
+              0,
+              320
+            ],
+            "max_debt_units": 18,
+            "mean_debt_units": 5.5,
+            "tail_p10": 0.56,
+            "cpu_seconds": 0.0220338840000025,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": 0.75
+          }
+        },
+        "two6": {
+          "pooled": {
+            "utility": 0.68,
+            "correct": 0,
+            "fallback": 1,
+            "mean_visits": 1,
+            "executed_visits": 384,
+            "actions": [
+              0,
+              0,
+              0,
+              384
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.68,
+            "cpu_seconds": 0.011952616999998611,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null,
+            "median_cpu_seconds": 0.013974234999999169,
+            "timings": [
+              0.01371204499999834,
+              0.013974234999999169,
+              0.014241333999997607
+            ]
+          },
+          "closed": {
+            "utility": 0.7783333333333333,
+            "correct": 0.7083333333333334,
+            "fallback": 0.16666666666666666,
+            "mean_visits": 2.0833333333333335,
+            "executed_visits": 800,
+            "actions": [
+              0,
+              224,
+              96,
+              64
+            ],
+            "max_debt_units": 37,
+            "mean_debt_units": -14.75,
+            "tail_p10": 0.43333333333333335,
+            "cpu_seconds": 0.032541918999996255,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null
+          },
+          "open_budget": {
+            "utility": 0.76,
+            "correct": 0.5,
+            "fallback": 0.4166666666666667,
+            "mean_visits": 1.5833333333333333,
+            "executed_visits": 608,
+            "actions": [
+              0,
+              224,
+              0,
+              160
+            ],
+            "max_debt_units": 18,
+            "mean_debt_units": -12,
+            "tail_p10": 0.56,
+            "cpu_seconds": 0.03364592100000152,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null
+          },
+          "stress10": {
+            "utility": 0.76,
+            "correct": 0.5,
+            "fallback": 0.4166666666666667,
+            "mean_visits": 1.5833333333333333,
+            "executed_visits": 608,
+            "actions": [
+              0,
+              224,
+              0,
+              160
+            ],
+            "max_debt_units": 18,
+            "mean_debt_units": -12,
+            "tail_p10": 0.56,
+            "cpu_seconds": 0.03194331699999964,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null
+          },
+          "stress25": {
+            "utility": 0.68,
+            "correct": 0,
+            "fallback": 1,
+            "mean_visits": 1,
+            "executed_visits": 384,
+            "actions": [
+              0,
+              0,
+              0,
+              384
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.68,
+            "cpu_seconds": 0.01846878299999588,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null
+          },
+          "selected": {
+            "utility": 0.76,
+            "correct": 0.5,
+            "fallback": 0.4166666666666667,
+            "mean_visits": 1.5833333333333333,
+            "executed_visits": 608,
+            "actions": [
+              0,
+              224,
+              0,
+              160
+            ],
+            "max_debt_units": 18,
+            "mean_debt_units": -12,
+            "tail_p10": 0.56,
+            "cpu_seconds": 0.02806830100000468,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null,
+            "median_cpu_seconds": 0.028220267999998327,
+            "timings": [
+              0.026751439999998183,
+              0.028220267999998327,
+              0.029863945999998975
+            ]
+          },
+          "student_full": {
+            "utility": 0.68,
+            "correct": 0,
+            "fallback": 1,
+            "mean_visits": 1,
+            "executed_visits": 384,
+            "actions": [
+              0,
+              0,
+              0,
+              384
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.68,
+            "cpu_seconds": 0.029744619999995336,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": 0.6666666666666666,
+            "median_cpu_seconds": 0.022032006999999965,
+            "timings": [
+              0.023368765999997265,
+              0.022032006999999965,
+              0.021924210999998195
+            ]
+          },
+          "student_myopic": {
+            "utility": 0.68,
+            "correct": 0,
+            "fallback": 1,
+            "mean_visits": 1,
+            "executed_visits": 384,
+            "actions": [
+              0,
+              0,
+              0,
+              384
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.68,
+            "cpu_seconds": 0.02182779799999679,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": 0.6666666666666666
+          },
+          "student_shuffled": {
+            "utility": 0.68,
+            "correct": 0,
+            "fallback": 1,
+            "mean_visits": 1,
+            "executed_visits": 384,
+            "actions": [
+              0,
+              0,
+              0,
+              384
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.68,
+            "cpu_seconds": 0.021493458999998438,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": 0.6666666666666666
+          }
+        },
+        "three6": {
+          "pooled": {
+            "utility": 0.68,
+            "correct": 0,
+            "fallback": 1,
+            "mean_visits": 1,
+            "executed_visits": 384,
+            "actions": [
+              0,
+              0,
+              0,
+              384
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.68,
+            "cpu_seconds": 0.012102016000000049,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null,
+            "median_cpu_seconds": 0.010685780000002865,
+            "timings": [
+              0.010656297000004145,
+              0.010685780000002865,
+              0.011790536999995993
+            ]
+          },
+          "closed": {
+            "utility": 0.68,
+            "correct": 0,
+            "fallback": 1,
+            "mean_visits": 1,
+            "executed_visits": 384,
+            "actions": [
+              0,
+              0,
+              0,
+              384
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.68,
+            "cpu_seconds": 0.013392477000003566,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null
+          },
+          "open_budget": {
+            "utility": 0.68,
+            "correct": 0,
+            "fallback": 1,
+            "mean_visits": 1,
+            "executed_visits": 384,
+            "actions": [
+              0,
+              0,
+              0,
+              384
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.68,
+            "cpu_seconds": 0.015890794000000596,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null
+          },
+          "stress10": {
+            "utility": 0.68,
+            "correct": 0,
+            "fallback": 1,
+            "mean_visits": 1,
+            "executed_visits": 384,
+            "actions": [
+              0,
+              0,
+              0,
+              384
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.68,
+            "cpu_seconds": 0.016007453000000282,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null
+          },
+          "stress25": {
+            "utility": 0.68,
+            "correct": 0,
+            "fallback": 1,
+            "mean_visits": 1,
+            "executed_visits": 384,
+            "actions": [
+              0,
+              0,
+              0,
+              384
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.68,
+            "cpu_seconds": 0.01613875099999973,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null
+          },
+          "selected": {
+            "utility": 0.68,
+            "correct": 0,
+            "fallback": 1,
+            "mean_visits": 1,
+            "executed_visits": 384,
+            "actions": [
+              0,
+              0,
+              0,
+              384
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.68,
+            "cpu_seconds": 0.015891683999996076,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null,
+            "median_cpu_seconds": 0.014645087000005219,
+            "timings": [
+              0.014576044000001787,
+              0.018003780000000802,
+              0.014645087000005219
+            ]
+          },
+          "student_full": {
+            "utility": 0.68,
+            "correct": 0,
+            "fallback": 1,
+            "mean_visits": 1,
+            "executed_visits": 384,
+            "actions": [
+              0,
+              0,
+              0,
+              384
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.68,
+            "cpu_seconds": 0.02054546500000498,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": 1,
+            "median_cpu_seconds": 0.019988851000000807,
+            "timings": [
+              0.019988851000000807,
+              0.01999961300000308,
+              0.01994419600000441
+            ]
+          },
+          "student_myopic": {
+            "utility": 0.68,
+            "correct": 0,
+            "fallback": 1,
+            "mean_visits": 1,
+            "executed_visits": 384,
+            "actions": [
+              0,
+              0,
+              0,
+              384
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.68,
+            "cpu_seconds": 0.020308063000001653,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": 1
+          },
+          "student_shuffled": {
+            "utility": 0.56,
+            "correct": 0,
+            "fallback": 0.8333333333333334,
+            "mean_visits": 1.1666666666666667,
+            "executed_visits": 448,
+            "actions": [
+              0,
+              64,
+              0,
+              320
+            ],
+            "max_debt_units": 18,
+            "mean_debt_units": 18,
+            "tail_p10": 0.56,
+            "cpu_seconds": 0.022294873999996412,
+            "illegal_head_proposals_masked": 64,
+            "teacher_agreement": 0.8333333333333334
+          }
+        },
+        "two12": {
+          "pooled": {
+            "utility": 0.68,
+            "correct": 0,
+            "fallback": 1,
+            "mean_visits": 1,
+            "executed_visits": 768,
+            "actions": [
+              0,
+              0,
+              0,
+              768
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.68,
+            "cpu_seconds": 0.024328205999999852,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null,
+            "median_cpu_seconds": 0.022181107999998062,
+            "timings": [
+              0.02227850799999942,
+              0.022181107999998062,
+              0.0220898649999981
+            ]
+          },
+          "closed": {
+            "utility": 0.8291666666666666,
+            "correct": 0.7291666666666666,
+            "fallback": 0.20833333333333334,
+            "mean_visits": 2.0416666666666665,
+            "executed_visits": 1568,
+            "actions": [
+              0,
+              416,
+              192,
+              160
+            ],
+            "max_debt_units": 37,
+            "mean_debt_units": -44.75,
+            "tail_p10": 0.5566666666666666,
+            "cpu_seconds": 0.05572867699999762,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null
+          },
+          "open_budget": {
+            "utility": 0.79,
+            "correct": 0.5,
+            "fallback": 0.4583333333333333,
+            "mean_visits": 1.5416666666666667,
+            "executed_visits": 1184,
+            "actions": [
+              0,
+              416,
+              0,
+              352
+            ],
+            "max_debt_units": 18,
+            "mean_debt_units": -33,
+            "tail_p10": 0.62,
+            "cpu_seconds": 0.04728975700000149,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null
+          },
+          "stress10": {
+            "utility": 0.79,
+            "correct": 0.5,
+            "fallback": 0.4583333333333333,
+            "mean_visits": 1.5416666666666667,
+            "executed_visits": 1184,
+            "actions": [
+              0,
+              416,
+              0,
+              352
+            ],
+            "max_debt_units": 18,
+            "mean_debt_units": -33,
+            "tail_p10": 0.62,
+            "cpu_seconds": 0.04625180400000062,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null
+          },
+          "stress25": {
+            "utility": 0.79,
+            "correct": 0.5,
+            "fallback": 0.4583333333333333,
+            "mean_visits": 1.5416666666666667,
+            "executed_visits": 1184,
+            "actions": [
+              0,
+              416,
+              0,
+              352
+            ],
+            "max_debt_units": 18,
+            "mean_debt_units": -33,
+            "tail_p10": 0.62,
+            "cpu_seconds": 0.04715783900000048,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null
+          },
+          "selected": {
+            "utility": 0.79,
+            "correct": 0.5,
+            "fallback": 0.4583333333333333,
+            "mean_visits": 1.5416666666666667,
+            "executed_visits": 1184,
+            "actions": [
+              0,
+              416,
+              0,
+              352
+            ],
+            "max_debt_units": 18,
+            "mean_debt_units": -33,
+            "tail_p10": 0.62,
+            "cpu_seconds": 0.046480854999998655,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null,
+            "median_cpu_seconds": 0.04599375100000458,
+            "timings": [
+              0.04472827400000057,
+              0.04647833800000001,
+              0.04599375100000458
+            ]
+          },
+          "student_full": {
+            "utility": 0.7683333333333334,
+            "correct": 0.5,
+            "fallback": 0.4583333333333333,
+            "mean_visits": 2.0833333333333335,
+            "executed_visits": 1600,
+            "actions": [
+              0,
+              0,
+              416,
+              352
+            ],
+            "max_debt_units": 19,
+            "mean_debt_units": -26.5,
+            "tail_p10": 0.6166666666666667,
+            "cpu_seconds": 0.07271916700000247,
+            "illegal_head_proposals_masked": 352,
+            "teacher_agreement": 0.9166666666666666,
+            "median_cpu_seconds": 0.07026244100000412,
+            "timings": [
+              0.07011540699999586,
+              0.07026244100000412,
+              0.07266030599999596
+            ]
+          },
+          "student_myopic": {
+            "utility": 0.68,
+            "correct": 0,
+            "fallback": 1,
+            "mean_visits": 1,
+            "executed_visits": 768,
+            "actions": [
+              0,
+              0,
+              0,
+              768
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.68,
+            "cpu_seconds": 0.04276622599999769,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": 0.3333333333333333
+          },
+          "student_shuffled": {
+            "utility": 0.6966666666666667,
+            "correct": 0.16666666666666666,
+            "fallback": 0.7916666666666666,
+            "mean_visits": 1.2083333333333333,
+            "executed_visits": 928,
+            "actions": [
+              0,
+              160,
+              0,
+              608
+            ],
+            "max_debt_units": 18,
+            "mean_debt_units": -5,
+            "tail_p10": 0.62,
+            "cpu_seconds": 0.048771137999999326,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": 0.6666666666666666
+          }
+        }
+      },
+      "novel_short": {
+        "balanced": {
+          "pooled": {
+            "utility": 0.7866666666666666,
+            "correct": 0.3333333333333333,
+            "fallback": 0.6666666666666666,
+            "mean_visits": 1,
+            "executed_visits": 384,
+            "actions": [
+              128,
+              0,
+              0,
+              256
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.7866666666666666,
+            "cpu_seconds": 0.012132170999997527,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null,
+            "median_cpu_seconds": 0.012077502000003904,
+            "timings": [
+              0.012077502000003904,
+              0.013944115999997564,
+              0.011800995999998065
+            ]
+          },
+          "closed": {
+            "utility": 0.7866666666666666,
+            "correct": 0.3333333333333333,
+            "fallback": 0.6666666666666666,
+            "mean_visits": 1,
+            "executed_visits": 384,
+            "actions": [
+              128,
+              0,
+              0,
+              256
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.7866666666666666,
+            "cpu_seconds": 0.012372790000000577,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null
+          },
+          "open_budget": {
+            "utility": 0.7866666666666666,
+            "correct": 0.3333333333333333,
+            "fallback": 0.6666666666666666,
+            "mean_visits": 1,
+            "executed_visits": 384,
+            "actions": [
+              128,
+              0,
+              0,
+              256
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.7866666666666666,
+            "cpu_seconds": 0.01474037999999922,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null
+          },
+          "stress10": {
+            "utility": 0.7866666666666666,
+            "correct": 0.3333333333333333,
+            "fallback": 0.6666666666666666,
+            "mean_visits": 1,
+            "executed_visits": 384,
+            "actions": [
+              128,
+              0,
+              0,
+              256
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.7866666666666666,
+            "cpu_seconds": 0.014781594000005782,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null
+          },
+          "stress25": {
+            "utility": 0.7866666666666666,
+            "correct": 0.3333333333333333,
+            "fallback": 0.6666666666666666,
+            "mean_visits": 1,
+            "executed_visits": 384,
+            "actions": [
+              128,
+              0,
+              0,
+              256
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.7866666666666666,
+            "cpu_seconds": 0.014823906000003717,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null
+          },
+          "selected": {
+            "utility": 0.7866666666666666,
+            "correct": 0.3333333333333333,
+            "fallback": 0.6666666666666666,
+            "mean_visits": 1,
+            "executed_visits": 384,
+            "actions": [
+              128,
+              0,
+              0,
+              256
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.7866666666666666,
+            "cpu_seconds": 0.016083940000001462,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null,
+            "median_cpu_seconds": 0.016098438000000215,
+            "timings": [
+              0.01571563699999956,
+              0.01613109000000179,
+              0.016098438000000215
+            ]
+          },
+          "student_full": {
+            "utility": 0.7866666666666666,
+            "correct": 0.3333333333333333,
+            "fallback": 0.6666666666666666,
+            "mean_visits": 1,
+            "executed_visits": 384,
+            "actions": [
+              128,
+              0,
+              0,
+              256
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.7866666666666666,
+            "cpu_seconds": 0.02163344600000272,
+            "illegal_head_proposals_masked": 128,
+            "teacher_agreement": 1,
+            "median_cpu_seconds": 0.020074067999999556,
+            "timings": [
+              0.020062737000003494,
+              0.0203602140000001,
+              0.020074067999999556
+            ]
+          },
+          "student_myopic": {
+            "utility": 0.7866666666666666,
+            "correct": 0.3333333333333333,
+            "fallback": 0.6666666666666666,
+            "mean_visits": 1,
+            "executed_visits": 384,
+            "actions": [
+              128,
+              0,
+              0,
+              256
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.7866666666666666,
+            "cpu_seconds": 0.021177093000005698,
+            "illegal_head_proposals_masked": 64,
+            "teacher_agreement": 1
+          },
+          "student_shuffled": {
+            "utility": 0.8307291666666667,
+            "correct": 0.4973958333333333,
+            "fallback": 0.5,
+            "mean_visits": 1.1666666666666667,
+            "executed_visits": 448,
+            "actions": [
+              128,
+              64,
+              0,
+              192
+            ],
+            "max_debt_units": 18,
+            "mean_debt_units": -6.609375,
+            "tail_p10": 0.8333333333333334,
+            "cpu_seconds": 0.022309831000001168,
+            "illegal_head_proposals_masked": 128,
+            "teacher_agreement": 0.6692708333333334
+          }
+        },
+        "hard": {
+          "pooled": {
+            "utility": 0.68,
+            "correct": 0,
+            "fallback": 1,
+            "mean_visits": 1,
+            "executed_visits": 384,
+            "actions": [
+              0,
+              0,
+              0,
+              384
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.68,
+            "cpu_seconds": 0.01220043000000004,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null,
+            "median_cpu_seconds": 0.01172233800000555,
+            "timings": [
+              0.01172233800000555,
+              0.011700021999999421,
+              0.011781949999999597
+            ]
+          },
+          "closed": {
+            "utility": 0.82,
+            "correct": 0.5,
+            "fallback": 0.5,
+            "mean_visits": 1.5,
+            "executed_visits": 576,
+            "actions": [
+              0,
+              192,
+              0,
+              192
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": -21,
+            "tail_p10": 0.82,
+            "cpu_seconds": 0.01787087400000331,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null
+          },
+          "open_budget": {
+            "utility": 0.68,
+            "correct": 0,
+            "fallback": 1,
+            "mean_visits": 1,
+            "executed_visits": 384,
+            "actions": [
+              0,
+              0,
+              0,
+              384
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.68,
+            "cpu_seconds": 0.01593960599999633,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null
+          },
+          "stress10": {
+            "utility": 0.68,
+            "correct": 0,
+            "fallback": 1,
+            "mean_visits": 1,
+            "executed_visits": 384,
+            "actions": [
+              0,
+              0,
+              0,
+              384
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.68,
+            "cpu_seconds": 0.01597513899999825,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null
+          },
+          "stress25": {
+            "utility": 0.68,
+            "correct": 0,
+            "fallback": 1,
+            "mean_visits": 1,
+            "executed_visits": 384,
+            "actions": [
+              0,
+              0,
+              0,
+              384
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.68,
+            "cpu_seconds": 0.016017859999998052,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null
+          },
+          "selected": {
+            "utility": 0.68,
+            "correct": 0,
+            "fallback": 1,
+            "mean_visits": 1,
+            "executed_visits": 384,
+            "actions": [
+              0,
+              0,
+              0,
+              384
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.68,
+            "cpu_seconds": 0.01605423799999528,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null,
+            "median_cpu_seconds": 0.0159504290000001,
+            "timings": [
+              0.015693961000003753,
+              0.0159504290000001,
+              0.017498562999996636
+            ]
+          },
+          "student_full": {
+            "utility": 0.68,
+            "correct": 0,
+            "fallback": 1,
+            "mean_visits": 1,
+            "executed_visits": 384,
+            "actions": [
+              0,
+              0,
+              0,
+              384
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.68,
+            "cpu_seconds": 0.02034947599999981,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": 1,
+            "median_cpu_seconds": 0.020619224000000713,
+            "timings": [
+              0.02012733000000111,
+              0.020619224000000713,
+              0.02067079900000124
+            ]
+          },
+          "student_myopic": {
+            "utility": 0.68,
+            "correct": 0,
+            "fallback": 1,
+            "mean_visits": 1,
+            "executed_visits": 384,
+            "actions": [
+              0,
+              0,
+              0,
+              384
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.68,
+            "cpu_seconds": 0.02326314700000154,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": 1
+          },
+          "student_shuffled": {
+            "utility": 0.7266666666666667,
+            "correct": 0.16666666666666666,
+            "fallback": 0.8333333333333334,
+            "mean_visits": 1.1666666666666667,
+            "executed_visits": 448,
+            "actions": [
+              0,
+              64,
+              0,
+              320
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": -7,
+            "tail_p10": 0.7266666666666667,
+            "cpu_seconds": 0.022371264999996754,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": 0.6666666666666666
+          }
+        },
+        "two6": {
+          "pooled": {
+            "utility": 0.68,
+            "correct": 0,
+            "fallback": 1,
+            "mean_visits": 1,
+            "executed_visits": 384,
+            "actions": [
+              0,
+              0,
+              0,
+              384
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.68,
+            "cpu_seconds": 0.012074974000000793,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null,
+            "median_cpu_seconds": 0.01061244099999925,
+            "timings": [
+              0.011781448999997224,
+              0.01061244099999925,
+              0.010608263999998258
+            ]
+          },
+          "closed": {
+            "utility": 0.96,
+            "correct": 1,
+            "fallback": 0,
+            "mean_visits": 2,
+            "executed_visits": 768,
+            "actions": [
+              0,
+              384,
+              0,
+              0
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": -42,
+            "tail_p10": 0.96,
+            "cpu_seconds": 0.02349264400000095,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null
+          },
+          "open_budget": {
+            "utility": 0.96,
+            "correct": 1,
+            "fallback": 0,
+            "mean_visits": 2,
+            "executed_visits": 768,
+            "actions": [
+              0,
+              384,
+              0,
+              0
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": -42,
+            "tail_p10": 0.96,
+            "cpu_seconds": 0.029952258999998094,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null
+          },
+          "stress10": {
+            "utility": 0.96,
+            "correct": 1,
+            "fallback": 0,
+            "mean_visits": 2,
+            "executed_visits": 768,
+            "actions": [
+              0,
+              384,
+              0,
+              0
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": -42,
+            "tail_p10": 0.96,
+            "cpu_seconds": 0.027450801000000524,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null
+          },
+          "stress25": {
+            "utility": 0.68,
+            "correct": 0,
+            "fallback": 1,
+            "mean_visits": 1,
+            "executed_visits": 384,
+            "actions": [
+              0,
+              0,
+              0,
+              384
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.68,
+            "cpu_seconds": 0.0159356939999995,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null
+          },
+          "selected": {
+            "utility": 0.96,
+            "correct": 1,
+            "fallback": 0,
+            "mean_visits": 2,
+            "executed_visits": 768,
+            "actions": [
+              0,
+              384,
+              0,
+              0
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": -42,
+            "tail_p10": 0.96,
+            "cpu_seconds": 0.026219396999998423,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null,
+            "median_cpu_seconds": 0.02606439399999516,
+            "timings": [
+              0.024886970000004283,
+              0.02606439399999516,
+              0.02609164500000105
+            ]
+          },
+          "student_full": {
+            "utility": 0.68,
+            "correct": 0,
+            "fallback": 1,
+            "mean_visits": 1,
+            "executed_visits": 384,
+            "actions": [
+              0,
+              0,
+              0,
+              384
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.68,
+            "cpu_seconds": 0.025407695999994928,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": 0.6666666666666666,
+            "median_cpu_seconds": 0.020038384999999437,
+            "timings": [
+              0.020038384999999437,
+              0.019934300000002736,
+              0.02006985599999922
+            ]
+          },
+          "student_myopic": {
+            "utility": 0.68,
+            "correct": 0,
+            "fallback": 1,
+            "mean_visits": 1,
+            "executed_visits": 384,
+            "actions": [
+              0,
+              0,
+              0,
+              384
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.68,
+            "cpu_seconds": 0.021428716999999153,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": 0.6666666666666666
+          },
+          "student_shuffled": {
+            "utility": 0.68,
+            "correct": 0,
+            "fallback": 1,
+            "mean_visits": 1,
+            "executed_visits": 384,
+            "actions": [
+              0,
+              0,
+              0,
+              384
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.68,
+            "cpu_seconds": 0.021693041999995444,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": 0.6666666666666666
+          }
+        },
+        "three6": {
+          "pooled": {
+            "utility": 0.68,
+            "correct": 0,
+            "fallback": 1,
+            "mean_visits": 1,
+            "executed_visits": 384,
+            "actions": [
+              0,
+              0,
+              0,
+              384
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.68,
+            "cpu_seconds": 0.012110315000001037,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null,
+            "median_cpu_seconds": 0.010557552000001635,
+            "timings": [
+              0.011622001999995746,
+              0.010557552000001635,
+              0.010486618000001613
+            ]
+          },
+          "closed": {
+            "utility": 0.68,
+            "correct": 0,
+            "fallback": 1,
+            "mean_visits": 1,
+            "executed_visits": 384,
+            "actions": [
+              0,
+              0,
+              0,
+              384
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.68,
+            "cpu_seconds": 0.01203728099999779,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null
+          },
+          "open_budget": {
+            "utility": 0.68,
+            "correct": 0,
+            "fallback": 1,
+            "mean_visits": 1,
+            "executed_visits": 384,
+            "actions": [
+              0,
+              0,
+              0,
+              384
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.68,
+            "cpu_seconds": 0.014883738999998286,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null
+          },
+          "stress10": {
+            "utility": 0.68,
+            "correct": 0,
+            "fallback": 1,
+            "mean_visits": 1,
+            "executed_visits": 384,
+            "actions": [
+              0,
+              0,
+              0,
+              384
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.68,
+            "cpu_seconds": 0.01479811299999767,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null
+          },
+          "stress25": {
+            "utility": 0.68,
+            "correct": 0,
+            "fallback": 1,
+            "mean_visits": 1,
+            "executed_visits": 384,
+            "actions": [
+              0,
+              0,
+              0,
+              384
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.68,
+            "cpu_seconds": 0.015929880999998147,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null
+          },
+          "selected": {
+            "utility": 0.68,
+            "correct": 0,
+            "fallback": 1,
+            "mean_visits": 1,
+            "executed_visits": 384,
+            "actions": [
+              0,
+              0,
+              0,
+              384
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.68,
+            "cpu_seconds": 0.015802075000003413,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null,
+            "median_cpu_seconds": 0.015550464000000375,
+            "timings": [
+              0.014509465000003274,
+              0.015550464000000375,
+              0.015727191999999945
+            ]
+          },
+          "student_full": {
+            "utility": 0.68,
+            "correct": 0,
+            "fallback": 1,
+            "mean_visits": 1,
+            "executed_visits": 384,
+            "actions": [
+              0,
+              0,
+              0,
+              384
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.68,
+            "cpu_seconds": 0.021442702000001646,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": 1,
+            "median_cpu_seconds": 0.020070515000000455,
+            "timings": [
+              0.020070515000000455,
+              0.019943574999999214,
+              0.020148407999997175
+            ]
+          },
+          "student_myopic": {
+            "utility": 0.68,
+            "correct": 0,
+            "fallback": 1,
+            "mean_visits": 1,
+            "executed_visits": 384,
+            "actions": [
+              0,
+              0,
+              0,
+              384
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.68,
+            "cpu_seconds": 0.020368975000003786,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": 1
+          },
+          "student_shuffled": {
+            "utility": 0.5732291666666667,
+            "correct": 0.033854166666666664,
+            "fallback": 0.8046875,
+            "mean_visits": 1.1953125,
+            "executed_visits": 459,
+            "actions": [
+              0,
+              75,
+              0,
+              309
+            ],
+            "max_debt_units": 18,
+            "mean_debt_units": 16.015625,
+            "tail_p10": 0.56,
+            "cpu_seconds": 0.023877048999999317,
+            "illegal_head_proposals_masked": 53,
+            "teacher_agreement": 0.8046875
+          }
+        },
+        "two12": {
+          "pooled": {
+            "utility": 0.68,
+            "correct": 0,
+            "fallback": 1,
+            "mean_visits": 1,
+            "executed_visits": 768,
+            "actions": [
+              0,
+              0,
+              0,
+              768
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.68,
+            "cpu_seconds": 0.024070656999995776,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null,
+            "median_cpu_seconds": 0.023328382000002534,
+            "timings": [
+              0.023328382000002534,
+              0.022390217000001655,
+              0.023332985999999778
+            ]
+          },
+          "closed": {
+            "utility": 0.96,
+            "correct": 1,
+            "fallback": 0,
+            "mean_visits": 2,
+            "executed_visits": 1536,
+            "actions": [
+              0,
+              768,
+              0,
+              0
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": -84,
+            "tail_p10": 0.96,
+            "cpu_seconds": 0.04818551600000376,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null
+          },
+          "open_budget": {
+            "utility": 0.96,
+            "correct": 1,
+            "fallback": 0,
+            "mean_visits": 2,
+            "executed_visits": 1536,
+            "actions": [
+              0,
+              768,
+              0,
+              0
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": -84,
+            "tail_p10": 0.96,
+            "cpu_seconds": 0.05380427200000071,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null
+          },
+          "stress10": {
+            "utility": 0.96,
+            "correct": 1,
+            "fallback": 0,
+            "mean_visits": 2,
+            "executed_visits": 1536,
+            "actions": [
+              0,
+              768,
+              0,
+              0
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": -84,
+            "tail_p10": 0.96,
+            "cpu_seconds": 0.05751266299999713,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null
+          },
+          "stress25": {
+            "utility": 0.96,
+            "correct": 1,
+            "fallback": 0,
+            "mean_visits": 2,
+            "executed_visits": 1536,
+            "actions": [
+              0,
+              768,
+              0,
+              0
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": -84,
+            "tail_p10": 0.96,
+            "cpu_seconds": 0.05370064099999894,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null
+          },
+          "selected": {
+            "utility": 0.96,
+            "correct": 1,
+            "fallback": 0,
+            "mean_visits": 2,
+            "executed_visits": 1536,
+            "actions": [
+              0,
+              768,
+              0,
+              0
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": -84,
+            "tail_p10": 0.96,
+            "cpu_seconds": 0.05388049999999822,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null,
+            "median_cpu_seconds": 0.05239646200000436,
+            "timings": [
+              0.053539170999997054,
+              0.05239646200000436,
+              0.05228407799999957
+            ]
+          },
+          "student_full": {
+            "utility": 0.6197916666666667,
+            "correct": 0.013020833333333334,
+            "fallback": 0.9036458333333334,
+            "mean_visits": 1.1927083333333333,
+            "executed_visits": 916,
+            "actions": [
+              0,
+              0,
+              74,
+              694
+            ],
+            "max_debt_units": 19,
+            "mean_debt_units": 18.0625,
+            "tail_p10": 0.6166666666666667,
+            "cpu_seconds": 0.049643770000002974,
+            "illegal_head_proposals_masked": 694,
+            "teacher_agreement": 0.9166666666666666,
+            "median_cpu_seconds": 0.04601545300000254,
+            "timings": [
+              0.04601545300000254,
+              0.04595026500000188,
+              0.04602669300000173
+            ]
+          },
+          "student_myopic": {
+            "utility": 0.68,
+            "correct": 0,
+            "fallback": 1,
+            "mean_visits": 1,
+            "executed_visits": 768,
+            "actions": [
+              0,
+              0,
+              0,
+              768
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.68,
+            "cpu_seconds": 0.040843186000003584,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": 0.3333333333333333
+          },
+          "student_shuffled": {
+            "utility": 0.7733333333333333,
+            "correct": 0.3333333333333333,
+            "fallback": 0.6666666666666666,
+            "mean_visits": 1.3333333333333333,
+            "executed_visits": 1024,
+            "actions": [
+              0,
+              256,
+              0,
+              512
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": -28,
+            "tail_p10": 0.7733333333333333,
+            "cpu_seconds": 0.0500981890000034,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": 0.3333333333333333
+          }
+        }
+      },
+      "novel_long": {
+        "balanced": {
+          "pooled": {
+            "utility": 0.7866666666666666,
+            "correct": 0.3333333333333333,
+            "fallback": 0.6666666666666666,
+            "mean_visits": 1,
+            "executed_visits": 384,
+            "actions": [
+              128,
+              0,
+              0,
+              256
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.7866666666666666,
+            "cpu_seconds": 0.013591724000001193,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null,
+            "median_cpu_seconds": 0.01178049499999645,
+            "timings": [
+              0.01178049499999645,
+              0.011903622000005498,
+              0.011716825000000597
+            ]
+          },
+          "closed": {
+            "utility": 0.7866666666666666,
+            "correct": 0.3333333333333333,
+            "fallback": 0.6666666666666666,
+            "mean_visits": 1,
+            "executed_visits": 384,
+            "actions": [
+              128,
+              0,
+              0,
+              256
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.7866666666666666,
+            "cpu_seconds": 0.012207299000003502,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null
+          },
+          "open_budget": {
+            "utility": 0.7866666666666666,
+            "correct": 0.3333333333333333,
+            "fallback": 0.6666666666666666,
+            "mean_visits": 1,
+            "executed_visits": 384,
+            "actions": [
+              128,
+              0,
+              0,
+              256
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.7866666666666666,
+            "cpu_seconds": 0.015669854000002204,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null
+          },
+          "stress10": {
+            "utility": 0.7866666666666666,
+            "correct": 0.3333333333333333,
+            "fallback": 0.6666666666666666,
+            "mean_visits": 1,
+            "executed_visits": 384,
+            "actions": [
+              128,
+              0,
+              0,
+              256
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.7866666666666666,
+            "cpu_seconds": 0.015514056999997194,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null
+          },
+          "stress25": {
+            "utility": 0.7866666666666666,
+            "correct": 0.3333333333333333,
+            "fallback": 0.6666666666666666,
+            "mean_visits": 1,
+            "executed_visits": 384,
+            "actions": [
+              128,
+              0,
+              0,
+              256
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.7866666666666666,
+            "cpu_seconds": 0.015578411999996433,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null
+          },
+          "selected": {
+            "utility": 0.7866666666666666,
+            "correct": 0.3333333333333333,
+            "fallback": 0.6666666666666666,
+            "mean_visits": 1,
+            "executed_visits": 384,
+            "actions": [
+              128,
+              0,
+              0,
+              256
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.7866666666666666,
+            "cpu_seconds": 0.014619662000001199,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null,
+            "median_cpu_seconds": 0.014281943000000297,
+            "timings": [
+              0.014262044000005858,
+              0.014416781000001322,
+              0.014281943000000297
+            ]
+          },
+          "student_full": {
+            "utility": 0.7866666666666666,
+            "correct": 0.3333333333333333,
+            "fallback": 0.6666666666666666,
+            "mean_visits": 1,
+            "executed_visits": 384,
+            "actions": [
+              128,
+              0,
+              0,
+              256
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.7866666666666666,
+            "cpu_seconds": 0.02025041999999644,
+            "illegal_head_proposals_masked": 128,
+            "teacher_agreement": 1,
+            "median_cpu_seconds": 0.018753893999999605,
+            "timings": [
+              0.018753893999999605,
+              0.018592202000000668,
+              0.0195548750000043
+            ]
+          },
+          "student_myopic": {
+            "utility": 0.7866666666666666,
+            "correct": 0.3333333333333333,
+            "fallback": 0.6666666666666666,
+            "mean_visits": 1,
+            "executed_visits": 384,
+            "actions": [
+              128,
+              0,
+              0,
+              256
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.7866666666666666,
+            "cpu_seconds": 0.020171887999993032,
+            "illegal_head_proposals_masked": 64,
+            "teacher_agreement": 1
+          },
+          "student_shuffled": {
+            "utility": 0.8333333333333334,
+            "correct": 0.5,
+            "fallback": 0.5,
+            "mean_visits": 1.1666666666666667,
+            "executed_visits": 448,
+            "actions": [
+              128,
+              64,
+              0,
+              192
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": -7,
+            "tail_p10": 0.8333333333333334,
+            "cpu_seconds": 0.02206003199999884,
+            "illegal_head_proposals_masked": 128,
+            "teacher_agreement": 0.6666666666666666
+          }
+        },
+        "hard": {
+          "pooled": {
+            "utility": 0.68,
+            "correct": 0,
+            "fallback": 1,
+            "mean_visits": 1,
+            "executed_visits": 384,
+            "actions": [
+              0,
+              0,
+              0,
+              384
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.68,
+            "cpu_seconds": 0.011915024000003882,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null,
+            "median_cpu_seconds": 0.011732858999998541,
+            "timings": [
+              0.011856728000005035,
+              0.01158100399999995,
+              0.011732858999998541
+            ]
+          },
+          "closed": {
+            "utility": 0.82,
+            "correct": 0.5,
+            "fallback": 0.5,
+            "mean_visits": 1.5,
+            "executed_visits": 576,
+            "actions": [
+              0,
+              192,
+              0,
+              192
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": -21,
+            "tail_p10": 0.82,
+            "cpu_seconds": 0.01788668999999743,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null
+          },
+          "open_budget": {
+            "utility": 0.68,
+            "correct": 0,
+            "fallback": 1,
+            "mean_visits": 1,
+            "executed_visits": 384,
+            "actions": [
+              0,
+              0,
+              0,
+              384
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.68,
+            "cpu_seconds": 0.015771368999999424,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null
+          },
+          "stress10": {
+            "utility": 0.68,
+            "correct": 0,
+            "fallback": 1,
+            "mean_visits": 1,
+            "executed_visits": 384,
+            "actions": [
+              0,
+              0,
+              0,
+              384
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.68,
+            "cpu_seconds": 0.015890935999998135,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null
+          },
+          "stress25": {
+            "utility": 0.68,
+            "correct": 0,
+            "fallback": 1,
+            "mean_visits": 1,
+            "executed_visits": 384,
+            "actions": [
+              0,
+              0,
+              0,
+              384
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.68,
+            "cpu_seconds": 0.01580378500000279,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null
+          },
+          "selected": {
+            "utility": 0.68,
+            "correct": 0,
+            "fallback": 1,
+            "mean_visits": 1,
+            "executed_visits": 384,
+            "actions": [
+              0,
+              0,
+              0,
+              384
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.68,
+            "cpu_seconds": 0.015806914999998867,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null,
+            "median_cpu_seconds": 0.014918362999999601,
+            "timings": [
+              0.015604031999998824,
+              0.014484800999994718,
+              0.014918362999999601
+            ]
+          },
+          "student_full": {
+            "utility": 0.68,
+            "correct": 0,
+            "fallback": 1,
+            "mean_visits": 1,
+            "executed_visits": 384,
+            "actions": [
+              0,
+              0,
+              0,
+              384
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.68,
+            "cpu_seconds": 0.020678715999999042,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": 1,
+            "median_cpu_seconds": 0.020325988000003292,
+            "timings": [
+              0.02024467299999344,
+              0.020325988000003292,
+              0.020608793000000958
+            ]
+          },
+          "student_myopic": {
+            "utility": 0.68,
+            "correct": 0,
+            "fallback": 1,
+            "mean_visits": 1,
+            "executed_visits": 384,
+            "actions": [
+              0,
+              0,
+              0,
+              384
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.68,
+            "cpu_seconds": 0.02018978400000293,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": 1
+          },
+          "student_shuffled": {
+            "utility": 0.7266666666666667,
+            "correct": 0.16666666666666666,
+            "fallback": 0.8333333333333334,
+            "mean_visits": 1.1666666666666667,
+            "executed_visits": 448,
+            "actions": [
+              0,
+              64,
+              0,
+              320
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": -7,
+            "tail_p10": 0.7266666666666667,
+            "cpu_seconds": 0.022175525000001528,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": 0.6666666666666666
+          }
+        },
+        "two6": {
+          "pooled": {
+            "utility": 0.68,
+            "correct": 0,
+            "fallback": 1,
+            "mean_visits": 1,
+            "executed_visits": 384,
+            "actions": [
+              0,
+              0,
+              0,
+              384
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.68,
+            "cpu_seconds": 0.011972434999997006,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null,
+            "median_cpu_seconds": 0.01170415500000388,
+            "timings": [
+              0.01170415500000388,
+              0.011561279999995122,
+              0.011733393999996622
+            ]
+          },
+          "closed": {
+            "utility": 0.96,
+            "correct": 1,
+            "fallback": 0,
+            "mean_visits": 2,
+            "executed_visits": 768,
+            "actions": [
+              0,
+              384,
+              0,
+              0
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": -42,
+            "tail_p10": 0.96,
+            "cpu_seconds": 0.023874841000001368,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null
+          },
+          "open_budget": {
+            "utility": 0.96,
+            "correct": 1,
+            "fallback": 0,
+            "mean_visits": 2,
+            "executed_visits": 768,
+            "actions": [
+              0,
+              384,
+              0,
+              0
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": -42,
+            "tail_p10": 0.96,
+            "cpu_seconds": 0.026189422999998158,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null
+          },
+          "stress10": {
+            "utility": 0.96,
+            "correct": 1,
+            "fallback": 0,
+            "mean_visits": 2,
+            "executed_visits": 768,
+            "actions": [
+              0,
+              384,
+              0,
+              0
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": -42,
+            "tail_p10": 0.96,
+            "cpu_seconds": 0.02611407599999893,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null
+          },
+          "stress25": {
+            "utility": 0.68,
+            "correct": 0,
+            "fallback": 1,
+            "mean_visits": 1,
+            "executed_visits": 384,
+            "actions": [
+              0,
+              0,
+              0,
+              384
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.68,
+            "cpu_seconds": 0.014774060000000588,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null
+          },
+          "selected": {
+            "utility": 0.96,
+            "correct": 1,
+            "fallback": 0,
+            "mean_visits": 2,
+            "executed_visits": 768,
+            "actions": [
+              0,
+              384,
+              0,
+              0
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": -42,
+            "tail_p10": 0.96,
+            "cpu_seconds": 0.026164954000002183,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null,
+            "median_cpu_seconds": 0.025817106000005197,
+            "timings": [
+              0.025817106000005197,
+              0.025908058999995376,
+              0.025751689000003353
+            ]
+          },
+          "student_full": {
+            "utility": 0.68,
+            "correct": 0,
+            "fallback": 1,
+            "mean_visits": 1,
+            "executed_visits": 384,
+            "actions": [
+              0,
+              0,
+              0,
+              384
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.68,
+            "cpu_seconds": 0.020185249000000738,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": 0.6666666666666666,
+            "median_cpu_seconds": 0.018740059999998948,
+            "timings": [
+              0.01877624000000111,
+              0.018740059999998948,
+              0.018706059000002995
+            ]
+          },
+          "student_myopic": {
+            "utility": 0.68,
+            "correct": 0,
+            "fallback": 1,
+            "mean_visits": 1,
+            "executed_visits": 384,
+            "actions": [
+              0,
+              0,
+              0,
+              384
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.68,
+            "cpu_seconds": 0.020282295999997757,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": 0.6666666666666666
+          },
+          "student_shuffled": {
+            "utility": 0.68,
+            "correct": 0,
+            "fallback": 1,
+            "mean_visits": 1,
+            "executed_visits": 384,
+            "actions": [
+              0,
+              0,
+              0,
+              384
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.68,
+            "cpu_seconds": 0.020039238999999043,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": 0.6666666666666666
+          }
+        },
+        "three6": {
+          "pooled": {
+            "utility": 0.68,
+            "correct": 0,
+            "fallback": 1,
+            "mean_visits": 1,
+            "executed_visits": 384,
+            "actions": [
+              0,
+              0,
+              0,
+              384
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.68,
+            "cpu_seconds": 0.011957850999998243,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null,
+            "median_cpu_seconds": 0.01057815499999748,
+            "timings": [
+              0.01163865199999492,
+              0.01045258100000268,
+              0.01057815499999748
+            ]
+          },
+          "closed": {
+            "utility": 0.68,
+            "correct": 0,
+            "fallback": 1,
+            "mean_visits": 1,
+            "executed_visits": 384,
+            "actions": [
+              0,
+              0,
+              0,
+              384
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.68,
+            "cpu_seconds": 0.011961306999999977,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null
+          },
+          "open_budget": {
+            "utility": 0.68,
+            "correct": 0,
+            "fallback": 1,
+            "mean_visits": 1,
+            "executed_visits": 384,
+            "actions": [
+              0,
+              0,
+              0,
+              384
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.68,
+            "cpu_seconds": 0.014701495000004172,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null
+          },
+          "stress10": {
+            "utility": 0.68,
+            "correct": 0,
+            "fallback": 1,
+            "mean_visits": 1,
+            "executed_visits": 384,
+            "actions": [
+              0,
+              0,
+              0,
+              384
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.68,
+            "cpu_seconds": 0.015660825999994188,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null
+          },
+          "stress25": {
+            "utility": 0.68,
+            "correct": 0,
+            "fallback": 1,
+            "mean_visits": 1,
+            "executed_visits": 384,
+            "actions": [
+              0,
+              0,
+              0,
+              384
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.68,
+            "cpu_seconds": 0.015691283999998973,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null
+          },
+          "selected": {
+            "utility": 0.68,
+            "correct": 0,
+            "fallback": 1,
+            "mean_visits": 1,
+            "executed_visits": 384,
+            "actions": [
+              0,
+              0,
+              0,
+              384
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.68,
+            "cpu_seconds": 0.015725585000005537,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null,
+            "median_cpu_seconds": 0.015376772999999844,
+            "timings": [
+              0.015376772999999844,
+              0.014492687000000615,
+              0.015488560999997958
+            ]
+          },
+          "student_full": {
+            "utility": 0.68,
+            "correct": 0,
+            "fallback": 1,
+            "mean_visits": 1,
+            "executed_visits": 384,
+            "actions": [
+              0,
+              0,
+              0,
+              384
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.68,
+            "cpu_seconds": 0.020241853999998227,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": 1,
+            "median_cpu_seconds": 0.018749949000003596,
+            "timings": [
+              0.018749949000003596,
+              0.018748888000004627,
+              0.021090628000003164
+            ]
+          },
+          "student_myopic": {
+            "utility": 0.68,
+            "correct": 0,
+            "fallback": 1,
+            "mean_visits": 1,
+            "executed_visits": 384,
+            "actions": [
+              0,
+              0,
+              0,
+              384
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.68,
+            "cpu_seconds": 0.020103711999993834,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": 1
+          },
+          "student_shuffled": {
+            "utility": 0.56,
+            "correct": 0,
+            "fallback": 0.8333333333333334,
+            "mean_visits": 1.1666666666666667,
+            "executed_visits": 448,
+            "actions": [
+              0,
+              64,
+              0,
+              320
+            ],
+            "max_debt_units": 18,
+            "mean_debt_units": 18,
+            "tail_p10": 0.56,
+            "cpu_seconds": 0.02197542799999752,
+            "illegal_head_proposals_masked": 64,
+            "teacher_agreement": 0.8333333333333334
+          }
+        },
+        "two12": {
+          "pooled": {
+            "utility": 0.68,
+            "correct": 0,
+            "fallback": 1,
+            "mean_visits": 1,
+            "executed_visits": 768,
+            "actions": [
+              0,
+              0,
+              0,
+              768
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.68,
+            "cpu_seconds": 0.023930835000001593,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null,
+            "median_cpu_seconds": 0.02206676200000146,
+            "timings": [
+              0.02206676200000146,
+              0.02209273300000092,
+              0.022045472000002064
+            ]
+          },
+          "closed": {
+            "utility": 0.9586979166666667,
+            "correct": 0.9986979166666666,
+            "fallback": 0,
+            "mean_visits": 2,
+            "executed_visits": 1536,
+            "actions": [
+              0,
+              768,
+              0,
+              0
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": -83.609375,
+            "tail_p10": 0.96,
+            "cpu_seconds": 0.045511693999998215,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null
+          },
+          "open_budget": {
+            "utility": 0.9586979166666667,
+            "correct": 0.9986979166666666,
+            "fallback": 0,
+            "mean_visits": 2,
+            "executed_visits": 1536,
+            "actions": [
+              0,
+              768,
+              0,
+              0
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": -83.609375,
+            "tail_p10": 0.96,
+            "cpu_seconds": 0.05226461999999543,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null
+          },
+          "stress10": {
+            "utility": 0.9586979166666667,
+            "correct": 0.9986979166666666,
+            "fallback": 0,
+            "mean_visits": 2,
+            "executed_visits": 1536,
+            "actions": [
+              0,
+              768,
+              0,
+              0
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": -83.609375,
+            "tail_p10": 0.96,
+            "cpu_seconds": 0.05221198299999941,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null
+          },
+          "stress25": {
+            "utility": 0.9586979166666667,
+            "correct": 0.9986979166666666,
+            "fallback": 0,
+            "mean_visits": 2,
+            "executed_visits": 1536,
+            "actions": [
+              0,
+              768,
+              0,
+              0
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": -83.609375,
+            "tail_p10": 0.96,
+            "cpu_seconds": 0.05197332400000221,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null
+          },
+          "selected": {
+            "utility": 0.9586979166666667,
+            "correct": 0.9986979166666666,
+            "fallback": 0,
+            "mean_visits": 2,
+            "executed_visits": 1536,
+            "actions": [
+              0,
+              768,
+              0,
+              0
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": -83.609375,
+            "tail_p10": 0.96,
+            "cpu_seconds": 0.053237676000001954,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": null,
+            "median_cpu_seconds": 0.05065833700000155,
+            "timings": [
+              0.051803636999999014,
+              0.050625916000001325,
+              0.05065833700000155
+            ]
+          },
+          "student_full": {
+            "utility": 0.6172916666666667,
+            "correct": 0.0026041666666666665,
+            "fallback": 0.9140625,
+            "mean_visits": 1.171875,
+            "executed_visits": 900,
+            "actions": [
+              0,
+              0,
+              66,
+              702
+            ],
+            "max_debt_units": 19,
+            "mean_debt_units": 18.8125,
+            "tail_p10": 0.6166666666666667,
+            "cpu_seconds": 0.04833753400000518,
+            "illegal_head_proposals_masked": 702,
+            "teacher_agreement": 0.9166666666666666,
+            "median_cpu_seconds": 0.04416846499999849,
+            "timings": [
+              0.045283056999998905,
+              0.04403890400000421,
+              0.04416846499999849
+            ]
+          },
+          "student_myopic": {
+            "utility": 0.68,
+            "correct": 0,
+            "fallback": 1,
+            "mean_visits": 1,
+            "executed_visits": 768,
+            "actions": [
+              0,
+              0,
+              0,
+              768
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": 0,
+            "tail_p10": 0.68,
+            "cpu_seconds": 0.04044667000000146,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": 0.3333333333333333
+          },
+          "student_shuffled": {
+            "utility": 0.7733333333333333,
+            "correct": 0.3333333333333333,
+            "fallback": 0.6666666666666666,
+            "mean_visits": 1.3333333333333333,
+            "executed_visits": 1024,
+            "actions": [
+              0,
+              256,
+              0,
+              512
+            ],
+            "max_debt_units": 0,
+            "mean_debt_units": -28,
+            "tail_p10": 0.7733333333333333,
+            "cpu_seconds": 0.04933392300000605,
+            "illegal_head_proposals_masked": 0,
+            "teacher_agreement": 0.3333333333333333
+          }
+        }
+      }
+    }
+  }
+}

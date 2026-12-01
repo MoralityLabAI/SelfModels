@@ -1,0 +1,2149 @@
+{
+  "campaign": "CSM-08A",
+  "config": {
+    "seeds": [
+      211,
+      223,
+      227
+    ],
+    "actors": 3,
+    "hidden": 3,
+    "steps": 40,
+    "devRoots": 12,
+    "testRoots": 32,
+    "leak": 0.04,
+    "temp": 0.8,
+    "audit": 0.35,
+    "fallback": 0.76
+  },
+  "experts": [
+    {
+      "c": 0,
+      "s": 1,
+      "name": "0:1"
+    },
+    {
+      "c": 0,
+      "s": 0,
+      "name": "0:0"
+    },
+    {
+      "c": 0,
+      "s": -1,
+      "name": "0:-1"
+    },
+    {
+      "c": 1,
+      "s": 1,
+      "name": "1:1"
+    },
+    {
+      "c": 1,
+      "s": 0,
+      "name": "1:0"
+    },
+    {
+      "c": 1,
+      "s": -1,
+      "name": "1:-1"
+    }
+  ],
+  "states": 54,
+  "scope": "small public development pilot; fixed CSM-02 weights, no hidden scope tag except privileged oracle; selected actions affect future outcome-feedback observations, not hidden physical dynamics; all policies run the same expert prediction bank; no autonomous changes",
+  "source": "csm02_report.json",
+  "checks": {
+    "unique_root_ids": true,
+    "source_models_present": true,
+    "finite": true
+  },
+  "aggregate": {
+    "fixed_nominal": {
+      "shifted_utility": 0.7497083333333333,
+      "shifted_brier": 0.21944854188210225,
+      "stable_utility": 0.8183697916666669,
+      "feedback_rate": 0.8402777777777782
+    },
+    "fixed_dev": {
+      "shifted_utility": 0.7497083333333333,
+      "shifted_brier": 0.21944854188210225,
+      "stable_utility": 0.8183697916666669,
+      "feedback_rate": 0.8402777777777782
+    },
+    "static": {
+      "shifted_utility": 0.7738124999999999,
+      "shifted_brier": 0.21087787260612306,
+      "stable_utility": 0.7825625000000005,
+      "feedback_rate": 0.48344017094017094
+    },
+    "adaptive": {
+      "shifted_utility": 0.796225,
+      "shifted_brier": 0.1862553230047888,
+      "stable_utility": 0.8203958333333337,
+      "feedback_rate": 0.6454899267399269
+    },
+    "decoy": {
+      "shifted_utility": 0.7892708333333334,
+      "shifted_brier": 0.194555075180635,
+      "stable_utility": 0.8038333333333336,
+      "feedback_rate": 0.6511752136752138
+    },
+    "audit_only": {
+      "shifted_utility": 0.7943041666666668,
+      "shifted_brier": 0.1891984697478893,
+      "stable_utility": 0.8161510416666671,
+      "feedback_rate": 0.6332036019536021
+    },
+    "oracle": {
+      "shifted_utility": 0.8256291666666666,
+      "shifted_brier": 0.15472978743844404,
+      "stable_utility": 0.8642447916666669,
+      "feedback_rate": 0.8567231379731383
+    }
+  },
+  "summary": {
+    "fixed_nominal": {
+      "independent": {
+        "utility": 0.7739166666666669,
+        "post_utility": 0.7613958333333332,
+        "brier": 0.19929955154953327,
+        "post_brier": 0.21023497114860848,
+        "fallback": 0.26276041666666666,
+        "feedback_rate": 0.8287927350427354,
+        "late_scope_mass": 0
+      },
+      "coupled": {
+        "utility": 0.8628229166666669,
+        "post_utility": 0.8773333333333335,
+        "brier": 0.12278186031572447,
+        "post_brier": 0.1110166535166523,
+        "fallback": 0.20156250000000006,
+        "feedback_rate": 0.8752670940170942,
+        "late_scope_mass": 1
+      },
+      "coupling_switch": {
+        "utility": 0.8029479166666667,
+        "post_utility": 0.8565833333333335,
+        "brier": 0.17236962996867322,
+        "post_brier": 0.12806340849110734,
+        "fallback": 0.21015625000000004,
+        "feedback_rate": 0.8637820512820515,
+        "late_scope_mass": 1
+      },
+      "weakening": {
+        "utility": 0.8111250000000002,
+        "post_utility": 0.7435833333333334,
+        "brier": 0.1685527933911561,
+        "post_brier": 0.223582880237668,
+        "fallback": 0.24010416666666665,
+        "feedback_rate": 0.8437500000000003,
+        "late_scope_mass": 1
+      },
+      "stale": {
+        "utility": 0.7995833333333335,
+        "post_utility": 0.7610624999999999,
+        "brier": 0.174548663814695,
+        "post_brier": 0.20835949454897762,
+        "fallback": 0.2708333333333333,
+        "feedback_rate": 0.8282585470085474,
+        "late_scope_mass": 0
+      },
+      "reversal": {
+        "utility": 0.7238229166666668,
+        "post_utility": 0.6030208333333333,
+        "brier": 0.23997133737336748,
+        "post_brier": 0.344913117965944,
+        "fallback": 0.3184895833333333,
+        "feedback_rate": 0.8087606837606841,
+        "late_scope_mass": 0
+      },
+      "uncoupling": {
+        "utility": 0.8151666666666669,
+        "post_utility": 0.7842916666666665,
+        "brier": 0.16313165730885215,
+        "post_brier": 0.1923238081668145,
+        "fallback": 0.24713541666666664,
+        "feedback_rate": 0.8333333333333336,
+        "late_scope_mass": 0
+      }
+    },
+    "fixed_dev": {
+      "independent": {
+        "utility": 0.7739166666666669,
+        "post_utility": 0.7613958333333332,
+        "brier": 0.19929955154953327,
+        "post_brier": 0.21023497114860848,
+        "fallback": 0.26276041666666666,
+        "feedback_rate": 0.8287927350427354,
+        "late_scope_mass": 0
+      },
+      "coupled": {
+        "utility": 0.8628229166666669,
+        "post_utility": 0.8773333333333335,
+        "brier": 0.12278186031572447,
+        "post_brier": 0.1110166535166523,
+        "fallback": 0.20156250000000006,
+        "feedback_rate": 0.8752670940170942,
+        "late_scope_mass": 1
+      },
+      "coupling_switch": {
+        "utility": 0.8029479166666667,
+        "post_utility": 0.8565833333333335,
+        "brier": 0.17236962996867322,
+        "post_brier": 0.12806340849110734,
+        "fallback": 0.21015625000000004,
+        "feedback_rate": 0.8637820512820515,
+        "late_scope_mass": 1
+      },
+      "weakening": {
+        "utility": 0.8111250000000002,
+        "post_utility": 0.7435833333333334,
+        "brier": 0.1685527933911561,
+        "post_brier": 0.223582880237668,
+        "fallback": 0.24010416666666665,
+        "feedback_rate": 0.8437500000000003,
+        "late_scope_mass": 1
+      },
+      "stale": {
+        "utility": 0.7995833333333335,
+        "post_utility": 0.7610624999999999,
+        "brier": 0.174548663814695,
+        "post_brier": 0.20835949454897762,
+        "fallback": 0.2708333333333333,
+        "feedback_rate": 0.8282585470085474,
+        "late_scope_mass": 0
+      },
+      "reversal": {
+        "utility": 0.7238229166666668,
+        "post_utility": 0.6030208333333333,
+        "brier": 0.23997133737336748,
+        "post_brier": 0.344913117965944,
+        "fallback": 0.3184895833333333,
+        "feedback_rate": 0.8087606837606841,
+        "late_scope_mass": 0
+      },
+      "uncoupling": {
+        "utility": 0.8151666666666669,
+        "post_utility": 0.7842916666666665,
+        "brier": 0.16313165730885215,
+        "post_brier": 0.1923238081668145,
+        "fallback": 0.24713541666666664,
+        "feedback_rate": 0.8333333333333336,
+        "late_scope_mass": 0
+      }
+    },
+    "static": {
+      "independent": {
+        "utility": 0.7899375000000006,
+        "post_utility": 0.7821875,
+        "brier": 0.19912332849583173,
+        "post_brier": 0.20482404075664087,
+        "fallback": 0.7906249999999998,
+        "feedback_rate": 0.48370726495726507,
+        "late_scope_mass": 0.16666666666666666
+      },
+      "coupled": {
+        "utility": 0.7751875000000004,
+        "post_utility": 0.7736041666666664,
+        "brier": 0.2026966959712229,
+        "post_brier": 0.20194158888555594,
+        "fallback": 0.7804687499999999,
+        "feedback_rate": 0.5042735042735044,
+        "late_scope_mass": 0.16666666666666666
+      },
+      "coupling_switch": {
+        "utility": 0.7681562500000005,
+        "post_utility": 0.7634374999999999,
+        "brier": 0.216959475605627,
+        "post_brier": 0.21498051966436993,
+        "fallback": 0.8260416666666665,
+        "feedback_rate": 0.4636752136752138,
+        "late_scope_mass": 0.16666666666666666
+      },
+      "weakening": {
+        "utility": 0.763677083333334,
+        "post_utility": 0.7453749999999996,
+        "brier": 0.2298358395185985,
+        "post_brier": 0.25834826970992486,
+        "fallback": 0.8078124999999999,
+        "feedback_rate": 0.4748931623931624,
+        "late_scope_mass": 0.16666666666666666
+      },
+      "stale": {
+        "utility": 0.7711666666666671,
+        "post_utility": 0.7814374999999999,
+        "brier": 0.20405827075488117,
+        "post_brier": 0.19593980883456963,
+        "fallback": 0.7885416666666667,
+        "feedback_rate": 0.4943910256410257,
+        "late_scope_mass": 0.16666666666666666
+      },
+      "reversal": {
+        "utility": 0.7733020833333338,
+        "post_utility": 0.7827916666666667,
+        "brier": 0.20093158989503754,
+        "post_brier": 0.19437769165181443,
+        "fallback": 0.7611979166666666,
+        "feedback_rate": 0.5144230769230769,
+        "late_scope_mass": 0.16666666666666666
+      },
+      "uncoupling": {
+        "utility": 0.7780833333333338,
+        "post_utility": 0.7960208333333333,
+        "brier": 0.20342296789259548,
+        "post_brier": 0.19074307316993644,
+        "fallback": 0.8031249999999998,
+        "feedback_rate": 0.44871794871794873,
+        "late_scope_mass": 0.16666666666666666
+      }
+    },
+    "adaptive": {
+      "independent": {
+        "utility": 0.8200416666666671,
+        "post_utility": 0.8189375000000001,
+        "brier": 0.16297670961971733,
+        "post_brier": 0.1549812230856002,
+        "fallback": 0.5588541666666667,
+        "feedback_rate": 0.626602564102564,
+        "late_scope_mass": 0.38573419018903127
+      },
+      "coupled": {
+        "utility": 0.8207500000000003,
+        "post_utility": 0.8406458333333333,
+        "brier": 0.16018538737374152,
+        "post_brier": 0.14180584277506506,
+        "fallback": 0.48645833333333327,
+        "feedback_rate": 0.6987179487179489,
+        "late_scope_mass": 0.5328599749361396
+      },
+      "coupling_switch": {
+        "utility": 0.8158333333333335,
+        "post_utility": 0.8211458333333334,
+        "brier": 0.1752819024150477,
+        "post_brier": 0.16514544869431882,
+        "fallback": 0.5221354166666666,
+        "feedback_rate": 0.6623931623931625,
+        "late_scope_mass": 0.3994198955353166
+      },
+      "weakening": {
+        "utility": 0.7753437500000002,
+        "post_utility": 0.7413124999999999,
+        "brier": 0.2068513455891364,
+        "post_brier": 0.24372233935426593,
+        "fallback": 0.5747395833333333,
+        "feedback_rate": 0.6282051282051283,
+        "late_scope_mass": 0.4104713258190447
+      },
+      "stale": {
+        "utility": 0.7925208333333339,
+        "post_utility": 0.7926041666666667,
+        "brier": 0.18664532076249044,
+        "post_brier": 0.18642401534611786,
+        "fallback": 0.5736979166666667,
+        "feedback_rate": 0.6268696581196583,
+        "late_scope_mass": 0.2596394734323724
+      },
+      "reversal": {
+        "utility": 0.7916041666666671,
+        "post_utility": 0.7883541666666668,
+        "brier": 0.18530239219036657,
+        "post_brier": 0.1932122473408636,
+        "fallback": 0.5536458333333333,
+        "feedback_rate": 0.6477029914529915,
+        "late_scope_mass": 0.22618574900174818
+      },
+      "uncoupling": {
+        "utility": 0.8157708333333339,
+        "post_utility": 0.8377083333333332,
+        "brier": 0.16384326188799694,
+        "post_brier": 0.14277256428837778,
+        "fallback": 0.5354166666666668,
+        "feedback_rate": 0.6279380341880342,
+        "late_scope_mass": 0.3271046430772558
+      }
+    },
+    "decoy": {
+      "independent": {
+        "utility": 0.7805520833333338,
+        "post_utility": 0.7594166666666666,
+        "brier": 0.20451353168293376,
+        "post_brier": 0.21965848012336162,
+        "fallback": 0.5812499999999999,
+        "feedback_rate": 0.62232905982906,
+        "late_scope_mass": 0.08602997879332915
+      },
+      "coupled": {
+        "utility": 0.8271145833333335,
+        "post_utility": 0.8414375000000002,
+        "brier": 0.1586863448176241,
+        "post_brier": 0.14521715946187477,
+        "fallback": 0.45234375,
+        "feedback_rate": 0.7155448717948721,
+        "late_scope_mass": 0.49726741065661795
+      },
+      "coupling_switch": {
+        "utility": 0.7974895833333336,
+        "post_utility": 0.8139375000000001,
+        "brier": 0.1950180036976361,
+        "post_brier": 0.16704339826796796,
+        "fallback": 0.5367187499999999,
+        "feedback_rate": 0.6575854700854702,
+        "late_scope_mass": 0.4354702316642672
+      },
+      "weakening": {
+        "utility": 0.7757812500000004,
+        "post_utility": 0.7309374999999999,
+        "brier": 0.20820350692956682,
+        "post_brier": 0.25452260147102984,
+        "fallback": 0.5468749999999999,
+        "feedback_rate": 0.6495726495726496,
+        "late_scope_mass": 0.33976191636155445
+      },
+      "stale": {
+        "utility": 0.7907708333333338,
+        "post_utility": 0.7878958333333334,
+        "brier": 0.18872082366190032,
+        "post_brier": 0.1895286900712816,
+        "fallback": 0.5744791666666668,
+        "feedback_rate": 0.6282051282051283,
+        "late_scope_mass": 0.2603822529857474
+      },
+      "reversal": {
+        "utility": 0.8047395833333338,
+        "post_utility": 0.8034583333333333,
+        "brier": 0.18202837011145112,
+        "post_brier": 0.1841444467840482,
+        "fallback": 0.5065104166666666,
+        "feedback_rate": 0.6762820512820514,
+        "late_scope_mass": 0.2430515822379877
+      },
+      "uncoupling": {
+        "utility": 0.8032500000000006,
+        "post_utility": 0.8101250000000001,
+        "brier": 0.18000290869180482,
+        "post_brier": 0.17753623930884743,
+        "fallback": 0.5593750000000001,
+        "feedback_rate": 0.608707264957265,
+        "late_scope_mass": 0.07869912607047086
+      }
+    },
+    "audit_only": {
+      "independent": {
+        "utility": 0.8167187500000006,
+        "post_utility": 0.8154166666666667,
+        "brier": 0.1673137971687335,
+        "post_brier": 0.1604419118214978,
+        "fallback": 0.5846354166666666,
+        "feedback_rate": 0.6081730769230768,
+        "late_scope_mass": 0.34003176123014467
+      },
+      "coupled": {
+        "utility": 0.8155833333333335,
+        "post_utility": 0.8327916666666665,
+        "brier": 0.16489095927989758,
+        "post_brier": 0.14846946463930055,
+        "fallback": 0.5231770833333335,
+        "feedback_rate": 0.6744123931623932,
+        "late_scope_mass": 0.43109081270142785
+      },
+      "coupling_switch": {
+        "utility": 0.8109791666666671,
+        "post_utility": 0.8159166666666667,
+        "brier": 0.17805213053016397,
+        "post_brier": 0.16887908744089827,
+        "fallback": 0.5380208333333333,
+        "feedback_rate": 0.6530448717948719,
+        "late_scope_mass": 0.35343003903353276
+      },
+      "weakening": {
+        "utility": 0.7726250000000002,
+        "post_utility": 0.7379583333333334,
+        "brier": 0.2096733404441287,
+        "post_brier": 0.2472748899150318,
+        "fallback": 0.5893229166666666,
+        "feedback_rate": 0.6201923076923077,
+        "late_scope_mass": 0.3953112606686527
+      },
+      "stale": {
+        "utility": 0.7924687500000004,
+        "post_utility": 0.7936041666666668,
+        "brier": 0.1884363212750322,
+        "post_brier": 0.18649870183699835,
+        "fallback": 0.5815104166666666,
+        "feedback_rate": 0.6244658119658121,
+        "late_scope_mass": 0.2617274555433571
+      },
+      "reversal": {
+        "utility": 0.7920937500000004,
+        "post_utility": 0.7897708333333332,
+        "brier": 0.18603951397060012,
+        "post_brier": 0.19307053088891968,
+        "fallback": 0.5635416666666667,
+        "feedback_rate": 0.6380876068376068,
+        "late_scope_mass": 0.21240006465080688
+      },
+      "uncoupling": {
+        "utility": 0.813697916666667,
+        "post_utility": 0.8342708333333334,
+        "brier": 0.16952275595780822,
+        "post_brier": 0.1502691386575983,
+        "fallback": 0.5625,
+        "feedback_rate": 0.6140491452991453,
+        "late_scope_mass": 0.2842056414571901
+      }
+    },
+    "oracle": {
+      "independent": {
+        "utility": 0.8656666666666669,
+        "post_utility": 0.8733958333333335,
+        "brier": 0.12036421987601433,
+        "post_brier": 0.10965433145391408,
+        "fallback": 0.21250000000000002,
+        "feedback_rate": 0.8557692307692312,
+        "late_scope_mass": 1
+      },
+      "coupled": {
+        "utility": 0.8628229166666669,
+        "post_utility": 0.8773333333333335,
+        "brier": 0.12278186031572447,
+        "post_brier": 0.1110166535166523,
+        "fallback": 0.20156250000000006,
+        "feedback_rate": 0.8752670940170942,
+        "late_scope_mass": 1
+      },
+      "coupling_switch": {
+        "utility": 0.8606666666666668,
+        "post_utility": 0.8579583333333334,
+        "brier": 0.1264339731699046,
+        "post_brier": 0.12647970580300505,
+        "fallback": 0.22682291666666665,
+        "feedback_rate": 0.8466880341880345,
+        "late_scope_mass": 1
+      },
+      "weakening": {
+        "utility": 0.8111250000000002,
+        "post_utility": 0.7435833333333334,
+        "brier": 0.1685527933911561,
+        "post_brier": 0.223582880237668,
+        "fallback": 0.24010416666666665,
+        "feedback_rate": 0.8437500000000003,
+        "late_scope_mass": 1
+      },
+      "stale": {
+        "utility": 0.830385416666667,
+        "post_utility": 0.8226666666666665,
+        "brier": 0.15208721699571204,
+        "post_brier": 0.16343660091101164,
+        "fallback": 0.2325520833333333,
+        "feedback_rate": 0.8587072649572652,
+        "late_scope_mass": 1
+      },
+      "reversal": {
+        "utility": 0.8386250000000001,
+        "post_utility": 0.8326249999999998,
+        "brier": 0.14228732186570564,
+        "post_brier": 0.14954508695062038,
+        "fallback": 0.2231770833333334,
+        "feedback_rate": 0.8621794871794876,
+        "late_scope_mass": 1
+      },
+      "uncoupling": {
+        "utility": 0.8586770833333336,
+        "post_utility": 0.8713124999999998,
+        "brier": 0.12227208487040242,
+        "post_brier": 0.11060466328991501,
+        "fallback": 0.21015625000000002,
+        "feedback_rate": 0.8547008547008551,
+        "late_scope_mass": 1
+      }
+    }
+  },
+  "fits": [
+    {
+      "seed": 211,
+      "dev_expert": "1:1",
+      "devScores": [
+        {
+          "name": "0:1",
+          "idx": 0,
+          "utility": 0.7809761904761907,
+          "post_utility": 0.7535238095238095,
+          "brier": 0.1922405203731984,
+          "post_brier": 0.21551815576638433,
+          "fallback": 0.3223214285714287,
+          "feedback_rate": 0.7915140415140411,
+          "late_scope_mass": 0.2857142857142857
+        },
+        {
+          "name": "0:0",
+          "idx": 1,
+          "utility": 0.7547261904761907,
+          "post_utility": 0.7441190476190477,
+          "brier": 0.21922822765190303,
+          "post_brier": 0.2217667906380184,
+          "fallback": 0.4800595238095238,
+          "feedback_rate": 0.684065934065934,
+          "late_scope_mass": 0
+        },
+        {
+          "name": "0:-1",
+          "idx": 2,
+          "utility": 0.6140833333333335,
+          "post_utility": 0.6373809523809524,
+          "brier": 0.3364595449480797,
+          "post_brier": 0.31698931782397616,
+          "fallback": 0.4633928571428572,
+          "feedback_rate": 0.7042124542124542,
+          "late_scope_mass": 0
+        },
+        {
+          "name": "1:1",
+          "idx": 3,
+          "utility": 0.786142857142857,
+          "post_utility": 0.7434285714285713,
+          "brier": 0.1895368610270913,
+          "post_brier": 0.22414038865720687,
+          "fallback": 0.2660714285714287,
+          "feedback_rate": 0.826617826617826,
+          "late_scope_mass": 0.42857142857142855
+        },
+        {
+          "name": "1:0",
+          "idx": 4,
+          "utility": 0.785619047619048,
+          "post_utility": 0.7765238095238095,
+          "brier": 0.19761588078042086,
+          "post_brier": 0.2062462848501465,
+          "fallback": 0.3773809523809525,
+          "feedback_rate": 0.7570207570207567,
+          "late_scope_mass": 0.14285714285714285
+        },
+        {
+          "name": "1:-1",
+          "idx": 5,
+          "utility": 0.5758571428571432,
+          "post_utility": 0.620452380952381,
+          "brier": 0.3655437341506709,
+          "post_brier": 0.3311245587729412,
+          "fallback": 0.405654761904762,
+          "feedback_rate": 0.7390109890109888,
+          "late_scope_mass": 0.14285714285714285
+        }
+      ],
+      "evals": {
+        "fixed_nominal": {
+          "independent": {
+            "utility": 0.7775625000000002,
+            "post_utility": 0.7633749999999998,
+            "brier": 0.1949958257560242,
+            "post_brier": 0.20797971039149826,
+            "fallback": 0.27578125,
+            "feedback_rate": 0.8197115384615389,
+            "late_scope_mass": 0
+          },
+          "coupled": {
+            "utility": 0.8654687500000001,
+            "post_utility": 0.8784375000000002,
+            "brier": 0.12235322115523138,
+            "post_brier": 0.11144183037946946,
+            "fallback": 0.21875000000000003,
+            "feedback_rate": 0.8629807692307696,
+            "late_scope_mass": 1
+          },
+          "coupling_switch": {
+            "utility": 0.8063749999999998,
+            "post_utility": 0.8561875,
+            "brier": 0.16962025131674455,
+            "post_brier": 0.1278976302651918,
+            "fallback": 0.22734375,
+            "feedback_rate": 0.8493589743589746,
+            "late_scope_mass": 1
+          },
+          "weakening": {
+            "utility": 0.8156562500000001,
+            "post_utility": 0.7519375,
+            "brier": 0.16608000137796744,
+            "post_brier": 0.22073029204491587,
+            "fallback": 0.25703124999999993,
+            "feedback_rate": 0.8309294871794874,
+            "late_scope_mass": 1
+          },
+          "stale": {
+            "utility": 0.7976250000000005,
+            "post_utility": 0.758,
+            "brier": 0.1758425402968289,
+            "post_brier": 0.2112203501609684,
+            "fallback": 0.28984375,
+            "feedback_rate": 0.8133012820512824,
+            "late_scope_mass": 0
+          },
+          "reversal": {
+            "utility": 0.7246875000000002,
+            "post_utility": 0.6030000000000001,
+            "brier": 0.24130838531375287,
+            "post_brier": 0.3469884317924082,
+            "fallback": 0.33984374999999994,
+            "feedback_rate": 0.7924679487179491,
+            "late_scope_mass": 0
+          },
+          "uncoupling": {
+            "utility": 0.8202187500000002,
+            "post_utility": 0.7898124999999997,
+            "brier": 0.1624157478390027,
+            "post_brier": 0.19027419896849976,
+            "fallback": 0.26406250000000003,
+            "feedback_rate": 0.8221153846153849,
+            "late_scope_mass": 0
+          }
+        },
+        "fixed_dev": {
+          "independent": {
+            "utility": 0.7775625000000002,
+            "post_utility": 0.7633749999999998,
+            "brier": 0.1949958257560242,
+            "post_brier": 0.20797971039149826,
+            "fallback": 0.27578125,
+            "feedback_rate": 0.8197115384615389,
+            "late_scope_mass": 0
+          },
+          "coupled": {
+            "utility": 0.8654687500000001,
+            "post_utility": 0.8784375000000002,
+            "brier": 0.12235322115523138,
+            "post_brier": 0.11144183037946946,
+            "fallback": 0.21875000000000003,
+            "feedback_rate": 0.8629807692307696,
+            "late_scope_mass": 1
+          },
+          "coupling_switch": {
+            "utility": 0.8063749999999998,
+            "post_utility": 0.8561875,
+            "brier": 0.16962025131674455,
+            "post_brier": 0.1278976302651918,
+            "fallback": 0.22734375,
+            "feedback_rate": 0.8493589743589746,
+            "late_scope_mass": 1
+          },
+          "weakening": {
+            "utility": 0.8156562500000001,
+            "post_utility": 0.7519375,
+            "brier": 0.16608000137796744,
+            "post_brier": 0.22073029204491587,
+            "fallback": 0.25703124999999993,
+            "feedback_rate": 0.8309294871794874,
+            "late_scope_mass": 1
+          },
+          "stale": {
+            "utility": 0.7976250000000005,
+            "post_utility": 0.758,
+            "brier": 0.1758425402968289,
+            "post_brier": 0.2112203501609684,
+            "fallback": 0.28984375,
+            "feedback_rate": 0.8133012820512824,
+            "late_scope_mass": 0
+          },
+          "reversal": {
+            "utility": 0.7246875000000002,
+            "post_utility": 0.6030000000000001,
+            "brier": 0.24130838531375287,
+            "post_brier": 0.3469884317924082,
+            "fallback": 0.33984374999999994,
+            "feedback_rate": 0.7924679487179491,
+            "late_scope_mass": 0
+          },
+          "uncoupling": {
+            "utility": 0.8202187500000002,
+            "post_utility": 0.7898124999999997,
+            "brier": 0.1624157478390027,
+            "post_brier": 0.19027419896849976,
+            "fallback": 0.26406250000000003,
+            "feedback_rate": 0.8221153846153849,
+            "late_scope_mass": 0
+          }
+        },
+        "static": {
+          "independent": {
+            "utility": 0.7901562500000006,
+            "post_utility": 0.7823125,
+            "brier": 0.20085213012134176,
+            "post_brier": 0.2085476446049539,
+            "fallback": 0.7929687499999997,
+            "feedback_rate": 0.483173076923077,
+            "late_scope_mass": 0.16666666666666669
+          },
+          "coupled": {
+            "utility": 0.7746562500000005,
+            "post_utility": 0.7726249999999999,
+            "brier": 0.20209656796572834,
+            "post_brier": 0.20024999853879527,
+            "fallback": 0.8054687500000001,
+            "feedback_rate": 0.4887820512820514,
+            "late_scope_mass": 0.16666666666666669
+          },
+          "coupling_switch": {
+            "utility": 0.7687187500000005,
+            "post_utility": 0.7641874999999998,
+            "brier": 0.21574233860896347,
+            "post_brier": 0.21464920800989193,
+            "fallback": 0.8367187499999998,
+            "feedback_rate": 0.4567307692307694,
+            "late_scope_mass": 0.16666666666666669
+          },
+          "weakening": {
+            "utility": 0.7634375000000004,
+            "post_utility": 0.7473124999999995,
+            "brier": 0.22893389177140494,
+            "post_brier": 0.2588052879983851,
+            "fallback": 0.8164062500000001,
+            "feedback_rate": 0.4703525641025641,
+            "late_scope_mass": 0.16666666666666669
+          },
+          "stale": {
+            "utility": 0.7700312500000005,
+            "post_utility": 0.7808749999999999,
+            "brier": 0.20471517401541392,
+            "post_brier": 0.19645260356262648,
+            "fallback": 0.81171875,
+            "feedback_rate": 0.4823717948717949,
+            "late_scope_mass": 0.16666666666666669
+          },
+          "reversal": {
+            "utility": 0.7704687500000006,
+            "post_utility": 0.7797499999999999,
+            "brier": 0.20200506051412165,
+            "post_brier": 0.1967348984435534,
+            "fallback": 0.7773437499999998,
+            "feedback_rate": 0.5048076923076923,
+            "late_scope_mass": 0.16666666666666669
+          },
+          "uncoupling": {
+            "utility": 0.7805625000000005,
+            "post_utility": 0.8004999999999999,
+            "brier": 0.20399524328946536,
+            "post_brier": 0.1927488235535088,
+            "fallback": 0.8101562499999999,
+            "feedback_rate": 0.44471153846153855,
+            "late_scope_mass": 0.16666666666666669
+          }
+        },
+        "adaptive": {
+          "independent": {
+            "utility": 0.8202500000000005,
+            "post_utility": 0.8182500000000001,
+            "brier": 0.16281418922691554,
+            "post_brier": 0.1564587369797239,
+            "fallback": 0.56015625,
+            "feedback_rate": 0.6217948717948717,
+            "late_scope_mass": 0.3833539642781619
+          },
+          "coupled": {
+            "utility": 0.8242500000000004,
+            "post_utility": 0.84375,
+            "brier": 0.15759669252914502,
+            "post_brier": 0.14123032826449222,
+            "fallback": 0.4914062499999999,
+            "feedback_rate": 0.6931089743589747,
+            "late_scope_mass": 0.5455934267402341
+          },
+          "coupling_switch": {
+            "utility": 0.8156562500000003,
+            "post_utility": 0.8171875,
+            "brier": 0.17360698388199142,
+            "post_brier": 0.1652782000028135,
+            "fallback": 0.5304687499999999,
+            "feedback_rate": 0.6578525641025642,
+            "late_scope_mass": 0.40066295401526164
+          },
+          "weakening": {
+            "utility": 0.7748437500000004,
+            "post_utility": 0.7421249999999999,
+            "brier": 0.20659716798748964,
+            "post_brier": 0.24500947442493906,
+            "fallback": 0.58984375,
+            "feedback_rate": 0.6201923076923078,
+            "late_scope_mass": 0.3525632069233408
+          },
+          "stale": {
+            "utility": 0.7935000000000004,
+            "post_utility": 0.7915625,
+            "brier": 0.1886097930489169,
+            "post_brier": 0.18950346574640115,
+            "fallback": 0.5804687500000002,
+            "feedback_rate": 0.6217948717948719,
+            "late_scope_mass": 0.26525852559782875
+          },
+          "reversal": {
+            "utility": 0.7927500000000005,
+            "post_utility": 0.7875625,
+            "brier": 0.18232450845263526,
+            "post_brier": 0.18987937594754192,
+            "fallback": 0.5640624999999999,
+            "feedback_rate": 0.6434294871794871,
+            "late_scope_mass": 0.2320077977163612
+          },
+          "uncoupling": {
+            "utility": 0.8169062500000006,
+            "post_utility": 0.8385625,
+            "brier": 0.16369639268019462,
+            "post_brier": 0.1435847253089046,
+            "fallback": 0.53828125,
+            "feedback_rate": 0.6217948717948719,
+            "late_scope_mass": 0.32834015404967914
+          }
+        },
+        "decoy": {
+          "independent": {
+            "utility": 0.7799062500000007,
+            "post_utility": 0.761,
+            "brier": 0.20477523247602658,
+            "post_brier": 0.2214802330552394,
+            "fallback": 0.58828125,
+            "feedback_rate": 0.6153846153846154,
+            "late_scope_mass": 0.08797885948217735
+          },
+          "coupled": {
+            "utility": 0.8309062500000002,
+            "post_utility": 0.8451250000000002,
+            "brier": 0.15594580666096547,
+            "post_brier": 0.14283493675612294,
+            "fallback": 0.45390624999999996,
+            "feedback_rate": 0.713141025641026,
+            "late_scope_mass": 0.5042798171923922
+          },
+          "coupling_switch": {
+            "utility": 0.7976875000000002,
+            "post_utility": 0.8113125000000002,
+            "brier": 0.19324166267359807,
+            "post_brier": 0.1674189047886903,
+            "fallback": 0.5499999999999999,
+            "feedback_rate": 0.6498397435897436,
+            "late_scope_mass": 0.43520657719275707
+          },
+          "weakening": {
+            "utility": 0.7732500000000003,
+            "post_utility": 0.7253124999999999,
+            "brier": 0.20709318750010305,
+            "post_brier": 0.2551707816645193,
+            "fallback": 0.54765625,
+            "feedback_rate": 0.6522435897435899,
+            "late_scope_mass": 0.33204397121503426
+          },
+          "stale": {
+            "utility": 0.7877500000000003,
+            "post_utility": 0.7833750000000003,
+            "brier": 0.1909033378698449,
+            "post_brier": 0.19116986542418085,
+            "fallback": 0.59140625,
+            "feedback_rate": 0.6177884615384616,
+            "late_scope_mass": 0.26433270320633734
+          },
+          "reversal": {
+            "utility": 0.8061875000000005,
+            "post_utility": 0.8062499999999998,
+            "brier": 0.17995488336950166,
+            "post_brier": 0.18158515558477747,
+            "fallback": 0.52109375,
+            "feedback_rate": 0.6666666666666667,
+            "late_scope_mass": 0.24404513181117676
+          },
+          "uncoupling": {
+            "utility": 0.8015312500000003,
+            "post_utility": 0.8083125,
+            "brier": 0.17824105987101188,
+            "post_brier": 0.1761494730812282,
+            "fallback": 0.56328125,
+            "feedback_rate": 0.606570512820513,
+            "late_scope_mass": 0.0734221660735645
+          }
+        },
+        "audit_only": {
+          "independent": {
+            "utility": 0.8151250000000004,
+            "post_utility": 0.8116875,
+            "brier": 0.1678927103390578,
+            "post_brier": 0.16325925093280907,
+            "fallback": 0.5945312500000001,
+            "feedback_rate": 0.5945512820512819,
+            "late_scope_mass": 0.3392542786577001
+          },
+          "coupled": {
+            "utility": 0.81490625,
+            "post_utility": 0.8321874999999999,
+            "brier": 0.16346896196319385,
+            "post_brier": 0.1477450407881856,
+            "fallback": 0.53359375,
+            "feedback_rate": 0.6642628205128206,
+            "late_scope_mass": 0.42883346409274814
+          },
+          "coupling_switch": {
+            "utility": 0.8112812500000005,
+            "post_utility": 0.8133124999999999,
+            "brier": 0.17616462067561536,
+            "post_brier": 0.16893723131880078,
+            "fallback": 0.5421875,
+            "feedback_rate": 0.6522435897435899,
+            "late_scope_mass": 0.35839092788158483
+          },
+          "weakening": {
+            "utility": 0.7750625000000003,
+            "post_utility": 0.7412500000000001,
+            "brier": 0.2085027885660247,
+            "post_brier": 0.24765157892083334,
+            "fallback": 0.5921875,
+            "feedback_rate": 0.6185897435897436,
+            "late_scope_mass": 0.3757192953096299
+          },
+          "stale": {
+            "utility": 0.7920312500000005,
+            "post_utility": 0.790375,
+            "brier": 0.19133638283791274,
+            "post_brier": 0.19289107686804768,
+            "fallback": 0.5898437499999999,
+            "feedback_rate": 0.6217948717948719,
+            "late_scope_mass": 0.25931522221046355
+          },
+          "reversal": {
+            "utility": 0.7887812500000004,
+            "post_utility": 0.78775,
+            "brier": 0.1852921804207196,
+            "post_brier": 0.19202693737107474,
+            "fallback": 0.57734375,
+            "feedback_rate": 0.6354166666666666,
+            "late_scope_mass": 0.22276558600356985
+          },
+          "uncoupling": {
+            "utility": 0.8165937500000005,
+            "post_utility": 0.8369374999999999,
+            "brier": 0.16797277718994064,
+            "post_brier": 0.14956103708082896,
+            "fallback": 0.5656249999999999,
+            "feedback_rate": 0.6097756410256411,
+            "late_scope_mass": 0.28422979150963334
+          }
+        },
+        "oracle": {
+          "independent": {
+            "utility": 0.8620625000000003,
+            "post_utility": 0.8662500000000001,
+            "brier": 0.1213194062221307,
+            "post_brier": 0.11285503799472801,
+            "fallback": 0.22968750000000002,
+            "feedback_rate": 0.8445512820512824,
+            "late_scope_mass": 1
+          },
+          "coupled": {
+            "utility": 0.8654687500000001,
+            "post_utility": 0.8784375000000002,
+            "brier": 0.12235322115523138,
+            "post_brier": 0.11144183037946946,
+            "fallback": 0.21875000000000003,
+            "feedback_rate": 0.8629807692307696,
+            "late_scope_mass": 1
+          },
+          "coupling_switch": {
+            "utility": 0.8602812500000003,
+            "post_utility": 0.8576874999999999,
+            "brier": 0.12537119619639456,
+            "post_brier": 0.12572168052769866,
+            "fallback": 0.24687499999999998,
+            "feedback_rate": 0.8293269230769234,
+            "late_scope_mass": 1
+          },
+          "weakening": {
+            "utility": 0.8156562500000001,
+            "post_utility": 0.7519375,
+            "brier": 0.16608000137796744,
+            "post_brier": 0.22073029204491587,
+            "fallback": 0.25703124999999993,
+            "feedback_rate": 0.8309294871794874,
+            "late_scope_mass": 1
+          },
+          "stale": {
+            "utility": 0.8284687500000002,
+            "post_utility": 0.8196874999999998,
+            "brier": 0.15254522949723454,
+            "post_brier": 0.16462572856177973,
+            "fallback": 0.24921875,
+            "feedback_rate": 0.8437500000000003,
+            "late_scope_mass": 1
+          },
+          "reversal": {
+            "utility": 0.83925,
+            "post_utility": 0.832125,
+            "brier": 0.1435810317731981,
+            "post_brier": 0.15153372471129872,
+            "fallback": 0.25312500000000004,
+            "feedback_rate": 0.8405448717948721,
+            "late_scope_mass": 1
+          },
+          "uncoupling": {
+            "utility": 0.8591250000000004,
+            "post_utility": 0.867625,
+            "brier": 0.12418014759802057,
+            "post_brier": 0.11380299848653547,
+            "fallback": 0.22890624999999995,
+            "feedback_rate": 0.8437500000000003,
+            "late_scope_mass": 1
+          }
+        }
+      }
+    },
+    {
+      "seed": 223,
+      "dev_expert": "1:1",
+      "devScores": [
+        {
+          "name": "0:1",
+          "idx": 0,
+          "utility": 0.7825000000000002,
+          "post_utility": 0.7523571428571427,
+          "brier": 0.1921890884629645,
+          "post_brier": 0.21681332145808868,
+          "fallback": 0.2961309523809522,
+          "feedback_rate": 0.806166056166056,
+          "late_scope_mass": 0.2857142857142857
+        },
+        {
+          "name": "0:0",
+          "idx": 1,
+          "utility": 0.7709047619047619,
+          "post_utility": 0.765357142857143,
+          "brier": 0.2160559833125821,
+          "post_brier": 0.21906319735557,
+          "fallback": 0.48333333333333345,
+          "feedback_rate": 0.6874236874236874,
+          "late_scope_mass": 0
+        },
+        {
+          "name": "0:-1",
+          "idx": 2,
+          "utility": 0.6164642857142859,
+          "post_utility": 0.6371428571428569,
+          "brier": 0.3332002456580615,
+          "post_brier": 0.3180413518942939,
+          "fallback": 0.44851190476190467,
+          "feedback_rate": 0.711233211233211,
+          "late_scope_mass": 0
+        },
+        {
+          "name": "1:1",
+          "idx": 3,
+          "utility": 0.7898452380952382,
+          "post_utility": 0.7480476190476191,
+          "brier": 0.185231328756802,
+          "post_brier": 0.2191073803371134,
+          "fallback": 0.24196428571428572,
+          "feedback_rate": 0.8440170940170935,
+          "late_scope_mass": 0.42857142857142855
+        },
+        {
+          "name": "1:0",
+          "idx": 4,
+          "utility": 0.7861904761904768,
+          "post_utility": 0.7773333333333334,
+          "brier": 0.19594213181434283,
+          "post_brier": 0.20433105069695584,
+          "fallback": 0.3824404761904763,
+          "feedback_rate": 0.7518315018315013,
+          "late_scope_mass": 0.14285714285714285
+        },
+        {
+          "name": "1:-1",
+          "idx": 5,
+          "utility": 0.5785357142857145,
+          "post_utility": 0.6219523809523808,
+          "brier": 0.35897862939758163,
+          "post_brier": 0.32564333149283897,
+          "fallback": 0.3982142857142857,
+          "feedback_rate": 0.7393162393162391,
+          "late_scope_mass": 0.14285714285714285
+        }
+      ],
+      "evals": {
+        "fixed_nominal": {
+          "independent": {
+            "utility": 0.7770000000000001,
+            "post_utility": 0.7670624999999999,
+            "brier": 0.19550664544669344,
+            "post_brier": 0.2059937373897236,
+            "fallback": 0.25859375000000007,
+            "feedback_rate": 0.8317307692307696,
+            "late_scope_mass": 0
+          },
+          "coupled": {
+            "utility": 0.8624375000000002,
+            "post_utility": 0.8745,
+            "brier": 0.12207033533617953,
+            "post_brier": 0.11177151906741312,
+            "fallback": 0.18906250000000008,
+            "feedback_rate": 0.885416666666667,
+            "late_scope_mass": 1
+          },
+          "coupling_switch": {
+            "utility": 0.8031562499999999,
+            "post_utility": 0.8562500000000001,
+            "brier": 0.17151672805453202,
+            "post_brier": 0.1291951118215341,
+            "fallback": 0.19843750000000004,
+            "feedback_rate": 0.869391025641026,
+            "late_scope_mass": 1
+          },
+          "weakening": {
+            "utility": 0.8090000000000002,
+            "post_utility": 0.736125,
+            "brier": 0.17013864168071782,
+            "post_brier": 0.22705117102130407,
+            "fallback": 0.23593749999999997,
+            "feedback_rate": 0.8453525641025644,
+            "late_scope_mass": 1
+          },
+          "stale": {
+            "utility": 0.8013125000000003,
+            "post_utility": 0.7639999999999999,
+            "brier": 0.17271733739664566,
+            "post_brier": 0.2048518535765598,
+            "fallback": 0.26796875000000003,
+            "feedback_rate": 0.8341346153846158,
+            "late_scope_mass": 0
+          },
+          "reversal": {
+            "utility": 0.7273437500000001,
+            "post_utility": 0.6150625,
+            "brier": 0.2350881233708791,
+            "post_brier": 0.3328056238820222,
+            "fallback": 0.3125,
+            "feedback_rate": 0.8157051282051286,
+            "late_scope_mass": 0
+          },
+          "uncoupling": {
+            "utility": 0.8168750000000001,
+            "post_utility": 0.7903749999999998,
+            "brier": 0.16101815464380279,
+            "post_brier": 0.18890522290847125,
+            "fallback": 0.24218749999999994,
+            "feedback_rate": 0.8341346153846156,
+            "late_scope_mass": 0
+          }
+        },
+        "fixed_dev": {
+          "independent": {
+            "utility": 0.7770000000000001,
+            "post_utility": 0.7670624999999999,
+            "brier": 0.19550664544669344,
+            "post_brier": 0.2059937373897236,
+            "fallback": 0.25859375000000007,
+            "feedback_rate": 0.8317307692307696,
+            "late_scope_mass": 0
+          },
+          "coupled": {
+            "utility": 0.8624375000000002,
+            "post_utility": 0.8745,
+            "brier": 0.12207033533617953,
+            "post_brier": 0.11177151906741312,
+            "fallback": 0.18906250000000008,
+            "feedback_rate": 0.885416666666667,
+            "late_scope_mass": 1
+          },
+          "coupling_switch": {
+            "utility": 0.8031562499999999,
+            "post_utility": 0.8562500000000001,
+            "brier": 0.17151672805453202,
+            "post_brier": 0.1291951118215341,
+            "fallback": 0.19843750000000004,
+            "feedback_rate": 0.869391025641026,
+            "late_scope_mass": 1
+          },
+          "weakening": {
+            "utility": 0.8090000000000002,
+            "post_utility": 0.736125,
+            "brier": 0.17013864168071782,
+            "post_brier": 0.22705117102130407,
+            "fallback": 0.23593749999999997,
+            "feedback_rate": 0.8453525641025644,
+            "late_scope_mass": 1
+          },
+          "stale": {
+            "utility": 0.8013125000000003,
+            "post_utility": 0.7639999999999999,
+            "brier": 0.17271733739664566,
+            "post_brier": 0.2048518535765598,
+            "fallback": 0.26796875000000003,
+            "feedback_rate": 0.8341346153846158,
+            "late_scope_mass": 0
+          },
+          "reversal": {
+            "utility": 0.7273437500000001,
+            "post_utility": 0.6150625,
+            "brier": 0.2350881233708791,
+            "post_brier": 0.3328056238820222,
+            "fallback": 0.3125,
+            "feedback_rate": 0.8157051282051286,
+            "late_scope_mass": 0
+          },
+          "uncoupling": {
+            "utility": 0.8168750000000001,
+            "post_utility": 0.7903749999999998,
+            "brier": 0.16101815464380279,
+            "post_brier": 0.18890522290847125,
+            "fallback": 0.24218749999999994,
+            "feedback_rate": 0.8341346153846156,
+            "late_scope_mass": 0
+          }
+        },
+        "static": {
+          "independent": {
+            "utility": 0.7912500000000005,
+            "post_utility": 0.7841874999999999,
+            "brier": 0.19890132042037603,
+            "post_brier": 0.20521139424694765,
+            "fallback": 0.78515625,
+            "feedback_rate": 0.4871794871794872,
+            "late_scope_mass": 0.16666666666666669
+          },
+          "coupled": {
+            "utility": 0.7764687500000003,
+            "post_utility": 0.7764999999999997,
+            "brier": 0.2010653737342218,
+            "post_brier": 0.1998954657126892,
+            "fallback": 0.7718749999999999,
+            "feedback_rate": 0.5088141025641026,
+            "late_scope_mass": 0.16666666666666669
+          },
+          "coupling_switch": {
+            "utility": 0.7692500000000004,
+            "post_utility": 0.7626875,
+            "brier": 0.21688066552616966,
+            "post_brier": 0.21308248848387823,
+            "fallback": 0.8117187499999999,
+            "feedback_rate": 0.4727564102564103,
+            "late_scope_mass": 0.16666666666666669
+          },
+          "weakening": {
+            "utility": 0.7631250000000006,
+            "post_utility": 0.7446249999999994,
+            "brier": 0.23038595461148156,
+            "post_brier": 0.2587637120261233,
+            "fallback": 0.8046875000000001,
+            "feedback_rate": 0.4767628205128206,
+            "late_scope_mass": 0.16666666666666669
+          },
+          "stale": {
+            "utility": 0.7729062500000005,
+            "post_utility": 0.7818749999999999,
+            "brier": 0.20482892938424663,
+            "post_brier": 0.19700195044786067,
+            "fallback": 0.78671875,
+            "feedback_rate": 0.4967948717948718,
+            "late_scope_mass": 0.16666666666666669
+          },
+          "reversal": {
+            "utility": 0.7738750000000004,
+            "post_utility": 0.7858749999999999,
+            "brier": 0.20040997338254454,
+            "post_brier": 0.19301087973387068,
+            "fallback": 0.7664062499999998,
+            "feedback_rate": 0.5112179487179487,
+            "late_scope_mass": 0.16666666666666669
+          },
+          "uncoupling": {
+            "utility": 0.7783437500000004,
+            "post_utility": 0.7984999999999999,
+            "brier": 0.20590285633759378,
+            "post_brier": 0.1934331874078189,
+            "fallback": 0.8031249999999998,
+            "feedback_rate": 0.4495192307692309,
+            "late_scope_mass": 0.16666666666666669
+          }
+        },
+        "adaptive": {
+          "independent": {
+            "utility": 0.8193125000000004,
+            "post_utility": 0.8180000000000001,
+            "brier": 0.16399458390850516,
+            "post_brier": 0.15626111982374125,
+            "fallback": 0.5640625,
+            "feedback_rate": 0.6209935897435896,
+            "late_scope_mass": 0.3956867994308967
+          },
+          "coupled": {
+            "utility": 0.8199375000000002,
+            "post_utility": 0.8373125,
+            "brier": 0.15832049656866592,
+            "post_brier": 0.1388257376745907,
+            "fallback": 0.48984374999999997,
+            "feedback_rate": 0.6987179487179489,
+            "late_scope_mass": 0.5307093263549065
+          },
+          "coupling_switch": {
+            "utility": 0.8127187500000003,
+            "post_utility": 0.8174375,
+            "brier": 0.17642588000970258,
+            "post_brier": 0.1663582748342056,
+            "fallback": 0.5296875,
+            "feedback_rate": 0.6570512820512822,
+            "late_scope_mass": 0.38118421233741034
+          },
+          "weakening": {
+            "utility": 0.7772187500000001,
+            "post_utility": 0.7435624999999999,
+            "brier": 0.20580739767945808,
+            "post_brier": 0.24204002126117627,
+            "fallback": 0.5734374999999998,
+            "feedback_rate": 0.6298076923076925,
+            "late_scope_mass": 0.4212891059330584
+          },
+          "stale": {
+            "utility": 0.7911562500000004,
+            "post_utility": 0.7961249999999999,
+            "brier": 0.18801010886684508,
+            "post_brier": 0.18579494942541194,
+            "fallback": 0.6000000000000001,
+            "feedback_rate": 0.607371794871795,
+            "late_scope_mass": 0.2565224964473187
+          },
+          "reversal": {
+            "utility": 0.7897812500000004,
+            "post_utility": 0.7883125000000002,
+            "brier": 0.18581274018797236,
+            "post_brier": 0.19261326306673218,
+            "fallback": 0.5601562499999999,
+            "feedback_rate": 0.6450320512820513,
+            "late_scope_mass": 0.21824209138889064
+          },
+          "uncoupling": {
+            "utility": 0.8175625000000004,
+            "post_utility": 0.840625,
+            "brier": 0.16471102152302727,
+            "post_brier": 0.1436420028275576,
+            "fallback": 0.5453125000000001,
+            "feedback_rate": 0.6209935897435899,
+            "late_scope_mass": 0.31786614644796557
+          }
+        },
+        "decoy": {
+          "independent": {
+            "utility": 0.7849687500000004,
+            "post_utility": 0.76425,
+            "brier": 0.20468933974584438,
+            "post_brier": 0.2201245699326692,
+            "fallback": 0.58671875,
+            "feedback_rate": 0.62099358974359,
+            "late_scope_mass": 0.08692715421975745
+          },
+          "coupled": {
+            "utility": 0.8270937500000001,
+            "post_utility": 0.8386250000000001,
+            "brier": 0.15902000326543417,
+            "post_brier": 0.1462971852361918,
+            "fallback": 0.46328124999999987,
+            "feedback_rate": 0.7107371794871796,
+            "late_scope_mass": 0.48905422890158623
+          },
+          "coupling_switch": {
+            "utility": 0.7956250000000001,
+            "post_utility": 0.8091250000000001,
+            "brier": 0.19543547981508158,
+            "post_brier": 0.16805879013638947,
+            "fallback": 0.5390624999999999,
+            "feedback_rate": 0.653846153846154,
+            "late_scope_mass": 0.42098684153348487
+          },
+          "weakening": {
+            "utility": 0.7817500000000004,
+            "post_utility": 0.7386875,
+            "brier": 0.2083908268814945,
+            "post_brier": 0.2529824260529221,
+            "fallback": 0.5578124999999999,
+            "feedback_rate": 0.639423076923077,
+            "late_scope_mass": 0.3554186488410641
+          },
+          "stale": {
+            "utility": 0.7895000000000006,
+            "post_utility": 0.7884999999999999,
+            "brier": 0.1879233814550384,
+            "post_brier": 0.18788918823549094,
+            "fallback": 0.590625,
+            "feedback_rate": 0.6217948717948719,
+            "late_scope_mass": 0.26587343478009934
+          },
+          "reversal": {
+            "utility": 0.8032187500000005,
+            "post_utility": 0.7998749999999999,
+            "brier": 0.18418841409480213,
+            "post_brier": 0.18759306018357227,
+            "fallback": 0.5171875,
+            "feedback_rate": 0.671474358974359,
+            "late_scope_mass": 0.24174592621797725
+          },
+          "uncoupling": {
+            "utility": 0.8041562500000006,
+            "post_utility": 0.8115624999999999,
+            "brier": 0.18100381604979263,
+            "post_brier": 0.17855684788647175,
+            "fallback": 0.571875,
+            "feedback_rate": 0.5985576923076922,
+            "late_scope_mass": 0.07557648035382408
+          }
+        },
+        "audit_only": {
+          "independent": {
+            "utility": 0.8164375000000006,
+            "post_utility": 0.8155,
+            "brier": 0.1678450953846955,
+            "post_brier": 0.16068584530880986,
+            "fallback": 0.5890625,
+            "feedback_rate": 0.6049679487179487,
+            "late_scope_mass": 0.3470680096392244
+          },
+          "coupled": {
+            "utility": 0.8163125000000002,
+            "post_utility": 0.8341249999999999,
+            "brier": 0.1648219971613921,
+            "post_brier": 0.1478681259865565,
+            "fallback": 0.5375000000000002,
+            "feedback_rate": 0.6666666666666669,
+            "late_scope_mass": 0.4227840397901402
+          },
+          "coupling_switch": {
+            "utility": 0.8085937500000003,
+            "post_utility": 0.8140625000000001,
+            "brier": 0.17926822912003695,
+            "post_brier": 0.1703836334268138,
+            "fallback": 0.546875,
+            "feedback_rate": 0.6490384615384617,
+            "late_scope_mass": 0.35349067845694854
+          },
+          "weakening": {
+            "utility": 0.7711250000000003,
+            "post_utility": 0.7350000000000001,
+            "brier": 0.20992451427222764,
+            "post_brier": 0.24755491372134047,
+            "fallback": 0.5890624999999999,
+            "feedback_rate": 0.6193910256410255,
+            "late_scope_mass": 0.39097661742092465
+          },
+          "stale": {
+            "utility": 0.7880625000000006,
+            "post_utility": 0.7891250000000001,
+            "brier": 0.1899804422190286,
+            "post_brier": 0.1876415406635147,
+            "fallback": 0.603125,
+            "feedback_rate": 0.6073717948717949,
+            "late_scope_mass": 0.26015911199013025
+          },
+          "reversal": {
+            "utility": 0.7937812500000004,
+            "post_utility": 0.7942499999999999,
+            "brier": 0.18520968179745018,
+            "post_brier": 0.19055146359362898,
+            "fallback": 0.5695312499999999,
+            "feedback_rate": 0.6338141025641026,
+            "late_scope_mass": 0.21185967319049373
+          },
+          "uncoupling": {
+            "utility": 0.8133125000000004,
+            "post_utility": 0.835125,
+            "brier": 0.16955406328574646,
+            "post_brier": 0.1500128201978021,
+            "fallback": 0.5695312499999999,
+            "feedback_rate": 0.6113782051282052,
+            "late_scope_mass": 0.28683281431372676
+          }
+        },
+        "oracle": {
+          "independent": {
+            "utility": 0.8666875000000003,
+            "post_utility": 0.8763750000000001,
+            "brier": 0.12073474734186156,
+            "post_brier": 0.10918896348800108,
+            "fallback": 0.20390625000000004,
+            "feedback_rate": 0.8621794871794876,
+            "late_scope_mass": 1
+          },
+          "coupled": {
+            "utility": 0.8624375000000002,
+            "post_utility": 0.8745,
+            "brier": 0.12207033533617953,
+            "post_brier": 0.11177151906741312,
+            "fallback": 0.18906250000000008,
+            "feedback_rate": 0.885416666666667,
+            "late_scope_mass": 1
+          },
+          "coupling_switch": {
+            "utility": 0.8625312500000001,
+            "post_utility": 0.8570000000000002,
+            "brier": 0.12605295563902136,
+            "post_brier": 0.12860466879942825,
+            "fallback": 0.21796875,
+            "feedback_rate": 0.8533653846153849,
+            "late_scope_mass": 1
+          },
+          "weakening": {
+            "utility": 0.8090000000000002,
+            "post_utility": 0.736125,
+            "brier": 0.17013864168071782,
+            "post_brier": 0.22705117102130407,
+            "fallback": 0.23593749999999997,
+            "feedback_rate": 0.8453525641025644,
+            "late_scope_mass": 1
+          },
+          "stale": {
+            "utility": 0.8316250000000004,
+            "post_utility": 0.8246249999999998,
+            "brier": 0.1501728465565742,
+            "post_brier": 0.1597628718964168,
+            "fallback": 0.23281249999999998,
+            "feedback_rate": 0.857371794871795,
+            "late_scope_mass": 1
+          },
+          "reversal": {
+            "utility": 0.8353437500000002,
+            "post_utility": 0.8310624999999999,
+            "brier": 0.14395385022860185,
+            "post_brier": 0.1505370775974677,
+            "fallback": 0.21406250000000002,
+            "feedback_rate": 0.8709935897435901,
+            "late_scope_mass": 1
+          },
+          "uncoupling": {
+            "utility": 0.8567187500000002,
+            "post_utility": 0.8700625,
+            "brier": 0.12123389013957046,
+            "post_brier": 0.10933669390000648,
+            "fallback": 0.20312500000000003,
+            "feedback_rate": 0.8573717948717952,
+            "late_scope_mass": 1
+          }
+        }
+      }
+    },
+    {
+      "seed": 227,
+      "dev_expert": "1:1",
+      "devScores": [
+        {
+          "name": "0:1",
+          "idx": 0,
+          "utility": 0.7809880952380953,
+          "post_utility": 0.7542619047619047,
+          "brier": 0.194759225411563,
+          "post_brier": 0.21686473519416244,
+          "fallback": 0.3086309523809524,
+          "feedback_rate": 0.7948717948717946,
+          "late_scope_mass": 0.2857142857142857
+        },
+        {
+          "name": "0:0",
+          "idx": 1,
+          "utility": 0.7621071428571428,
+          "post_utility": 0.7509285714285717,
+          "brier": 0.2183874924979925,
+          "post_brier": 0.22179502876579735,
+          "fallback": 0.3848214285714286,
+          "feedback_rate": 0.7496947496947494,
+          "late_scope_mass": 0
+        },
+        {
+          "name": "0:-1",
+          "idx": 2,
+          "utility": 0.627261904761905,
+          "post_utility": 0.6577857142857144,
+          "brier": 0.327374239277417,
+          "post_brier": 0.30584783208450783,
+          "fallback": 0.456845238095238,
+          "feedback_rate": 0.7036019536019537,
+          "late_scope_mass": 0
+        },
+        {
+          "name": "1:1",
+          "idx": 3,
+          "utility": 0.7815238095238098,
+          "post_utility": 0.7377380952380952,
+          "brier": 0.19098304967956314,
+          "post_brier": 0.22880875786377897,
+          "fallback": 0.23571428571428582,
+          "feedback_rate": 0.8440170940170934,
+          "late_scope_mass": 0.42857142857142855
+        },
+        {
+          "name": "1:0",
+          "idx": 4,
+          "utility": 0.7796785714285717,
+          "post_utility": 0.7711190476190476,
+          "brier": 0.20463702604473508,
+          "post_brier": 0.21339751888333025,
+          "fallback": 0.3711309523809526,
+          "feedback_rate": 0.7579365079365077,
+          "late_scope_mass": 0.14285714285714285
+        },
+        {
+          "name": "1:-1",
+          "idx": 5,
+          "utility": 0.5679761904761905,
+          "post_utility": 0.6145476190476188,
+          "brier": 0.3737535813375908,
+          "post_brier": 0.3348419403625608,
+          "fallback": 0.3913690476190478,
+          "feedback_rate": 0.7420634920634919,
+          "late_scope_mass": 0.14285714285714285
+        }
+      ],
+      "evals": {
+        "fixed_nominal": {
+          "independent": {
+            "utility": 0.7671875000000002,
+            "post_utility": 0.7537499999999998,
+            "brier": 0.20739618344588223,
+            "post_brier": 0.2167314656646036,
+            "fallback": 0.25390625000000006,
+            "feedback_rate": 0.8349358974358977,
+            "late_scope_mass": 0
+          },
+          "coupled": {
+            "utility": 0.8605625000000001,
+            "post_utility": 0.8790625000000002,
+            "brier": 0.12392202445576248,
+            "post_brier": 0.1098366111030743,
+            "fallback": 0.19687500000000002,
+            "feedback_rate": 0.8774038461538465,
+            "late_scope_mass": 1
+          },
+          "coupling_switch": {
+            "utility": 0.7993125,
+            "post_utility": 0.8573125000000003,
+            "brier": 0.1759719105347431,
+            "post_brier": 0.12709748338659613,
+            "fallback": 0.20468750000000002,
+            "feedback_rate": 0.8725961538461541,
+            "late_scope_mass": 1
+          },
+          "weakening": {
+            "utility": 0.8087187500000004,
+            "post_utility": 0.7426874999999998,
+            "brier": 0.16943973711478308,
+            "post_brier": 0.22296717764678411,
+            "fallback": 0.22734374999999996,
+            "feedback_rate": 0.8549679487179489,
+            "late_scope_mass": 1
+          },
+          "stale": {
+            "utility": 0.7998125,
+            "post_utility": 0.7611874999999999,
+            "brier": 0.17508611375061048,
+            "post_brier": 0.20900627990940468,
+            "fallback": 0.2546875,
+            "feedback_rate": 0.837339743589744,
+            "late_scope_mass": 0
+          },
+          "reversal": {
+            "utility": 0.7194375000000003,
+            "post_utility": 0.5910000000000001,
+            "brier": 0.2435175034354705,
+            "post_brier": 0.3549452982234017,
+            "fallback": 0.303125,
+            "feedback_rate": 0.8181089743589748,
+            "late_scope_mass": 0
+          },
+          "uncoupling": {
+            "utility": 0.8084062500000003,
+            "post_utility": 0.7726875000000001,
+            "brier": 0.16596106944375102,
+            "post_brier": 0.19779200262347246,
+            "fallback": 0.23515624999999996,
+            "feedback_rate": 0.8437500000000003,
+            "late_scope_mass": 0
+          }
+        },
+        "fixed_dev": {
+          "independent": {
+            "utility": 0.7671875000000002,
+            "post_utility": 0.7537499999999998,
+            "brier": 0.20739618344588223,
+            "post_brier": 0.2167314656646036,
+            "fallback": 0.25390625000000006,
+            "feedback_rate": 0.8349358974358977,
+            "late_scope_mass": 0
+          },
+          "coupled": {
+            "utility": 0.8605625000000001,
+            "post_utility": 0.8790625000000002,
+            "brier": 0.12392202445576248,
+            "post_brier": 0.1098366111030743,
+            "fallback": 0.19687500000000002,
+            "feedback_rate": 0.8774038461538465,
+            "late_scope_mass": 1
+          },
+          "coupling_switch": {
+            "utility": 0.7993125,
+            "post_utility": 0.8573125000000003,
+            "brier": 0.1759719105347431,
+            "post_brier": 0.12709748338659613,
+            "fallback": 0.20468750000000002,
+            "feedback_rate": 0.8725961538461541,
+            "late_scope_mass": 1
+          },
+          "weakening": {
+            "utility": 0.8087187500000004,
+            "post_utility": 0.7426874999999998,
+            "brier": 0.16943973711478308,
+            "post_brier": 0.22296717764678411,
+            "fallback": 0.22734374999999996,
+            "feedback_rate": 0.8549679487179489,
+            "late_scope_mass": 1
+          },
+          "stale": {
+            "utility": 0.7998125,
+            "post_utility": 0.7611874999999999,
+            "brier": 0.17508611375061048,
+            "post_brier": 0.20900627990940468,
+            "fallback": 0.2546875,
+            "feedback_rate": 0.837339743589744,
+            "late_scope_mass": 0
+          },
+          "reversal": {
+            "utility": 0.7194375000000003,
+            "post_utility": 0.5910000000000001,
+            "brier": 0.2435175034354705,
+            "post_brier": 0.3549452982234017,
+            "fallback": 0.303125,
+            "feedback_rate": 0.8181089743589748,
+            "late_scope_mass": 0
+          },
+          "uncoupling": {
+            "utility": 0.8084062500000003,
+            "post_utility": 0.7726875000000001,
+            "brier": 0.16596106944375102,
+            "post_brier": 0.19779200262347246,
+            "fallback": 0.23515624999999996,
+            "feedback_rate": 0.8437500000000003,
+            "late_scope_mass": 0
+          }
+        },
+        "static": {
+          "independent": {
+            "utility": 0.7884062500000006,
+            "post_utility": 0.7800624999999999,
+            "brier": 0.19761653494577744,
+            "post_brier": 0.20071308341802108,
+            "fallback": 0.79375,
+            "feedback_rate": 0.48076923076923084,
+            "late_scope_mass": 0.16666666666666669
+          },
+          "coupled": {
+            "utility": 0.7744375000000003,
+            "post_utility": 0.7716874999999997,
+            "brier": 0.20492814621371858,
+            "post_brier": 0.20567930240518337,
+            "fallback": 0.7640625000000001,
+            "feedback_rate": 0.515224358974359,
+            "late_scope_mass": 0.16666666666666669
+          },
+          "coupling_switch": {
+            "utility": 0.7665000000000005,
+            "post_utility": 0.7634374999999999,
+            "brier": 0.21825542268174794,
+            "post_brier": 0.2172098624993396,
+            "fallback": 0.8296874999999998,
+            "feedback_rate": 0.4615384615384617,
+            "late_scope_mass": 0.16666666666666669
+          },
+          "weakening": {
+            "utility": 0.7644687500000006,
+            "post_utility": 0.7441874999999996,
+            "brier": 0.230187672172909,
+            "post_brier": 0.2574758091052663,
+            "fallback": 0.8023437499999998,
+            "feedback_rate": 0.4775641025641026,
+            "late_scope_mass": 0.16666666666666669
+          },
+          "stale": {
+            "utility": 0.7705625000000005,
+            "post_utility": 0.7815624999999998,
+            "brier": 0.20263070886498297,
+            "post_brier": 0.19436487249322182,
+            "fallback": 0.7671874999999999,
+            "feedback_rate": 0.5040064102564102,
+            "late_scope_mass": 0.16666666666666669
+          },
+          "reversal": {
+            "utility": 0.7755625000000004,
+            "post_utility": 0.78275,
+            "brier": 0.2003797357884463,
+            "post_brier": 0.19338729677801922,
+            "fallback": 0.73984375,
+            "feedback_rate": 0.5272435897435896,
+            "late_scope_mass": 0.16666666666666669
+          },
+          "uncoupling": {
+            "utility": 0.7753437500000002,
+            "post_utility": 0.7890624999999999,
+            "brier": 0.2003708040507273,
+            "post_brier": 0.18604720854848167,
+            "fallback": 0.7960937499999998,
+            "feedback_rate": 0.4519230769230769,
+            "late_scope_mass": 0.16666666666666669
+          }
+        },
+        "adaptive": {
+          "independent": {
+            "utility": 0.8205625000000004,
+            "post_utility": 0.8205625,
+            "brier": 0.1621213557237313,
+            "post_brier": 0.15222381245333544,
+            "fallback": 0.5523437499999999,
+            "feedback_rate": 0.6370192307692307,
+            "late_scope_mass": 0.37816180685803524
+          },
+          "coupled": {
+            "utility": 0.8180625000000001,
+            "post_utility": 0.8408750000000002,
+            "brier": 0.16463897302341354,
+            "post_brier": 0.14536146238611228,
+            "fallback": 0.478125,
+            "feedback_rate": 0.7043269230769231,
+            "late_scope_mass": 0.5222771717132781
+          },
+          "coupling_switch": {
+            "utility": 0.8191250000000001,
+            "post_utility": 0.8288124999999998,
+            "brier": 0.17581284335344913,
+            "post_brier": 0.16379987124593742,
+            "fallback": 0.5062499999999999,
+            "feedback_rate": 0.6722756410256412,
+            "late_scope_mass": 0.41641252025327774
+          },
+          "weakening": {
+            "utility": 0.7739687500000003,
+            "post_utility": 0.73825,
+            "brier": 0.20814947110046142,
+            "post_brier": 0.24411752237668255,
+            "fallback": 0.5609375,
+            "feedback_rate": 0.6346153846153847,
+            "late_scope_mass": 0.4575616646007351
+          },
+          "stale": {
+            "utility": 0.7929062500000005,
+            "post_utility": 0.7901250000000001,
+            "brier": 0.18331606037170928,
+            "post_brier": 0.18397363086654045,
+            "fallback": 0.5406249999999999,
+            "feedback_rate": 0.6514423076923079,
+            "late_scope_mass": 0.2571373982519697
+          },
+          "reversal": {
+            "utility": 0.7922812500000004,
+            "post_utility": 0.7891875000000002,
+            "brier": 0.18776992793049202,
+            "post_brier": 0.1971441030083166,
+            "fallback": 0.5367187499999999,
+            "feedback_rate": 0.654647435897436,
+            "late_scope_mass": 0.22830735789999274
+          },
+          "uncoupling": {
+            "utility": 0.8128437500000003,
+            "post_utility": 0.8339375,
+            "brier": 0.163122371460769,
+            "post_brier": 0.1410909647286711,
+            "fallback": 0.52265625,
+            "feedback_rate": 0.641025641025641,
+            "late_scope_mass": 0.33510762873412275
+          }
+        },
+        "decoy": {
+          "independent": {
+            "utility": 0.7767812500000004,
+            "post_utility": 0.7529999999999999,
+            "brier": 0.20407602282693038,
+            "post_brier": 0.2173706373821762,
+            "fallback": 0.5687500000000001,
+            "feedback_rate": 0.6306089743589745,
+            "late_scope_mass": 0.08318392267805262
+          },
+          "coupled": {
+            "utility": 0.8233437500000004,
+            "post_utility": 0.8405625000000001,
+            "brier": 0.16109322452647254,
+            "post_brier": 0.14651935639330954,
+            "fallback": 0.43984375,
+            "feedback_rate": 0.7227564102564105,
+            "late_scope_mass": 0.4984681858758753
+          },
+          "coupling_switch": {
+            "utility": 0.7991562500000003,
+            "post_utility": 0.821375,
+            "brier": 0.1963768686042286,
+            "post_brier": 0.16565249987882416,
+            "fallback": 0.5210937499999999,
+            "feedback_rate": 0.669070512820513,
+            "late_scope_mass": 0.4502172762665597
+          },
+          "weakening": {
+            "utility": 0.7723437500000006,
+            "post_utility": 0.7288124999999998,
+            "brier": 0.2091265064071029,
+            "post_brier": 0.2554145966956482,
+            "fallback": 0.5351562499999998,
+            "feedback_rate": 0.657051282051282,
+            "late_scope_mass": 0.331823129028565
+          },
+          "stale": {
+            "utility": 0.7950625000000006,
+            "post_utility": 0.7918124999999998,
+            "brier": 0.18733575166081767,
+            "post_brier": 0.18952701655417298,
+            "fallback": 0.54140625,
+            "feedback_rate": 0.6450320512820515,
+            "late_scope_mass": 0.2509406209708056
+          },
+          "reversal": {
+            "utility": 0.8048125000000004,
+            "post_utility": 0.80425,
+            "brier": 0.1819418128700496,
+            "post_brier": 0.1832551245837949,
+            "fallback": 0.48125,
+            "feedback_rate": 0.6907051282051284,
+            "late_scope_mass": 0.24336368868480907
+          },
+          "uncoupling": {
+            "utility": 0.8040625000000006,
+            "post_utility": 0.8105000000000001,
+            "brier": 0.18076385015460994,
+            "post_brier": 0.17790239695884238,
+            "fallback": 0.5429687500000001,
+            "feedback_rate": 0.6209935897435896,
+            "late_scope_mass": 0.08709873178402398
+          }
+        },
+        "audit_only": {
+          "independent": {
+            "utility": 0.8185937500000005,
+            "post_utility": 0.8190624999999999,
+            "brier": 0.16620358578244726,
+            "post_brier": 0.15738063922287446,
+            "fallback": 0.5703125,
+            "feedback_rate": 0.6249999999999999,
+            "late_scope_mass": 0.3337729953935096
+          },
+          "coupled": {
+            "utility": 0.8155312500000002,
+            "post_utility": 0.8320624999999999,
+            "brier": 0.16638191871510674,
+            "post_brier": 0.14979522714315954,
+            "fallback": 0.4984375,
+            "feedback_rate": 0.6923076923076924,
+            "late_scope_mass": 0.44165493422139523
+          },
+          "coupling_switch": {
+            "utility": 0.8130625000000002,
+            "post_utility": 0.8203749999999999,
+            "brier": 0.1787235417948396,
+            "post_brier": 0.1673163975770802,
+            "fallback": 0.5249999999999999,
+            "feedback_rate": 0.6578525641025642,
+            "late_scope_mass": 0.3484085107620648
+          },
+          "weakening": {
+            "utility": 0.7716875000000003,
+            "post_utility": 0.737625,
+            "brier": 0.21059271849413377,
+            "post_brier": 0.24661817710292164,
+            "fallback": 0.58671875,
+            "feedback_rate": 0.622596153846154,
+            "late_scope_mass": 0.4192378692754036
+          },
+          "stale": {
+            "utility": 0.7973125000000003,
+            "post_utility": 0.8013125000000001,
+            "brier": 0.18399213876815534,
+            "post_brier": 0.17896348797943265,
+            "fallback": 0.5515625,
+            "feedback_rate": 0.6442307692307694,
+            "late_scope_mass": 0.2657080324294773
+          },
+          "reversal": {
+            "utility": 0.7937187500000004,
+            "post_utility": 0.7873124999999999,
+            "brier": 0.18761667969363055,
+            "post_brier": 0.1966331917020553,
+            "fallback": 0.54375,
+            "feedback_rate": 0.6450320512820513,
+            "late_scope_mass": 0.20257493475835708
+          },
+          "uncoupling": {
+            "utility": 0.8111875000000003,
+            "post_utility": 0.8307499999999999,
+            "brier": 0.1710414273977376,
+            "post_brier": 0.1512335586941639,
+            "fallback": 0.55234375,
+            "feedback_rate": 0.6209935897435899,
+            "late_scope_mass": 0.28155431854821006
+          }
+        },
+        "oracle": {
+          "independent": {
+            "utility": 0.8682500000000002,
+            "post_utility": 0.8775625000000001,
+            "brier": 0.11903850606405077,
+            "post_brier": 0.10691899287901314,
+            "fallback": 0.20390624999999998,
+            "feedback_rate": 0.8605769230769234,
+            "late_scope_mass": 1
+          },
+          "coupled": {
+            "utility": 0.8605625000000001,
+            "post_utility": 0.8790625000000002,
+            "brier": 0.12392202445576248,
+            "post_brier": 0.1098366111030743,
+            "fallback": 0.19687500000000002,
+            "feedback_rate": 0.8774038461538465,
+            "late_scope_mass": 1
+          },
+          "coupling_switch": {
+            "utility": 0.8591874999999999,
+            "post_utility": 0.8591875000000002,
+            "brier": 0.12787776767429787,
+            "post_brier": 0.12511276808188818,
+            "fallback": 0.21562499999999996,
+            "feedback_rate": 0.8573717948717952,
+            "late_scope_mass": 1
+          },
+          "weakening": {
+            "utility": 0.8087187500000004,
+            "post_utility": 0.7426874999999998,
+            "brier": 0.16943973711478308,
+            "post_brier": 0.22296717764678411,
+            "fallback": 0.22734374999999996,
+            "feedback_rate": 0.8549679487179489,
+            "late_scope_mass": 1
+          },
+          "stale": {
+            "utility": 0.8310625000000001,
+            "post_utility": 0.8236874999999998,
+            "brier": 0.15354357493332735,
+            "post_brier": 0.16592120227483845,
+            "fallback": 0.21562499999999996,
+            "feedback_rate": 0.8750000000000002,
+            "late_scope_mass": 1
+          },
+          "reversal": {
+            "utility": 0.84128125,
+            "post_utility": 0.8346875,
+            "brier": 0.13932708359531698,
+            "post_brier": 0.14656445854309466,
+            "fallback": 0.20234375000000004,
+            "feedback_rate": 0.8750000000000002,
+            "late_scope_mass": 1
+          },
+          "uncoupling": {
+            "utility": 0.8601875000000001,
+            "post_utility": 0.87625,
+            "brier": 0.12140221687361627,
+            "post_brier": 0.10867429748320306,
+            "fallback": 0.19843750000000002,
+            "feedback_rate": 0.8629807692307696,
+            "late_scope_mass": 1
+          }
+        }
+      }
+    }
+  ]
+}

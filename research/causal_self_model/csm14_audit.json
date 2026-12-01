@@ -1,0 +1,30 @@
+{
+  "campaign": "CSM-14/14B-arithmetic-audit",
+  "source_blobs": [
+    {
+      "file": "csm14_report.json",
+      "blob": "5d7b5925008b6f0bedec859622f2f8b6b9d09f30"
+    },
+    {
+      "file": "csm14b_report.json",
+      "blob": "1c5bc0392121992a76446179f78a74e4a7e8c89f"
+    }
+  ],
+  "checks": {
+    "csm14_payoff_identity": true,
+    "csm14b_payoff_identity": true,
+    "csm14_four_recurrent_negative": true,
+    "csm14b_all_laws": true,
+    "csm14b_fitted_models": true,
+    "all_source_checks": true
+  },
+  "contrasts": {
+    "recurrent_minus_current": -0.011065538194444446,
+    "threshold_gap_to_law_reference": 0.040039062500000056,
+    "posterior_minus_threshold": 0.0012630208333334059,
+    "posterior_minus_pooled": 0.00029947916666672736,
+    "posterior_minus_fixed_mixture": 0.0018619791666666385,
+    "switching_minus_posterior": -0.0010579427083333703
+  },
+  "scope": "arithmetic recomputation on stored public development receipts; no independent model rerun or formal safety proof"
+}

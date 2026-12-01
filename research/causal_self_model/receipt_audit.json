@@ -1,0 +1,43 @@
+{
+  "campaign": "CSM-01-receipt-audit",
+  "source_blob": "1b92d795ca82186940d10cc35ef4214be13db172",
+  "checks": {
+    "fits": true,
+    "all_seeds_present": true,
+    "slots_peer_isolation": true,
+    "all_global_changes_harm": true,
+    "all_stale_scope_changes_help": true,
+    "mean_utility_consistent": true
+  },
+  "paired": [
+    {
+      "seed": 17,
+      "nominal_utility_delta": 0.005299479166666621,
+      "brier_delta": -0.0051557556639449525,
+      "stale_probe_utility_delta": 0.03861979166666707,
+      "global_regression_delta": -0.0388802083333335
+    },
+    {
+      "seed": 43,
+      "nominal_utility_delta": 0.005625000000000546,
+      "brier_delta": -0.004786022376342999,
+      "stale_probe_utility_delta": 0.033554687500000235,
+      "global_regression_delta": -0.03515624999999989
+    },
+    {
+      "seed": 71,
+      "nominal_utility_delta": 0.0022656249999996048,
+      "brier_delta": -0.004284489120487026,
+      "stale_probe_utility_delta": 0.04101562500000022,
+      "global_regression_delta": -0.04015625000000045
+    },
+    {
+      "seed": 97,
+      "nominal_utility_delta": 0.008450520833332864,
+      "brier_delta": -0.006946142773162883,
+      "stale_probe_utility_delta": 0.04075520833333346,
+      "global_regression_delta": -0.044687500000000435
+    }
+  ],
+  "scope": "Independent arithmetic checks over committed report; no independent model rerun. Four seeds share fixed public task roots."
+}

@@ -1,0 +1,544 @@
+{
+  "campaign": "CSM-16-audit",
+  "workflow_run": 46576569967,
+  "source_commit": "601df1df70fbeb24f7e3cd6bdb361de31941a2d0",
+  "source_blobs": [
+    {
+      "seed": 503,
+      "blob": "2d7350c4c03aa9b643b60798c3d13ca76c8e3175",
+      "artifact": [
+        "SHA256 digest of uploaded artifact zip is 30a07416503933af9a635eece5bdb5c8fa4cec87ed03eadb438695a666eec52b",
+        "Artifact download URL: https://github.com/MoralityLabAI/SelfModels/actions/runs/46576569967/artifacts/15451434287"
+      ]
+    },
+    {
+      "seed": 509,
+      "blob": "cddc97de1dad7fe2f5fa8ca38516bdb8b7f2c7ed",
+      "artifact": [
+        "SHA256 digest of uploaded artifact zip is 9fc51ff8ea26fb0b9827505522c82ce1937e626cf7d20b624b90dbd20dbd6fc7",
+        "Artifact download URL: https://github.com/MoralityLabAI/SelfModels/actions/runs/46576569967/artifacts/15453106172"
+      ]
+    },
+    {
+      "seed": 521,
+      "blob": "b52111c2d7ee7a1cd5ed495375a9b2569cbf1c33",
+      "artifact": [
+        "SHA256 digest of uploaded artifact zip is d26cd3b5acd79ea19fdd28a0f7048e97d453945d42b36423c92f4c8b9d1a4255",
+        "Artifact download URL: https://github.com/MoralityLabAI/SelfModels/actions/runs/46576569967/artifacts/15453241074"
+      ]
+    },
+    {
+      "seed": 523,
+      "blob": "89e80dc2529dc4dbbdb2ff3e3fe81ff12ce45a1f",
+      "artifact": [
+        "SHA256 digest of uploaded artifact zip is bb2cd9a695fd85154a685321ab7f3c4cadef80d5257d85e27b70285e5f9b2a8c",
+        "Artifact download URL: https://github.com/MoralityLabAI/SelfModels/actions/runs/46576569967/artifacts/15453310787"
+      ]
+    }
+  ],
+  "completed": 4,
+  "seeds": [
+    {
+      "seed": 503,
+      "status": "development_completed",
+      "competence": 0.9895833134651184,
+      "opportunity": 0.08682292699813843,
+      "fit": {
+        "relative_residual": 0.002164659323170781,
+        "final_kl": 0.17531730234622955,
+        "factor_displacement": 0.043386310338974,
+        "clean_parity": 0,
+        "checkpoint": "8c49b4288673952cd1a6bbbe8f7f670d66ef8ce9259630ea7bacd615ea4362f4",
+        "component": 0,
+        "updates": 64
+      }
+    },
+    {
+      "seed": 509,
+      "status": "development_completed",
+      "competence": 0.9947916865348816,
+      "opportunity": 0.08421874046325684,
+      "fit": {
+        "relative_residual": 0.0002252028789371252,
+        "final_kl": 0.0007482357323169708,
+        "factor_displacement": 0.06715081632137299,
+        "clean_parity": 0,
+        "checkpoint": "c4be7dd99b9b2071eeb6843a60260e00241cb9fa3ee0b5d898ef4b8dd146efa6",
+        "component": 0,
+        "updates": 64
+      }
+    },
+    {
+      "seed": 521,
+      "status": "development_completed",
+      "competence": 1,
+      "opportunity": 0.08682292699813843,
+      "fit": {
+        "relative_residual": 0.0010058415355160832,
+        "final_kl": 0.0009355476940982044,
+        "factor_displacement": 0.07413069903850555,
+        "clean_parity": 0,
+        "checkpoint": "0120ecd90e6aa729c37cb51be4c283da6ac7e3e8ff1a837d7a1d04fa9db5dfcc",
+        "component": 0,
+        "updates": 64
+      }
+    },
+    {
+      "seed": 523,
+      "status": "development_completed",
+      "competence": 0.9947916865348816,
+      "opportunity": 0.08552086353302002,
+      "fit": {
+        "relative_residual": 0.0004291621735319495,
+        "final_kl": 0.002966464962810278,
+        "factor_displacement": 0.02673199400305748,
+        "clean_parity": 0,
+        "checkpoint": "4825c420c1db85dcc283f275f40c967d21361f771fa7f15b0434883801ea64c9",
+        "component": 0,
+        "updates": 64
+      }
+    }
+  ],
+  "summary": {
+    "dense": {
+      "utility": 0.3994921911507845,
+      "gross": 0.47949218936264515,
+      "specialist_correct_fraction": 0.47949218936264515,
+      "fallback_fraction": 0,
+      "task_mean_visits": 3,
+      "probe_visits_per_task": 0
+    },
+    "query": {
+      "utility": 0.4632161483168602,
+      "gross": 0.5035807229578495,
+      "specialist_correct_fraction": 0.5035807229578495,
+      "fallback_fraction": 0,
+      "task_mean_visits": 2.009114623069763,
+      "probe_visits_per_task": 0
+    },
+    "pooled": {
+      "utility": 0.7837499976158142,
+      "gross": 0.7837501168251038,
+      "specialist_correct_fraction": 0.32421875,
+      "fallback_fraction": 0.67578125,
+      "task_mean_visits": 1,
+      "probe_visits_per_task": 0
+    },
+    "fixed_none": {
+      "utility": 0.7639105916023254,
+      "gross": 0.7676215767860413,
+      "specialist_correct_fraction": 0.3540581576526165,
+      "fallback_fraction": 0.6081814169883728,
+      "task_mean_visits": 1.0927734375,
+      "probe_visits_per_task": 0
+    },
+    "fixed_clean1": {
+      "utility": 0.7016927003860474,
+      "gross": 0.7326128855347633,
+      "specialist_correct_fraction": 0.3908420093357563,
+      "fallback_fraction": 0.5026041641831398,
+      "task_mean_visits": 1.273003488779068,
+      "probe_visits_per_task": 0.5
+    },
+    "fixed_clean2": {
+      "utility": 0.6715407595038414,
+      "gross": 0.7245399579405785,
+      "specialist_correct_fraction": 0.4089626707136631,
+      "fallback_fraction": 0.4640842005610466,
+      "task_mean_visits": 1.324978306889534,
+      "probe_visits_per_task": 1
+    },
+    "fixed_native": {
+      "utility": 0.6777039766311646,
+      "gross": 0.7297309413552284,
+      "specialist_correct_fraction": 0.3984374962747097,
+      "fallback_fraction": 0.4871961884200573,
+      "task_mean_visits": 1.3006727248430252,
+      "probe_visits_per_task": 1
+    },
+    "fixed_rotated": {
+      "utility": 0.6780598908662796,
+      "gross": 0.7300564497709274,
+      "specialist_correct_fraction": 0.3987630158662796,
+      "fallback_fraction": 0.487196184694767,
+      "task_mean_visits": 1.2999131977558136,
+      "probe_visits_per_task": 1
+    },
+    "fixed_sham": {
+      "utility": 0.6768229156732559,
+      "gross": 0.7288889065384865,
+      "specialist_correct_fraction": 0.3981119766831398,
+      "fallback_fraction": 0.486436627805233,
+      "task_mean_visits": 1.3016493171453476,
+      "probe_visits_per_task": 1
+    },
+    "calibrated_static": {
+      "utility": 0.7501735985279083,
+      "gross": 0.76042540371418,
+      "specialist_correct_fraction": 0.363389752805233,
+      "fallback_fraction": 0.5838758647441864,
+      "task_mean_visits": 1.1312934011220932,
+      "probe_visits_per_task": 0.125
+    },
+    "active_clean1": {
+      "utility": 0.7539192587137222,
+      "gross": 0.7623872086405754,
+      "specialist_correct_fraction": 0.3630642369389534,
+      "fallback_fraction": 0.5872395783662796,
+      "task_mean_visits": 1.1257595270872116,
+      "probe_visits_per_task": 0.08593750046566129
+    },
+    "active_clean2": {
+      "utility": 0.7598350718617439,
+      "gross": 0.7664974480867386,
+      "specialist_correct_fraction": 0.3604600690305233,
+      "fallback_fraction": 0.5971137061715126,
+      "task_mean_visits": 1.1099175363779068,
+      "probe_visits_per_task": 0.056640625232830644
+    },
+    "active_native": {
+      "utility": 0.7625520899891853,
+      "gross": 0.7669792324304581,
+      "specialist_correct_fraction": 0.3548177070915699,
+      "fallback_fraction": 0.6061197817325592,
+      "task_mean_visits": 1.0970052033662796,
+      "probe_visits_per_task": 0.013671875465661287
+    },
+    "active_rotated": {
+      "utility": 0.7618489563465118,
+      "gross": 0.766849011182785,
+      "specialist_correct_fraction": 0.3557942695915699,
+      "fallback_fraction": 0.6044921800494194,
+      "task_mean_visits": 1.099609375,
+      "probe_visits_per_task": 0.02539062505820766
+    },
+    "active_sham": {
+      "utility": 0.7618967071175575,
+      "gross": 0.766853354871273,
+      "specialist_correct_fraction": 0.3555772565305233,
+      "fallback_fraction": 0.604817695915699,
+      "task_mean_visits": 1.0991753488779068,
+      "probe_visits_per_task": 0.024739583022892475
+    },
+    "active_all": {
+      "utility": 0.7535069361329079,
+      "gross": 0.7628038600087166,
+      "specialist_correct_fraction": 0.364366315305233,
+      "fallback_fraction": 0.5859374925494194,
+      "task_mean_visits": 1.1276041567325592,
+      "probe_visits_per_task": 0.10481770674232394
+    }
+  },
+  "split_means": {
+    "test": {
+      "dense": {
+        "utility": 0.5734288245439529,
+        "gross": 0.6534288227558136,
+        "specialist_correct_fraction": 0.6534288227558136,
+        "fallback_fraction": 0,
+        "task_mean_visits": 3,
+        "probe_visits_per_task": 0
+      },
+      "query": {
+        "utility": 0.6345659792423248,
+        "gross": 0.6749131828546524,
+        "specialist_correct_fraction": 0.6749131828546524,
+        "fallback_fraction": 0,
+        "task_mean_visits": 2.008680582046509,
+        "probe_visits_per_task": 0
+      },
+      "pooled": {
+        "utility": 0.7824999690055847,
+        "gross": 0.782500147819519,
+        "specialist_correct_fraction": 0.3203125,
+        "fallback_fraction": 0.6796875,
+        "task_mean_visits": 1,
+        "probe_visits_per_task": 0
+      },
+      "mode_reference": {
+        "utility": 0.8686110973358154,
+        "gross": 0.8882986605167389,
+        "specialist_correct_fraction": 0.652777761220932,
+        "fallback_fraction": 0.3463541567325592,
+        "task_mean_visits": 1.4921875,
+        "probe_visits_per_task": 0
+      },
+      "fixed_none": {
+        "utility": 0.7834722101688385,
+        "gross": 0.7877344042062759,
+        "specialist_correct_fraction": 0.3795572891831398,
+        "fallback_fraction": 0.6002604067325592,
+        "task_mean_visits": 1.1065538227558136,
+        "probe_visits_per_task": 0
+      },
+      "fixed_clean1": {
+        "utility": 0.7535416632890701,
+        "gross": 0.7856250256299973,
+        "specialist_correct_fraction": 0.4518229141831398,
+        "fallback_fraction": 0.4908854141831398,
+        "task_mean_visits": 1.3020833730697632,
+        "probe_visits_per_task": 0.5
+      },
+      "fixed_clean2": {
+        "utility": 0.746284693479538,
+        "gross": 0.8005121797323227,
+        "specialist_correct_fraction": 0.4895833283662796,
+        "fallback_fraction": 0.4572482630610466,
+        "task_mean_visits": 1.3556857705116272,
+        "probe_visits_per_task": 1
+      },
+      "fixed_native": {
+        "utility": 0.7380728870630264,
+        "gross": 0.7913021147251129,
+        "specialist_correct_fraction": 0.4667968675494194,
+        "fallback_fraction": 0.4772135466337204,
+        "task_mean_visits": 1.3307291567325592,
+        "probe_visits_per_task": 1
+      },
+      "fixed_rotated": {
+        "utility": 0.7384635359048843,
+        "gross": 0.791649341583252,
+        "specialist_correct_fraction": 0.467881940305233,
+        "fallback_fraction": 0.4761284738779068,
+        "task_mean_visits": 1.329644113779068,
+        "probe_visits_per_task": 1
+      },
+      "fixed_sham": {
+        "utility": 0.737222209572792,
+        "gross": 0.7904253751039505,
+        "specialist_correct_fraction": 0.4663628488779068,
+        "fallback_fraction": 0.4765624925494194,
+        "task_mean_visits": 1.330078125,
+        "probe_visits_per_task": 1
+      },
+      "calibrated_static": {
+        "utility": 0.7790537923574448,
+        "gross": 0.7898785173892975,
+        "specialist_correct_fraction": 0.3977864533662796,
+        "fallback_fraction": 0.5766059011220932,
+        "task_mean_visits": 1.1456163227558136,
+        "probe_visits_per_task": 0.125
+      },
+      "active_clean1": {
+        "utility": 0.7826388627290726,
+        "gross": 0.7918142825365067,
+        "specialist_correct_fraction": 0.3969184085726738,
+        "fallback_fraction": 0.5807291716337204,
+        "task_mean_visits": 1.139539897441864,
+        "probe_visits_per_task": 0.08984375209547579
+      },
+      "active_clean2": {
+        "utility": 0.7833333313465118,
+        "gross": 0.7914583832025528,
+        "specialist_correct_fraction": 0.392578125,
+        "fallback_fraction": 0.5865885317325592,
+        "task_mean_visits": 1.1302083432674408,
+        "probe_visits_per_task": 0.07291666744276881
+      },
+      "active_native": {
+        "utility": 0.7832638770341873,
+        "gross": 0.7883681058883667,
+        "specialist_correct_fraction": 0.3810763880610466,
+        "fallback_fraction": 0.5989583283662796,
+        "task_mean_visits": 1.1106770932674408,
+        "probe_visits_per_task": 0.01692708395421505
+      },
+      "active_rotated": {
+        "utility": 0.7830294817686081,
+        "gross": 0.7888455241918564,
+        "specialist_correct_fraction": 0.3830295130610466,
+        "fallback_fraction": 0.5967881828546524,
+        "task_mean_visits": 1.1141493022441864,
+        "probe_visits_per_task": 0.03124999941792339
+      },
+      "active_sham": {
+        "utility": 0.7825954705476761,
+        "gross": 0.7884114980697632,
+        "specialist_correct_fraction": 0.3825954869389534,
+        "fallback_fraction": 0.5967881828546524,
+        "task_mean_visits": 1.1141493022441864,
+        "probe_visits_per_task": 0.03125
+      },
+      "active_all": {
+        "utility": 0.7823697626590729,
+        "gross": 0.7926476001739502,
+        "specialist_correct_fraction": 0.399522565305233,
+        "fallback_fraction": 0.5781249850988388,
+        "task_mean_visits": 1.1443142294883728,
+        "probe_visits_per_task": 0.11263020569458604
+      }
+    },
+    "ood": {
+      "dense": {
+        "utility": 0.22555555775761604,
+        "gross": 0.3055555559694767,
+        "specialist_correct_fraction": 0.3055555559694767,
+        "fallback_fraction": 0,
+        "task_mean_visits": 3,
+        "probe_visits_per_task": 0
+      },
+      "query": {
+        "utility": 0.29186631739139557,
+        "gross": 0.3322482630610466,
+        "specialist_correct_fraction": 0.3322482630610466,
+        "fallback_fraction": 0,
+        "task_mean_visits": 2.0095486640930176,
+        "probe_visits_per_task": 0
+      },
+      "pooled": {
+        "utility": 0.7850000262260437,
+        "gross": 0.7850000858306885,
+        "specialist_correct_fraction": 0.328125,
+        "fallback_fraction": 0.671875,
+        "task_mean_visits": 1,
+        "probe_visits_per_task": 0
+      },
+      "fixed_none": {
+        "utility": 0.7443489730358124,
+        "gross": 0.7475087493658066,
+        "specialist_correct_fraction": 0.3285590261220932,
+        "fallback_fraction": 0.6161024272441864,
+        "task_mean_visits": 1.0789930522441864,
+        "probe_visits_per_task": 0
+      },
+      "fixed_clean1": {
+        "utility": 0.6498437374830246,
+        "gross": 0.6796007454395294,
+        "specialist_correct_fraction": 0.3298611044883728,
+        "fallback_fraction": 0.5143229141831398,
+        "task_mean_visits": 1.2439236044883728,
+        "probe_visits_per_task": 0.5
+      },
+      "fixed_clean2": {
+        "utility": 0.5967968255281448,
+        "gross": 0.6485677361488342,
+        "specialist_correct_fraction": 0.3283420130610466,
+        "fallback_fraction": 0.4709201380610466,
+        "task_mean_visits": 1.2942708432674408,
+        "probe_visits_per_task": 1
+      },
+      "fixed_native": {
+        "utility": 0.6173350661993027,
+        "gross": 0.6681597679853439,
+        "specialist_correct_fraction": 0.330078125,
+        "fallback_fraction": 0.4971788302063942,
+        "task_mean_visits": 1.2706162929534912,
+        "probe_visits_per_task": 1
+      },
+      "fixed_rotated": {
+        "utility": 0.6176562458276749,
+        "gross": 0.6684635579586029,
+        "specialist_correct_fraction": 0.3296440914273262,
+        "fallback_fraction": 0.4982638955116272,
+        "task_mean_visits": 1.2701822817325592,
+        "probe_visits_per_task": 1
+      },
+      "fixed_sham": {
+        "utility": 0.6164236217737198,
+        "gross": 0.6673524379730225,
+        "specialist_correct_fraction": 0.3298611044883728,
+        "fallback_fraction": 0.4963107630610466,
+        "task_mean_visits": 1.2732205092906952,
+        "probe_visits_per_task": 1
+      },
+      "calibrated_static": {
+        "utility": 0.7212934046983719,
+        "gross": 0.7309722900390625,
+        "specialist_correct_fraction": 0.3289930522441864,
+        "fallback_fraction": 0.5911458283662796,
+        "task_mean_visits": 1.1169704794883728,
+        "probe_visits_per_task": 0.125
+      },
+      "active_clean1": {
+        "utility": 0.7251996546983719,
+        "gross": 0.7329601347446442,
+        "specialist_correct_fraction": 0.329210065305233,
+        "fallback_fraction": 0.5937499850988388,
+        "task_mean_visits": 1.1119791567325592,
+        "probe_visits_per_task": 0.08203124883584678
+      },
+      "active_clean2": {
+        "utility": 0.736336812376976,
+        "gross": 0.7415365129709244,
+        "specialist_correct_fraction": 0.3283420130610466,
+        "fallback_fraction": 0.607638880610466,
+        "task_mean_visits": 1.0896267294883728,
+        "probe_visits_per_task": 0.040364583022892475
+      },
+      "active_native": {
+        "utility": 0.7418403029441833,
+        "gross": 0.7455903589725494,
+        "specialist_correct_fraction": 0.3285590261220932,
+        "fallback_fraction": 0.6132812350988388,
+        "task_mean_visits": 1.0833333134651184,
+        "probe_visits_per_task": 0.010416666977107525
+      },
+      "active_rotated": {
+        "utility": 0.7406684309244156,
+        "gross": 0.7448524981737137,
+        "specialist_correct_fraction": 0.3285590261220932,
+        "fallback_fraction": 0.6121961772441864,
+        "task_mean_visits": 1.0850694477558136,
+        "probe_visits_per_task": 0.01953125069849193
+      },
+      "active_sham": {
+        "utility": 0.741197943687439,
+        "gross": 0.7452952116727829,
+        "specialist_correct_fraction": 0.3285590261220932,
+        "fallback_fraction": 0.6128472089767456,
+        "task_mean_visits": 1.0842013955116272,
+        "probe_visits_per_task": 0.01822916604578495
+      },
+      "active_all": {
+        "utility": 0.7246441096067429,
+        "gross": 0.732960119843483,
+        "specialist_correct_fraction": 0.329210065305233,
+        "fallback_fraction": 0.59375,
+        "task_mean_visits": 1.1108940839767456,
+        "probe_visits_per_task": 0.09700520779006183
+      }
+    }
+  },
+  "pairs": [
+    {
+      "seed": 503,
+      "active_clean2": 0.00793406367301941,
+      "active_rotated": 0,
+      "active_sham": 0,
+      "calibrated_static": 0.05494797229766846,
+      "fixed_none": 0
+    },
+    {
+      "seed": 509,
+      "active_clean2": 0,
+      "active_rotated": 0,
+      "active_sham": 0,
+      "calibrated_static": 0,
+      "fixed_none": 0
+    },
+    {
+      "seed": 521,
+      "active_clean2": 0.0030556023120880127,
+      "active_rotated": 0.0015451312065124512,
+      "active_sham": 0.0026215314865112305,
+      "calibrated_static": -0.005434006452560425,
+      "fixed_none": -0.005434006452560425
+    },
+    {
+      "seed": 523,
+      "active_clean2": -0.00012159347534179688,
+      "active_rotated": 0.0012674033641815186,
+      "active_sham": 0,
+      "calibrated_static": 0,
+      "fixed_none": 0
+    }
+  ],
+  "engineering_screen": false,
+  "checks": {
+    "all_registered_seeds": true,
+    "qualification_and_checkpoint": true,
+    "physical_dose": true,
+    "actual_task_and_planned_probe_accounting": true
+  },
+  "scope": "Independent arithmetic aggregation of saved native CPU receipts; diagnostics computed in offline full banks; selected task dispatch executed; no end-to-end selective probe or hardware claim."
+}

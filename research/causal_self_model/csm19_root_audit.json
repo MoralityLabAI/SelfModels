@@ -1,0 +1,178 @@
+{
+  "campaign": "CSM-19-root-audit",
+  "scope": "Independent unnormalized joint-mass Bellman recomputation for repeated depth-two schedules using saved fitted accuracy tables. Retrospective diagnosis; no native student rerun.",
+  "results": [
+    {
+      "seed": 601,
+      "blob": "1d6ce5cfa0b62176ab0c7c27ae57596babdbed3e",
+      "roots": {
+        "two6": {
+          "mean_value": 0.7126104992286063,
+          "first_q": {
+            "0": 3.568395739267556,
+            "1": 4.275662995371638,
+            "2": 4.159795335743011,
+            "3": 4.172816585979836
+          },
+          "best_action": 1,
+          "runner_up_gap": 0.10284640939180179,
+          "gain_over_fallback": 0.10284640939180179,
+          "states": 401,
+          "reported_value": 0.7126104992286063,
+          "absolute_error": 0
+        },
+        "two12": {
+          "mean_value": 0.7478887518200947,
+          "first_q": {
+            "0": 7.748228133509527,
+            "1": 8.974665021841137,
+            "2": 8.770393329111487,
+            "3": 8.871447233202751
+          },
+          "best_action": 1,
+          "runner_up_gap": 0.1032177886383856,
+          "gain_over_fallback": 0.1032177886383856,
+          "states": 10752,
+          "reported_value": 0.7478887518200947,
+          "absolute_error": 0
+        }
+      }
+    },
+    {
+      "seed": 607,
+      "blob": "1e7303622ae459c6c4c11f1ddf5be855e471e08e",
+      "roots": {
+        "two6": {
+          "mean_value": 0.7126104992286063,
+          "first_q": {
+            "0": 3.568395739267556,
+            "1": 4.275662995371638,
+            "2": 4.160570773118409,
+            "3": 4.172816585979836
+          },
+          "best_action": 1,
+          "runner_up_gap": 0.10284640939180179,
+          "gain_over_fallback": 0.10284640939180179,
+          "states": 401,
+          "reported_value": 0.7126104992286063,
+          "absolute_error": 0
+        },
+        "two12": {
+          "mean_value": 0.7478887518200947,
+          "first_q": {
+            "0": 7.748230382023884,
+            "1": 8.974665021841137,
+            "2": 8.77105327585825,
+            "3": 8.871447233202751
+          },
+          "best_action": 1,
+          "runner_up_gap": 0.1032177886383856,
+          "gain_over_fallback": 0.1032177886383856,
+          "states": 10752,
+          "reported_value": 0.7478887518200947,
+          "absolute_error": 0
+        }
+      }
+    },
+    {
+      "seed": 613,
+      "blob": "33c4c8db720ead7b0a48a6bd47db39e8b90cebe5",
+      "roots": {
+        "two6": {
+          "mean_value": 0.7125562173792112,
+          "first_q": {
+            "0": 3.5683677566400926,
+            "1": 4.275337304275267,
+            "2": 4.159234634817616,
+            "3": 4.1724892740343575
+          },
+          "best_action": 1,
+          "runner_up_gap": 0.10284803024090916,
+          "gain_over_fallback": 0.10284803024090916,
+          "states": 401,
+          "reported_value": 0.7125562173792113,
+          "absolute_error": 1.1102230246251565e-16
+        },
+        "two12": {
+          "mean_value": 0.7478627866275875,
+          "first_q": {
+            "0": 7.748210807206386,
+            "1": 8.97435343953105,
+            "2": 8.769862638995043,
+            "3": 8.871135650523087
+          },
+          "best_action": 1,
+          "runner_up_gap": 0.10321778900796375,
+          "gain_over_fallback": 0.10321778900796375,
+          "states": 10752,
+          "reported_value": 0.7478627866275877,
+          "absolute_error": 1.1102230246251565e-16
+        }
+      }
+    },
+    {
+      "seed": 617,
+      "blob": "37884c24123cad3a6fcc7dbfb4b9ef0897110f9d",
+      "roots": {
+        "two6": {
+          "mean_value": 0.7130259275074909,
+          "first_q": {
+            "0": 3.568690883162695,
+            "1": 4.278155565044946,
+            "2": 4.1607840034898045,
+            "3": 4.1753453823541795
+          },
+          "best_action": 1,
+          "runner_up_gap": 0.10281018269076636,
+          "gain_over_fallback": 0.10281018269076636,
+          "states": 401,
+          "reported_value": 0.7130259275074909,
+          "absolute_error": 0
+        },
+        "two12": {
+          "mean_value": 0.7480788270437769,
+          "first_q": {
+            "0": 7.748369167323473,
+            "1": 8.976945924525323,
+            "2": 8.771302210375193,
+            "3": 8.87373093362104
+          },
+          "best_action": 1,
+          "runner_up_gap": 0.10321499090428254,
+          "gain_over_fallback": 0.10321499090428254,
+          "states": 10752,
+          "reported_value": 0.7480788270437767,
+          "absolute_error": 2.220446049250313e-16
+        }
+      }
+    }
+  ],
+  "summary": {
+    "two6": {
+      "mean_first_action_gap": 0.10283775792881977,
+      "mean_best_vs_fallback": 0.10283775792881977,
+      "mean_value": 0.7127007858359786,
+      "all_first_actions": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "two12": {
+      "mean_first_action_gap": 0.10321708929725437,
+      "mean_best_vs_fallback": 0.10321708929725437,
+      "mean_value": 0.7479297793278885,
+      "all_first_actions": [
+        1,
+        1,
+        1,
+        1
+      ]
+    }
+  },
+  "checks": {
+    "all_four_tables": true,
+    "teacher_value_parity": true
+  }
+}

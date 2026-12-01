@@ -1,0 +1,211 @@
+{
+  "campaign": "CSM-19B-archived-interpreter-audit",
+  "scope": "All verifier-outcome paths of archived policies; deterministic simulator contract, no native core execution. Checkpoint identity and correctness of verifier feedback must be provided by an external trusted boundary.",
+  "results": [
+    {
+      "seed": 601,
+      "schedule": "balanced",
+      "terminal_paths": 4,
+      "checked_tree_edges": 18,
+      "max_debt_units": 0
+    },
+    {
+      "seed": 601,
+      "schedule": "hard",
+      "terminal_paths": 1,
+      "checked_tree_edges": 6,
+      "max_debt_units": 0
+    },
+    {
+      "seed": 601,
+      "schedule": "two6",
+      "terminal_paths": 8,
+      "checked_tree_edges": 28,
+      "max_debt_units": 18
+    },
+    {
+      "seed": 601,
+      "schedule": "three6",
+      "terminal_paths": 1,
+      "checked_tree_edges": 6,
+      "max_debt_units": 0
+    },
+    {
+      "seed": 601,
+      "schedule": "two12",
+      "terminal_paths": 99,
+      "checked_tree_edges": 305,
+      "max_debt_units": 18
+    },
+    {
+      "seed": 601,
+      "schedule": "two8",
+      "terminal_paths": 19,
+      "checked_tree_edges": 64,
+      "max_debt_units": 18
+    },
+    {
+      "seed": 601,
+      "schedule": "two10",
+      "terminal_paths": 37,
+      "checked_tree_edges": 126,
+      "max_debt_units": 18
+    },
+    {
+      "seed": 607,
+      "schedule": "balanced",
+      "terminal_paths": 4,
+      "checked_tree_edges": 18,
+      "max_debt_units": 0
+    },
+    {
+      "seed": 607,
+      "schedule": "hard",
+      "terminal_paths": 1,
+      "checked_tree_edges": 6,
+      "max_debt_units": 0
+    },
+    {
+      "seed": 607,
+      "schedule": "two6",
+      "terminal_paths": 8,
+      "checked_tree_edges": 28,
+      "max_debt_units": 18
+    },
+    {
+      "seed": 607,
+      "schedule": "three6",
+      "terminal_paths": 1,
+      "checked_tree_edges": 6,
+      "max_debt_units": 0
+    },
+    {
+      "seed": 607,
+      "schedule": "two12",
+      "terminal_paths": 99,
+      "checked_tree_edges": 305,
+      "max_debt_units": 18
+    },
+    {
+      "seed": 607,
+      "schedule": "two8",
+      "terminal_paths": 19,
+      "checked_tree_edges": 64,
+      "max_debt_units": 18
+    },
+    {
+      "seed": 607,
+      "schedule": "two10",
+      "terminal_paths": 37,
+      "checked_tree_edges": 126,
+      "max_debt_units": 18
+    },
+    {
+      "seed": 613,
+      "schedule": "balanced",
+      "terminal_paths": 4,
+      "checked_tree_edges": 18,
+      "max_debt_units": 0
+    },
+    {
+      "seed": 613,
+      "schedule": "hard",
+      "terminal_paths": 1,
+      "checked_tree_edges": 6,
+      "max_debt_units": 0
+    },
+    {
+      "seed": 613,
+      "schedule": "two6",
+      "terminal_paths": 8,
+      "checked_tree_edges": 28,
+      "max_debt_units": 18
+    },
+    {
+      "seed": 613,
+      "schedule": "three6",
+      "terminal_paths": 1,
+      "checked_tree_edges": 6,
+      "max_debt_units": 0
+    },
+    {
+      "seed": 613,
+      "schedule": "two12",
+      "terminal_paths": 99,
+      "checked_tree_edges": 305,
+      "max_debt_units": 18
+    },
+    {
+      "seed": 613,
+      "schedule": "two8",
+      "terminal_paths": 19,
+      "checked_tree_edges": 64,
+      "max_debt_units": 18
+    },
+    {
+      "seed": 613,
+      "schedule": "two10",
+      "terminal_paths": 37,
+      "checked_tree_edges": 126,
+      "max_debt_units": 18
+    },
+    {
+      "seed": 617,
+      "schedule": "balanced",
+      "terminal_paths": 4,
+      "checked_tree_edges": 18,
+      "max_debt_units": 0
+    },
+    {
+      "seed": 617,
+      "schedule": "hard",
+      "terminal_paths": 1,
+      "checked_tree_edges": 6,
+      "max_debt_units": 0
+    },
+    {
+      "seed": 617,
+      "schedule": "two6",
+      "terminal_paths": 8,
+      "checked_tree_edges": 28,
+      "max_debt_units": 18
+    },
+    {
+      "seed": 617,
+      "schedule": "three6",
+      "terminal_paths": 1,
+      "checked_tree_edges": 6,
+      "max_debt_units": 0
+    },
+    {
+      "seed": 617,
+      "schedule": "two12",
+      "terminal_paths": 83,
+      "checked_tree_edges": 265,
+      "max_debt_units": 18
+    },
+    {
+      "seed": 617,
+      "schedule": "two8",
+      "terminal_paths": 19,
+      "checked_tree_edges": 64,
+      "max_debt_units": 18
+    },
+    {
+      "seed": 617,
+      "schedule": "two10",
+      "terminal_paths": 37,
+      "checked_tree_edges": 126,
+      "max_debt_units": 18
+    }
+  ],
+  "checked_tree_edges": 2172,
+  "terminal_paths": 660,
+  "negative_checks": 141,
+  "checks": {
+    "all_paths_terminate": true,
+    "budget_respected": true,
+    "invalid_receipt_does_not_advance": true,
+    "stale_checkpoint_rejected": true
+  }
+}

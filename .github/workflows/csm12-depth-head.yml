@@ -1,0 +1,43 @@
+name: CSM-12 offline BPD depth self-head
+on:
+  pull_request:
+    paths:
+      - 'research/causal_self_model/csm12_depth_self_head.py'
+      - '.github/workflows/csm12-depth-head.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  native-depth-head:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          repository: MoralityLabAI/BPD
+          ref: 2545440e57fbfac4f10eb71331fa49fa46f94ed0
+          path: upstream-bpd
+          sparse-checkout: mechinterp
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install CPU dependencies
+        run: |
+          python -m pip install --disable-pip-version-check 'numpy>=1.26' scipy==1.14.1
+          python -m pip install --disable-pip-version-check torch==2.5.1 --index-url https://download.pytorch.org/whl/cpu
+      - name: Run registered depth prediction and selective execution
+        run: |
+          mkdir -p /tmp/csm12
+          for seed in 479 487 491 499; do
+            python research/causal_self_model/csm12_depth_self_head.py --bpd-checkout upstream-bpd --seed "$seed" --out "/tmp/csm12/seed-$seed.json"
+          done
+      - name: Archive full receipts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: csm12-native-${{ github.run_id }}
+          path: /tmp/csm12/*.json
+          if-no-files-found: warn
+          retention-days: 30

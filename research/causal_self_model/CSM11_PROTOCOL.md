@@ -1,0 +1,23 @@
+# CSM-11 native diagnostic routing: development registration
+
+Frozen source: [3c1973f](https://github.com/MoralityLabAI/SelfModels/commit/3c1973f1ee3b4d29aaffd7b7a9d41b991f8855fc). The preceding engineering submission used separate random directions per split; the revised source freezes the direction across splits while keeping independently shuffled root-order controls. Use the revised workflow as the decision-bearing run. Retain the original run if it produces a receipt; do not pool them.
+
+## Hypothesis and design
+
+A fitted native component's delayed causal effect on the recurrent answer may help predict when a small frozen correction improves externally verified accuracy, after accounting for ordinary confidence, hidden-state and depth telemetry. Mechanism-specific evidence requires a comparison with a dose-matched random-read control, not just an improvement over no residual.
+
+Four registered model initialization seeds: 479,487,491,499. Shared public synthetic graph cohorts; full labeled permutation graph identities are disjoint across warm, factor development, residual adaptation, router training, router development, test and long-cycle OOD. Warm/train/dev/test paths start in cycles of length at most six, OOD in cycles seven or eight. Independent token-graph replay checks all three hop labels. Train the actual LoopedChase tied transformer at fixed 1,200 SFT updates with intermediate hop supervision; qualification requires at least .65 exact development accuracy. Use BPD revision 2545440e57fbfac4f10eb71331fa49fa46f94ed0. Fit BPDTrainer on the frozen core copy, with 64 factor updates. Gate on relative matrix residual <=.10 and final reconstruction KL <=.50. Preserve failed seeds; no replacements.
+
+Fit one bounded 264-parameter readout residual on disjoint adaptation roots, with frozen base; strength actions 0, .25, .5, 1, 2. The zero action is exactly the dense base. All candidate outcomes are independently scored using hard final-answer labels. Router fitting uses the action gains on router-train only; ridge regularization and abstention margin selected on router-dev. Constant strength uses the same dev. Test and long-cycle OOD banks are generated after all choices are fixed.
+
+Ordinary features include clean readouts at every pass, normalized final hidden state, residual vector, confidence/entropy, and candidate-action margins and agreement. Two largest fitted factors by product norm are probed at passes zero and one, with native additive subtraction of .25 times their write. Probe features use only clean teacher distributions and physical-site input; never gold labels. Use the same fitted output vector for a random read orthogonal to the fitted read direction, scaling per root to exactly match the original physical-write norm. The rotated branch is a hook implementing this null on the native wrapper, without sphere rescaling in either branch. Observe the actual injected norm and check unchanged pre-intervention inputs and earlier readouts. Match null directions across splits. Root-shuffled delayed features are a placebo. No claim that these nulls are exchangeable for formal p-values. All comparisons use the same cached diagnostic work; actual CPU extraction cost is reported separately, with no wall-cost equality or acceleration claim.
+
+## Decision rule (engineering screen, not inference or release approval)
+
+Report every seed and arm, including HOLD and execution failure. Primary comparison is native_later vs clean, rotated_later and shuffled_later on equal-weight mean of test and long-cycle OOD accuracy per seed. Require all four seeds complete, mean paired accuracy gain >= .01 against each comparator, positive differences on at least three of four seeds for each, and nonnegative mean ordinary-test difference against clean. Secondary contrasts: immediate vs delayed, combined features, fixed strength and no residual; report rescue/damage and oracle opportunity. If the native screen fails, keep ordinary telemetry or constant/no residual as engineering baselines. An improved accuracy at equal cached probe work would not establish end-to-end benefit because the clean baseline could omit probes; separate cost and confirmation experiments would be needed. No promotion or autonomy claim.
+
+## Reproduce
+
+    python research/causal_self_model/csm11_native_bpd.py --bpd-checkout /path/to/pinned/BPD --seed 479 --out /tmp/csm11-479.json
+
+CPU PyTorch and SciPy. See the revised [workflow](https://github.com/MoralityLabAI/SelfModels/actions/runs/46477570290). The experiments are on public synthetic graphs and are neither a native pretrained Baby Goblin result nor evidence about consciousness or general selfhood.

@@ -1,0 +1,44 @@
+name: CSM-17 native task-feedback exploration
+on:
+  pull_request:
+    paths:
+      - 'research/causal_self_model/csm17_native_exploration.py'
+      - '.github/workflows/csm17-exploration.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  exploration:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        seed: [503,509,521,523]
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          repository: MoralityLabAI/BPD
+          ref: 2545440e57fbfac4f10eb71331fa49fa46f94ed0
+          path: upstream-bpd
+          sparse-checkout: mechinterp
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install CPU dependencies
+        run: |
+          python -m pip install --disable-pip-version-check 'numpy>=1.26' scipy==1.14.1
+          python -m pip install --disable-pip-version-check torch==2.5.1 --index-url https://download.pytorch.org/whl/cpu
+      - name: Execute registered native exploration seed
+        run: |
+          python research/causal_self_model/csm17_native_exploration.py --bpd-checkout upstream-bpd --seed ${{ matrix.seed }} --out /tmp/csm17-seed.json
+      - name: Archive full receipt
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: csm17-${{ matrix.seed }}-${{ github.run_id }}
+          path: /tmp/csm17-seed.json
+          if-no-files-found: warn
+          retention-days: 30
