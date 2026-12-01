@@ -1,0 +1,25 @@
+{
+  "schema": "rsi-meta-06.source-integrity.v1",
+  "source_commit": "68eb6f1c2cca99809e83142f6802c429decb6d3a",
+  "groups": [
+    {
+      "campaign": "lean_ram02",
+      "index_blob": "21c6e02765d69b33d0df6f89299267fe0d03f1c7",
+      "certificate_sources": 12,
+      "recorded_instances": 65,
+      "hash_matches": 12
+    },
+    {
+      "campaign": "lean_ram03",
+      "index_blob": "b073a7fbc6547f163a41ad451bbaffe998583697",
+      "certificate_sources": 66,
+      "recorded_instances": 157,
+      "hash_matches": 66
+    }
+  ],
+  "source_files": 78,
+  "recorded_instances": 222,
+  "hash_mismatches": 0,
+  "checks": "passed",
+  "scope": "Recomputed SHA256 of UTF-8 certificate source text from pinned GitHub blobs. No fresh Lean execution."
+}
