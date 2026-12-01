@@ -1,0 +1,36 @@
+{
+  "campaign": "CSM-15/15B-audit",
+  "source_blobs": [
+    {
+      "file": "csm15_report.json",
+      "blob": "db09626a41fdb7e0360e15ad86cb8003bb5f1e82"
+    },
+    {
+      "file": "csm15b_report.json",
+      "blob": "770ee432f81fbab0185f41ac09b39219a11b0096"
+    }
+  ],
+  "checks": {
+    "bellman_mass_recursion_parity": true,
+    "all_four_paired_full_gain": true,
+    "fitted_law_bank_unchanged": true,
+    "csm15_payoffs": true,
+    "csm15b_payoffs": true,
+    "csm15b_aggregate": true
+  },
+  "independent_unnormalized_bellman_value": 0.4882903741951403,
+  "reported_bellman_value": 0.4882903741951403,
+  "bellman_absolute_error": 0,
+  "independent_value_states": 1302,
+  "contrasts": {
+    "student_full_minus_myopic": 0.01417534722222158,
+    "student_full_minus_exact_teacher": -0.00022949218749968026,
+    "mixture_dp_minus_pooled_dp": 0.0016807725694456543,
+    "posterior_minus_frozen_exact": 0.007109375000000029,
+    "posterior_minus_fixed_qmdp": 0.026632486979166703,
+    "posterior_minus_observation_only": 0.011952989366319444,
+    "posterior_minus_misbound": 0.09285251193576394,
+    "posterior_weak_local_gain": 0.0806176757812499
+  },
+  "scope": "Independent finite-horizon unnormalized joint-mass Bellman recomputation and arithmetic checks on saved receipts; no independent student retraining, statistical confirmation or wall-clock result."
+}
