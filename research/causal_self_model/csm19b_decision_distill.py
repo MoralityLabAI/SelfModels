@@ -191,7 +191,7 @@ def occupancy(plan,table):
 
 def make_training(table,plans,seed):
     rng=random.Random(seed+19101)
-    xs=[];ys=[];ms=[];masks=[];weights=[];gaps=[];groups=[];roots=[]
+    xs=[];ys=[];ms=[];masks=[];weights=[];gaps=[];groups=[];roots=[];actions=[]
     for name in TRAIN_SCHEDULES:
         plan=plans[name];occ=occupancy(plan,table)
         by=defaultdict(list)
@@ -214,6 +214,7 @@ def make_training(table,plans,seed):
                 for a,v in values.items():q[i,a]=v-anchor
                 ranked=sorted(values.values(),reverse=True)
                 gap.append(ranked[0]-ranked[1] if len(ranked)>1 else 0.)
+                actions.append(plan.act(t,c))
                 if t==0:roots.append((name,len(groups)+i))
             imm=(im-im[:,3:4]).float()
             if plan.ks[t]==0:imm.zero_()
@@ -234,14 +235,14 @@ def make_training(table,plans,seed):
         z=ids.copy();rng.shuffle(z)
         for a,b in zip(ids,z):perm[a]=b
     return {"X":X,"Y":Y,"M":M,"S":Y[torch.tensor(perm)],"legal":legal,
-            "W":W,"G":G,"gap":gap,"occ":occ,"roots":roots,
+            "W":W,"G":G,"gap":gap,"occ":occ,"roots":roots,"teacher":torch.tensor(actions),
             "examples":len(X),"teacher_reachable_examples":int((occ>0).sum())}
 
 
 def train_heads(table,plans,seed):
     data=make_training(table,plans,seed)
     X,Y,legal=data["X"],data["Y"],data["legal"]
-    teacher=Y.masked_fill(~legal,-1e9).argmax(1)
+    teacher=data["teacher"]
     rng=torch.Generator().manual_seed(seed+19102)
     # Identical random batches in every arm; weighting changes the
     # objective, not the number or order of presentations.
@@ -265,7 +266,6 @@ def train_heads(table,plans,seed):
         net.eval();heads[name]=net
         with torch.no_grad():
             q=net(X).masked_fill(~legal,-1e9);a=q.argmax(1)
-            regret=(Y.max(1).values-Y[torch.arange(len(X)),a]).clamp_min(0)
             # Y has zero on illegal actions; use the legal maximum.
             regret=Y.masked_fill(~legal,-1e9).max(1).values-Y[torch.arange(len(X)),a]
             roots={k:{"chosen":int(a[i]),"teacher":int(teacher[i]),"gap":float(data["gap"][i]),"model_regret":float(regret[i])}
@@ -387,6 +387,7 @@ def run(checkout,seed):
     out["model_values"]={k:{"exact":p.value/len(p.ks),"closed":closed[k].value/len(p.ks)} for k,p in plans.items()}
     heads,receipts,tr= train_heads(table,plans,seed)
     out["heads"]=receipts;out["training"]=tr
+    out["head_weights"]={name:{k:v.detach().tolist() for k,v in h.state_dict().items()} for name,h in heads.items()}
     # Dev comparison recorded, but no head or hyperparameter selected
     # using dev or final results. All fixed arms are reported.
     out["dev"]={}
@@ -429,6 +430,7 @@ def main():
     a.out.parent.mkdir(parents=True,exist_ok=True)
     a.out.write_text(json.dumps(r,indent=2,allow_nan=False)+"\n")
     cells=r.pop("splits",{})
+    r.pop("head_weights",None)
     print("CSM19B_META="+json.dumps(r,allow_nan=False),flush=True)
     for s,ss in cells.items():
         for k,rows in ss.items():
