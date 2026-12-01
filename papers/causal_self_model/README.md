@@ -42,3 +42,6 @@ The manuscript and evidence are maintained together in SelfModels PR #15. This i
 - [CSM-18 open-set posterior and pathwise exploration-budget protocol](../../research/causal_self_model/CSM18_PROTOCOL.md)
 - [CSM-18 native results and transfer audit](../../research/causal_self_model/csm18_aggregate.json)
 - [CSM-18 independent integer envelope audit](../../research/causal_self_model/csm18_envelope_audit.json)
+- [CSM-19 ten-node ambiguity planning and matched distillation protocol](../../research/causal_self_model/CSM19_PROTOCOL.md)
+- [CSM-19 native results and budget audit](../../research/causal_self_model/csm19_aggregate.json)
+- [CSM-19 independent root-decision audit](../../research/causal_self_model/csm19_root_audit.json)
