@@ -641,3 +641,81 @@ All four CPU jobs complete; the arithmetic audit verifies competence, opportunit
 ### Next architectural test: CSM-16B
 
 Preserve the pooled schedule and require any learned router to improve over it on separate development laws. Introduce a constrained posterior over a small fault-model bank, learned from label-free probe features and released verifier outcomes. Compare analytic per-mode action tables with learned ridge action values; distinguish classifier calibration error from utility loss. Use a held-out family of fault mechanisms crossed with ordinary and long-cycle graphs so that mechanism generalization and task-law transfer can be separated. Test the value of a one-visit calibration feature, the exact cost of a paired component probe and cohort-length amortization. Reuse no final outcomes for training or margin selection. Physically execute only the chosen probes and count all work including the acquisition head, fallback and task verification, before making hardware claims. These are bounded research directions, with checkpoint replacement and external promotion remaining separate.
+
+## CSM-16B: Calibrated fault posterior and physically selective acquisition
+
+[Source](../../research/causal_self_model/csm16b_posterior.py), [protocol](../../research/causal_self_model/CSM16B_PROTOCOL.md), [CPU workflow](https://github.com/MoralityLabAI/SelfModels/actions/runs/46579157279), [aggregate audit](../../research/causal_self_model/csm16b_aggregate.json). Compact seed receipts: [503](../../research/causal_self_model/csm16b_seed503.json), [509](../../research/causal_self_model/csm16b_seed509.json), [521](../../research/causal_self_model/csm16b_seed521.json), [523](../../research/causal_self_model/csm16b_seed523.json). Complete cohort-level data are in the workflow artifacts.
+
+CSM-16B replaces the unconstrained action-value ridge with a four-mode posterior and beta-smoothed accuracy tables indexed by mode, query depth and selected answer depth. Four recreated clamped-hop core initializations qualify, with clean competence .989583, 1, 1, .994792 and development mode-information opportunity .089201 for each. The native factor training and clean fidelity screens pass. These are repeated core initializations, not independent model-seed replications.
+
+The 832 new cohorts each contain twelve task graphs and two calibration graphs, 11,648 labeled graph identities in total. The generator excludes 13,248 earlier CSM-13/16 graph identities and enforces disjointness among new cohorts. Training has 160 cohorts; likelihood fitting has 96; development includes 96 short-cycle and 96 long-cycle cohorts with known modes. Four 96-cohort final cells cross seen/unseen injected carry faults and short/long starting cycles. Evaluation at length six uses the first six tasks of the length-twelve cohort, not an independent sample.
+
+Each probe's ridge classifier uses offline simulator mode labels. A separate likelihood cohort calibrates a four-category observation distribution. The policy updates a four-mode posterior from the selected probe and from each subsequent chosen specialist's independently verified correctness. Fallback supplies no mode evidence. A temperature and uniform shrinkage are selected on posterior-only development; acquisition margins and fixed probe choice are then selected on development. The one-probe acquisition value integrates the fitted observation likelihood and the greedy expected future task values, less the probe price. It ignores later feedback's information value. The posterior excludes the two unseen fault modes, and the task-outcome independence model is an approximation.
+
+Actual live execution dispatches only the selected inspection trajectory or pair and the selected specialist visits. Audit banks are computed separately and are excluded from timed paths. Six-visit native, rotated, zero-dose sham and independent clean-pair probe classifiers have matched feature dimensions. The native probe reuses the pinned BPD factors and injects one selected fitted write at visit two; the rotated control matches its physical write norm per row. Core and factor hashes remain frozen. All 688 recorded policy rows satisfy action counts, actual task/probe visit counts, reward and utility accounting, and the applicable timing and dose checks. Maximum observed absolute dose error is 9.54e-7. The initial arithmetic audit used an overly tight 1e-9 net-utility tolerance; direct inspection found at most 1.788e-9 error from float32 scalar visit-price multiplication. The audit tolerance was revised to 1e-8, leaving all substantive thresholds unchanged.
+
+| Probe classifier | Calibration accuracy |
+|---|---:|
+| One clean visit | .278646 |
+| Two clean visits | .489583 |
+| Three clean visits | .479167 |
+| Two independent clean graphs | .437500 |
+| Native paired probe | .515625 |
+| Rotated paired probe | .518229 |
+| Zero-dose sham | .513021 |
+
+The first visit is unaffected by the injected carry condition, so its approximately chance classifier provides a useful negative control. The paired native classifier has no resolved advantage over the rotation control. In all four seeds and both cohort lengths, the calibrated active policies decline every probe. The calibrated posterior uses the pooled specialist/fallback schedule. All final cells have the following length-twelve pooled and active-native utilities:
+
+| Final cell | Pooled | Active native | Mode-informed training table |
+|---|---:|---:|---:|
+| Seen faults, short cycle | .784167 | .784167 | .873741 |
+| Seen faults, long cycle | .795278 | .795278 | .873542 |
+| Unseen faults, short cycle | .783889 | .783889 | n/a |
+| Unseen faults, long cycle | .789722 | .789722 | n/a |
+
+Equal-cell, equal-seed length-twelve means:
+
+| Policy | Utility | Task visits per task | Probe visits per task |
+|---|---:|---:|---:|
+| Dense | .419240 | 3 | 0 |
+| Public query-depth schedule | .482066 | 1.990885 | 0 |
+| Pooled | .788264 | 1 | 0 |
+| Posterior without probe | .788264 | 1 | 0 |
+| Fixed two-visit clean | .782075 | 1.003255 | .166667 |
+| Fixed three-visit clean | .778301 | 1.008898 | .25 |
+| Fixed native | .768464 | 1.008898 | .5 |
+| Fixed rotated | .768264 | 1 | .5 |
+| Fixed sham | .768329 | 1.008681 | .5 |
+| Active native | .788264 | 1 | 0 |
+| Active rotated | .788264 | 1 | 0 |
+| Active all | .788264 | 1 | 0 |
+
+The length-six pooled and active-native utilities both equal .788750. All paired gains for the primary posterior and active-native comparisons are exactly zero. Both engineering screens fail. The pooled policy answers one-hop tasks and uses modeled fallback on about 66.17% of tasks at length twelve, with .338325 correct-specialist fraction. This policy sees almost no useful fault evidence: faults affect later recurrence, while first-visit execution is shared and fallback yields no diagnostic outcome. The true-mode reference still has substantial value on the seen modes. That gap is not a measured benefit of the fitted probe or posterior controller.
+
+Mean of CPU process-time bank medians over the four seeds and four cells:
+
+| Cohort length | Pooled CPU ms | Posterior-only CPU ms | Active native CPU ms | Active all CPU ms |
+|---|---:|---:|---:|---:|
+| 6 | 15.128 | 16.073 | 26.663 | 26.789 |
+| 12 | 28.706 | 31.296 | 44.654 | 44.629 |
+
+Each bank contains 96 cohorts and each median uses three live repetitions with offline audit work omitted. These timings include actual selected recurrence and policy computation, including evaluation of candidate acquisition values, but the fallback is still a modeled reward with no external solver. The fixed-probe controls actually execute their inspections; the active policies execute zero selected probe visits. The negative speed result shows that declining information can itself incur overhead in the current implementation. No end-to-end service acceleration or pretrained SLM improvement is claimed.
+
+## CSM-16C: Exact finite-horizon feedback-planning audit
+
+[Executable](../../research/causal_self_model/csm16c_feedback_planning.mjs), [four-table receipt](../../research/causal_self_model/csm16c_planning_report.json).
+
+This retrospective model-based audit asks whether the failure to acquire useful evidence follows from greedy action choice. It uses the four fitted CSM-16B conditional accuracy tables, not the held-out native task outcomes. A uniform prior over the four known modes and a given six-query sequence determine a finite decision problem. The three specialist depths provide a Bernoulli verifier result with fitted mode-conditional probability and cost .04 times the additional visits. Fallback yields .68 without an observation. Conditional independence given the fixed mode is assumed. The recursive state is the query position and counts of successes/failures for each of the nine query/action pairs. A joint-mass recursion evaluates all legal actions, with exact expectation under the fitted finite model up to floating-point arithmetic. The optimal and greedy-feedback policies are independently evaluated in the same recursion. Pooled and known-mode expected values bound the computed policies.
+
+| Six-query sequence | Pooled/greedy | Optimal feedback planning | Known-mode reference | Optimal minus greedy |
+|---|---:|---:|---:|---:|
+| 1,2,3,1,2,3 | .785629 | .785629 | .870186 | 0 |
+| 2,3,2,3,2,3 | .680000 | .693071 | .806835 | .013071 |
+| 2,2,2,2,2,2 | .680000 | .778887 | .877018 | .098887 |
+| 3,3,3,3,3,3 | .680000 | .680000 | .736652 | 0 |
+
+All four fitted tables show the same qualitative result. For repeated depth-two queries the planner selects a two-visit specialist on the first query, while the greedy policy selects fallback. The first specialist answer is informative about which later answer depth is useful. That exploratory decision raises modeled expected utility by approximately .099 per task. The hard alternating sequence shows a smaller positive opportunity; the balanced and all-depth-three sequences do not. These are model-based expectations from fitted tables and selected illustrative schedules, not new native test execution, a held-out forecast calibration result, or a generalization claim.
+
+### Consequences for the next native experiment
+
+The next controller should explicitly value the information supplied by selected task actions, rather than use a posterior solely to optimize immediate success. Predeclare a cohort distribution with independently varied query compositions, evaluate exact small-horizon planning against approximations, and preserve cheap pooled/fallback baselines. Distill the planner into a compact policy with separate training and untouched native evaluation graphs; test whether an exploratory reasoning visit beats paid calibration probes after measured execution cost. Compare BPD only when it adds value beyond such task feedback and clean probes. Keep the finite legal action set, fixed verifier, frozen checkpoint and independent review. No external model changes or promotion follow from CSM-16B/16C.
