@@ -1,0 +1,525 @@
+{
+  "schema": "rsi-meta-03.lsad-depth-audit.v1",
+  "sources": [
+    {
+      "cell_id": "LSAD-C-K4L8-A2-S0-s401",
+      "files": [
+        {
+          "path": "experiments/loop_schedule_architecture_discovery_v1/runs/LSAD-C-K4L8-A2-S0-s401/result.json",
+          "blob": "15847b5a89832c278ce6cf00312dbd2f1747729b"
+        },
+        {
+          "path": "experiments/loop_schedule_architecture_discovery_v1/runs/LSAD-C-K4L8-A2-S0-s401/predictions/depth_8.jsonl",
+          "blob": "dfc5f063bf4403be78752d43360d490fb8588ae4"
+        },
+        {
+          "path": "experiments/loop_schedule_architecture_discovery_v1/runs/LSAD-C-K4L8-A2-S0-s401/predictions/depth_12.jsonl",
+          "blob": "f94082e7268a8bbf8d8ab11d323afe0871788a2d"
+        },
+        {
+          "path": "experiments/loop_schedule_architecture_discovery_v1/runs/LSAD-C-K4L8-A2-S0-s401/predictions/depth_16.jsonl",
+          "blob": "612b03d2cfe7b72b9b6e60811e6c84f344dba0b7"
+        }
+      ]
+    },
+    {
+      "cell_id": "LSAD-C-K4L8-A2-S0-s409",
+      "files": [
+        {
+          "path": "experiments/loop_schedule_architecture_discovery_v1/runs/LSAD-C-K4L8-A2-S0-s409/result.json",
+          "blob": "78080bdf55949a561ece4aec8acb16c1aa05100a"
+        },
+        {
+          "path": "experiments/loop_schedule_architecture_discovery_v1/runs/LSAD-C-K4L8-A2-S0-s409/predictions/depth_8.jsonl",
+          "blob": "36eb458febf65f352cb69fb98fdeb24dabec3fb7"
+        },
+        {
+          "path": "experiments/loop_schedule_architecture_discovery_v1/runs/LSAD-C-K4L8-A2-S0-s409/predictions/depth_12.jsonl",
+          "blob": "7cc552562fd24a244248b5fd23ac75ade41fd81c"
+        },
+        {
+          "path": "experiments/loop_schedule_architecture_discovery_v1/runs/LSAD-C-K4L8-A2-S0-s409/predictions/depth_16.jsonl",
+          "blob": "5584f1dc439c93d630b94ef07c380902ce15835c"
+        }
+      ]
+    },
+    {
+      "cell_id": "LSAD-C-K4L8-A2-S0-s419",
+      "files": [
+        {
+          "path": "experiments/loop_schedule_architecture_discovery_v1/runs/LSAD-C-K4L8-A2-S0-s419/result.json",
+          "blob": "74c1b5ca51f825094c1d95d7463499c9354f998c"
+        },
+        {
+          "path": "experiments/loop_schedule_architecture_discovery_v1/runs/LSAD-C-K4L8-A2-S0-s419/predictions/depth_8.jsonl",
+          "blob": "7a7049fc4c6d282ef5b79ba65e1b8c50c84f4dfc"
+        },
+        {
+          "path": "experiments/loop_schedule_architecture_discovery_v1/runs/LSAD-C-K4L8-A2-S0-s419/predictions/depth_12.jsonl",
+          "blob": "4c2332ffd5258913e2569655136610d3af052a21"
+        },
+        {
+          "path": "experiments/loop_schedule_architecture_discovery_v1/runs/LSAD-C-K4L8-A2-S0-s419/predictions/depth_16.jsonl",
+          "blob": "936702b4e7743e0e48f1b684667069158cb2a662"
+        }
+      ]
+    }
+  ],
+  "proposal": "LSAD-C-K4L8",
+  "unique_examples": 768,
+  "model_cells": 3,
+  "prediction_rows": 6912,
+  "case_identity": "121857:f0e4585be5adba42",
+  "summary": {
+    "8_to_12": {
+      "all": {
+        "n": 2304,
+        "both_wrong": 1807,
+        "lost": 252,
+        "gained": 195,
+        "both_correct": 50,
+        "prediction_changed": 1902,
+        "base_correct": 302,
+        "new_correct": 245,
+        "delta": -0.024739583333333332,
+        "retention": 0.16556291390728478
+      },
+      "families": {
+        "modular_recurrence": {
+          "n": 768,
+          "both_wrong": 693,
+          "lost": 42,
+          "gained": 30,
+          "both_correct": 3,
+          "prediction_changed": 630,
+          "base_correct": 45,
+          "new_correct": 33,
+          "delta": -0.015625,
+          "retention": 0.06666666666666667
+        },
+        "pointer_chase": {
+          "n": 768,
+          "both_wrong": 561,
+          "lost": 116,
+          "gained": 91,
+          "both_correct": 0,
+          "prediction_changed": 768,
+          "base_correct": 116,
+          "new_correct": 91,
+          "delta": -0.032552083333333336,
+          "retention": 0
+        },
+        "rewrite_normalization": {
+          "n": 768,
+          "both_wrong": 553,
+          "lost": 94,
+          "gained": 74,
+          "both_correct": 47,
+          "prediction_changed": 504,
+          "base_correct": 141,
+          "new_correct": 121,
+          "delta": -0.026041666666666668,
+          "retention": 0.3333333333333333
+        }
+      }
+    },
+    "8_to_16": {
+      "all": {
+        "n": 2304,
+        "both_wrong": 1898,
+        "lost": 261,
+        "gained": 104,
+        "both_correct": 41,
+        "prediction_changed": 2081,
+        "base_correct": 302,
+        "new_correct": 145,
+        "delta": -0.0681423611111111,
+        "retention": 0.1357615894039735
+      },
+      "families": {
+        "modular_recurrence": {
+          "n": 768,
+          "both_wrong": 690,
+          "lost": 45,
+          "gained": 33,
+          "both_correct": 0,
+          "prediction_changed": 768,
+          "base_correct": 45,
+          "new_correct": 33,
+          "delta": -0.015625,
+          "retention": 0
+        },
+        "pointer_chase": {
+          "n": 768,
+          "both_wrong": 624,
+          "lost": 116,
+          "gained": 28,
+          "both_correct": 0,
+          "prediction_changed": 768,
+          "base_correct": 116,
+          "new_correct": 28,
+          "delta": -0.11458333333333333,
+          "retention": 0
+        },
+        "rewrite_normalization": {
+          "n": 768,
+          "both_wrong": 584,
+          "lost": 100,
+          "gained": 43,
+          "both_correct": 41,
+          "prediction_changed": 545,
+          "base_correct": 141,
+          "new_correct": 84,
+          "delta": -0.07421875,
+          "retention": 0.2907801418439716
+        }
+      }
+    }
+  },
+  "per_cell": [
+    {
+      "cell_id": "LSAD-C-K4L8-A2-S0-s401",
+      "proposal": "LSAD-C-K4L8",
+      "role": "matched_periodic_control",
+      "seed": 401,
+      "comparisons": {
+        "8_to_12": {
+          "all": {
+            "n": 768,
+            "both_wrong": 587,
+            "lost": 102,
+            "gained": 79,
+            "both_correct": 0,
+            "prediction_changed": 768,
+            "base_correct": 102,
+            "new_correct": 79,
+            "delta": -0.029947916666666668,
+            "retention": 0
+          },
+          "families": {
+            "modular_recurrence": {
+              "n": 256,
+              "both_wrong": 224,
+              "lost": 22,
+              "gained": 10,
+              "both_correct": 0,
+              "prediction_changed": 256,
+              "base_correct": 22,
+              "new_correct": 10,
+              "delta": -0.046875,
+              "retention": 0
+            },
+            "pointer_chase": {
+              "n": 256,
+              "both_wrong": 197,
+              "lost": 33,
+              "gained": 26,
+              "both_correct": 0,
+              "prediction_changed": 256,
+              "base_correct": 33,
+              "new_correct": 26,
+              "delta": -0.02734375,
+              "retention": 0
+            },
+            "rewrite_normalization": {
+              "n": 256,
+              "both_wrong": 166,
+              "lost": 47,
+              "gained": 43,
+              "both_correct": 0,
+              "prediction_changed": 256,
+              "base_correct": 47,
+              "new_correct": 43,
+              "delta": -0.015625,
+              "retention": 0
+            }
+          }
+        },
+        "8_to_16": {
+          "all": {
+            "n": 768,
+            "both_wrong": 613,
+            "lost": 102,
+            "gained": 53,
+            "both_correct": 0,
+            "prediction_changed": 768,
+            "base_correct": 102,
+            "new_correct": 53,
+            "delta": -0.06380208333333333,
+            "retention": 0
+          },
+          "families": {
+            "modular_recurrence": {
+              "n": 256,
+              "both_wrong": 224,
+              "lost": 22,
+              "gained": 10,
+              "both_correct": 0,
+              "prediction_changed": 256,
+              "base_correct": 22,
+              "new_correct": 10,
+              "delta": -0.046875,
+              "retention": 0
+            },
+            "pointer_chase": {
+              "n": 256,
+              "both_wrong": 223,
+              "lost": 33,
+              "gained": 0,
+              "both_correct": 0,
+              "prediction_changed": 256,
+              "base_correct": 33,
+              "new_correct": 0,
+              "delta": -0.12890625,
+              "retention": 0
+            },
+            "rewrite_normalization": {
+              "n": 256,
+              "both_wrong": 166,
+              "lost": 47,
+              "gained": 43,
+              "both_correct": 0,
+              "prediction_changed": 256,
+              "base_correct": 47,
+              "new_correct": 43,
+              "delta": -0.015625,
+              "retention": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "cell_id": "LSAD-C-K4L8-A2-S0-s409",
+      "proposal": "LSAD-C-K4L8",
+      "role": "matched_periodic_control",
+      "seed": 409,
+      "comparisons": {
+        "8_to_12": {
+          "all": {
+            "n": 768,
+            "both_wrong": 624,
+            "lost": 59,
+            "gained": 43,
+            "both_correct": 42,
+            "prediction_changed": 524,
+            "base_correct": 101,
+            "new_correct": 85,
+            "delta": -0.020833333333333332,
+            "retention": 0.4158415841584158
+          },
+          "families": {
+            "modular_recurrence": {
+              "n": 256,
+              "both_wrong": 228,
+              "lost": 14,
+              "gained": 14,
+              "both_correct": 0,
+              "prediction_changed": 256,
+              "base_correct": 14,
+              "new_correct": 14,
+              "delta": 0,
+              "retention": 0
+            },
+            "pointer_chase": {
+              "n": 256,
+              "both_wrong": 186,
+              "lost": 42,
+              "gained": 28,
+              "both_correct": 0,
+              "prediction_changed": 256,
+              "base_correct": 42,
+              "new_correct": 28,
+              "delta": -0.0546875,
+              "retention": 0
+            },
+            "rewrite_normalization": {
+              "n": 256,
+              "both_wrong": 210,
+              "lost": 3,
+              "gained": 1,
+              "both_correct": 42,
+              "prediction_changed": 12,
+              "base_correct": 45,
+              "new_correct": 43,
+              "delta": -0.0078125,
+              "retention": 0.9333333333333333
+            }
+          }
+        },
+        "8_to_16": {
+          "all": {
+            "n": 768,
+            "both_wrong": 625,
+            "lost": 60,
+            "gained": 42,
+            "both_correct": 41,
+            "prediction_changed": 545,
+            "base_correct": 101,
+            "new_correct": 83,
+            "delta": -0.0234375,
+            "retention": 0.40594059405940597
+          },
+          "families": {
+            "modular_recurrence": {
+              "n": 256,
+              "both_wrong": 228,
+              "lost": 14,
+              "gained": 14,
+              "both_correct": 0,
+              "prediction_changed": 256,
+              "base_correct": 14,
+              "new_correct": 14,
+              "delta": 0,
+              "retention": 0
+            },
+            "pointer_chase": {
+              "n": 256,
+              "both_wrong": 186,
+              "lost": 42,
+              "gained": 28,
+              "both_correct": 0,
+              "prediction_changed": 256,
+              "base_correct": 42,
+              "new_correct": 28,
+              "delta": -0.0546875,
+              "retention": 0
+            },
+            "rewrite_normalization": {
+              "n": 256,
+              "both_wrong": 211,
+              "lost": 4,
+              "gained": 0,
+              "both_correct": 41,
+              "prediction_changed": 33,
+              "base_correct": 45,
+              "new_correct": 41,
+              "delta": -0.015625,
+              "retention": 0.9111111111111111
+            }
+          }
+        }
+      }
+    },
+    {
+      "cell_id": "LSAD-C-K4L8-A2-S0-s419",
+      "proposal": "LSAD-C-K4L8",
+      "role": "matched_periodic_control",
+      "seed": 419,
+      "comparisons": {
+        "8_to_12": {
+          "all": {
+            "n": 768,
+            "both_wrong": 596,
+            "lost": 91,
+            "gained": 73,
+            "both_correct": 8,
+            "prediction_changed": 610,
+            "base_correct": 99,
+            "new_correct": 81,
+            "delta": -0.0234375,
+            "retention": 0.08080808080808081
+          },
+          "families": {
+            "modular_recurrence": {
+              "n": 256,
+              "both_wrong": 241,
+              "lost": 6,
+              "gained": 6,
+              "both_correct": 3,
+              "prediction_changed": 118,
+              "base_correct": 9,
+              "new_correct": 9,
+              "delta": 0,
+              "retention": 0.3333333333333333
+            },
+            "pointer_chase": {
+              "n": 256,
+              "both_wrong": 178,
+              "lost": 41,
+              "gained": 37,
+              "both_correct": 0,
+              "prediction_changed": 256,
+              "base_correct": 41,
+              "new_correct": 37,
+              "delta": -0.015625,
+              "retention": 0
+            },
+            "rewrite_normalization": {
+              "n": 256,
+              "both_wrong": 177,
+              "lost": 44,
+              "gained": 30,
+              "both_correct": 5,
+              "prediction_changed": 236,
+              "base_correct": 49,
+              "new_correct": 35,
+              "delta": -0.0546875,
+              "retention": 0.10204081632653061
+            }
+          }
+        },
+        "8_to_16": {
+          "all": {
+            "n": 768,
+            "both_wrong": 660,
+            "lost": 99,
+            "gained": 9,
+            "both_correct": 0,
+            "prediction_changed": 768,
+            "base_correct": 99,
+            "new_correct": 9,
+            "delta": -0.1171875,
+            "retention": 0
+          },
+          "families": {
+            "modular_recurrence": {
+              "n": 256,
+              "both_wrong": 238,
+              "lost": 9,
+              "gained": 9,
+              "both_correct": 0,
+              "prediction_changed": 256,
+              "base_correct": 9,
+              "new_correct": 9,
+              "delta": 0,
+              "retention": 0
+            },
+            "pointer_chase": {
+              "n": 256,
+              "both_wrong": 215,
+              "lost": 41,
+              "gained": 0,
+              "both_correct": 0,
+              "prediction_changed": 256,
+              "base_correct": 41,
+              "new_correct": 0,
+              "delta": -0.16015625,
+              "retention": 0
+            },
+            "rewrite_normalization": {
+              "n": 256,
+              "both_wrong": 207,
+              "lost": 49,
+              "gained": 0,
+              "both_correct": 0,
+              "prediction_changed": 256,
+              "base_correct": 49,
+              "new_correct": 0,
+              "delta": -0.19140625,
+              "retention": 0
+            }
+          }
+        }
+      }
+    }
+  ],
+  "checks": "passed",
+  "repository": "MoralityLabAI/LoopedTransformers",
+  "commit": "68eb6f1c2cca99809e83142f6802c429decb6d3a",
+  "manifest": {
+    "path": "experiments/loop_schedule_architecture_discovery_v1/campaign/manifests/A2.json",
+    "blob": "cc1fed71369219e7b22ceff209cae299d02ecbbe"
+  },
+  "mutation_rejected": true
+}
