@@ -1,4 +1,5 @@
 // Offline audit of archived LSAD A2 calibration predictions.
+function caseDigest(s){let h=0xcbf29ce484222325n;for(let i=0;i<s.length;i++)h=BigInt.asUintN(64,(h^BigInt(s.charCodeAt(i)))*0x100000001b3n);return s.length+":"+h.toString(16).padStart(16,"0");}
 function auditGroup(cells,inputs,sources) {
  const ck=(x,m)=>{if(!x)throw Error(m);};
  const depths=[8,12,16],families=["modular_recurrence","pointer_chase","rewrite_normalization"];
@@ -44,7 +45,7 @@ function auditGroup(cells,inputs,sources) {
   rows.push({cell_id:c.cell_id,proposal:c.proposal_id,role:c.role,seed:c.seed,comparisons});
  }
  const summary=Object.fromEntries(["8_to_12","8_to_16"].map(k=>[k,{all:combine(rows.map(r=>r.comparisons[k].all)),families:Object.fromEntries(families.map(f=>[f,combine(rows.map(r=>r.comparisons[k].families[f]))]))}]));
- return {schema:"rsi-meta-03.lsad-depth-audit.v1",sources,proposal:cells[0].proposal_id,unique_examples:reference.size,model_cells:rows.length,prediction_rows:rows.length*3*reference.size,case_identity:JSON.stringify([...reference.values()].map(a=>[a.example_id,a.fingerprint,a.family,a.target_token,a.difficulty,a.split]).sort((a,b)=>a[0].localeCompare(b[0]))),summary,per_cell:rows,checks:"passed"};
+ return {schema:"rsi-meta-03.lsad-depth-audit.v1",sources,proposal:cells[0].proposal_id,unique_examples:reference.size,model_cells:rows.length,prediction_rows:rows.length*3*reference.size,case_identity:caseDigest(JSON.stringify([...reference.values()].map(a=>[a.example_id,a.fingerprint,a.family,a.target_token,a.difficulty,a.split]).sort((a,b)=>a[0].localeCompare(b[0])))),summary,per_cell:rows,checks:"passed"};
 }
 module.exports={auditGroup};
 if(require.main===module){
@@ -56,7 +57,6 @@ if(require.main===module){
  const cells=manifest.cells.filter(c=>c.proposal_id===receipt.proposal);
  const inputs=receipt.sources.map(c=>{const b=c.files.map(read),r=JSON.parse(b[0]);for(let j=1;j<b.length;j++){const d=[8,12,16][j-1];if(crypto.createHash("sha256").update(b[j]).digest("hex")!==r.prediction_artifacts[d].sha256)throw Error("SHA256 mismatch");}return b.map(x=>x.toString("utf8"));});
  const out=auditGroup(cells,inputs,receipt.sources);
- // Case identity digest is for cross-proposal matching. Input bytes verified above.
- out.case_identity=crypto.createHash("sha256").update(out.case_identity).digest("hex");
+ // Case identity checksum is a cross-proposal comparison aid; input bytes verified above.
  console.log(JSON.stringify(out,null,2));
 }
