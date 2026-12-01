@@ -41,7 +41,7 @@ def fixture(root):
             tokens = [1, 12] + [v+32 for v in payload] + [0]*(61-len(payload)) + [2]
             archive.append(dict(family='routing', split='calibration', example_id='routing-calibration-'+fp[:16],
                                 fingerprint=fp, target_token=960+i, difficulty=len(b), tokens=tokens,
-                                metadata=dict(env_id=env, source=original, source_sha256=h, source_text=p, semantic_hash=sha(canonical(sem))))
+                                metadata=dict(env_id=env, source=original, source_sha256=h, source_text=p, semantic_hash=sha(canonical(sem)))))
     assert len(archive) == 113
     def pin(name, b):
         write(looped / name, b)
