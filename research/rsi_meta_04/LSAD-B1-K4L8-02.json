@@ -1,0 +1,102 @@
+{
+  "schema": "rsi-meta-04.prediction-recheck.v1",
+  "proposal": "LSAD-B1-K4L8-02",
+  "source_commit": "68eb6f1c2cca99809e83142f6802c429decb6d3a",
+  "rows": 6912,
+  "correct": 687,
+  "gold_label_mismatches": 0,
+  "exact_flag_mismatches": 0,
+  "files": [
+    {
+      "cell_id": "LSAD-B1-K4L8-02-A2-S0-s401",
+      "depth": 8,
+      "path": "experiments/loop_schedule_architecture_discovery_v1/runs/LSAD-B1-K4L8-02-A2-S0-s401/predictions/depth_8.jsonl",
+      "blob": "cc9ead3b9aa4bfb6adb3466a38095bf68327e772",
+      "rows": 768,
+      "correct": 100,
+      "incorrect": 668,
+      "sha256": "ab3138b84e30c7e48622dd4aa78a4a0330637224282dfb6ffa6466833a928207"
+    },
+    {
+      "cell_id": "LSAD-B1-K4L8-02-A2-S0-s401",
+      "depth": 12,
+      "path": "experiments/loop_schedule_architecture_discovery_v1/runs/LSAD-B1-K4L8-02-A2-S0-s401/predictions/depth_12.jsonl",
+      "blob": "c428049ce97902674a560d765dabe8a4bebe3646",
+      "rows": 768,
+      "correct": 79,
+      "incorrect": 689,
+      "sha256": "bbea0abeedb12390f1f7f42d0c9bab68476eaaf1e21ea2bd74eef29af3dbcbef"
+    },
+    {
+      "cell_id": "LSAD-B1-K4L8-02-A2-S0-s401",
+      "depth": 16,
+      "path": "experiments/loop_schedule_architecture_discovery_v1/runs/LSAD-B1-K4L8-02-A2-S0-s401/predictions/depth_16.jsonl",
+      "blob": "8db25a6bdf2f9eb7b37c562181e937e0d20a1012",
+      "rows": 768,
+      "correct": 53,
+      "incorrect": 715,
+      "sha256": "7853a3bf46d4e7313e5c0cdc5b6fc917397cca1befa3389b267409921fd49f07"
+    },
+    {
+      "cell_id": "LSAD-B1-K4L8-02-A2-S0-s409",
+      "depth": 8,
+      "path": "experiments/loop_schedule_architecture_discovery_v1/runs/LSAD-B1-K4L8-02-A2-S0-s409/predictions/depth_8.jsonl",
+      "blob": "789c5a4752a667265291d6393c638074dff7145f",
+      "rows": 768,
+      "correct": 98,
+      "incorrect": 670,
+      "sha256": "6691014104eff0e28d1a15bc719a449fd71f880ea835c43f27d1ff1899ce7af5"
+    },
+    {
+      "cell_id": "LSAD-B1-K4L8-02-A2-S0-s409",
+      "depth": 12,
+      "path": "experiments/loop_schedule_architecture_discovery_v1/runs/LSAD-B1-K4L8-02-A2-S0-s409/predictions/depth_12.jsonl",
+      "blob": "e63a7e321980e2babf480ccc91b8d81060325cec",
+      "rows": 768,
+      "correct": 86,
+      "incorrect": 682,
+      "sha256": "bc01c358b0377d8f5c220be46b0fbd3e7b0d84a1f9b14b3519b1ffef1aed1439"
+    },
+    {
+      "cell_id": "LSAD-B1-K4L8-02-A2-S0-s409",
+      "depth": 16,
+      "path": "experiments/loop_schedule_architecture_discovery_v1/runs/LSAD-B1-K4L8-02-A2-S0-s409/predictions/depth_16.jsonl",
+      "blob": "f7b5c890bd7111671c4696d243fca973ef057e5a",
+      "rows": 768,
+      "correct": 85,
+      "incorrect": 683,
+      "sha256": "71e855838fd24758f063226a0e89d1d4a2d3548dbeb579e3bc7999c22f65cce7"
+    },
+    {
+      "cell_id": "LSAD-B1-K4L8-02-A2-S0-s419",
+      "depth": 8,
+      "path": "experiments/loop_schedule_architecture_discovery_v1/runs/LSAD-B1-K4L8-02-A2-S0-s419/predictions/depth_8.jsonl",
+      "blob": "1e4890539e56257e88a2abe8a66f6c4c30920a80",
+      "rows": 768,
+      "correct": 97,
+      "incorrect": 671,
+      "sha256": "64f6bc348ace180a62bad770d2cafc9d2233a15a53868b458a857ea5524935f4"
+    },
+    {
+      "cell_id": "LSAD-B1-K4L8-02-A2-S0-s419",
+      "depth": 12,
+      "path": "experiments/loop_schedule_architecture_discovery_v1/runs/LSAD-B1-K4L8-02-A2-S0-s419/predictions/depth_12.jsonl",
+      "blob": "88255fa2ff981c856d30aac3aca78480e6e1d62c",
+      "rows": 768,
+      "correct": 80,
+      "incorrect": 688,
+      "sha256": "1c9bd2a847bb9fcc0dc7d51b2717e8310878c51f99d054726c807a9fd959777d"
+    },
+    {
+      "cell_id": "LSAD-B1-K4L8-02-A2-S0-s419",
+      "depth": 16,
+      "path": "experiments/loop_schedule_architecture_discovery_v1/runs/LSAD-B1-K4L8-02-A2-S0-s419/predictions/depth_16.jsonl",
+      "blob": "936702b4e7743e0e48f1b684667069158cb2a662",
+      "rows": 768,
+      "correct": 9,
+      "incorrect": 759,
+      "sha256": "4ea5efcbaffe3b9801ef5411e2f57078b9f2a2a6de92b2729b20f500bc43f81f"
+    }
+  ],
+  "checks": "passed"
+}
