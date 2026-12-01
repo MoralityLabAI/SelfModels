@@ -1,0 +1,148 @@
+{
+  "campaign": "CSM-18-envelope-audit",
+  "scope": "Exhaustive six-hard-task reachable integer debt-state transitions, all legal specialist depths and both possible verifier outcomes; independent of fitted likelihood and native core. Complements induction proof; not a service safety guarantee.",
+  "results": [
+    {
+      "budget_units": 19,
+      "budget_utility": 0.76,
+      "checked_distinct_state_transitions": 770,
+      "terminal_debt_states": 68,
+      "max_debt": 19,
+      "violations": 0,
+      "perStep": [
+        {
+          "step": 1,
+          "reachable_debts": 7,
+          "transitions": 7,
+          "max_debt": 19
+        },
+        {
+          "step": 2,
+          "reachable_debts": 17,
+          "transitions": 31,
+          "max_debt": 19
+        },
+        {
+          "step": 3,
+          "reachable_debts": 31,
+          "transitions": 71,
+          "max_debt": 19
+        },
+        {
+          "step": 4,
+          "reachable_debts": 44,
+          "transitions": 133,
+          "max_debt": 19
+        },
+        {
+          "step": 5,
+          "reachable_debts": 58,
+          "transitions": 224,
+          "max_debt": 19
+        },
+        {
+          "step": 6,
+          "reachable_debts": 68,
+          "transitions": 304,
+          "max_debt": 19
+        }
+      ]
+    },
+    {
+      "budget_units": 38,
+      "budget_utility": 1.52,
+      "checked_distinct_state_transitions": 1171,
+      "terminal_debt_states": 87,
+      "max_debt": 38,
+      "violations": 0,
+      "perStep": [
+        {
+          "step": 1,
+          "reachable_debts": 7,
+          "transitions": 7,
+          "max_debt": 19
+        },
+        {
+          "step": 2,
+          "reachable_debts": 22,
+          "transitions": 49,
+          "max_debt": 38
+        },
+        {
+          "step": 3,
+          "reachable_debts": 43,
+          "transitions": 124,
+          "max_debt": 38
+        },
+        {
+          "step": 4,
+          "reachable_debts": 62,
+          "transitions": 229,
+          "max_debt": 38
+        },
+        {
+          "step": 5,
+          "reachable_debts": 76,
+          "transitions": 332,
+          "max_debt": 38
+        },
+        {
+          "step": 6,
+          "reachable_debts": 87,
+          "transitions": 430,
+          "max_debt": 38
+        }
+      ]
+    },
+    {
+      "budget_units": 57,
+      "budget_utility": 2.28,
+      "checked_distinct_state_transitions": 1524,
+      "terminal_debt_states": 106,
+      "max_debt": 57,
+      "violations": 0,
+      "perStep": [
+        {
+          "step": 1,
+          "reachable_debts": 7,
+          "transitions": 7,
+          "max_debt": 19
+        },
+        {
+          "step": 2,
+          "reachable_debts": 22,
+          "transitions": 49,
+          "max_debt": 38
+        },
+        {
+          "step": 3,
+          "reachable_debts": 50,
+          "transitions": 154,
+          "max_debt": 57
+        },
+        {
+          "step": 4,
+          "reachable_debts": 77,
+          "transitions": 308,
+          "max_debt": 57
+        },
+        {
+          "step": 5,
+          "reachable_debts": 95,
+          "transitions": 449,
+          "max_debt": 57
+        },
+        {
+          "step": 6,
+          "reachable_debts": 106,
+          "transitions": 557,
+          "max_debt": 57
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "all_budgets_respected": true,
+    "bounds_tight_on_abstract_hard_task_sequences": true
+  }
+}
