@@ -1,0 +1,21 @@
+name: RSI META receipt regression
+on:
+  pull_request:
+    paths:
+      - 'research/rsi_meta_*/**'
+      - '.github/workflows/rsi-meta-regression.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  receipt-regression:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node research/rsi_meta_06/verify_bundle.js
