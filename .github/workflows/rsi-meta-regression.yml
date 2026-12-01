@@ -19,3 +19,4 @@ jobs:
         with:
           node-version: '22'
       - run: node research/rsi_meta_06/verify_bundle.js
+      - run: node research/rsi_meta_08/verify_local.js --self-test
