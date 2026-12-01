@@ -1,0 +1,33 @@
+{
+  "schema": "rsi-meta-04.aggregate.v1",
+  "source_commit": "68eb6f1c2cca99809e83142f6802c429decb6d3a",
+  "gold_labels_verified": 896,
+  "routing_labels_unverified": 113,
+  "calibration_sha256": "6baee020635a9bc1a8d5a4029b76bbe81d814e1252f909fd4b50b3d9047fd88c",
+  "mutation_rejections": {
+    "wrong_label": 896,
+    "bad_framing": 896,
+    "stale_semantic_hash": 896
+  },
+  "prediction_files": 27,
+  "prediction_rows": 20736,
+  "prediction_correct": 2140,
+  "gold_label_mismatches": 0,
+  "exact_flag_mismatches": 0,
+  "by_depth": {
+    "8": {
+      "rows": 6912,
+      "correct": 887
+    },
+    "12": {
+      "rows": 6912,
+      "correct": 749
+    },
+    "16": {
+      "rows": 6912,
+      "correct": 504
+    }
+  },
+  "meta03_reconciled": true,
+  "checks": "passed"
+}

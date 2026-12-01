@@ -1,0 +1,68 @@
+{
+  "schema": "rsi-meta-07.hosted-aggregate.v1",
+  "run_id": 46583503667,
+  "run_conclusion": "success",
+  "source_commit": "e6d8441ee5586909a5b0744872e2aa6f95728bae",
+  "mathcan_commit": "c84e2025334e9a967c1297425a490f98d5b3d189",
+  "looped_commit": "68eb6f1c2cca99809e83142f6802c429decb6d3a",
+  "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "source_count": 78,
+  "compiled_and_axiom_matched": 78,
+  "indexed_instances_covered": 222,
+  "failed": 0,
+  "observations": [
+    {
+      "schema": "rsi-meta-07.hosted-observation.v1",
+      "run_id": 46583503667,
+      "job_id": 142423616074,
+      "source_commit": "e6d8441ee5586909a5b0744872e2aa6f95728bae",
+      "job_conclusion": "success",
+      "summary": {
+        "schema": "rsi-meta-07.lean-replay.v1",
+        "group": "lean_ram02",
+        "mathcan_commit": "c84e2025334e9a967c1297425a490f98d5b3d189",
+        "looped_commit": "68eb6f1c2cca99809e83142f6802c429decb6d3a",
+        "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+        "parser_negative_tests": 6,
+        "source_count": 12,
+        "compiled_and_axiom_matched": 12,
+        "indexed_instances_covered": 65,
+        "failed": 0
+      },
+      "artifact": {
+        "id": 15456680279,
+        "name": "meta07-lean_ram02",
+        "size_in_bytes": 6023,
+        "digest": "sha256:91a31328f4c6c0e59e52f4800b3fdfdb8800ed715856828b38616fad31edbeb1"
+      },
+      "scope": "Summary extracted from completed hosted job logs; individual artifact contents not downloaded in this observation."
+    },
+    {
+      "schema": "rsi-meta-07.hosted-observation.v1",
+      "run_id": 46583503667,
+      "job_id": 142423615762,
+      "source_commit": "e6d8441ee5586909a5b0744872e2aa6f95728bae",
+      "job_conclusion": "success",
+      "summary": {
+        "schema": "rsi-meta-07.lean-replay.v1",
+        "group": "lean_ram03",
+        "mathcan_commit": "c84e2025334e9a967c1297425a490f98d5b3d189",
+        "looped_commit": "68eb6f1c2cca99809e83142f6802c429decb6d3a",
+        "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+        "parser_negative_tests": 6,
+        "source_count": 66,
+        "compiled_and_axiom_matched": 66,
+        "indexed_instances_covered": 157,
+        "failed": 0
+      },
+      "artifact": {
+        "id": 15456385943,
+        "name": "meta07-lean_ram03",
+        "size_in_bytes": 34732,
+        "digest": "sha256:0aa6201ceb54153e73d8f9bac1183d207467133610ba473e47211e8bd37e0bd9"
+      },
+      "scope": "Summary extracted from completed hosted job logs; individual artifact contents not downloaded in this observation."
+    }
+  ],
+  "scope": "Hosted job log observations; per-certificate artifacts not independently downloaded or audited. Certificate replay does not verify learned-policy performance, model weights, or original search trajectories."
+}

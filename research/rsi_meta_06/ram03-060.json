@@ -1,0 +1,52 @@
+{
+  "schema": "rsi-meta-06.source-batch.v1",
+  "source_commit": "68eb6f1c2cca99809e83142f6802c429decb6d3a",
+  "campaign": "lean_ram03",
+  "start": 60,
+  "end": 66,
+  "rows": [
+    {
+      "path": "experiments/lean_ram03/certificates/dad4f0bc65c5810017fc706744762e44e11a9fa2eada48ad0a684936c9b3b818.lean",
+      "blob": "debb6b6316a5a92cd578af9e30a8e8d18bf4ac19",
+      "expected_sha256": "dad4f0bc65c5810017fc706744762e44e11a9fa2eada48ad0a684936c9b3b818",
+      "actual_sha256": "dad4f0bc65c5810017fc706744762e44e11a9fa2eada48ad0a684936c9b3b818",
+      "matches": true
+    },
+    {
+      "path": "experiments/lean_ram03/certificates/e5007627f14ea6b8c4a116a00a5ed760e2959deefb03e9a37f51ea6552987f0d.lean",
+      "blob": "0b361ef57ee326255f43bcca7895ebefefbf2ed3",
+      "expected_sha256": "e5007627f14ea6b8c4a116a00a5ed760e2959deefb03e9a37f51ea6552987f0d",
+      "actual_sha256": "e5007627f14ea6b8c4a116a00a5ed760e2959deefb03e9a37f51ea6552987f0d",
+      "matches": true
+    },
+    {
+      "path": "experiments/lean_ram03/certificates/ebbfaa2da5101a03ccebe3b6c3942c17e878751d1abc2195e1fac10eb05bb986.lean",
+      "blob": "8425a854f3ea3c74a8ba6bc6bbf9dc77e19e727c",
+      "expected_sha256": "ebbfaa2da5101a03ccebe3b6c3942c17e878751d1abc2195e1fac10eb05bb986",
+      "actual_sha256": "ebbfaa2da5101a03ccebe3b6c3942c17e878751d1abc2195e1fac10eb05bb986",
+      "matches": true
+    },
+    {
+      "path": "experiments/lean_ram03/certificates/ec541b2adfdcbd724a82cb102034d8bcc61aa9e0143974b88dcf1de0494bcc38.lean",
+      "blob": "1b50a17a05fc1812e829e52e506fd7a31c2fab65",
+      "expected_sha256": "ec541b2adfdcbd724a82cb102034d8bcc61aa9e0143974b88dcf1de0494bcc38",
+      "actual_sha256": "ec541b2adfdcbd724a82cb102034d8bcc61aa9e0143974b88dcf1de0494bcc38",
+      "matches": true
+    },
+    {
+      "path": "experiments/lean_ram03/certificates/ed6e0d6c651495117ae993b59a0c11faea60c564a32696b9e9a1bf0bdae418b3.lean",
+      "blob": "b38b2a9ad09071774293141ea3b0b863914cdbce",
+      "expected_sha256": "ed6e0d6c651495117ae993b59a0c11faea60c564a32696b9e9a1bf0bdae418b3",
+      "actual_sha256": "ed6e0d6c651495117ae993b59a0c11faea60c564a32696b9e9a1bf0bdae418b3",
+      "matches": true
+    },
+    {
+      "path": "experiments/lean_ram03/certificates/f015767cfd30198b6519f0249f04ea4c3832c05e5a722f0c853eb2d12194ef9d.lean",
+      "blob": "a79e5a066b92b8f4f777ec81a94515cf8143daf7",
+      "expected_sha256": "f015767cfd30198b6519f0249f04ea4c3832c05e5a722f0c853eb2d12194ef9d",
+      "actual_sha256": "f015767cfd30198b6519f0249f04ea4c3832c05e5a722f0c853eb2d12194ef9d",
+      "matches": true
+    }
+  ],
+  "all_match": true
+}

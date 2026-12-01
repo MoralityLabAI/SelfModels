@@ -1,0 +1,26 @@
+{
+  "schema": "rsi-meta-07.hosted-observation.v1",
+  "run_id": 46583503667,
+  "job_id": 142423615762,
+  "source_commit": "e6d8441ee5586909a5b0744872e2aa6f95728bae",
+  "job_conclusion": "success",
+  "summary": {
+    "schema": "rsi-meta-07.lean-replay.v1",
+    "group": "lean_ram03",
+    "mathcan_commit": "c84e2025334e9a967c1297425a490f98d5b3d189",
+    "looped_commit": "68eb6f1c2cca99809e83142f6802c429decb6d3a",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "parser_negative_tests": 6,
+    "source_count": 66,
+    "compiled_and_axiom_matched": 66,
+    "indexed_instances_covered": 157,
+    "failed": 0
+  },
+  "artifact": {
+    "id": 15456385943,
+    "name": "meta07-lean_ram03",
+    "size_in_bytes": 34732,
+    "digest": "sha256:0aa6201ceb54153e73d8f9bac1183d207467133610ba473e47211e8bd37e0bd9"
+  },
+  "scope": "Summary extracted from completed hosted job logs; individual artifact contents not downloaded in this observation."
+}

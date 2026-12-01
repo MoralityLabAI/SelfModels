@@ -1,0 +1,408 @@
+{
+  "schema": "rsi-meta-08.local-evidence-lock.v1",
+  "repository": "MoralityLabAI/LoopedTransformers",
+  "commit": "68eb6f1c2cca99809e83142f6802c429decb6d3a",
+  "manifest": {
+    "path": "experiments/loop_schedule_architecture_discovery_v1/datasets/manifest.json",
+    "blob": "c602d262659b2a36bda9ca67ce9158afdcceafc7"
+  },
+  "calibration": {
+    "path": "experiments/loop_schedule_architecture_discovery_v1/datasets/calibration.jsonl",
+    "blob": "68f3875af078ad9913643a215cf2ea64c7b7d98a",
+    "sha256": "6baee020635a9bc1a8d5a4029b76bbe81d814e1252f909fd4b50b3d9047fd88c"
+  },
+  "checkpoint_manifests": [
+    {
+      "path": "experiments/lean_ram02/receipts/checkpoints.json",
+      "blob": "2497a7b75f920612c0468f75706e34fb252f93da"
+    },
+    {
+      "path": "experiments/lean_ram03/receipts/checkpoints.json",
+      "blob": "7a893f36d920fa74904fa4deea48e4f522f1fe6b"
+    }
+  ],
+  "routing": [
+    {
+      "env": "alphabet_sort",
+      "index": 0,
+      "original_path": "D:\\Research_Engine\\tesseract_persistent\\data\\normalized_trajectories\\alphabet_sort.jsonl",
+      "sha256": "4181ec5e1e746d9e40819e9e1f80bd71f6bc3b7c0d78674aede41d500fac55d3",
+      "file": "alphabet_sort.jsonl"
+    },
+    {
+      "env": "arc_challenge",
+      "index": 1,
+      "original_path": "D:\\Research_Engine\\tesseract_persistent\\data\\normalized_trajectories\\arc_challenge.jsonl",
+      "sha256": "df91091989aa1005fca71368f08e972d6f1c85219bdb070041ad9f47925dbd4e",
+      "file": "arc_challenge.jsonl"
+    },
+    {
+      "env": "arc_easy",
+      "index": 2,
+      "original_path": "D:\\Research_Engine\\tesseract_persistent\\data\\normalized_trajectories\\arc_easy.jsonl",
+      "sha256": "df3bfe60f03b64fa14f9785085825d9e73988ebeca3c7478e07c0cc8ce51f441",
+      "file": "arc_easy.jsonl"
+    },
+    {
+      "env": "gsm8k",
+      "index": 3,
+      "original_path": "D:\\Research_Engine\\tesseract_persistent\\data\\normalized_trajectories\\gsm8k.jsonl",
+      "sha256": "29b2139b6b9a375f05e0cb5c0767b952720c3a5305c9636e5523b8a2c9a9d0ef",
+      "file": "gsm8k.jsonl"
+    },
+    {
+      "env": "intellect_3_logic",
+      "index": 4,
+      "original_path": "D:\\Research_Engine\\tesseract_persistent\\data\\normalized_trajectories\\intellect_3_logic.jsonl",
+      "sha256": "7bf3f11516befb08f787c8fc6d203b4c69aeaad1dcf607ab6295ed4651b9d8d7",
+      "file": "intellect_3_logic.jsonl"
+    },
+    {
+      "env": "intellect_3_math",
+      "index": 5,
+      "original_path": "D:\\Research_Engine\\tesseract_persistent\\data\\normalized_trajectories\\intellect_3_math.jsonl",
+      "sha256": "889d192953e844d09394b6960b6d675a177722b370fa24dc52036c52ed0ae922",
+      "file": "intellect_3_math.jsonl"
+    },
+    {
+      "env": "mbpp",
+      "index": 6,
+      "original_path": "D:\\Research_Engine\\tesseract_persistent\\data\\normalized_trajectories\\mbpp.jsonl",
+      "sha256": "a7c7b16d66753d1c0adecb06a2516cb18a078550d27c7efbff941815f306daeb",
+      "file": "mbpp.jsonl"
+    },
+    {
+      "env": "wiki_search",
+      "index": 7,
+      "original_path": "D:\\Research_Engine\\tesseract_persistent\\data\\normalized_trajectories\\wiki_search.jsonl",
+      "sha256": "66d19e609a3e5f36aaf54f83af03456990d3dba63a1cb11b770c80c2e027d111",
+      "file": "wiki_search.jsonl"
+    }
+  ],
+  "checkpoints": [
+    {
+      "campaign": "ram02",
+      "id": "loop32_s17",
+      "kind": "best",
+      "file": "loop32_s17/best.pt",
+      "original_path": "D:\\Research Engine\\RAM-02\\LoopedTransformers\\experiments\\lean_ram02\\runs\\campaign-01\\loop32_s17\\best.pt",
+      "sha256": "caaf89175c255d0c895b6f497adaa083ddf892bfb80f0e75f1c8591994395d08",
+      "bytes": 1017390
+    },
+    {
+      "campaign": "ram02",
+      "id": "loop32_s17",
+      "kind": "last",
+      "file": "loop32_s17/last.pt",
+      "original_path": "D:\\Research Engine\\RAM-02\\LoopedTransformers\\experiments\\lean_ram02\\runs\\campaign-01\\loop32_s17\\last.pt",
+      "sha256": "f2e1eb54c1ab0ca9e7d4962c2dfc53e51af7cf7848764b10bfac932d1391dbdb",
+      "bytes": 1017390
+    },
+    {
+      "campaign": "ram02",
+      "id": "loop32_s29",
+      "kind": "best",
+      "file": "loop32_s29/best.pt",
+      "original_path": "D:\\Research Engine\\RAM-02\\LoopedTransformers\\experiments\\lean_ram02\\runs\\campaign-01\\loop32_s29\\best.pt",
+      "sha256": "8be375c49d7c9a73f9a2d7e726c261f87c54aad9e246bf8da2f48ead1415f0cc",
+      "bytes": 1017390
+    },
+    {
+      "campaign": "ram02",
+      "id": "loop32_s29",
+      "kind": "last",
+      "file": "loop32_s29/last.pt",
+      "original_path": "D:\\Research Engine\\RAM-02\\LoopedTransformers\\experiments\\lean_ram02\\runs\\campaign-01\\loop32_s29\\last.pt",
+      "sha256": "95ad42667f6b8de85fba9c173bf9b59c628c6f3b04353776660ca7d403adaca6",
+      "bytes": 1017390
+    },
+    {
+      "campaign": "ram02",
+      "id": "loop32_s43",
+      "kind": "best",
+      "file": "loop32_s43/best.pt",
+      "original_path": "D:\\Research Engine\\RAM-02\\LoopedTransformers\\experiments\\lean_ram02\\runs\\campaign-01\\loop32_s43\\best.pt",
+      "sha256": "9132e9d30086269e32779d983684c1a64ce45472f11eda2da771d156849613c8",
+      "bytes": 1017390
+    },
+    {
+      "campaign": "ram02",
+      "id": "loop32_s43",
+      "kind": "last",
+      "file": "loop32_s43/last.pt",
+      "original_path": "D:\\Research Engine\\RAM-02\\LoopedTransformers\\experiments\\lean_ram02\\runs\\campaign-01\\loop32_s43\\last.pt",
+      "sha256": "af9a1da1ccf0778b1fa9ffa160fa657deef98c2cc826b21af154fcf314cef1a3",
+      "bytes": 1017390
+    },
+    {
+      "campaign": "ram02",
+      "id": "loop64_s17",
+      "kind": "best",
+      "file": "loop64_s17/best.pt",
+      "original_path": "D:\\Research Engine\\RAM-02\\LoopedTransformers\\experiments\\lean_ram02\\runs\\campaign-01\\loop64_s17\\best.pt",
+      "sha256": "ecc7517e0d995c89e31c81c1c4635a909666c0070466cef6a5ca348bd03bfd2c",
+      "bytes": 2402862
+    },
+    {
+      "campaign": "ram02",
+      "id": "loop64_s17",
+      "kind": "last",
+      "file": "loop64_s17/last.pt",
+      "original_path": "D:\\Research Engine\\RAM-02\\LoopedTransformers\\experiments\\lean_ram02\\runs\\campaign-01\\loop64_s17\\last.pt",
+      "sha256": "04e6dad4902c1e4a9f3adeecd4f26c3cf5a79287466640501386452d4e135597",
+      "bytes": 2402926
+    },
+    {
+      "campaign": "ram02",
+      "id": "loop64_s29",
+      "kind": "best",
+      "file": "loop64_s29/best.pt",
+      "original_path": "D:\\Research Engine\\RAM-02\\LoopedTransformers\\experiments\\lean_ram02\\runs\\campaign-01\\loop64_s29\\best.pt",
+      "sha256": "3229317157c0c3abb0c1ca0be401d9e4fb91c3ba9f239dc9e88cee10fc7c0af3",
+      "bytes": 2402926
+    },
+    {
+      "campaign": "ram02",
+      "id": "loop64_s29",
+      "kind": "last",
+      "file": "loop64_s29/last.pt",
+      "original_path": "D:\\Research Engine\\RAM-02\\LoopedTransformers\\experiments\\lean_ram02\\runs\\campaign-01\\loop64_s29\\last.pt",
+      "sha256": "ca5473ce96ed9aa755f8e060adabc755496907da21db49d8e3bd26e0aa494847",
+      "bytes": 2402926
+    },
+    {
+      "campaign": "ram02",
+      "id": "loop64_s43",
+      "kind": "best",
+      "file": "loop64_s43/best.pt",
+      "original_path": "D:\\Research Engine\\RAM-02\\LoopedTransformers\\experiments\\lean_ram02\\runs\\campaign-01\\loop64_s43\\best.pt",
+      "sha256": "9e0be28b52e7b9524a1f7b36b3f920e4c4027e0377f88ab4f885c19353d705ef",
+      "bytes": 2402926
+    },
+    {
+      "campaign": "ram02",
+      "id": "loop64_s43",
+      "kind": "last",
+      "file": "loop64_s43/last.pt",
+      "original_path": "D:\\Research Engine\\RAM-02\\LoopedTransformers\\experiments\\lean_ram02\\runs\\campaign-01\\loop64_s43\\last.pt",
+      "sha256": "0143bfc3664aaae19a2c19d1952c3f6aa47810304808f9ac50547763a1b80650",
+      "bytes": 2402926
+    },
+    {
+      "campaign": "ram02",
+      "id": "flat64_s17",
+      "kind": "best",
+      "file": "flat64_s17/best.pt",
+      "original_path": "D:\\Research Engine\\RAM-02\\LoopedTransformers\\experiments\\lean_ram02\\runs\\campaign-01\\flat64_s17\\best.pt",
+      "sha256": "5cebf6e019bff84a585833687b8fe0993152965853eeb1d277c15322e2060a44",
+      "bytes": 2098942
+    },
+    {
+      "campaign": "ram02",
+      "id": "flat64_s17",
+      "kind": "last",
+      "file": "flat64_s17/last.pt",
+      "original_path": "D:\\Research Engine\\RAM-02\\LoopedTransformers\\experiments\\lean_ram02\\runs\\campaign-01\\flat64_s17\\last.pt",
+      "sha256": "3deb098a36311b267ed8d0dde2b9ef85442a1877672568cf8432ae0687f7c725",
+      "bytes": 2098942
+    },
+    {
+      "campaign": "ram02",
+      "id": "flat64_s29",
+      "kind": "best",
+      "file": "flat64_s29/best.pt",
+      "original_path": "D:\\Research Engine\\RAM-02\\LoopedTransformers\\experiments\\lean_ram02\\runs\\campaign-01\\flat64_s29\\best.pt",
+      "sha256": "c55f5d22349dafe2c7d7d55bf6a2a50a9502469724cadb3524525f7ae9b991a4",
+      "bytes": 2098942
+    },
+    {
+      "campaign": "ram02",
+      "id": "flat64_s29",
+      "kind": "last",
+      "file": "flat64_s29/last.pt",
+      "original_path": "D:\\Research Engine\\RAM-02\\LoopedTransformers\\experiments\\lean_ram02\\runs\\campaign-01\\flat64_s29\\last.pt",
+      "sha256": "38594e697a2d5222e309664c3abe3d2b89abb853028ca7c23446fbbaad340160",
+      "bytes": 2098942
+    },
+    {
+      "campaign": "ram02",
+      "id": "flat64_s43",
+      "kind": "best",
+      "file": "flat64_s43/best.pt",
+      "original_path": "D:\\Research Engine\\RAM-02\\LoopedTransformers\\experiments\\lean_ram02\\runs\\campaign-01\\flat64_s43\\best.pt",
+      "sha256": "4b3619d38082bb2199f3f0fd554244fb15fcef1f2558e1cedb00a22ef521fda4",
+      "bytes": 2098942
+    },
+    {
+      "campaign": "ram02",
+      "id": "flat64_s43",
+      "kind": "last",
+      "file": "flat64_s43/last.pt",
+      "original_path": "D:\\Research Engine\\RAM-02\\LoopedTransformers\\experiments\\lean_ram02\\runs\\campaign-01\\flat64_s43\\last.pt",
+      "sha256": "e094198e7a08d3346bb087fda39ec17ee1d618d845ae86af997260b38eb577fc",
+      "bytes": 2098942
+    },
+    {
+      "campaign": "ram03",
+      "id": "loop32_s17",
+      "kind": "best",
+      "file": "loop32_s17/best.pt",
+      "original_path": "D:\\Research Engine\\RAM-03\\LoopedTransformers\\experiments\\lean_ram03\\runs\\training-01\\loop32_s17\\best.pt",
+      "sha256": "7b6999bfbb64dc5a307d51721d2ac0f0497596ad4d6802f27171deef8d510145",
+      "bytes": null
+    },
+    {
+      "campaign": "ram03",
+      "id": "loop32_s17",
+      "kind": "last",
+      "file": "loop32_s17/last.pt",
+      "original_path": "D:\\Research Engine\\RAM-03\\LoopedTransformers\\experiments\\lean_ram03\\runs\\training-01\\loop32_s17\\last.pt",
+      "sha256": "2c41f7f2cf3dd9bca16daf2b012b37d91f901972ef2df0991a4ba0254b73e49f",
+      "bytes": null
+    },
+    {
+      "campaign": "ram03",
+      "id": "loop32_s29",
+      "kind": "best",
+      "file": "loop32_s29/best.pt",
+      "original_path": "D:\\Research Engine\\RAM-03\\LoopedTransformers\\experiments\\lean_ram03\\runs\\training-01\\loop32_s29\\best.pt",
+      "sha256": "b710ba83f98597cc7b73ca36111a9e5d0fcbd75c03c00d0516d6fd9d615716c5",
+      "bytes": null
+    },
+    {
+      "campaign": "ram03",
+      "id": "loop32_s29",
+      "kind": "last",
+      "file": "loop32_s29/last.pt",
+      "original_path": "D:\\Research Engine\\RAM-03\\LoopedTransformers\\experiments\\lean_ram03\\runs\\training-01\\loop32_s29\\last.pt",
+      "sha256": "0ca1434d21d504a367dfb2ef83608e1f0e9660831d3f974386f413ee0d271a8d",
+      "bytes": null
+    },
+    {
+      "campaign": "ram03",
+      "id": "loop32_s43",
+      "kind": "best",
+      "file": "loop32_s43/best.pt",
+      "original_path": "D:\\Research Engine\\RAM-03\\LoopedTransformers\\experiments\\lean_ram03\\runs\\training-01\\loop32_s43\\best.pt",
+      "sha256": "43f63a20fee0e35d10b1146066ec87d337702e204a40e802ea161907761dcad1",
+      "bytes": null
+    },
+    {
+      "campaign": "ram03",
+      "id": "loop32_s43",
+      "kind": "last",
+      "file": "loop32_s43/last.pt",
+      "original_path": "D:\\Research Engine\\RAM-03\\LoopedTransformers\\experiments\\lean_ram03\\runs\\training-01\\loop32_s43\\last.pt",
+      "sha256": "e713545b2bb173f65c9fa3c05d7c86848bfe98c3e81154ffaa321dbabb9d3954",
+      "bytes": null
+    },
+    {
+      "campaign": "ram03",
+      "id": "loop64_s17",
+      "kind": "best",
+      "file": "loop64_s17/best.pt",
+      "original_path": "D:\\Research Engine\\RAM-03\\LoopedTransformers\\experiments\\lean_ram03\\runs\\training-01\\loop64_s17\\best.pt",
+      "sha256": "9f891759c93a1e24c8269c09498e587884847c30f6182c13d4f3866a2c2d3179",
+      "bytes": null
+    },
+    {
+      "campaign": "ram03",
+      "id": "loop64_s17",
+      "kind": "last",
+      "file": "loop64_s17/last.pt",
+      "original_path": "D:\\Research Engine\\RAM-03\\LoopedTransformers\\experiments\\lean_ram03\\runs\\training-01\\loop64_s17\\last.pt",
+      "sha256": "e222854be5913b697f48fd3c96f4d8de3f704bc0be8eab6d17ba93073439cb1f",
+      "bytes": null
+    },
+    {
+      "campaign": "ram03",
+      "id": "loop64_s29",
+      "kind": "best",
+      "file": "loop64_s29/best.pt",
+      "original_path": "D:\\Research Engine\\RAM-03\\LoopedTransformers\\experiments\\lean_ram03\\runs\\training-01\\loop64_s29\\best.pt",
+      "sha256": "9811717bbe3ab7321732210f3095e487fd8e411068f18bd8bef1b59f269ea905",
+      "bytes": null
+    },
+    {
+      "campaign": "ram03",
+      "id": "loop64_s29",
+      "kind": "last",
+      "file": "loop64_s29/last.pt",
+      "original_path": "D:\\Research Engine\\RAM-03\\LoopedTransformers\\experiments\\lean_ram03\\runs\\training-01\\loop64_s29\\last.pt",
+      "sha256": "7ff5d0f4592c3ea761a0fb405b97d93c0a997ac659bbfdec6a3ae6da073c6b9f",
+      "bytes": null
+    },
+    {
+      "campaign": "ram03",
+      "id": "loop64_s43",
+      "kind": "best",
+      "file": "loop64_s43/best.pt",
+      "original_path": "D:\\Research Engine\\RAM-03\\LoopedTransformers\\experiments\\lean_ram03\\runs\\training-01\\loop64_s43\\best.pt",
+      "sha256": "e3b9e47b98ed77956004c577e5df0a642da6f9e5abffcb8a8bfd49a5b670b951",
+      "bytes": null
+    },
+    {
+      "campaign": "ram03",
+      "id": "loop64_s43",
+      "kind": "last",
+      "file": "loop64_s43/last.pt",
+      "original_path": "D:\\Research Engine\\RAM-03\\LoopedTransformers\\experiments\\lean_ram03\\runs\\training-01\\loop64_s43\\last.pt",
+      "sha256": "6dcbad05ed1c9147259261e5755daefa3328401467d7f7e344697a8ae55a13ba",
+      "bytes": null
+    },
+    {
+      "campaign": "ram03",
+      "id": "flat64_s17",
+      "kind": "best",
+      "file": "flat64_s17/best.pt",
+      "original_path": "D:\\Research Engine\\RAM-03\\LoopedTransformers\\experiments\\lean_ram03\\runs\\training-01\\flat64_s17\\best.pt",
+      "sha256": "22fd6b253224c5555fdd90acdb44cf7835d248f16e2a717183625d0c83afceca",
+      "bytes": null
+    },
+    {
+      "campaign": "ram03",
+      "id": "flat64_s17",
+      "kind": "last",
+      "file": "flat64_s17/last.pt",
+      "original_path": "D:\\Research Engine\\RAM-03\\LoopedTransformers\\experiments\\lean_ram03\\runs\\training-01\\flat64_s17\\last.pt",
+      "sha256": "50a063f9b5f35a7beffca278bf864f37f7596129dedf7123b45bff60b4d830ef",
+      "bytes": null
+    },
+    {
+      "campaign": "ram03",
+      "id": "flat64_s29",
+      "kind": "best",
+      "file": "flat64_s29/best.pt",
+      "original_path": "D:\\Research Engine\\RAM-03\\LoopedTransformers\\experiments\\lean_ram03\\runs\\training-01\\flat64_s29\\best.pt",
+      "sha256": "8cbe365c304bf27dd938f4086cdf18166afd34c9a6fa56bf90075c0cfe086e41",
+      "bytes": null
+    },
+    {
+      "campaign": "ram03",
+      "id": "flat64_s29",
+      "kind": "last",
+      "file": "flat64_s29/last.pt",
+      "original_path": "D:\\Research Engine\\RAM-03\\LoopedTransformers\\experiments\\lean_ram03\\runs\\training-01\\flat64_s29\\last.pt",
+      "sha256": "f79e967a1ac98978c0c4a37c4e57ec2b7b509245d3a62cb4d4b1c23e4a62602a",
+      "bytes": null
+    },
+    {
+      "campaign": "ram03",
+      "id": "flat64_s43",
+      "kind": "best",
+      "file": "flat64_s43/best.pt",
+      "original_path": "D:\\Research Engine\\RAM-03\\LoopedTransformers\\experiments\\lean_ram03\\runs\\training-01\\flat64_s43\\best.pt",
+      "sha256": "88cd7c5a8f80f420762df49c6990a4f63b8cb1a895c3029be259dc388c694db4",
+      "bytes": null
+    },
+    {
+      "campaign": "ram03",
+      "id": "flat64_s43",
+      "kind": "last",
+      "file": "flat64_s43/last.pt",
+      "original_path": "D:\\Research Engine\\RAM-03\\LoopedTransformers\\experiments\\lean_ram03\\runs\\training-01\\flat64_s43\\last.pt",
+      "sha256": "d9ce5ad8b8ada470a5caab0c2b78f55096994f25d4fc9a5b241707a9eec676a0",
+      "bytes": null
+    }
+  ]
+}
