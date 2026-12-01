@@ -1,0 +1,375 @@
+{
+  "campaign": "CSM-19B-automaton-preflight",
+  "scope": "Independent exact fitted-model policy compilation from archived CSM-19 accuracy tables, before CSM-19B native evaluation. All outcome branches of chosen actions verified; no fresh native execution, no neural head result.",
+  "checks": {
+    "archived_teacher_value_parity": true,
+    "all_reachable_actions_checked": true,
+    "all_integer_budgets_respected": true
+  },
+  "results": [
+    {
+      "seed": 601,
+      "blob": "1d6ce5cfa0b62176ab0c7c27ae57596babdbed3e",
+      "results": {
+        "balanced": {
+          "expected_value": 0.7858031088082903,
+          "automaton_value": 0.7858031088082903,
+          "absolute_error": 0,
+          "all_legal_states": 472,
+          "reachable_states": 13,
+          "checked_states": 13,
+          "max_debt_units": 0,
+          "root_action": 0
+        },
+        "hard": {
+          "expected_value": 0.68,
+          "automaton_value": 0.68,
+          "absolute_error": 0,
+          "all_legal_states": 1313,
+          "reachable_states": 6,
+          "checked_states": 6,
+          "max_debt_units": 0,
+          "root_action": 3
+        },
+        "two6": {
+          "expected_value": 0.7126104992286063,
+          "automaton_value": 0.7126104992286063,
+          "absolute_error": 0,
+          "all_legal_states": 401,
+          "reachable_states": 21,
+          "checked_states": 21,
+          "max_debt_units": 18,
+          "root_action": 1
+        },
+        "three6": {
+          "expected_value": 0.68,
+          "automaton_value": 0.68,
+          "absolute_error": 0,
+          "all_legal_states": 401,
+          "reachable_states": 6,
+          "checked_states": 6,
+          "max_debt_units": 0,
+          "root_action": 3
+        },
+        "two12": {
+          "expected_value": 0.7478887518200947,
+          "automaton_value": 0.7478887518200948,
+          "absolute_error": 1.4802973661668753e-16,
+          "all_legal_states": 10752,
+          "reachable_states": 78,
+          "checked_states": 78,
+          "max_debt_units": 18,
+          "root_action": 1
+        },
+        "two8": {
+          "expected_value": 0.7302254325118314,
+          "automaton_value": 0.7302254325118314,
+          "absolute_error": 0,
+          "all_legal_states": 1456,
+          "reachable_states": 36,
+          "checked_states": 36,
+          "max_debt_units": 18,
+          "root_action": 1
+        },
+        "two10": {
+          "expected_value": 0.7408231274799698,
+          "automaton_value": 0.7408231274799699,
+          "absolute_error": 8.881784197001253e-17,
+          "all_legal_states": 4319,
+          "reachable_states": 55,
+          "checked_states": 55,
+          "max_debt_units": 18,
+          "root_action": 1
+        }
+      },
+      "nodes": 48,
+      "roots": {
+        "balanced": 6,
+        "hard": 10,
+        "two6": 16,
+        "three6": 10,
+        "two12": 40,
+        "two8": 30,
+        "two10": 47
+      },
+      "serialized_bytes": 547,
+      "all_legal_states": 19114,
+      "reachable_states": 215,
+      "reduction": 398.2083333333333,
+      "reachable_reduction": 4.479166666666667
+    },
+    {
+      "seed": 607,
+      "blob": "1e7303622ae459c6c4c11f1ddf5be855e471e08e",
+      "results": {
+        "balanced": {
+          "expected_value": 0.7858031088082903,
+          "automaton_value": 0.7858031088082903,
+          "absolute_error": 0,
+          "all_legal_states": 472,
+          "reachable_states": 13,
+          "checked_states": 13,
+          "max_debt_units": 0,
+          "root_action": 0
+        },
+        "hard": {
+          "expected_value": 0.68,
+          "automaton_value": 0.68,
+          "absolute_error": 0,
+          "all_legal_states": 1313,
+          "reachable_states": 6,
+          "checked_states": 6,
+          "max_debt_units": 0,
+          "root_action": 3
+        },
+        "two6": {
+          "expected_value": 0.7126104992286063,
+          "automaton_value": 0.7126104992286063,
+          "absolute_error": 0,
+          "all_legal_states": 401,
+          "reachable_states": 21,
+          "checked_states": 21,
+          "max_debt_units": 18,
+          "root_action": 1
+        },
+        "three6": {
+          "expected_value": 0.68,
+          "automaton_value": 0.68,
+          "absolute_error": 0,
+          "all_legal_states": 401,
+          "reachable_states": 6,
+          "checked_states": 6,
+          "max_debt_units": 0,
+          "root_action": 3
+        },
+        "two12": {
+          "expected_value": 0.7478887518200947,
+          "automaton_value": 0.7478887518200948,
+          "absolute_error": 1.4802973661668753e-16,
+          "all_legal_states": 10752,
+          "reachable_states": 78,
+          "checked_states": 78,
+          "max_debt_units": 18,
+          "root_action": 1
+        },
+        "two8": {
+          "expected_value": 0.7302254325118314,
+          "automaton_value": 0.7302254325118314,
+          "absolute_error": 0,
+          "all_legal_states": 1456,
+          "reachable_states": 36,
+          "checked_states": 36,
+          "max_debt_units": 18,
+          "root_action": 1
+        },
+        "two10": {
+          "expected_value": 0.7408231274799698,
+          "automaton_value": 0.7408231274799699,
+          "absolute_error": 8.881784197001253e-17,
+          "all_legal_states": 4319,
+          "reachable_states": 55,
+          "checked_states": 55,
+          "max_debt_units": 18,
+          "root_action": 1
+        }
+      },
+      "nodes": 48,
+      "roots": {
+        "balanced": 6,
+        "hard": 10,
+        "two6": 16,
+        "three6": 10,
+        "two12": 40,
+        "two8": 30,
+        "two10": 47
+      },
+      "serialized_bytes": 547,
+      "all_legal_states": 19114,
+      "reachable_states": 215,
+      "reduction": 398.2083333333333,
+      "reachable_reduction": 4.479166666666667
+    },
+    {
+      "seed": 613,
+      "blob": "33c4c8db720ead7b0a48a6bd47db39e8b90cebe5",
+      "results": {
+        "balanced": {
+          "expected_value": 0.7858031088082903,
+          "automaton_value": 0.7858031088082903,
+          "absolute_error": 0,
+          "all_legal_states": 472,
+          "reachable_states": 13,
+          "checked_states": 13,
+          "max_debt_units": 0,
+          "root_action": 0
+        },
+        "hard": {
+          "expected_value": 0.68,
+          "automaton_value": 0.68,
+          "absolute_error": 0,
+          "all_legal_states": 1313,
+          "reachable_states": 6,
+          "checked_states": 6,
+          "max_debt_units": 0,
+          "root_action": 3
+        },
+        "two6": {
+          "expected_value": 0.7125562173792112,
+          "automaton_value": 0.7125562173792112,
+          "absolute_error": 0,
+          "all_legal_states": 401,
+          "reachable_states": 21,
+          "checked_states": 21,
+          "max_debt_units": 18,
+          "root_action": 1
+        },
+        "three6": {
+          "expected_value": 0.68,
+          "automaton_value": 0.68,
+          "absolute_error": 0,
+          "all_legal_states": 401,
+          "reachable_states": 6,
+          "checked_states": 6,
+          "max_debt_units": 0,
+          "root_action": 3
+        },
+        "two12": {
+          "expected_value": 0.7478627866275875,
+          "automaton_value": 0.7478627866275875,
+          "absolute_error": 0,
+          "all_legal_states": 10752,
+          "reachable_states": 78,
+          "checked_states": 78,
+          "max_debt_units": 18,
+          "root_action": 1
+        },
+        "two8": {
+          "expected_value": 0.730186473602114,
+          "automaton_value": 0.730186473602114,
+          "absolute_error": 0,
+          "all_legal_states": 1456,
+          "reachable_states": 36,
+          "checked_states": 36,
+          "max_debt_units": 18,
+          "root_action": 1
+        },
+        "two10": {
+          "expected_value": 0.740791962167483,
+          "automaton_value": 0.740791962167483,
+          "absolute_error": 0,
+          "all_legal_states": 4319,
+          "reachable_states": 55,
+          "checked_states": 55,
+          "max_debt_units": 18,
+          "root_action": 1
+        }
+      },
+      "nodes": 48,
+      "roots": {
+        "balanced": 6,
+        "hard": 10,
+        "two6": 16,
+        "three6": 10,
+        "two12": 40,
+        "two8": 30,
+        "two10": 47
+      },
+      "serialized_bytes": 547,
+      "all_legal_states": 19114,
+      "reachable_states": 215,
+      "reduction": 398.2083333333333,
+      "reachable_reduction": 4.479166666666667
+    },
+    {
+      "seed": 617,
+      "blob": "37884c24123cad3a6fcc7dbfb4b9ef0897110f9d",
+      "results": {
+        "balanced": {
+          "expected_value": 0.7858031088082903,
+          "automaton_value": 0.7858031088082903,
+          "absolute_error": 0,
+          "all_legal_states": 472,
+          "reachable_states": 13,
+          "checked_states": 13,
+          "max_debt_units": 0,
+          "root_action": 0
+        },
+        "hard": {
+          "expected_value": 0.68,
+          "automaton_value": 0.68,
+          "absolute_error": 0,
+          "all_legal_states": 1313,
+          "reachable_states": 6,
+          "checked_states": 6,
+          "max_debt_units": 0,
+          "root_action": 3
+        },
+        "two6": {
+          "expected_value": 0.7130259275074909,
+          "automaton_value": 0.7130259275074909,
+          "absolute_error": 0,
+          "all_legal_states": 401,
+          "reachable_states": 21,
+          "checked_states": 21,
+          "max_debt_units": 18,
+          "root_action": 1
+        },
+        "three6": {
+          "expected_value": 0.68,
+          "automaton_value": 0.68,
+          "absolute_error": 0,
+          "all_legal_states": 401,
+          "reachable_states": 6,
+          "checked_states": 6,
+          "max_debt_units": 0,
+          "root_action": 3
+        },
+        "two12": {
+          "expected_value": 0.7480788270437769,
+          "automaton_value": 0.7480788270437769,
+          "absolute_error": 0,
+          "all_legal_states": 10752,
+          "reachable_states": 78,
+          "checked_states": 78,
+          "max_debt_units": 18,
+          "root_action": 1
+        },
+        "two8": {
+          "expected_value": 0.7305113021985694,
+          "automaton_value": 0.7305113021985694,
+          "absolute_error": 0,
+          "all_legal_states": 1456,
+          "reachable_states": 36,
+          "checked_states": 36,
+          "max_debt_units": 18,
+          "root_action": 1
+        },
+        "two10": {
+          "expected_value": 0.7410516432583398,
+          "automaton_value": 0.7410516432583398,
+          "absolute_error": 0,
+          "all_legal_states": 4319,
+          "reachable_states": 55,
+          "checked_states": 55,
+          "max_debt_units": 18,
+          "root_action": 1
+        }
+      },
+      "nodes": 52,
+      "roots": {
+        "balanced": 6,
+        "hard": 10,
+        "two6": 16,
+        "three6": 10,
+        "two12": 39,
+        "two8": 44,
+        "two10": 51
+      },
+      "serialized_bytes": 585,
+      "all_legal_states": 19114,
+      "reachable_states": 215,
+      "reduction": 367.5769230769231,
+      "reachable_reduction": 4.134615384615385
+    }
+  ]
+}
