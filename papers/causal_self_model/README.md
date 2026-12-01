@@ -30,3 +30,6 @@ The manuscript and evidence are maintained together in SelfModels PR #15. This i
 - [CSM-14 certified adaptive search](../../research/causal_self_model/csm14_report.json)
 - [CSM-14B fitted law-belief planning](../../research/causal_self_model/csm14b_report.json)
 - [CSM-14/14B arithmetic audit](../../research/causal_self_model/csm14_audit.json)
+- [CSM-15 active diagnostic planning and teacher distillation](../../research/causal_self_model/csm15_report.json)
+- [CSM-15B verified episode calibration](../../research/causal_self_model/csm15b_report.json)
+- [Independent CSM-15 Bellman and receipt audit](../../research/causal_self_model/csm15_audit.json)
