@@ -129,9 +129,40 @@ function options(argv){
   requireCheck(out["--routing-root"]||out["--ram02-root"]||out["--ram03-root"],"external_root_required");
   return out;
 }
+
+async function ioSelfTest(){
+  const os=require("node:os"),tmp=fs.mkdtempSync(path.join(os.tmpdir(),"rsi-meta08-"));
+  try{
+    const file=path.join(tmp,"route.jsonl");
+    const data=[
+      JSON.stringify({state_prompt:"\u0085\u2000"}),
+      JSON.stringify({state_prompt:123}),
+      ...Array.from({length:80},(_,i)=>JSON.stringify({state_prompt:"\u03bb-"+i})),
+      "not-json-after-prefix"
+    ].join("\r\n")+"\r\n";
+    fs.writeFileSync(file,data);
+    const s=await readRoutingSource(file),f=await hashFile(file);
+    requireCheck(!s.invalid&&s.prompts.length===80&&s.prompts[0]==="\u03bb-0"&&s.prompts[79]==="\u03bb-79","source_stream_prefix");
+    requireCheck(s.digest===sha(data)&&f.digest===s.digest&&f.bytes===Buffer.byteLength(data),"stream_digest");
+    fs.writeFileSync(file,"invalid-before-prefix\n");
+    requireCheck((await readRoutingSource(file)).invalid,"invalid_source_negative");
+    let missing=false;
+    try{await readRoutingSource(path.join(tmp,"absent.jsonl"));}catch(e){missing=fileError(e)==="missing";}
+    requireCheck(missing,"missing_source_negative");
+    const binary=Buffer.from([0,255,1,128,42]);
+    fs.writeFileSync(file,binary);
+    const b=await hashFile(file);
+    requireCheck(checkpointStatus({sha256:sha(binary),bytes:binary.length},b.digest,b.bytes)==="verified","checkpoint_stream");
+    fs.writeFileSync(file,Buffer.from([1,255,1,128,42]));
+    const altered=await hashFile(file);
+    requireCheck(checkpointStatus({sha256:sha(binary),bytes:binary.length},altered.digest,altered.bytes)==="hash_mismatch","checkpoint_stream_mutation");
+    return {io_tests:6,checks:"passed"};
+  }finally{fs.rmSync(tmp,{recursive:true,force:true});}
+}
+
 async function main(){
   if(process.argv.length===3&&process.argv[2]==="--self-test"){
-    console.log(JSON.stringify(selfTest(sha,utf8),null,2));return;
+    console.log(JSON.stringify({...selfTest(sha,utf8),...await ioSelfTest()},null,2));return;
   }
   const opt=options(process.argv.slice(2)),root=opt["--looped"];
   const manifest=JSON.parse(pinnedRead(root,lock.manifest));
