@@ -35,3 +35,5 @@ The manuscript and evidence are maintained together in SelfModels PR #15. This i
 - [Independent CSM-15 Bellman and receipt audit](../../research/causal_self_model/csm15_audit.json)
 - [CSM-16 native active acquisition protocol](../../research/causal_self_model/CSM16_PROTOCOL.md)
 - [CSM-16 executed CPU results and audit](../../research/causal_self_model/csm16_aggregate.json)
+- [CSM-16B posterior and selective execution audit](../../research/causal_self_model/csm16b_aggregate.json)
+- [CSM-16C exact feedback-planning audit](../../research/causal_self_model/csm16c_planning_report.json)
