@@ -1,0 +1,171 @@
+{
+  "schema": "kc-gym-v1",
+  "total": 216,
+  "correct": 200,
+  "accuracy": 0.9259259259259259,
+  "missing": 0,
+  "cells": {
+    "cone": {
+      "correct": 8,
+      "total": 24
+    },
+    "cone/difficulty-0": {
+      "correct": 0,
+      "total": 8
+    },
+    "cone/difficulty-1": {
+      "correct": 2,
+      "total": 8
+    },
+    "cone/difficulty-2": {
+      "correct": 6,
+      "total": 8
+    },
+    "equivalence": {
+      "correct": 24,
+      "total": 24
+    },
+    "equivalence/difficulty-0": {
+      "correct": 8,
+      "total": 8
+    },
+    "equivalence/difficulty-1": {
+      "correct": 8,
+      "total": 8
+    },
+    "equivalence/difficulty-2": {
+      "correct": 8,
+      "total": 8
+    },
+    "synthesis": {
+      "correct": 24,
+      "total": 24
+    },
+    "synthesis/difficulty-0": {
+      "correct": 8,
+      "total": 8
+    },
+    "synthesis/difficulty-1": {
+      "correct": 8,
+      "total": 8
+    },
+    "synthesis/difficulty-2": {
+      "correct": 8,
+      "total": 8
+    },
+    "rank": {
+      "correct": 24,
+      "total": 24
+    },
+    "rank/difficulty-0": {
+      "correct": 8,
+      "total": 8
+    },
+    "rank/difficulty-1": {
+      "correct": 8,
+      "total": 8
+    },
+    "rank/difficulty-2": {
+      "correct": 8,
+      "total": 8
+    },
+    "orbit": {
+      "correct": 24,
+      "total": 24
+    },
+    "orbit/difficulty-0": {
+      "correct": 8,
+      "total": 8
+    },
+    "orbit/difficulty-1": {
+      "correct": 8,
+      "total": 8
+    },
+    "orbit/difficulty-2": {
+      "correct": 8,
+      "total": 8
+    },
+    "invariant": {
+      "correct": 24,
+      "total": 24
+    },
+    "invariant/difficulty-0": {
+      "correct": 8,
+      "total": 8
+    },
+    "invariant/difficulty-1": {
+      "correct": 8,
+      "total": 8
+    },
+    "invariant/difficulty-2": {
+      "correct": 8,
+      "total": 8
+    },
+    "entry": {
+      "correct": 24,
+      "total": 24
+    },
+    "entry/difficulty-0": {
+      "correct": 8,
+      "total": 8
+    },
+    "entry/difficulty-1": {
+      "correct": 8,
+      "total": 8
+    },
+    "entry/difficulty-2": {
+      "correct": 8,
+      "total": 8
+    },
+    "halt": {
+      "correct": 24,
+      "total": 24
+    },
+    "halt/difficulty-0": {
+      "correct": 8,
+      "total": 8
+    },
+    "halt/difficulty-1": {
+      "correct": 8,
+      "total": 8
+    },
+    "halt/difficulty-2": {
+      "correct": 8,
+      "total": 8
+    },
+    "gate": {
+      "correct": 24,
+      "total": 24
+    },
+    "gate/difficulty-0": {
+      "correct": 8,
+      "total": 8
+    },
+    "gate/difficulty-1": {
+      "correct": 8,
+      "total": 8
+    },
+    "gate/difficulty-2": {
+      "correct": 8,
+      "total": 8
+    }
+  },
+  "failures": [
+    "kc-gym-v1-dev-cone-0-000",
+    "kc-gym-v1-dev-cone-0-001",
+    "kc-gym-v1-dev-cone-0-002",
+    "kc-gym-v1-dev-cone-0-003",
+    "kc-gym-v1-dev-cone-0-004",
+    "kc-gym-v1-dev-cone-0-005",
+    "kc-gym-v1-dev-cone-0-006",
+    "kc-gym-v1-dev-cone-0-007",
+    "kc-gym-v1-dev-cone-1-001",
+    "kc-gym-v1-dev-cone-1-002",
+    "kc-gym-v1-dev-cone-1-004",
+    "kc-gym-v1-dev-cone-1-005",
+    "kc-gym-v1-dev-cone-1-006",
+    "kc-gym-v1-dev-cone-1-007",
+    "kc-gym-v1-dev-cone-2-004",
+    "kc-gym-v1-dev-cone-2-007"
+  ]
+}

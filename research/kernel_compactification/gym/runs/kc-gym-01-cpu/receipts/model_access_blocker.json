@@ -1,0 +1,114 @@
+{
+  "schema": "kc-gym-01-model-access-blocker-v1",
+  "timestamp_utc": "2026-12-01T07:01:07.221Z",
+  "policy_constraints": {
+    "cpu_only": true,
+    "preserve_gpu_queues": true,
+    "no_new_model_downloads": true,
+    "no_external_teacher_apis": true,
+    "no_cross_thread_model_routing": true
+  },
+  "local_endpoint_probes": [
+    {
+      "base_url": "http://127.0.0.1:13305/api/v1",
+      "reachable": true,
+      "models": [],
+      "health": {
+        "all_models_loaded": [],
+        "max_models": {
+          "classification": 1,
+          "embedding": 1,
+          "image": 1,
+          "llm": 1,
+          "reranking": 1,
+          "transcription": 1,
+          "tts": 1
+        },
+        "model_loaded": null,
+        "pinned_helper_models": {
+          "classification": 0,
+          "embedding": 0,
+          "image": 0,
+          "llm": 0,
+          "reranking": 0,
+          "transcription": 0,
+          "tts": 0
+        },
+        "pinned_models": {
+          "classification": 0,
+          "embedding": 0,
+          "image": 0,
+          "llm": 0,
+          "reranking": 0,
+          "transcription": 0,
+          "tts": 0
+        },
+        "status": "ok",
+        "telemetry": {
+          "enabled": false
+        },
+        "update_check_done": true,
+        "version": "2026.42.1",
+        "websocket_port": 9000
+      },
+      "error": null
+    },
+    {
+      "base_url": "http://127.0.0.1:11434/v1",
+      "reachable": false,
+      "models": [],
+      "health": null,
+      "error": "fetch failed"
+    },
+    {
+      "base_url": "http://127.0.0.1:8080/v1",
+      "reachable": false,
+      "models": [],
+      "health": null,
+      "error": "fetch failed"
+    },
+    {
+      "base_url": "http://127.0.0.1:8000/v1",
+      "reachable": false,
+      "models": [],
+      "health": null,
+      "error": "fetch failed"
+    },
+    {
+      "base_url": "http://127.0.0.1:1234/v1",
+      "reachable": false,
+      "models": [],
+      "health": null,
+      "error": "fetch failed"
+    }
+  ],
+  "hf_cache_audit": [
+    {
+      "repo": "Qwen/Qwen3-4B",
+      "status": "incomplete_shards",
+      "detail": "Missing model-00001-of-00003.safetensors (only shards 2 and 3 present)"
+    },
+    {
+      "repo": "HuggingFaceTB/SmolLM2-135M",
+      "status": "tokenizer_only",
+      "detail": "Only tokenizer.json cached; zero weight files"
+    },
+    {
+      "repo": "sapientinc/HRM-Text-1B",
+      "status": "incomplete_download",
+      "detail": "Incomplete blob only; zero usable weight files"
+    },
+    {
+      "repo": "AlephFunk/aleph-direct-a-100m-v1",
+      "status": "metadata_only",
+      "detail": "Zero weight files cached"
+    },
+    {
+      "repo": "AlephFunk/aleph-direct-a-10m-v2",
+      "status": "metadata_only",
+      "detail": "Zero weight files cached"
+    }
+  ],
+  "pretrained_llm_arms_a_b_c_status": "BLOCKED_NO_LOCAL_MODEL",
+  "available_models": []
+}

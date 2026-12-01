@@ -1,0 +1,392 @@
+{
+  "schema": "kc-gym-01-stage-c-d-results-v1",
+  "train_wall_seconds_cpu": 69.73,
+  "torch_version": "2.15.0+cpu",
+  "cuda_available": false,
+  "dev_ablations": {
+    "recurrent_gnn_depth_ablation": {
+      "T=1": {
+        "invariant_dev_exact_acc": 0.0833,
+        "invariant_dev_correct": 2,
+        "entry_dev_exact_acc": 0.8333,
+        "entry_dev_correct": 20
+      },
+      "T=4": {
+        "invariant_dev_exact_acc": 0.875,
+        "invariant_dev_correct": 21,
+        "entry_dev_exact_acc": 1.0,
+        "entry_dev_correct": 24
+      },
+      "T=8": {
+        "invariant_dev_exact_acc": 1.0,
+        "invariant_dev_correct": 24,
+        "entry_dev_exact_acc": 1.0,
+        "entry_dev_correct": 24
+      },
+      "T=12": {
+        "invariant_dev_exact_acc": 1.0,
+        "invariant_dev_correct": 24,
+        "entry_dev_exact_acc": 0.9583,
+        "entry_dev_correct": 23
+      }
+    },
+    "dependency_cone_supervision_ablation": {
+      "direct": {
+        "dev_exact_correct": 0,
+        "dev_exact_acc": 0.0,
+        "dev_terminal_bit_acc": 0.9277
+      },
+      "cone_aux": {
+        "dev_exact_correct": 0,
+        "dev_exact_acc": 0.0,
+        "dev_terminal_bit_acc": 0.9277
+      }
+    },
+    "abstention_threshold_ablation": {
+      "thresh=0.50": {
+        "halt_dev_exact_acc": 0.7917,
+        "halt_dev_false_certifications": 1
+      },
+      "thresh=0.65": {
+        "halt_dev_exact_acc": 0.7917,
+        "halt_dev_false_certifications": 1
+      },
+      "thresh=0.80": {
+        "halt_dev_exact_acc": 0.7917,
+        "halt_dev_false_certifications": 1
+      }
+    }
+  },
+  "locked_config": {
+    "schema": "kc-gym-01-locked-config-v1",
+    "seed": 20261201,
+    "train_split_only": "kc-train.jsonl (1080 examples)",
+    "tuned_on": "kc-dev.jsonl (216 examples)",
+    "locked_before_test_and_challenge": true,
+    "selected_gnn_invariant_depth_T": 8,
+    "selected_gnn_entry_depth_T": 4,
+    "selected_abstention_threshold": 0.5,
+    "cone_model": "cone_aux (dependency-cone auxiliary supervision)",
+    "equivalence_model": "quotient (depth-1 behavioral quotient encoder + bounded depth<=2 witness)",
+    "synthesis_model": "neural_op_policy + top-5 beam (max 96 evals)",
+    "rank_model": "neural_probe_scorer + color-aligned pool",
+    "orbit_model": "rollout-24 neural period/preperiod predictor",
+    "gate_model": "per-direction structured interval sub-network",
+    "repair_protocol": "Arm N-C: 1-step verifier-rejected counterexample-guided repair (boolean pass/fail gate only)"
+  },
+  "splits": {
+    "dev-pilot-72": {
+      "neural-direct": {
+        "total": 72,
+        "correct": 28,
+        "exact_accuracy": 0.388889,
+        "parse_failures": 0,
+        "false_certifications": 19,
+        "correct_abstentions": "14/15",
+        "witness_valid": "6/24",
+        "repair_gains": null,
+        "wall_ms": 37.3,
+        "per_family_correct": {
+          "cone": "0/8",
+          "equivalence": "4/8",
+          "synthesis": "0/8",
+          "rank": "5/8",
+          "orbit": "2/8",
+          "invariant": "1/8",
+          "entry": "8/8",
+          "halt": "8/8",
+          "gate": "0/8"
+        }
+      },
+      "neural-cert": {
+        "total": 72,
+        "correct": 46,
+        "exact_accuracy": 0.638889,
+        "parse_failures": 0,
+        "false_certifications": 6,
+        "correct_abstentions": "13/15",
+        "witness_valid": "19/24",
+        "repair_gains": null,
+        "wall_ms": 76.79,
+        "per_family_correct": {
+          "cone": "0/8",
+          "equivalence": "8/8",
+          "synthesis": "3/8",
+          "rank": "8/8",
+          "orbit": "4/8",
+          "invariant": "8/8",
+          "entry": "8/8",
+          "halt": "7/8",
+          "gate": "0/8"
+        }
+      },
+      "neural-repair": {
+        "total": 72,
+        "correct": 67,
+        "exact_accuracy": 0.930556,
+        "parse_failures": 0,
+        "false_certifications": 0,
+        "correct_abstentions": "15/15",
+        "witness_valid": "24/24",
+        "repair_gains": {
+          "baseline_correct": 46,
+          "baseline_accuracy": 0.638889,
+          "repaired_correct": 67,
+          "repaired_accuracy": 0.930556,
+          "fixed_count": 21,
+          "regressed_count": 0,
+          "net_gain_tasks": 21,
+          "net_gain_accuracy": 0.291667
+        },
+        "wall_ms": 229.56,
+        "per_family_correct": {
+          "cone": "3/8",
+          "equivalence": "8/8",
+          "synthesis": "8/8",
+          "rank": "8/8",
+          "orbit": "8/8",
+          "invariant": "8/8",
+          "entry": "8/8",
+          "halt": "8/8",
+          "gate": "8/8"
+        }
+      },
+      "repair_attempted_on_failed_cert": 26
+    },
+    "dev-216": {
+      "neural-direct": {
+        "total": 216,
+        "correct": 72,
+        "exact_accuracy": 0.333333,
+        "parse_failures": 0,
+        "false_certifications": 54,
+        "correct_abstentions": "33/46",
+        "witness_valid": "16/71",
+        "repair_gains": null,
+        "wall_ms": 90.86,
+        "per_family_correct": {
+          "cone": "0/24",
+          "equivalence": "15/24",
+          "synthesis": "2/24",
+          "rank": "11/24",
+          "orbit": "6/24",
+          "invariant": "2/24",
+          "entry": "21/24",
+          "halt": "15/24",
+          "gate": "0/24"
+        }
+      },
+      "neural-cert": {
+        "total": 216,
+        "correct": 137,
+        "exact_accuracy": 0.634259,
+        "parse_failures": 0,
+        "false_certifications": 20,
+        "correct_abstentions": "38/46",
+        "witness_valid": "61/71",
+        "repair_gains": null,
+        "wall_ms": 113.4,
+        "per_family_correct": {
+          "cone": "0/24",
+          "equivalence": "24/24",
+          "synthesis": "14/24",
+          "rank": "24/24",
+          "orbit": "8/24",
+          "invariant": "24/24",
+          "entry": "24/24",
+          "halt": "19/24",
+          "gate": "0/24"
+        }
+      },
+      "neural-repair": {
+        "total": 216,
+        "correct": 200,
+        "exact_accuracy": 0.925926,
+        "parse_failures": 0,
+        "false_certifications": 0,
+        "correct_abstentions": "46/46",
+        "witness_valid": "71/71",
+        "repair_gains": {
+          "baseline_correct": 137,
+          "baseline_accuracy": 0.634259,
+          "repaired_correct": 200,
+          "repaired_accuracy": 0.925926,
+          "fixed_count": 63,
+          "regressed_count": 0,
+          "net_gain_tasks": 63,
+          "net_gain_accuracy": 0.291667
+        },
+        "wall_ms": 437.34,
+        "per_family_correct": {
+          "cone": "8/24",
+          "equivalence": "24/24",
+          "synthesis": "24/24",
+          "rank": "24/24",
+          "orbit": "24/24",
+          "invariant": "24/24",
+          "entry": "24/24",
+          "halt": "24/24",
+          "gate": "24/24"
+        }
+      },
+      "repair_attempted_on_failed_cert": 79
+    },
+    "test-432": {
+      "neural-direct": {
+        "total": 432,
+        "correct": 130,
+        "exact_accuracy": 0.300926,
+        "parse_failures": 0,
+        "false_certifications": 105,
+        "correct_abstentions": "45/81",
+        "witness_valid": "35/138",
+        "repair_gains": null,
+        "wall_ms": 158.14,
+        "per_family_correct": {
+          "cone": "2/48",
+          "equivalence": "33/48",
+          "synthesis": "8/48",
+          "rank": "22/48",
+          "orbit": "3/48",
+          "invariant": "2/48",
+          "entry": "37/48",
+          "halt": "23/48",
+          "gate": "0/48"
+        }
+      },
+      "neural-cert": {
+        "total": 432,
+        "correct": 266,
+        "exact_accuracy": 0.615741,
+        "parse_failures": 0,
+        "false_certifications": 46,
+        "correct_abstentions": "58/81",
+        "witness_valid": "121/138",
+        "repair_gains": null,
+        "wall_ms": 367.93,
+        "per_family_correct": {
+          "cone": "0/48",
+          "equivalence": "48/48",
+          "synthesis": "32/48",
+          "rank": "48/48",
+          "orbit": "15/48",
+          "invariant": "47/48",
+          "entry": "48/48",
+          "halt": "28/48",
+          "gate": "0/48"
+        }
+      },
+      "neural-repair": {
+        "total": 432,
+        "correct": 399,
+        "exact_accuracy": 0.923611,
+        "parse_failures": 0,
+        "false_certifications": 0,
+        "correct_abstentions": "81/81",
+        "witness_valid": "134/138",
+        "repair_gains": {
+          "baseline_correct": 266,
+          "baseline_accuracy": 0.615741,
+          "repaired_correct": 399,
+          "repaired_accuracy": 0.923611,
+          "fixed_count": 133,
+          "regressed_count": 0,
+          "net_gain_tasks": 133,
+          "net_gain_accuracy": 0.30787
+        },
+        "wall_ms": 645.09,
+        "per_family_correct": {
+          "cone": "19/48",
+          "equivalence": "48/48",
+          "synthesis": "45/48",
+          "rank": "48/48",
+          "orbit": "48/48",
+          "invariant": "47/48",
+          "entry": "48/48",
+          "halt": "48/48",
+          "gate": "48/48"
+        }
+      },
+      "repair_attempted_on_failed_cert": 166
+    },
+    "challenge-216": {
+      "neural-direct": {
+        "total": 216,
+        "correct": 58,
+        "exact_accuracy": 0.268519,
+        "parse_failures": 0,
+        "false_certifications": 55,
+        "correct_abstentions": "28/39",
+        "witness_valid": "6/72",
+        "repair_gains": null,
+        "wall_ms": 99.28,
+        "per_family_correct": {
+          "cone": "0/24",
+          "equivalence": "16/24",
+          "synthesis": "2/24",
+          "rank": "3/24",
+          "orbit": "1/24",
+          "invariant": "1/24",
+          "entry": "23/24",
+          "halt": "12/24",
+          "gate": "0/24"
+        }
+      },
+      "neural-cert": {
+        "total": 216,
+        "correct": 126,
+        "exact_accuracy": 0.583333,
+        "parse_failures": 0,
+        "false_certifications": 24,
+        "correct_abstentions": "31/39",
+        "witness_valid": "58/72",
+        "repair_gains": null,
+        "wall_ms": 179.72,
+        "per_family_correct": {
+          "cone": "0/24",
+          "equivalence": "24/24",
+          "synthesis": "13/24",
+          "rank": "24/24",
+          "orbit": "4/24",
+          "invariant": "20/24",
+          "entry": "24/24",
+          "halt": "17/24",
+          "gate": "0/24"
+        }
+      },
+      "neural-repair": {
+        "total": 216,
+        "correct": 201,
+        "exact_accuracy": 0.930556,
+        "parse_failures": 0,
+        "false_certifications": 0,
+        "correct_abstentions": "39/39",
+        "witness_valid": "71/72",
+        "repair_gains": {
+          "baseline_correct": 126,
+          "baseline_accuracy": 0.583333,
+          "repaired_correct": 201,
+          "repaired_accuracy": 0.930556,
+          "fixed_count": 75,
+          "regressed_count": 0,
+          "net_gain_tasks": 75,
+          "net_gain_accuracy": 0.347222
+        },
+        "wall_ms": 498.78,
+        "per_family_correct": {
+          "cone": "10/24",
+          "equivalence": "24/24",
+          "synthesis": "23/24",
+          "rank": "24/24",
+          "orbit": "24/24",
+          "invariant": "24/24",
+          "entry": "24/24",
+          "halt": "24/24",
+          "gate": "24/24"
+        }
+      },
+      "repair_attempted_on_failed_cert": 90
+    }
+  },
+  "total_wall_seconds_cpu": 77.37
+}

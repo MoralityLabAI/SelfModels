@@ -1,0 +1,265 @@
+{
+  "schema": "kc-gym-01-extended-metrics-v1",
+  "total": 216,
+  "correct": 126,
+  "exact_accuracy": 0.583333,
+  "missing": 0,
+  "parse_failures": 0,
+  "parse_failure_rate": 0,
+  "invalid_count": 90,
+  "positive_certification_attempts": 62,
+  "false_certifications": 24,
+  "false_certification_rate": 0.387097,
+  "abstention_truth_total": 39,
+  "correct_abstentions": 31,
+  "abstention_recall": 0.794872,
+  "predicted_abstentions_total": 50,
+  "witness_required_total": 72,
+  "witness_valid_total": 58,
+  "witness_validity_rate": 0.805556,
+  "repair_gains": null,
+  "compute": {
+    "inference_tokens": 0,
+    "wall_ms": 178.75,
+    "cpu_ms": 178.75
+  },
+  "per_family": {
+    "cone": {
+      "total": 24,
+      "correct": 0,
+      "parse_failures": 0,
+      "false_certifications": 0,
+      "abstention_truth": 0,
+      "correct_abstentions": 0,
+      "witness_required": 0,
+      "witness_valid": 0
+    },
+    "equivalence": {
+      "total": 24,
+      "correct": 24,
+      "parse_failures": 0,
+      "false_certifications": 0,
+      "abstention_truth": 0,
+      "correct_abstentions": 0,
+      "witness_required": 9,
+      "witness_valid": 9
+    },
+    "synthesis": {
+      "total": 24,
+      "correct": 13,
+      "parse_failures": 0,
+      "false_certifications": 1,
+      "abstention_truth": 3,
+      "correct_abstentions": 3,
+      "witness_required": 21,
+      "witness_valid": 10
+    },
+    "rank": {
+      "total": 24,
+      "correct": 24,
+      "parse_failures": 0,
+      "false_certifications": 0,
+      "abstention_truth": 0,
+      "correct_abstentions": 0,
+      "witness_required": 24,
+      "witness_valid": 24
+    },
+    "orbit": {
+      "total": 24,
+      "correct": 4,
+      "parse_failures": 0,
+      "false_certifications": 0,
+      "abstention_truth": 0,
+      "correct_abstentions": 0,
+      "witness_required": 0,
+      "witness_valid": 0
+    },
+    "invariant": {
+      "total": 24,
+      "correct": 20,
+      "parse_failures": 0,
+      "false_certifications": 1,
+      "abstention_truth": 0,
+      "correct_abstentions": 0,
+      "witness_required": 18,
+      "witness_valid": 15
+    },
+    "entry": {
+      "total": 24,
+      "correct": 24,
+      "parse_failures": 0,
+      "false_certifications": 0,
+      "abstention_truth": 15,
+      "correct_abstentions": 15,
+      "witness_required": 0,
+      "witness_valid": 0
+    },
+    "halt": {
+      "total": 24,
+      "correct": 17,
+      "parse_failures": 0,
+      "false_certifications": 1,
+      "abstention_truth": 19,
+      "correct_abstentions": 13,
+      "witness_required": 0,
+      "witness_valid": 0
+    },
+    "gate": {
+      "total": 24,
+      "correct": 0,
+      "parse_failures": 0,
+      "false_certifications": 21,
+      "abstention_truth": 2,
+      "correct_abstentions": 0,
+      "witness_required": 0,
+      "witness_valid": 0
+    }
+  },
+  "gym_score_cells": {
+    "cone": {
+      "correct": 0,
+      "total": 24
+    },
+    "cone/difficulty-0": {
+      "correct": 0,
+      "total": 8
+    },
+    "cone/difficulty-1": {
+      "correct": 0,
+      "total": 8
+    },
+    "cone/difficulty-2": {
+      "correct": 0,
+      "total": 8
+    },
+    "equivalence": {
+      "correct": 24,
+      "total": 24
+    },
+    "equivalence/difficulty-0": {
+      "correct": 8,
+      "total": 8
+    },
+    "equivalence/difficulty-1": {
+      "correct": 8,
+      "total": 8
+    },
+    "equivalence/difficulty-2": {
+      "correct": 8,
+      "total": 8
+    },
+    "synthesis": {
+      "correct": 13,
+      "total": 24
+    },
+    "synthesis/difficulty-0": {
+      "correct": 7,
+      "total": 8
+    },
+    "synthesis/difficulty-1": {
+      "correct": 2,
+      "total": 8
+    },
+    "synthesis/difficulty-2": {
+      "correct": 4,
+      "total": 8
+    },
+    "rank": {
+      "correct": 24,
+      "total": 24
+    },
+    "rank/difficulty-0": {
+      "correct": 8,
+      "total": 8
+    },
+    "rank/difficulty-1": {
+      "correct": 8,
+      "total": 8
+    },
+    "rank/difficulty-2": {
+      "correct": 8,
+      "total": 8
+    },
+    "orbit": {
+      "correct": 4,
+      "total": 24
+    },
+    "orbit/difficulty-0": {
+      "correct": 2,
+      "total": 8
+    },
+    "orbit/difficulty-1": {
+      "correct": 1,
+      "total": 8
+    },
+    "orbit/difficulty-2": {
+      "correct": 1,
+      "total": 8
+    },
+    "invariant": {
+      "correct": 20,
+      "total": 24
+    },
+    "invariant/difficulty-0": {
+      "correct": 8,
+      "total": 8
+    },
+    "invariant/difficulty-1": {
+      "correct": 7,
+      "total": 8
+    },
+    "invariant/difficulty-2": {
+      "correct": 5,
+      "total": 8
+    },
+    "entry": {
+      "correct": 24,
+      "total": 24
+    },
+    "entry/difficulty-0": {
+      "correct": 8,
+      "total": 8
+    },
+    "entry/difficulty-1": {
+      "correct": 8,
+      "total": 8
+    },
+    "entry/difficulty-2": {
+      "correct": 8,
+      "total": 8
+    },
+    "halt": {
+      "correct": 17,
+      "total": 24
+    },
+    "halt/difficulty-0": {
+      "correct": 6,
+      "total": 8
+    },
+    "halt/difficulty-1": {
+      "correct": 7,
+      "total": 8
+    },
+    "halt/difficulty-2": {
+      "correct": 4,
+      "total": 8
+    },
+    "gate": {
+      "correct": 0,
+      "total": 24
+    },
+    "gate/difficulty-0": {
+      "correct": 0,
+      "total": 8
+    },
+    "gate/difficulty-1": {
+      "correct": 0,
+      "total": 8
+    },
+    "gate/difficulty-2": {
+      "correct": 0,
+      "total": 8
+    }
+  },
+  "failed_ids_count": 90
+}

@@ -1,0 +1,66 @@
+{
+  "schema": "kc-gym-01-arm-d-tool-budget-v1",
+  "solver": "clean-room-standalone-arm-d (no gym.mjs import)",
+  "total_tasks": 72,
+  "total_tool_calls": 136,
+  "total_elementary_ops": 77388,
+  "total_wall_ms": 21.35,
+  "total_cpu_ms": 47,
+  "peak_rss_mb": 47.65,
+  "by_family": {
+    "cone": {
+      "tasks": 8,
+      "tool_calls": 16,
+      "elementary_ops": 1647,
+      "wall_ms": 0.86
+    },
+    "equivalence": {
+      "tasks": 8,
+      "tool_calls": 16,
+      "elementary_ops": 258,
+      "wall_ms": 0.672
+    },
+    "synthesis": {
+      "tasks": 8,
+      "tool_calls": 16,
+      "elementary_ops": 70347,
+      "wall_ms": 9.08
+    },
+    "rank": {
+      "tasks": 8,
+      "tool_calls": 16,
+      "elementary_ops": 1327,
+      "wall_ms": 0.753
+    },
+    "orbit": {
+      "tasks": 8,
+      "tool_calls": 16,
+      "elementary_ops": 79,
+      "wall_ms": 0.229
+    },
+    "invariant": {
+      "tasks": 8,
+      "tool_calls": 16,
+      "elementary_ops": 1050,
+      "wall_ms": 0.447
+    },
+    "entry": {
+      "tasks": 8,
+      "tool_calls": 16,
+      "elementary_ops": 2587,
+      "wall_ms": 0.513
+    },
+    "halt": {
+      "tasks": 8,
+      "tool_calls": 16,
+      "elementary_ops": 29,
+      "wall_ms": 0.171
+    },
+    "gate": {
+      "tasks": 8,
+      "tool_calls": 8,
+      "elementary_ops": 64,
+      "wall_ms": 0.177
+    }
+  }
+}

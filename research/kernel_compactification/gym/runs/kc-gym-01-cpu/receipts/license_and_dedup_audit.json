@@ -1,0 +1,65 @@
+{
+  "schema": "kc-gym-01-license-and-dedup-audit-v1",
+  "pinned_commit": "5c6ebaf639f116d5516d01811e720c8044588e7f",
+  "repository_license_review": {
+    "license_files_in_repo": [],
+    "sft_export_license_tags": [
+      "review-repository-license-before-ingestion"
+    ],
+    "sft_export_splits": [
+      "train"
+    ],
+    "sft_export_verification_tags": [
+      "finite-mathematical-oracle-v1"
+    ],
+    "ingestion_eligible_now": false,
+    "blocker_reason": "MoralityLabAI/SelfModels has no top-level or subdirectory LICENSE file at commit 5c6ebaf639f116d5516d01811e720c8044588e7f, and kc-train-sft.jsonl explicitly sets license='review-repository-license-before-ingestion'. Corpus ingestion into DataGoblin is withheld until an explicit repository license is added and approved."
+  },
+  "train_sft_internal_dedup": {
+    "total_records": 1080,
+    "unique_ids": 1080,
+    "duplicate_ids": 0,
+    "duplicate_messages": 0,
+    "duplicate_exact_user_prompts": 0,
+    "duplicate_normalized_user_prompts": 0,
+    "duplicate_problem_payloads": 0,
+    "train_sft_sha256": "e32e10dc12509ddc68e44f0117eb30646661deea230a28561d94d132a7831952"
+  },
+  "cross_split_leakage_audit": {
+    "dev": {
+      "total": 216,
+      "id_overlap_with_train_sft": 0,
+      "problem_payload_overlap_with_train_sft": 0
+    },
+    "test": {
+      "total": 432,
+      "id_overlap_with_train_sft": 0,
+      "problem_payload_overlap_with_train_sft": 0
+    },
+    "challenge": {
+      "total": 216,
+      "id_overlap_with_train_sft": 0,
+      "problem_payload_overlap_with_train_sft": 0
+    }
+  },
+  "datagoblin_corpus_dedup_audit": {
+    "scanned": true,
+    "jsonl_files_scanned": 7,
+    "jsonl_records_scanned": 3912,
+    "catalog_files_scanned": 5,
+    "kc_gym_or_selfmodels_catalog_mentions": 0,
+    "exact_prompt_collisions": 0,
+    "normalized_prompt_collisions": 0,
+    "exact_id_collisions": 0,
+    "scanned_relative_files": [
+      "Agonist/fixtures/tastes.jsonl",
+      "MeTTa/training_data/assertion_candidates/author_assertions.jsonl",
+      "MeTTa/training_data/native_assertion_verdicts/hyperon_0_2_10.jsonl",
+      "MeTTa/training_data/runtime_receipts/hyperon_0_2_10.jsonl",
+      "MeTTa/training_data/token_counts/o200k_base.jsonl",
+      "MeTTa/training_data/training_candidates/hyperon_query_exceptions.jsonl",
+      "MeTTa/training_data/training_candidates/hyperon_source_query_pairs.jsonl"
+    ]
+  },
+  "ingested_into_datagoblin": false
+}

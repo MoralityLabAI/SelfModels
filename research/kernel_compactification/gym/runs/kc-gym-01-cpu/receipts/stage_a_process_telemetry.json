@@ -1,0 +1,68 @@
+﻿[
+    {
+        "step":  "smoke",
+        "exit_code":  0,
+        "wall_ms":  262.03,
+        "cpu_total_ms":  281.25,
+        "cpu_user_ms":  203.12,
+        "cpu_sys_ms":  78.12,
+        "peak_ram_mb":  66.02,
+        "stdout_len":  0,
+        "stderr":  ""
+    },
+    {
+        "step":  "generate-train",
+        "exit_code":  0,
+        "wall_ms":  95.51,
+        "cpu_total_ms":  125,
+        "cpu_user_ms":  46.88,
+        "cpu_sys_ms":  78.12,
+        "peak_ram_mb":  56.15,
+        "stdout_len":  0,
+        "stderr":  ""
+    },
+    {
+        "step":  "generate-dev",
+        "exit_code":  0,
+        "wall_ms":  84.05,
+        "cpu_total_ms":  140.62,
+        "cpu_user_ms":  78.12,
+        "cpu_sys_ms":  62.5,
+        "peak_ram_mb":  45.87,
+        "stdout_len":  0,
+        "stderr":  ""
+    },
+    {
+        "step":  "generate-test",
+        "exit_code":  0,
+        "wall_ms":  101.57,
+        "cpu_total_ms":  109.38,
+        "cpu_user_ms":  46.88,
+        "cpu_sys_ms":  62.5,
+        "peak_ram_mb":  51.61,
+        "stdout_len":  0,
+        "stderr":  ""
+    },
+    {
+        "step":  "generate-challenge",
+        "exit_code":  0,
+        "wall_ms":  106.75,
+        "cpu_total_ms":  78.12,
+        "cpu_user_ms":  31.25,
+        "cpu_sys_ms":  46.88,
+        "peak_ram_mb":  54.54,
+        "stdout_len":  0,
+        "stderr":  ""
+    },
+    {
+        "step":  "export-train",
+        "exit_code":  0,
+        "wall_ms":  139.67,
+        "cpu_total_ms":  125,
+        "cpu_user_ms":  109.38,
+        "cpu_sys_ms":  15.62,
+        "peak_ram_mb":  67.53,
+        "stdout_len":  0,
+        "stderr":  ""
+    }
+]

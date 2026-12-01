@@ -1,0 +1,154 @@
+{
+  "schema": "kc-gym-v1",
+  "total": 432,
+  "correct": 432,
+  "accuracy": 1,
+  "missing": 0,
+  "cells": {
+    "cone": {
+      "correct": 48,
+      "total": 48
+    },
+    "cone/difficulty-0": {
+      "correct": 16,
+      "total": 16
+    },
+    "cone/difficulty-1": {
+      "correct": 16,
+      "total": 16
+    },
+    "cone/difficulty-2": {
+      "correct": 16,
+      "total": 16
+    },
+    "equivalence": {
+      "correct": 48,
+      "total": 48
+    },
+    "equivalence/difficulty-0": {
+      "correct": 16,
+      "total": 16
+    },
+    "equivalence/difficulty-1": {
+      "correct": 16,
+      "total": 16
+    },
+    "equivalence/difficulty-2": {
+      "correct": 16,
+      "total": 16
+    },
+    "synthesis": {
+      "correct": 48,
+      "total": 48
+    },
+    "synthesis/difficulty-0": {
+      "correct": 16,
+      "total": 16
+    },
+    "synthesis/difficulty-1": {
+      "correct": 16,
+      "total": 16
+    },
+    "synthesis/difficulty-2": {
+      "correct": 16,
+      "total": 16
+    },
+    "rank": {
+      "correct": 48,
+      "total": 48
+    },
+    "rank/difficulty-0": {
+      "correct": 16,
+      "total": 16
+    },
+    "rank/difficulty-1": {
+      "correct": 16,
+      "total": 16
+    },
+    "rank/difficulty-2": {
+      "correct": 16,
+      "total": 16
+    },
+    "orbit": {
+      "correct": 48,
+      "total": 48
+    },
+    "orbit/difficulty-0": {
+      "correct": 16,
+      "total": 16
+    },
+    "orbit/difficulty-1": {
+      "correct": 16,
+      "total": 16
+    },
+    "orbit/difficulty-2": {
+      "correct": 16,
+      "total": 16
+    },
+    "invariant": {
+      "correct": 48,
+      "total": 48
+    },
+    "invariant/difficulty-0": {
+      "correct": 16,
+      "total": 16
+    },
+    "invariant/difficulty-1": {
+      "correct": 16,
+      "total": 16
+    },
+    "invariant/difficulty-2": {
+      "correct": 16,
+      "total": 16
+    },
+    "entry": {
+      "correct": 48,
+      "total": 48
+    },
+    "entry/difficulty-0": {
+      "correct": 16,
+      "total": 16
+    },
+    "entry/difficulty-1": {
+      "correct": 16,
+      "total": 16
+    },
+    "entry/difficulty-2": {
+      "correct": 16,
+      "total": 16
+    },
+    "halt": {
+      "correct": 48,
+      "total": 48
+    },
+    "halt/difficulty-0": {
+      "correct": 16,
+      "total": 16
+    },
+    "halt/difficulty-1": {
+      "correct": 16,
+      "total": 16
+    },
+    "halt/difficulty-2": {
+      "correct": 16,
+      "total": 16
+    },
+    "gate": {
+      "correct": 48,
+      "total": 48
+    },
+    "gate/difficulty-0": {
+      "correct": 16,
+      "total": 16
+    },
+    "gate/difficulty-1": {
+      "correct": 16,
+      "total": 16
+    },
+    "gate/difficulty-2": {
+      "correct": 16,
+      "total": 16
+    }
+  },
+  "failures": []
+}

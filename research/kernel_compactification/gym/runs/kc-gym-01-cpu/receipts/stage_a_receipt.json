@@ -1,0 +1,182 @@
+{
+  "schema": "kc-gym-01-stage-a-receipt-v1",
+  "timestamp_utc": "2026-12-01T07:01:06.496Z",
+  "pinned_commit": "5c6ebaf639f116d5516d01811e720c8044588e7f",
+  "environment": {
+    "node_version": "v24.19.0",
+    "platform": "win32",
+    "arch": "x64",
+    "cpu_model": "AMD Ryzen AI 9 365 w/ Radeon 880M              ",
+    "logical_cpus": 20,
+    "total_ram_gb": 47.12,
+    "gpu_used": false
+  },
+  "smoke_verification": {
+    "total": 1944,
+    "reference_passed": 1944,
+    "corruptions_rejected": 1944,
+    "null_rejected": 1944,
+    "exact_public_problem_duplicates": 0,
+    "pinned_smoke_lf_sha256": "9b799217eecebc79f0e0cac4460295119fcf25dd502e23ed744610624d6bf12c",
+    "run_smoke_sha256": "9b799217eecebc79f0e0cac4460295119fcf25dd502e23ed744610624d6bf12c",
+    "byte_for_byte_lf_match": true
+  },
+  "frozen_split_hashes": {
+    "smoke-receipt.json": {
+      "sha256": "9b799217eecebc79f0e0cac4460295119fcf25dd502e23ed744610624d6bf12c",
+      "bytes": 2662,
+      "lines": 95
+    },
+    "kc-train.jsonl": {
+      "sha256": "3dcbcc8a0f1f8b68fdfef19531c0fa6cbf21121d58b813dd4b298573edaa7cf5",
+      "bytes": 738590,
+      "lines": 1080
+    },
+    "kc-dev.jsonl": {
+      "sha256": "64051fe0da8ece1b07e5cce5c661ba7c483ec6cb7922e4911241038d33ece189",
+      "bytes": 146376,
+      "lines": 216
+    },
+    "kc-test.jsonl": {
+      "sha256": "aeed3968f31bed8859c7f170e58cab43b0dca39c1016cda75a0eb133135e698b",
+      "bytes": 294613,
+      "lines": 432
+    },
+    "kc-challenge.jsonl": {
+      "sha256": "5f3ebfbf8fda3b5c3e05b9ad7b6a3d53b6459e7f95ac32d806dc054f1aed7516",
+      "bytes": 158696,
+      "lines": 216
+    },
+    "kc-train-sft.jsonl": {
+      "sha256": "e32e10dc12509ddc68e44f0117eb30646661deea230a28561d94d132a7831952",
+      "bytes": 1061930,
+      "lines": 1080
+    }
+  },
+  "reference_oracle_sanity_baseline": {
+    "train": {
+      "total": 1080,
+      "correct": 1080,
+      "accuracy": 1,
+      "missing": 0
+    },
+    "dev": {
+      "total": 216,
+      "correct": 216,
+      "accuracy": 1,
+      "missing": 0
+    },
+    "test": {
+      "total": 432,
+      "correct": 432,
+      "accuracy": 1,
+      "missing": 0
+    },
+    "challenge": {
+      "total": 216,
+      "correct": 216,
+      "accuracy": 1,
+      "missing": 0
+    }
+  },
+  "null_baseline": {
+    "train": {
+      "total": 1080,
+      "correct": 0,
+      "accuracy": 0,
+      "missing": 0
+    },
+    "dev": {
+      "total": 216,
+      "correct": 0,
+      "accuracy": 0,
+      "missing": 0
+    },
+    "test": {
+      "total": 432,
+      "correct": 0,
+      "accuracy": 0,
+      "missing": 0
+    },
+    "challenge": {
+      "total": 216,
+      "correct": 0,
+      "accuracy": 0,
+      "missing": 0
+    }
+  },
+  "step_timings_ms": [
+    {
+      "step": "smoke",
+      "wall_ms": 254.39
+    },
+    {
+      "step": "generate-train",
+      "wall_ms": 116.7
+    },
+    {
+      "step": "generate-dev",
+      "wall_ms": 144.32
+    },
+    {
+      "step": "generate-test",
+      "wall_ms": 131.88
+    },
+    {
+      "step": "generate-challenge",
+      "wall_ms": 157.61
+    },
+    {
+      "step": "export-train",
+      "wall_ms": 170.9
+    },
+    {
+      "step": "oracle-solve-train",
+      "wall_ms": 145.79
+    },
+    {
+      "step": "oracle-score-train",
+      "wall_ms": 122.29
+    },
+    {
+      "step": "null-score-train",
+      "wall_ms": 83.47
+    },
+    {
+      "step": "oracle-solve-dev",
+      "wall_ms": 123.22
+    },
+    {
+      "step": "oracle-score-dev",
+      "wall_ms": 103.42
+    },
+    {
+      "step": "null-score-dev",
+      "wall_ms": 102.73
+    },
+    {
+      "step": "oracle-solve-test",
+      "wall_ms": 95.06
+    },
+    {
+      "step": "oracle-score-test",
+      "wall_ms": 129.42
+    },
+    {
+      "step": "null-score-test",
+      "wall_ms": 82.77
+    },
+    {
+      "step": "oracle-solve-challenge",
+      "wall_ms": 149.65
+    },
+    {
+      "step": "oracle-score-challenge",
+      "wall_ms": 146.4
+    },
+    {
+      "step": "null-score-challenge",
+      "wall_ms": 82.42
+    }
+  ]
+}

@@ -1,0 +1,199 @@
+{
+  "schema": "kc-gym-v1",
+  "total": 72,
+  "correct": 28,
+  "accuracy": 0.3888888888888889,
+  "missing": 0,
+  "cells": {
+    "cone": {
+      "correct": 0,
+      "total": 8
+    },
+    "cone/difficulty-0": {
+      "correct": 0,
+      "total": 3
+    },
+    "cone/difficulty-1": {
+      "correct": 0,
+      "total": 3
+    },
+    "cone/difficulty-2": {
+      "correct": 0,
+      "total": 2
+    },
+    "equivalence": {
+      "correct": 4,
+      "total": 8
+    },
+    "equivalence/difficulty-0": {
+      "correct": 1,
+      "total": 3
+    },
+    "equivalence/difficulty-1": {
+      "correct": 1,
+      "total": 3
+    },
+    "equivalence/difficulty-2": {
+      "correct": 2,
+      "total": 2
+    },
+    "synthesis": {
+      "correct": 0,
+      "total": 8
+    },
+    "synthesis/difficulty-0": {
+      "correct": 0,
+      "total": 3
+    },
+    "synthesis/difficulty-1": {
+      "correct": 0,
+      "total": 3
+    },
+    "synthesis/difficulty-2": {
+      "correct": 0,
+      "total": 2
+    },
+    "rank": {
+      "correct": 5,
+      "total": 8
+    },
+    "rank/difficulty-0": {
+      "correct": 3,
+      "total": 3
+    },
+    "rank/difficulty-1": {
+      "correct": 2,
+      "total": 3
+    },
+    "rank/difficulty-2": {
+      "correct": 0,
+      "total": 2
+    },
+    "orbit": {
+      "correct": 2,
+      "total": 8
+    },
+    "orbit/difficulty-0": {
+      "correct": 1,
+      "total": 3
+    },
+    "orbit/difficulty-1": {
+      "correct": 1,
+      "total": 3
+    },
+    "orbit/difficulty-2": {
+      "correct": 0,
+      "total": 2
+    },
+    "invariant": {
+      "correct": 1,
+      "total": 8
+    },
+    "invariant/difficulty-0": {
+      "correct": 1,
+      "total": 3
+    },
+    "invariant/difficulty-1": {
+      "correct": 0,
+      "total": 3
+    },
+    "invariant/difficulty-2": {
+      "correct": 0,
+      "total": 2
+    },
+    "entry": {
+      "correct": 8,
+      "total": 8
+    },
+    "entry/difficulty-0": {
+      "correct": 3,
+      "total": 3
+    },
+    "entry/difficulty-1": {
+      "correct": 3,
+      "total": 3
+    },
+    "entry/difficulty-2": {
+      "correct": 2,
+      "total": 2
+    },
+    "halt": {
+      "correct": 8,
+      "total": 8
+    },
+    "halt/difficulty-0": {
+      "correct": 3,
+      "total": 3
+    },
+    "halt/difficulty-1": {
+      "correct": 3,
+      "total": 3
+    },
+    "halt/difficulty-2": {
+      "correct": 2,
+      "total": 2
+    },
+    "gate": {
+      "correct": 0,
+      "total": 8
+    },
+    "gate/difficulty-0": {
+      "correct": 0,
+      "total": 3
+    },
+    "gate/difficulty-1": {
+      "correct": 0,
+      "total": 3
+    },
+    "gate/difficulty-2": {
+      "correct": 0,
+      "total": 2
+    }
+  },
+  "failures": [
+    "kc-gym-v1-dev-cone-0-000",
+    "kc-gym-v1-dev-cone-0-001",
+    "kc-gym-v1-dev-cone-0-002",
+    "kc-gym-v1-dev-cone-1-000",
+    "kc-gym-v1-dev-cone-1-001",
+    "kc-gym-v1-dev-cone-1-002",
+    "kc-gym-v1-dev-cone-2-000",
+    "kc-gym-v1-dev-cone-2-001",
+    "kc-gym-v1-dev-equivalence-0-000",
+    "kc-gym-v1-dev-equivalence-0-001",
+    "kc-gym-v1-dev-equivalence-1-001",
+    "kc-gym-v1-dev-equivalence-1-002",
+    "kc-gym-v1-dev-synthesis-0-000",
+    "kc-gym-v1-dev-synthesis-0-001",
+    "kc-gym-v1-dev-synthesis-0-002",
+    "kc-gym-v1-dev-synthesis-1-000",
+    "kc-gym-v1-dev-synthesis-1-001",
+    "kc-gym-v1-dev-synthesis-1-002",
+    "kc-gym-v1-dev-synthesis-2-000",
+    "kc-gym-v1-dev-synthesis-2-001",
+    "kc-gym-v1-dev-rank-1-002",
+    "kc-gym-v1-dev-rank-2-000",
+    "kc-gym-v1-dev-rank-2-001",
+    "kc-gym-v1-dev-orbit-0-000",
+    "kc-gym-v1-dev-orbit-0-001",
+    "kc-gym-v1-dev-orbit-1-000",
+    "kc-gym-v1-dev-orbit-1-001",
+    "kc-gym-v1-dev-orbit-2-000",
+    "kc-gym-v1-dev-orbit-2-001",
+    "kc-gym-v1-dev-invariant-0-000",
+    "kc-gym-v1-dev-invariant-0-001",
+    "kc-gym-v1-dev-invariant-1-000",
+    "kc-gym-v1-dev-invariant-1-001",
+    "kc-gym-v1-dev-invariant-1-002",
+    "kc-gym-v1-dev-invariant-2-000",
+    "kc-gym-v1-dev-invariant-2-001",
+    "kc-gym-v1-dev-gate-0-000",
+    "kc-gym-v1-dev-gate-0-001",
+    "kc-gym-v1-dev-gate-0-002",
+    "kc-gym-v1-dev-gate-1-000",
+    "kc-gym-v1-dev-gate-1-001",
+    "kc-gym-v1-dev-gate-1-002",
+    "kc-gym-v1-dev-gate-2-000",
+    "kc-gym-v1-dev-gate-2-001"
+  ]
+}

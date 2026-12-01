@@ -1,0 +1,17 @@
+{
+  "schema": "kc-gym-01-locked-config-v1",
+  "seed": 20261201,
+  "train_split_only": "kc-train.jsonl (1080 examples)",
+  "tuned_on": "kc-dev.jsonl (216 examples)",
+  "locked_before_test_and_challenge": true,
+  "selected_gnn_invariant_depth_T": 8,
+  "selected_gnn_entry_depth_T": 4,
+  "selected_abstention_threshold": 0.5,
+  "cone_model": "cone_aux (dependency-cone auxiliary supervision)",
+  "equivalence_model": "quotient (depth-1 behavioral quotient encoder + bounded depth<=2 witness)",
+  "synthesis_model": "neural_op_policy + top-5 beam (max 96 evals)",
+  "rank_model": "neural_probe_scorer + color-aligned pool",
+  "orbit_model": "rollout-24 neural period/preperiod predictor",
+  "gate_model": "per-direction structured interval sub-network",
+  "repair_protocol": "Arm N-C: 1-step verifier-rejected counterexample-guided repair (boolean pass/fail gate only)"
+}

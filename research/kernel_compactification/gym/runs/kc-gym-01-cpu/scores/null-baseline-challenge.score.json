@@ -1,0 +1,371 @@
+{
+  "schema": "kc-gym-v1",
+  "total": 216,
+  "correct": 0,
+  "accuracy": 0,
+  "missing": 0,
+  "cells": {
+    "cone": {
+      "correct": 0,
+      "total": 24
+    },
+    "cone/difficulty-0": {
+      "correct": 0,
+      "total": 8
+    },
+    "cone/difficulty-1": {
+      "correct": 0,
+      "total": 8
+    },
+    "cone/difficulty-2": {
+      "correct": 0,
+      "total": 8
+    },
+    "equivalence": {
+      "correct": 0,
+      "total": 24
+    },
+    "equivalence/difficulty-0": {
+      "correct": 0,
+      "total": 8
+    },
+    "equivalence/difficulty-1": {
+      "correct": 0,
+      "total": 8
+    },
+    "equivalence/difficulty-2": {
+      "correct": 0,
+      "total": 8
+    },
+    "synthesis": {
+      "correct": 0,
+      "total": 24
+    },
+    "synthesis/difficulty-0": {
+      "correct": 0,
+      "total": 8
+    },
+    "synthesis/difficulty-1": {
+      "correct": 0,
+      "total": 8
+    },
+    "synthesis/difficulty-2": {
+      "correct": 0,
+      "total": 8
+    },
+    "rank": {
+      "correct": 0,
+      "total": 24
+    },
+    "rank/difficulty-0": {
+      "correct": 0,
+      "total": 8
+    },
+    "rank/difficulty-1": {
+      "correct": 0,
+      "total": 8
+    },
+    "rank/difficulty-2": {
+      "correct": 0,
+      "total": 8
+    },
+    "orbit": {
+      "correct": 0,
+      "total": 24
+    },
+    "orbit/difficulty-0": {
+      "correct": 0,
+      "total": 8
+    },
+    "orbit/difficulty-1": {
+      "correct": 0,
+      "total": 8
+    },
+    "orbit/difficulty-2": {
+      "correct": 0,
+      "total": 8
+    },
+    "invariant": {
+      "correct": 0,
+      "total": 24
+    },
+    "invariant/difficulty-0": {
+      "correct": 0,
+      "total": 8
+    },
+    "invariant/difficulty-1": {
+      "correct": 0,
+      "total": 8
+    },
+    "invariant/difficulty-2": {
+      "correct": 0,
+      "total": 8
+    },
+    "entry": {
+      "correct": 0,
+      "total": 24
+    },
+    "entry/difficulty-0": {
+      "correct": 0,
+      "total": 8
+    },
+    "entry/difficulty-1": {
+      "correct": 0,
+      "total": 8
+    },
+    "entry/difficulty-2": {
+      "correct": 0,
+      "total": 8
+    },
+    "halt": {
+      "correct": 0,
+      "total": 24
+    },
+    "halt/difficulty-0": {
+      "correct": 0,
+      "total": 8
+    },
+    "halt/difficulty-1": {
+      "correct": 0,
+      "total": 8
+    },
+    "halt/difficulty-2": {
+      "correct": 0,
+      "total": 8
+    },
+    "gate": {
+      "correct": 0,
+      "total": 24
+    },
+    "gate/difficulty-0": {
+      "correct": 0,
+      "total": 8
+    },
+    "gate/difficulty-1": {
+      "correct": 0,
+      "total": 8
+    },
+    "gate/difficulty-2": {
+      "correct": 0,
+      "total": 8
+    }
+  },
+  "failures": [
+    "kc-gym-v1-challenge-cone-0-000",
+    "kc-gym-v1-challenge-cone-0-001",
+    "kc-gym-v1-challenge-cone-0-002",
+    "kc-gym-v1-challenge-cone-0-003",
+    "kc-gym-v1-challenge-cone-0-004",
+    "kc-gym-v1-challenge-cone-0-005",
+    "kc-gym-v1-challenge-cone-0-006",
+    "kc-gym-v1-challenge-cone-0-007",
+    "kc-gym-v1-challenge-cone-1-000",
+    "kc-gym-v1-challenge-cone-1-001",
+    "kc-gym-v1-challenge-cone-1-002",
+    "kc-gym-v1-challenge-cone-1-003",
+    "kc-gym-v1-challenge-cone-1-004",
+    "kc-gym-v1-challenge-cone-1-005",
+    "kc-gym-v1-challenge-cone-1-006",
+    "kc-gym-v1-challenge-cone-1-007",
+    "kc-gym-v1-challenge-cone-2-000",
+    "kc-gym-v1-challenge-cone-2-001",
+    "kc-gym-v1-challenge-cone-2-002",
+    "kc-gym-v1-challenge-cone-2-003",
+    "kc-gym-v1-challenge-cone-2-004",
+    "kc-gym-v1-challenge-cone-2-005",
+    "kc-gym-v1-challenge-cone-2-006",
+    "kc-gym-v1-challenge-cone-2-007",
+    "kc-gym-v1-challenge-equivalence-0-000",
+    "kc-gym-v1-challenge-equivalence-0-001",
+    "kc-gym-v1-challenge-equivalence-0-002",
+    "kc-gym-v1-challenge-equivalence-0-003",
+    "kc-gym-v1-challenge-equivalence-0-004",
+    "kc-gym-v1-challenge-equivalence-0-005",
+    "kc-gym-v1-challenge-equivalence-0-006",
+    "kc-gym-v1-challenge-equivalence-0-007",
+    "kc-gym-v1-challenge-equivalence-1-000",
+    "kc-gym-v1-challenge-equivalence-1-001",
+    "kc-gym-v1-challenge-equivalence-1-002",
+    "kc-gym-v1-challenge-equivalence-1-003",
+    "kc-gym-v1-challenge-equivalence-1-004",
+    "kc-gym-v1-challenge-equivalence-1-005",
+    "kc-gym-v1-challenge-equivalence-1-006",
+    "kc-gym-v1-challenge-equivalence-1-007",
+    "kc-gym-v1-challenge-equivalence-2-000",
+    "kc-gym-v1-challenge-equivalence-2-001",
+    "kc-gym-v1-challenge-equivalence-2-002",
+    "kc-gym-v1-challenge-equivalence-2-003",
+    "kc-gym-v1-challenge-equivalence-2-004",
+    "kc-gym-v1-challenge-equivalence-2-005",
+    "kc-gym-v1-challenge-equivalence-2-006",
+    "kc-gym-v1-challenge-equivalence-2-007",
+    "kc-gym-v1-challenge-synthesis-0-000",
+    "kc-gym-v1-challenge-synthesis-0-001",
+    "kc-gym-v1-challenge-synthesis-0-002",
+    "kc-gym-v1-challenge-synthesis-0-003",
+    "kc-gym-v1-challenge-synthesis-0-004",
+    "kc-gym-v1-challenge-synthesis-0-005",
+    "kc-gym-v1-challenge-synthesis-0-006",
+    "kc-gym-v1-challenge-synthesis-0-007",
+    "kc-gym-v1-challenge-synthesis-1-000",
+    "kc-gym-v1-challenge-synthesis-1-001",
+    "kc-gym-v1-challenge-synthesis-1-002",
+    "kc-gym-v1-challenge-synthesis-1-003",
+    "kc-gym-v1-challenge-synthesis-1-004",
+    "kc-gym-v1-challenge-synthesis-1-005",
+    "kc-gym-v1-challenge-synthesis-1-006",
+    "kc-gym-v1-challenge-synthesis-1-007",
+    "kc-gym-v1-challenge-synthesis-2-000",
+    "kc-gym-v1-challenge-synthesis-2-001",
+    "kc-gym-v1-challenge-synthesis-2-002",
+    "kc-gym-v1-challenge-synthesis-2-003",
+    "kc-gym-v1-challenge-synthesis-2-004",
+    "kc-gym-v1-challenge-synthesis-2-005",
+    "kc-gym-v1-challenge-synthesis-2-006",
+    "kc-gym-v1-challenge-synthesis-2-007",
+    "kc-gym-v1-challenge-rank-0-000",
+    "kc-gym-v1-challenge-rank-0-001",
+    "kc-gym-v1-challenge-rank-0-002",
+    "kc-gym-v1-challenge-rank-0-003",
+    "kc-gym-v1-challenge-rank-0-004",
+    "kc-gym-v1-challenge-rank-0-005",
+    "kc-gym-v1-challenge-rank-0-006",
+    "kc-gym-v1-challenge-rank-0-007",
+    "kc-gym-v1-challenge-rank-1-000",
+    "kc-gym-v1-challenge-rank-1-001",
+    "kc-gym-v1-challenge-rank-1-002",
+    "kc-gym-v1-challenge-rank-1-003",
+    "kc-gym-v1-challenge-rank-1-004",
+    "kc-gym-v1-challenge-rank-1-005",
+    "kc-gym-v1-challenge-rank-1-006",
+    "kc-gym-v1-challenge-rank-1-007",
+    "kc-gym-v1-challenge-rank-2-000",
+    "kc-gym-v1-challenge-rank-2-001",
+    "kc-gym-v1-challenge-rank-2-002",
+    "kc-gym-v1-challenge-rank-2-003",
+    "kc-gym-v1-challenge-rank-2-004",
+    "kc-gym-v1-challenge-rank-2-005",
+    "kc-gym-v1-challenge-rank-2-006",
+    "kc-gym-v1-challenge-rank-2-007",
+    "kc-gym-v1-challenge-orbit-0-000",
+    "kc-gym-v1-challenge-orbit-0-001",
+    "kc-gym-v1-challenge-orbit-0-002",
+    "kc-gym-v1-challenge-orbit-0-003",
+    "kc-gym-v1-challenge-orbit-0-004",
+    "kc-gym-v1-challenge-orbit-0-005",
+    "kc-gym-v1-challenge-orbit-0-006",
+    "kc-gym-v1-challenge-orbit-0-007",
+    "kc-gym-v1-challenge-orbit-1-000",
+    "kc-gym-v1-challenge-orbit-1-001",
+    "kc-gym-v1-challenge-orbit-1-002",
+    "kc-gym-v1-challenge-orbit-1-003",
+    "kc-gym-v1-challenge-orbit-1-004",
+    "kc-gym-v1-challenge-orbit-1-005",
+    "kc-gym-v1-challenge-orbit-1-006",
+    "kc-gym-v1-challenge-orbit-1-007",
+    "kc-gym-v1-challenge-orbit-2-000",
+    "kc-gym-v1-challenge-orbit-2-001",
+    "kc-gym-v1-challenge-orbit-2-002",
+    "kc-gym-v1-challenge-orbit-2-003",
+    "kc-gym-v1-challenge-orbit-2-004",
+    "kc-gym-v1-challenge-orbit-2-005",
+    "kc-gym-v1-challenge-orbit-2-006",
+    "kc-gym-v1-challenge-orbit-2-007",
+    "kc-gym-v1-challenge-invariant-0-000",
+    "kc-gym-v1-challenge-invariant-0-001",
+    "kc-gym-v1-challenge-invariant-0-002",
+    "kc-gym-v1-challenge-invariant-0-003",
+    "kc-gym-v1-challenge-invariant-0-004",
+    "kc-gym-v1-challenge-invariant-0-005",
+    "kc-gym-v1-challenge-invariant-0-006",
+    "kc-gym-v1-challenge-invariant-0-007",
+    "kc-gym-v1-challenge-invariant-1-000",
+    "kc-gym-v1-challenge-invariant-1-001",
+    "kc-gym-v1-challenge-invariant-1-002",
+    "kc-gym-v1-challenge-invariant-1-003",
+    "kc-gym-v1-challenge-invariant-1-004",
+    "kc-gym-v1-challenge-invariant-1-005",
+    "kc-gym-v1-challenge-invariant-1-006",
+    "kc-gym-v1-challenge-invariant-1-007",
+    "kc-gym-v1-challenge-invariant-2-000",
+    "kc-gym-v1-challenge-invariant-2-001",
+    "kc-gym-v1-challenge-invariant-2-002",
+    "kc-gym-v1-challenge-invariant-2-003",
+    "kc-gym-v1-challenge-invariant-2-004",
+    "kc-gym-v1-challenge-invariant-2-005",
+    "kc-gym-v1-challenge-invariant-2-006",
+    "kc-gym-v1-challenge-invariant-2-007",
+    "kc-gym-v1-challenge-entry-0-000",
+    "kc-gym-v1-challenge-entry-0-001",
+    "kc-gym-v1-challenge-entry-0-002",
+    "kc-gym-v1-challenge-entry-0-003",
+    "kc-gym-v1-challenge-entry-0-004",
+    "kc-gym-v1-challenge-entry-0-005",
+    "kc-gym-v1-challenge-entry-0-006",
+    "kc-gym-v1-challenge-entry-0-007",
+    "kc-gym-v1-challenge-entry-1-000",
+    "kc-gym-v1-challenge-entry-1-001",
+    "kc-gym-v1-challenge-entry-1-002",
+    "kc-gym-v1-challenge-entry-1-003",
+    "kc-gym-v1-challenge-entry-1-004",
+    "kc-gym-v1-challenge-entry-1-005",
+    "kc-gym-v1-challenge-entry-1-006",
+    "kc-gym-v1-challenge-entry-1-007",
+    "kc-gym-v1-challenge-entry-2-000",
+    "kc-gym-v1-challenge-entry-2-001",
+    "kc-gym-v1-challenge-entry-2-002",
+    "kc-gym-v1-challenge-entry-2-003",
+    "kc-gym-v1-challenge-entry-2-004",
+    "kc-gym-v1-challenge-entry-2-005",
+    "kc-gym-v1-challenge-entry-2-006",
+    "kc-gym-v1-challenge-entry-2-007",
+    "kc-gym-v1-challenge-halt-0-000",
+    "kc-gym-v1-challenge-halt-0-001",
+    "kc-gym-v1-challenge-halt-0-002",
+    "kc-gym-v1-challenge-halt-0-003",
+    "kc-gym-v1-challenge-halt-0-004",
+    "kc-gym-v1-challenge-halt-0-005",
+    "kc-gym-v1-challenge-halt-0-006",
+    "kc-gym-v1-challenge-halt-0-007",
+    "kc-gym-v1-challenge-halt-1-000",
+    "kc-gym-v1-challenge-halt-1-001",
+    "kc-gym-v1-challenge-halt-1-002",
+    "kc-gym-v1-challenge-halt-1-003",
+    "kc-gym-v1-challenge-halt-1-004",
+    "kc-gym-v1-challenge-halt-1-005",
+    "kc-gym-v1-challenge-halt-1-006",
+    "kc-gym-v1-challenge-halt-1-007",
+    "kc-gym-v1-challenge-halt-2-000",
+    "kc-gym-v1-challenge-halt-2-001",
+    "kc-gym-v1-challenge-halt-2-002",
+    "kc-gym-v1-challenge-halt-2-003",
+    "kc-gym-v1-challenge-halt-2-004",
+    "kc-gym-v1-challenge-halt-2-005",
+    "kc-gym-v1-challenge-halt-2-006",
+    "kc-gym-v1-challenge-halt-2-007",
+    "kc-gym-v1-challenge-gate-0-000",
+    "kc-gym-v1-challenge-gate-0-001",
+    "kc-gym-v1-challenge-gate-0-002",
+    "kc-gym-v1-challenge-gate-0-003",
+    "kc-gym-v1-challenge-gate-0-004",
+    "kc-gym-v1-challenge-gate-0-005",
+    "kc-gym-v1-challenge-gate-0-006",
+    "kc-gym-v1-challenge-gate-0-007",
+    "kc-gym-v1-challenge-gate-1-000",
+    "kc-gym-v1-challenge-gate-1-001",
+    "kc-gym-v1-challenge-gate-1-002",
+    "kc-gym-v1-challenge-gate-1-003",
+    "kc-gym-v1-challenge-gate-1-004",
+    "kc-gym-v1-challenge-gate-1-005",
+    "kc-gym-v1-challenge-gate-1-006",
+    "kc-gym-v1-challenge-gate-1-007",
+    "kc-gym-v1-challenge-gate-2-000",
+    "kc-gym-v1-challenge-gate-2-001",
+    "kc-gym-v1-challenge-gate-2-002",
+    "kc-gym-v1-challenge-gate-2-003",
+    "kc-gym-v1-challenge-gate-2-004",
+    "kc-gym-v1-challenge-gate-2-005",
+    "kc-gym-v1-challenge-gate-2-006",
+    "kc-gym-v1-challenge-gate-2-007"
+  ]
+}
