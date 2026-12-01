@@ -37,3 +37,5 @@ The manuscript and evidence are maintained together in SelfModels PR #15. This i
 - [CSM-16 executed CPU results and audit](../../research/causal_self_model/csm16_aggregate.json)
 - [CSM-16B posterior and selective execution audit](../../research/causal_self_model/csm16b_aggregate.json)
 - [CSM-16C exact feedback-planning audit](../../research/causal_self_model/csm16c_planning_report.json)
+- [CSM-17 native task-feedback exploration protocol](../../research/causal_self_model/CSM17_PROTOCOL.md)
+- [CSM-17 executed native exploration and crossed-transfer audit](../../research/causal_self_model/csm17_aggregate.json)
