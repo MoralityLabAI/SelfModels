@@ -785,3 +785,78 @@ Means of per-bank process-time medians across all 16 cells and four seeds. Compi
 ### Consequences for CSM-18
 
 A useful next test is an open-set predictive self-model with a protected fallback and explicit residual uncertainty about execution laws. Distinguish epistemic uncertainty about which known model applies from model misspecification itself. Fit a bounded unknown-mode likelihood or ambiguity envelope using separate development faults, then evaluate posterior-predictive surprise, fallback gating and robust feedback planning against pooled and ordinary closed-model planning on untouched fault mechanisms. Calibrate cumulative evidence and the value of costly exploration independently; preserve the seen-mode opportunity while bounding losses under novel modes. Treat the negative native BPD control as an important baseline. Only bounded externally verified actions are in scope, with no modification of the evaluator, no uncontrolled checkpoint edits or promotion. No CSM-17 pretrained Baby Goblin result or independent statistical confirmation is established.
+
+## CSM-18: Open-set predictive self-model and pathwise exploration budgets
+
+[Source](../../research/causal_self_model/csm18_open_set.py), [registered protocol](../../research/causal_self_model/CSM18_PROTOCOL.md), [native CPU workflow](https://github.com/MoralityLabAI/SelfModels/actions/runs/46586231004), [aggregate audit](../../research/causal_self_model/csm18_aggregate.json), [independent envelope audit](../../research/causal_self_model/csm18_envelope_audit.json). Compact receipts: [503](../../research/causal_self_model/csm18_seed503.json), [509](../../research/causal_self_model/csm18_seed509.json), [521](../../research/causal_self_model/csm18_seed521.json), [523](../../research/causal_self_model/csm18_seed523.json). Full per-cohort receipts are available as workflow artifacts.
+
+CSM-17 showed that exact finite-horizon planning over a closed fitted mechanism bank can profit from verified task feedback under familiar faults while incurring substantial regret under novel faults. CSM-18 adds a finite open-set proxy bank and a separate model-independent admissibility constraint. Recreate the four previously used native tied-core initializations, refit the known-mode accuracy table on the CSM-16B fitting set, and require .90 clean competence. All four qualify. Their competence scores are .994792, 1, 1, .994792. The recreated checkpoint need not match the earlier checkpoint byte for byte. CSM-18 does not fit or acquire native BPD probes.
+
+New graph sampling excludes the 31,040 labeled graph identities consumed by CSM-13, CSM-16, CSM-16B and CSM-17. Of the remaining 9,280 permutations, 8,802 have at least one eligible short-cycle start and 907 have at least one eligible long-cycle start; these support counts overlap. Reserve long-cycle graphs first, then sample without replacement. The experiment introduces 3,456 new graph identities: 1,536 final task graphs in sixteen cells with 16 six-task cohorts each, 1,152 development task graphs in eight cells with 24 cohorts each, and 768 graphs in 128 proxy-fitting cohorts. The two earlier unseen carry conditions (cursor-once reset and reset-both) supply proxy accuracy tables on fresh fitting graphs. The two new final-only conditions are token-position carry displacement and sign reversal before visits two and three. Final novel faults and graphs are excluded from proxy fitting and policy selection. These are deliberately injected native runtime faults, not an estimate of natural deployment fault prevalence. Four reused initialization seeds share the same public graph cohorts; this is development evidence, not independent statistical confirmation.
+
+### A model-independent regret envelope
+
+The reference pooled schedule chooses a one-visit specialist for query one and modeled fallback for queries two and three. This action identity is checked from the fitted training table before qualification. Set reward units to integers: success 25, fallback 17, and cost one per extra visit. For a hard query, specialist action a in {0,1,2} has a+1 actual reasoning visits and realized net reward 25*y-a, where the independent verifier supplies y in {0,1}. Define cumulative hard-query debt D as the sum of the fallback reward minus each chosen hard-query reward. Then
+
+```text
+fallback:       D' = D
+specialist a:   D' = D + 17 + a - 25*y
+admissibility:  D + 17 + a <= B.
+```
+
+Easy-query actions are constrained to equal the reference. Starting at D=0, the displayed inequality implies D'<=B for either verifier outcome; fallback leaves D unchanged. Induction proves the prefix debt bound for every possible outcome sequence, independent of the estimated fault likelihood. For a fixed horizon L, terminal mean utility on the same tape is at least pooled utility minus B/(25*L). This is a pathwise comparator bound in the specified simulator, not a claim about a real fallback solver, unknown verifier reliability, action-dependent future tasks, or external service costs. It requires the specified protected easy actions and fixed reward/cost units.
+
+The independent integer-state enumeration checks 770, 1,171 and 1,524 reachable state transitions at budgets 19, 38 and 57 respectively. No violation occurs; the upper debt bound is tight on abstract legal hard-query sequences at each budget. The bound applies to the constrained policies by construction, including under novel fault conditions. It does not apply merely because an unconstrained policy empirically incurs small debt.
+
+### Open-set policy construction
+
+The fitted closed model uses four known-mode Bernoulli accuracy tables indexed by query/action depth. An expanded finite mixture adds the two proxy tables, with total proxy prior mass rho in {.10,.25,.50}. This approximates open-set uncertainty; posterior proxy mass is not a calibrated probability that any arbitrary unknown mechanism is present. The surprise-gate family restricts hard actions to fallback whenever proxy posterior mass exceeds a threshold (.35,.50,.75; initial proxy mass .25). This is a heuristic likelihood-ratio decision, distinct from the deterministic pathwise regret guard.
+
+An exact fitted-model count-state Bellman recursion considers all legal actions under each policy's constraint. The integer code determines observation counts and hard-query debt. Compile budgets .76,1.52,2.28 absolute utility units per cohort, proxy priors, combined constraints and surprise gates. Check constrained expected values against unrestricted model values. The fixed first-failure comparator starts with depth-two exploration and switches to hard fallback after a hard failure; it has no formal budget guard.
+
+Development selection requires preserving at least half of the unrestricted closed planner's repeated depth-two known-mode gain and seen-mode mean utility at least pooled minus .005, then maximizes equally weighted known/proxy development utility. If no candidate qualifies, choose pooled. All four seeds select budget .76, open prior .25, combined prior .25 with budget 2.28, and surprise threshold .75, with the surprise policy selected across families. The fixed .25 open model, fixed .76 combined guard and selected surprise policy produce identical aggregate observed utilities on final cells. Consequently, the final gain cannot be attributed specifically to adding the surprise gate or the debt guard beyond including proxy hypotheses. The fixed combined policy has the additional explicit pathwise guarantee, even though its observed utility equals the heuristic policy here.
+
+### Native results
+
+All four CPU jobs complete. The independent arithmetic audit covers 832 policy rows, including 256 budgeted rows, with zero count or budget violations and maximum utility identity error 1.74e-16. The displayed maximum prefix debt field is float32 rounded; its error relative to the exact 1/25-unit value is at most 2.87e-8. The actual native policy checks integer debt at each decision and against packed counts. The independent arithmetic aggregation reconstructs the integer debt display rather than interpreting floating display noise as a budget violation. Actual selected recurrent execution is compared with separately evaluated full counterfactual banks; no unchosen outcome informs the live policy.
+
+| Controller | Familiar faults | Novel faults | Equal-cell macro | Worst cell | Maximum observed prefix debt |
+|---|---:|---:|---:|---:|---:|
+| Pooled / greedy | .706667 | .706667 | .706667 | .680000 | 0 |
+| Closed planning | .737526 | .619219 | .678372 | .442604 | 1.48 |
+| First-failure control | .728607 | .620638 | .674622 | .562917 | .72 |
+| Fixed budget .76 | .732357 | .648854 | .690605 | .562917 | .72 |
+| Open prior .25 | .728854 | .677487 | .703171 | .562917 | .72 |
+| Open prior .25 + budget .76 | .728854 | .677487 | .703171 | .562917 | .72 |
+| Selected surprise gate | .728854 | .677487 | .703171 | .562917 | .72 |
+
+The fixed budget alone reduces novel-mode regret by .029635 relative to closed planning. The open prior recovers .058268 novel-mode utility relative to closed planning, with .008672 lower familiar-mode utility. Overall utility .703171 remains .003496 below pooled, within the registered .005 tolerance. Novel-mode utility remains .029180 below pooled. The result is a reduction in the cost of model misspecification, not an elimination of it.
+
+| Six-query schedule | Pooled | Closed, seen | Closed, novel | Selected, seen | Selected, novel |
+|---|---:|---:|---:|---:|---:|
+| Balanced | .786667 | .786667 | .786667 | .786667 | .786667 |
+| Alternating hard | .680000 | .694010 | .565469 | .680000 | .680000 |
+| Repeated depth two | .680000 | .789427 | .444740 | .768750 | .563281 |
+| Repeated depth three | .680000 | .680000 | .680000 | .680000 | .680000 |
+
+The chosen open-set policy retains .088750/.109427 = 81.10% of the closed planner's familiar depth-two gain. The hard alternating policy declines the exploration whose fitted closed-model expected gain is small. On repeated depth-two novel faults, open-set protection limits but does not eliminate the loss; it still falls below fallback. The average of per-cell 10th-percentile cohort utilities improves from .617708 (closed) to .676667 (selected), versus .706667 pooled. These are descriptive averages of cell quantiles, not a global tail quantile or a formal confidence guarantee.
+
+All six registered engineering conditions pass: four qualified cores; familiar repeated depth-two improvement >=.05; at least half of closed-model gain retained; familiar macro >= pooled; novel improvement >=.03 with at least three positive paired seeds; overall utility >= pooled-.005. The four novel-minus-closed gains are .059688, .060000, .058177 and .055208. These are paired across reused core initializations on common cohorts and do not constitute independent confirmation. No promotion follows.
+
+### Measured computation
+
+The complete candidate plan bank compiles about 100,200 count-state entries per seed, taking .726–1.125 CPU-seconds in these CI runs. The following timings average per-cell medians over four seeds and sixteen cells, each containing 16 six-task cohorts; each median uses three live repetitions and excludes offline full-trajectory audit and compilation.
+
+| Policy | Mean actual visits/task | CPU ms per bank |
+|---|---:|---:|
+| Pooled | 1.000000 | 6.906 |
+| Closed | 1.276855 | 8.347 |
+| Fixed budget .76 | 1.165853 | 8.060 |
+| Open prior .25 + budget .76 | 1.099121 | 7.539 |
+| Selected surprise gate | 1.099121 | 6.839 |
+
+Timing differences between implementations are workload-specific; no robust hardware acceleration over pooled follows from these small differences. The fallback is a stipulated utility, not executed external solving, and the verifier comparison is a synthetic graph check. Native BPD is not a factor in this positive result.
+
+### Consequences for CSM-19
+
+Retain the model-independent budget as an external execution constraint, separate from the learned posterior. The prior proxy model addresses the observed misspecification more effectively than the regret guard alone, but still loses on repeated hard queries outside the bank. The next question is whether a bounded discovery action or an ambiguity-aware planner can distinguish the benefit of learning an execution law from short-term confidence in a proxy hypothesis. Evaluate budget-calibrated robust priors and explicit rejection of the fitted model on new task distributions; include no-change and the identical-utility fixed open+budget controller as strong comparators. For larger horizons, compare compact amortized value prediction against exact planning on small cases while preserving the integer admissibility check outside the predictor. The finite 8-node permutation support is nearly exhausted; further graph-disjoint experiments should use a new task family or independently controlled larger graph support rather than quietly reusing prior test identities. These are bounded research directions, with independent evaluation and any checkpoint promotion remaining separate.
