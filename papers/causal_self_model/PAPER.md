@@ -719,3 +719,69 @@ All four fitted tables show the same qualitative result. For repeated depth-two 
 ### Consequences for the next native experiment
 
 The next controller should explicitly value the information supplied by selected task actions, rather than use a posterior solely to optimize immediate success. Predeclare a cohort distribution with independently varied query compositions, evaluate exact small-horizon planning against approximations, and preserve cheap pooled/fallback baselines. Distill the planner into a compact policy with separate training and untouched native evaluation graphs; test whether an exploratory reasoning visit beats paid calibration probes after measured execution cost. Compare BPD only when it adds value beyond such task feedback and clean probes. Keep the finite legal action set, fixed verifier, frozen checkpoint and independent review. No external model changes or promotion follow from CSM-16B/16C.
+
+## CSM-17: Native execution of finite-horizon task-feedback exploration
+
+[Source](../../research/causal_self_model/csm17_native_exploration.py), [registered protocol](../../research/causal_self_model/CSM17_PROTOCOL.md), [CPU workflow](https://github.com/MoralityLabAI/SelfModels/actions/runs/46583364675), [aggregate audit](../../research/causal_self_model/csm17_aggregate.json), [audit source](../../research/causal_self_model/audit_csm17.py), [previous-checkpoint model preflight](../../research/causal_self_model/csm17_preflight.json). Compact receipts: [503](../../research/causal_self_model/csm17_seed503.json), [509](../../research/causal_self_model/csm17_seed509.json), [521](../../research/causal_self_model/csm17_seed521.json), [523](../../research/causal_self_model/csm17_seed523.json). Full cohort-level receipts are in the linked workflow artifacts.
+
+The CSM-16C fitted-model expectation is tested through actual selected native task execution. Four previously used CSM-13 clamped-hop seeds are recreated; clean competence is .989583, 1, 1, .994792 respectively. Each run refits conditional task accuracy and diagnostic classifiers/likelihoods on the original CSM-16B training and likelihood cohorts, so the old checkpoint hashes and tables are not assumed to transfer. All four clean competence and BPD reconstruction screens pass. New evaluation uses 16 cells crossing four fixed six-query schedules with familiar/unseen injected carry faults and short/long starting cycles. Each cell contains 48 cohorts of six task graphs and two calibration graphs, totaling 6,144 distinct labeled graph identities. The generator excludes all 24,896 CSM-13, CSM-16 and CSM-16B graph identities, enumerates remaining permutations, and reserves long-cycle graphs first. Both query composition and mode balance are fixed by design; these public synthetic schedules were motivated by CSM-16C rather than sampled from a representative deployment workload. The same evaluation cohorts are shared across seeds.
+
+The controller's legal actions choose one, two, or three reasoning visits or a modeled fallback of .68. One visit is a common sunk cost and subsequent visits cost .04. Only a selected specialist's independently verified correctness becomes a new observation. In the fitted decision problem, conditional task outcomes are independent Bernoulli variables given a persistent mode and query/action pair. An unnormalized joint-mass Bellman recursion compiles a count-state policy for the public query sequence, with three specialist actions and an observation-free fallback. At decision t, for mode masses w and query k, a specialist action a has value
+
+```text
+sum_m w[m] * (p[m,k,a] - price*a)
+  + V(t+1, count+failure(k,a), w*(1-p[:,k,a]))
+  + V(t+1, count+success(k,a), w*p[:,k,a]).
+```
+
+The fallback returns .68 times the total mass plus the unchanged-belief continuation. The terminal value is zero. Counts are packed into an integer key; exact fitted-model expectations satisfy the pooled and known-mode value bounds. The planner can select a negative-immediate-value task to gain future information. An optional initial inspection is chosen by expected optimal feedback value over its fitted discrete classifier likelihood, less its full visit cost; subsequent choices are optimal within the fitted finite model, conditional on the acquired category. This permits one initial probe only, and does not claim optimal unrestricted active sensing. The known-mode comparison uses the training-fitted table and receives the true mode only on familiar-mode cells.
+
+An independent preflight on the previous CSM-16B tables predicts that a two-visit clean inspection is preferred for the balanced, alternating hard and repeated depth-two schedules, and no inspection for repeated depth three. Recreated-core fits make the same active-all selection in all four seeds. Native, rotated, sham and independent-clean-pair probes execute six visits each. Native and rotated perturbations are qualified against the same per-root physical write norm on the pinned BPD site. All four runs pass frozen hashes, selected task parity against a separately evaluated full trajectory, and actual task/probe visit counts. The audit covers 1,056 policy rows, maximum utility identity error 3.56e-16 and maximum observed absolute physical-dose error 9.54e-7. Full counterfactual audit work is excluded from live timing. The factor fitting remains an offline clean-core qualification; no claim of reconstruction fidelity under unseen faults follows.
+
+### Live native task results
+
+| Schedule | Greedy (either mode family) | Exact fitted-model policy, seen | Exact fitted-model policy, unseen | Active two-visit clean, seen | Active two-visit clean, unseen |
+|---|---:|---:|---:|---:|---:|
+| Balanced | .786667 | .786667 | .786667 | .791753 | .684531 |
+| Alternating hard | .680000 | .691944 | .562674 | .708733 | .560330 |
+| Repeated depth two | .680000 | .783663 | .443281 | .800035 | .492465 |
+| Repeated depth three | .680000 | .680000 | .680000 | .680000 | .680000 |
+
+All means weight the relevant graph cells and four shared initialization seeds equally. Repeated depth-two seen-mode utility improves by .103663 over greedy. Paired seed gains are .108403, .101528, .102778, .101944, so the registered feedback engineering screen passes. This realized gain is close to CSM-16C's earlier fitted-model expectation of .098887, although they are different quantities. A fixed first depth-two exploratory task followed by greedy belief updates achieves .762188 on this schedule; active two-visit clean inspection plus optimal feedback reaches .800035. The seen-mode reference achieves .880000. The first exploratory reasoning action is therefore a useful source of feedback in this constructed stationary family. The optimal fitted-model planner is not universally best on actual shifted data.
+
+| Controller | Seen mode mean | Unseen mode mean | Equal-cell macro | Mean task visits | Mean probe visits |
+|---|---:|---:|---:|---:|---:|
+| Pooled / greedy | .706667 | .706667 | .706667 | 1 | 0 |
+| First depth-two exploration | .727504 | .620260 | .673882 | 1.216960 | 0 |
+| Optimal feedback (no probe) | .735569 | .618155 | .676862 | 1.273817 | 0 |
+| Fixed clean two-visit inspection | .742010 | .596016 | .669013 | 1.371094 | .333333 |
+| Fixed native paired inspection | .712652 | .552747 | .632700 | 1.449273 | 1 |
+| Active clean two-visit inspection | .745130 | .604332 | .674731 | 1.325412 | .25 |
+| Active clean pair | .736259 | .613958 | .675109 | 1.289876 | .125 |
+| Active native | .733754 | .614036 | .673895 | 1.293945 | .25 |
+| Active rotated | .733863 | .613520 | .673691 | 1.295139 | .25 |
+| Active sham | .735373 | .607977 | .671675 | 1.305013 | .125 |
+| Active all | .745130 | .604332 | .674731 | 1.325412 | .25 |
+
+The optimal planner improves all four seen-mode means relative to pooled (mean +.028902) but harms all four unseen-mode means (mean -.088511). The equal-cell aggregate is consequently worse than pooled. On repeated depth-two unseen-mode tasks, the loss is particularly severe: -.236719 versus fallback. This identifies an open-set decision problem: the fitted posterior excludes two injected runtime conditions, and exact planning within that closed model need not control regret outside it. The feedback engineering screen was restricted to the registered seen-mode hypothesis; it does not license deployment on the unseen modes. The simple pooled baseline receives a favorable stipulated fallback payoff and answers only the one-hop tasks in this schedule mix (overall specialist correct fraction .083333, fallback .916667). It is a strong risk-averse controller under the experiment's specified utility.
+
+The native incremental diagnostic screen fails. Active native minus active rotated is only +.000204, versus active clean pair -.001213, versus sham +.002220 and versus no-probe optimal -.002967. Active-all always selects the cheaper clean inspection when any inspection is purchased. This result favors studying verified task feedback and inexpensive clean observations before adding mechanism-specific probes.
+
+### Measured computation
+
+Each seed compiles 256,893 memoized count-state entries across the four schedules and all probe-output priors; CPU compilation costs are 2.013, 3.576, 1.996 and 1.864 seconds. Cached policy execution is measured separately using three live repetitions per cell, with 48 cohorts per batch, offline full-trajectory audit omitted.
+
+| Controller | CPU ms per 48-cohort six-task bank |
+|---|---:|
+| Pooled | 8.572 |
+| Greedy | 8.614 |
+| First depth-two exploration | 10.936 |
+| Optimal feedback | 10.414 |
+| Fixed native probe | 21.301 |
+| Active all | 13.367 |
+
+Means of per-bank process-time medians across all 16 cells and four seeds. Compilation and diagnostic fitting are additional offline costs. There is no measured acceleration over the pooled baseline. The fallback remains a modeled utility, rather than a physically executed external solver. Conditional native recurrence and selective probes really execute, but the test is not a complete inference-service latency measurement.
+
+### Consequences for CSM-18
+
+A useful next test is an open-set predictive self-model with a protected fallback and explicit residual uncertainty about execution laws. Distinguish epistemic uncertainty about which known model applies from model misspecification itself. Fit a bounded unknown-mode likelihood or ambiguity envelope using separate development faults, then evaluate posterior-predictive surprise, fallback gating and robust feedback planning against pooled and ordinary closed-model planning on untouched fault mechanisms. Calibrate cumulative evidence and the value of costly exploration independently; preserve the seen-mode opportunity while bounding losses under novel modes. Treat the negative native BPD control as an important baseline. Only bounded externally verified actions are in scope, with no modification of the evaluator, no uncontrolled checkpoint edits or promotion. No CSM-17 pretrained Baby Goblin result or independent statistical confirmation is established.
