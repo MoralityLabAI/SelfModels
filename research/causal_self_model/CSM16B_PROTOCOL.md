@@ -1,6 +1,6 @@
 # CSM-16B: calibrated posterior and physically selective native inspection
 
-Source frozen at [66a517e](https://github.com/MoralityLabAI/SelfModels/commit/66a517e2056f65fa73e5b4e2bf2de319d2306d80).
+Source frozen at [66a517e](https://github.com/MoralityLabAI/SelfModels/commit/66a517e2056f65fa73e5b4ebdbb8744efee821aa).
 
 Recreate the four CSM-13 clamped-hop core initializations (503,509,521,523) on the previous warm data. Require clean competence >=.90 and a development mode-information opportunity >=.02 before native factor training. Keep all holds. This is a follow-up, not independent model-seed replication. Fit native BPD at the existing tied MLP output site with the pinned CSM-16 method and clean factor fidelity gates (relative residual <=.10, final KL <=.50).
 
