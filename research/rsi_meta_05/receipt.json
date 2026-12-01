@@ -1,0 +1,291 @@
+{
+  "schema": "rsi-meta-05.checkpoint-provenance.v1",
+  "provenance": {
+    "repository": "MoralityLabAI/LoopedTransformers",
+    "commit": "68eb6f1c2cca99809e83142f6802c429decb6d3a",
+    "files": [
+      {
+        "path": "experiments/lean_ram02/receipts/metrics.json",
+        "blob": "df826772fd5a9f6d335e72591abbe6e0ebe23485"
+      },
+      {
+        "path": "experiments/lean_ram02/receipts/checkpoints.json",
+        "blob": "2497a7b75f920612c0468f75706e34fb252f93da"
+      },
+      {
+        "path": "experiments/lean_ram03/receipts/metrics.json",
+        "blob": "1d2b4ab65d812c8daa38f516952d4ee6ae8c5c7e"
+      },
+      {
+        "path": "experiments/lean_ram03/receipts/checkpoints.json",
+        "blob": "7a893f36d920fa74904fa4deea48e4f522f1fe6b"
+      }
+    ]
+  },
+  "checkpoint_manifest_entries": 36,
+  "distinct_declared_hashes": 36,
+  "checkpoint_links_verified": 12,
+  "ram02_certified_instances": 65,
+  "ram03_certified_instances": 157,
+  "ram03_certificate_hash_pairs_agree": 157,
+  "oldRows": [
+    {
+      "model": "native",
+      "certified": 6,
+      "cases": 16,
+      "model_only": 0,
+      "native_only": 0
+    },
+    {
+      "model": "frequency",
+      "certified": 6,
+      "cases": 16,
+      "model_only": 0,
+      "native_only": 0
+    },
+    {
+      "model": "loop32_s17",
+      "certified": 6,
+      "cases": 16,
+      "model_only": 0,
+      "native_only": 0
+    },
+    {
+      "model": "loop32_s29",
+      "certified": 6,
+      "cases": 16,
+      "model_only": 0,
+      "native_only": 0
+    },
+    {
+      "model": "loop32_s43",
+      "certified": 6,
+      "cases": 16,
+      "model_only": 0,
+      "native_only": 0
+    },
+    {
+      "model": "loop64_s17",
+      "certified": 6,
+      "cases": 16,
+      "model_only": 0,
+      "native_only": 0
+    },
+    {
+      "model": "loop64_s29",
+      "certified": 6,
+      "cases": 16,
+      "model_only": 0,
+      "native_only": 0
+    },
+    {
+      "model": "loop64_s43",
+      "certified": 6,
+      "cases": 16,
+      "model_only": 0,
+      "native_only": 0
+    },
+    {
+      "model": "flat64_s17",
+      "certified": 5,
+      "cases": 16,
+      "model_only": 0,
+      "native_only": 1
+    },
+    {
+      "model": "flat64_s29",
+      "certified": 6,
+      "cases": 16,
+      "model_only": 0,
+      "native_only": 0
+    },
+    {
+      "model": "flat64_s43",
+      "certified": 6,
+      "cases": 16,
+      "model_only": 0,
+      "native_only": 0
+    }
+  ],
+  "modernRows": [
+    {
+      "experiment": "primary",
+      "suite": "prospective",
+      "model": "native",
+      "certified": 8,
+      "cases": 12,
+      "model_only": 0,
+      "native_only": 0
+    },
+    {
+      "experiment": "primary",
+      "suite": "prospective",
+      "model": "frequency",
+      "certified": 8,
+      "cases": 12,
+      "model_only": 0,
+      "native_only": 0
+    },
+    {
+      "experiment": "primary",
+      "suite": "prospective",
+      "model": "loop32",
+      "certified": 8,
+      "cases": 12,
+      "model_only": 0,
+      "native_only": 0
+    },
+    {
+      "experiment": "primary",
+      "suite": "prospective",
+      "model": "loop64",
+      "certified": 8,
+      "cases": 12,
+      "model_only": 0,
+      "native_only": 0
+    },
+    {
+      "experiment": "primary",
+      "suite": "prospective",
+      "model": "flat64",
+      "certified": 8,
+      "cases": 12,
+      "model_only": 0,
+      "native_only": 0
+    },
+    {
+      "experiment": "primary",
+      "suite": "posthoc_fc13",
+      "model": "native",
+      "certified": 14,
+      "cases": 16,
+      "model_only": 0,
+      "native_only": 0
+    },
+    {
+      "experiment": "primary",
+      "suite": "posthoc_fc13",
+      "model": "frequency",
+      "certified": 15,
+      "cases": 16,
+      "model_only": 1,
+      "native_only": 0
+    },
+    {
+      "experiment": "primary",
+      "suite": "posthoc_fc13",
+      "model": "loop32",
+      "certified": 15,
+      "cases": 16,
+      "model_only": 1,
+      "native_only": 0
+    },
+    {
+      "experiment": "primary",
+      "suite": "posthoc_fc13",
+      "model": "loop64",
+      "certified": 14,
+      "cases": 16,
+      "model_only": 0,
+      "native_only": 0
+    },
+    {
+      "experiment": "primary",
+      "suite": "posthoc_fc13",
+      "model": "flat64",
+      "certified": 15,
+      "cases": 16,
+      "model_only": 1,
+      "native_only": 0
+    },
+    {
+      "experiment": "secondary",
+      "suite": "prospective",
+      "model": "native",
+      "certified": 8,
+      "cases": 12,
+      "model_only": 0,
+      "native_only": 0
+    },
+    {
+      "experiment": "secondary",
+      "suite": "prospective",
+      "model": "loop64",
+      "certified": 8,
+      "cases": 12,
+      "model_only": 0,
+      "native_only": 0
+    },
+    {
+      "experiment": "secondary",
+      "suite": "posthoc_fc13",
+      "model": "native",
+      "certified": 14,
+      "cases": 16,
+      "model_only": 0,
+      "native_only": 0
+    },
+    {
+      "experiment": "secondary",
+      "suite": "posthoc_fc13",
+      "model": "loop64",
+      "certified": 14,
+      "cases": 16,
+      "model_only": 0,
+      "native_only": 0
+    }
+  ],
+  "posthoc_fc13_descriptive_pairs": [
+    {
+      "model": "native",
+      "seed": null,
+      "old_certified": 6,
+      "new_certified": 14,
+      "retained": 6,
+      "lost": 0,
+      "gained": 8
+    },
+    {
+      "model": "frequency",
+      "seed": null,
+      "old_certified": 6,
+      "new_certified": 15,
+      "retained": 6,
+      "lost": 0,
+      "gained": 9
+    },
+    {
+      "model": "loop32",
+      "seed": 17,
+      "old_certified": 6,
+      "new_certified": 15,
+      "retained": 6,
+      "lost": 0,
+      "gained": 9
+    },
+    {
+      "model": "loop64",
+      "seed": 43,
+      "old_certified": 6,
+      "new_certified": 14,
+      "retained": 6,
+      "lost": 0,
+      "gained": 8
+    },
+    {
+      "model": "flat64",
+      "seed": 43,
+      "old_certified": 6,
+      "new_certified": 15,
+      "retained": 6,
+      "lost": 0,
+      "gained": 9
+    }
+  ],
+  "checks": "passed",
+  "limitations": [
+    "Checkpoint bytes and Lean replay were not available in this audit; declared hashes and archived receipt consistency only.",
+    "RAM02 and RAM03 differ in grammar, training data, backend, budget and model architecture. Same-name and same-seed comparisons are descriptive, not isolated checkpoint-transfer experiments.",
+    "FC13 is exposed historical regression; prospective RAM03 coverage is separately reported. No protected data opened."
+  ]
+}
