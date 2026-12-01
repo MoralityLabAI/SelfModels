@@ -1,0 +1,57 @@
+{
+  "schema": "rsi-meta-04.routing-internal-audit.v1",
+  "scope": "archive-internal environment-label and encoding audit; external source files unavailable",
+  "rows": 113,
+  "environment_counts": {
+    "alphabet_sort": 1,
+    "arc_challenge": 16,
+    "arc_easy": 16,
+    "gsm8k": 16,
+    "intellect_3_logic": 16,
+    "intellect_3_math": 16,
+    "mbpp": 16,
+    "wiki_search": 16
+  },
+  "prompt_hash_matches": 113,
+  "label_mapping_matches": 113,
+  "encoding_matches": 113,
+  "manifest_source_references": 113,
+  "independently_verified_external_source_membership": 0,
+  "utf8_length": {
+    "min": 3,
+    "median": 170,
+    "max": 1070
+  },
+  "truncated_rows": 89,
+  "retained_byte_fraction": 0.19252691576947434,
+  "full_prompt_duplicates": {
+    "unique": 113,
+    "duplicate_groups": 0,
+    "duplicate_rows": 0,
+    "cross_environment_groups": 0,
+    "cross_environment_rows": 0,
+    "minimum_errors_from_label_conflict": 0
+  },
+  "encoded_input_duplicates": {
+    "unique": 111,
+    "duplicate_groups": 1,
+    "duplicate_rows": 3,
+    "cross_environment_groups": 0,
+    "cross_environment_rows": 0,
+    "minimum_errors_from_label_conflict": 0
+  },
+  "mutation_rejections": {
+    "wrong_label": 113,
+    "changed_prompt": 113,
+    "wrong_payload": 113,
+    "wrong_source": 113
+  },
+  "checks": "passed",
+  "provenance": {
+    "repository": "MoralityLabAI/LoopedTransformers",
+    "commit": "68eb6f1c2cca99809e83142f6802c429decb6d3a",
+    "calibration_blob": "68f3875af078ad9913643a215cf2ea64c7b7d98a",
+    "manifest_blob": "c602d262659b2a36bda9ca67ce9158afdcceafc7",
+    "source_files": "8 external Windows-local normalized trajectory files; no copies at pinned repository tree"
+  }
+}
