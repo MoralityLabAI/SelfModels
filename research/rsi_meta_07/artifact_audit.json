@@ -1,0 +1,53 @@
+{
+  "schema": "rsi-meta-07.artifact-audit.v1",
+  "run_id": 46583503667,
+  "source_commit": "e6d8441ee5586909a5b0744872e2aa6f95728bae",
+  "original_index_commit": "68eb6f1c2cca99809e83142f6802c429decb6d3a",
+  "groups": [
+    {
+      "group": "lean_ram02",
+      "artifact_id": 15456680279,
+      "archive_sha256": "91a31328f4c6c0e59e52f4800b3fdfdb8800ed715856828b38616fad31edbeb1",
+      "archive_bytes": 6023,
+      "index_blob": "21c6e02765d69b33d0df6f89299267fe0d03f1c7",
+      "roster_sha256": "708473051888d69b51ddf881dc5d6b37e418fbc70a80c97617ab86e90530deef",
+      "sources": 12,
+      "instances": 65,
+      "log_hashes_verified": 12,
+      "axiom_records_verified": 12,
+      "distinct_qualified_theorems": 6,
+      "axiom_set_counts": {
+        "Quot.sound, propext": 8,
+        "propext": 4
+      },
+      "logs_with_warnings": 0
+    },
+    {
+      "group": "lean_ram03",
+      "artifact_id": 15456385943,
+      "archive_sha256": "0aa6201ceb54153e73d8f9bac1183d207467133610ba473e47211e8bd37e0bd9",
+      "archive_bytes": 34732,
+      "index_blob": "b073a7fbc6547f163a41ad451bbaffe998583697",
+      "roster_sha256": "49829a85f30c5782ef118d0b206719ad30b21f28a846ef9a4a450af4f51d9937",
+      "sources": 66,
+      "instances": 157,
+      "log_hashes_verified": 66,
+      "axiom_records_verified": 66,
+      "distinct_qualified_theorems": 23,
+      "axiom_set_counts": {
+        "Classical.choice, Quot.sound, propext": 2,
+        "Quot.sound, propext": 31,
+        "propext": 33
+      },
+      "logs_with_warnings": 20
+    }
+  ],
+  "archives_verified": 2,
+  "sources": 78,
+  "instances": 222,
+  "unique_qualified_theorems": 23,
+  "warning_lines": 46,
+  "warning_kind": "This simp argument is unused:",
+  "checks": "passed",
+  "scope": "Independent Python standard-library inspection of downloaded original ZIP bytes, ZIP CRCs, exact member rosters, individual log SHA-256, compiler receipt verdicts, marked axiom records, and historical index projection SHA-256 computed separately from pinned repository data. No fresh compile performed in this artifact audit. Receipt leaf theorem names checked against historical index, qualified names counted from logs. Historical policy trajectories and checkpoint bytes not verified."
+}
