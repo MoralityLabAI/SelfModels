@@ -45,3 +45,7 @@ The manuscript and evidence are maintained together in SelfModels PR #15. This i
 - [CSM-19 ten-node ambiguity planning and matched distillation protocol](../../research/causal_self_model/CSM19_PROTOCOL.md)
 - [CSM-19 native results and budget audit](../../research/causal_self_model/csm19_aggregate.json)
 - [CSM-19 independent root-decision audit](../../research/causal_self_model/csm19_root_audit.json)
+- [CSM-19B decision-sensitive distillation and exact automaton protocol](../../research/causal_self_model/CSM19B_PROTOCOL.md)
+- [CSM-19B archived-table automaton preflight](../../research/causal_self_model/csm19b_automaton_preflight.json)
+- [CSM-19B archived policy bundle](../../research/causal_self_model/csm19b_archived_policy_bundle.json)
+- [CSM-19B guarded interpreter audit](../../research/causal_self_model/csm19b_policy_interpreter_audit.json)
