@@ -1,0 +1,877 @@
+{
+  "schema": "rsi-meta-03.aggregate.v1",
+  "source_commit": "68eb6f1c2cca99809e83142f6802c429decb6d3a",
+  "manifest": {
+    "path": "experiments/loop_schedule_architecture_discovery_v1/campaign/manifests/A2.json",
+    "blob": "cc1fed71369219e7b22ceff209cae299d02ecbbe"
+  },
+  "model_cells": 9,
+  "seed_blocks": [
+    401,
+    409,
+    419
+  ],
+  "unique_examples": 768,
+  "prediction_rows": 20736,
+  "paired_model_case_units": 6912,
+  "case_identity_checksum": "121857:f0e4585be5adba42",
+  "overall": {
+    "8_to_12": {
+      "all": {
+        "n": 6912,
+        "both_wrong": 5399,
+        "lost": 764,
+        "gained": 626,
+        "both_correct": 123,
+        "prediction_changed": 5849,
+        "base_correct": 887,
+        "new_correct": 749,
+        "base_accuracy": 0.1283275462962963,
+        "new_accuracy": 0.10836226851851852,
+        "delta": -0.019965277777777776,
+        "retention": 0.1386696730552424
+      },
+      "families": {
+        "modular_recurrence": {
+          "n": 2304,
+          "both_wrong": 2073,
+          "lost": 117,
+          "gained": 104,
+          "both_correct": 10,
+          "prediction_changed": 1866,
+          "base_correct": 127,
+          "new_correct": 114,
+          "base_accuracy": 0.055121527777777776,
+          "new_accuracy": 0.049479166666666664,
+          "delta": -0.005642361111111111,
+          "retention": 0.07874015748031496
+        },
+        "pointer_chase": {
+          "n": 2304,
+          "both_wrong": 1684,
+          "lost": 344,
+          "gained": 276,
+          "both_correct": 0,
+          "prediction_changed": 2289,
+          "base_correct": 344,
+          "new_correct": 276,
+          "base_accuracy": 0.14930555555555555,
+          "new_accuracy": 0.11979166666666667,
+          "delta": -0.029513888888888888,
+          "retention": 0
+        },
+        "rewrite_normalization": {
+          "n": 2304,
+          "both_wrong": 1642,
+          "lost": 303,
+          "gained": 246,
+          "both_correct": 113,
+          "prediction_changed": 1694,
+          "base_correct": 416,
+          "new_correct": 359,
+          "base_accuracy": 0.18055555555555555,
+          "new_accuracy": 0.1558159722222222,
+          "delta": -0.024739583333333332,
+          "retention": 0.27163461538461536
+        }
+      }
+    },
+    "8_to_16": {
+      "all": {
+        "n": 6912,
+        "both_wrong": 5661,
+        "lost": 747,
+        "gained": 364,
+        "both_correct": 140,
+        "prediction_changed": 5924,
+        "base_correct": 887,
+        "new_correct": 504,
+        "base_accuracy": 0.1283275462962963,
+        "new_accuracy": 0.07291666666666667,
+        "delta": -0.05541087962962963,
+        "retention": 0.15783540022547915
+      },
+      "families": {
+        "modular_recurrence": {
+          "n": 2304,
+          "both_wrong": 2092,
+          "lost": 118,
+          "gained": 85,
+          "both_correct": 9,
+          "prediction_changed": 2048,
+          "base_correct": 127,
+          "new_correct": 94,
+          "base_accuracy": 0.055121527777777776,
+          "new_accuracy": 0.04079861111111111,
+          "delta": -0.014322916666666666,
+          "retention": 0.07086614173228346
+        },
+        "pointer_chase": {
+          "n": 2304,
+          "both_wrong": 1839,
+          "lost": 344,
+          "gained": 121,
+          "both_correct": 0,
+          "prediction_changed": 2304,
+          "base_correct": 344,
+          "new_correct": 121,
+          "base_accuracy": 0.14930555555555555,
+          "new_accuracy": 0.05251736111111111,
+          "delta": -0.09678819444444445,
+          "retention": 0
+        },
+        "rewrite_normalization": {
+          "n": 2304,
+          "both_wrong": 1730,
+          "lost": 285,
+          "gained": 158,
+          "both_correct": 131,
+          "prediction_changed": 1572,
+          "base_correct": 416,
+          "new_correct": 289,
+          "base_accuracy": 0.18055555555555555,
+          "new_accuracy": 0.1254340277777778,
+          "delta": -0.055121527777777776,
+          "retention": 0.31490384615384615
+        }
+      }
+    }
+  },
+  "by_proposal": {
+    "LSAD-B1-K4L8-01": {
+      "8_to_12": {
+        "all": {
+          "n": 2304,
+          "both_wrong": 1773,
+          "lost": 272,
+          "gained": 241,
+          "both_correct": 18,
+          "prediction_changed": 2127,
+          "base_correct": 290,
+          "new_correct": 259,
+          "base_accuracy": 0.12586805555555555,
+          "new_accuracy": 0.11241319444444445,
+          "delta": -0.013454861111111112,
+          "retention": 0.06206896551724138
+        },
+        "families": {
+          "modular_recurrence": {
+            "n": 768,
+            "both_wrong": 685,
+            "lost": 34,
+            "gained": 47,
+            "both_correct": 2,
+            "prediction_changed": 661,
+            "base_correct": 36,
+            "new_correct": 49,
+            "base_accuracy": 0.046875,
+            "new_accuracy": 0.06380208333333333,
+            "delta": 0.016927083333333332,
+            "retention": 0.05555555555555555
+          },
+          "pointer_chase": {
+            "n": 768,
+            "both_wrong": 563,
+            "lost": 112,
+            "gained": 93,
+            "both_correct": 0,
+            "prediction_changed": 758,
+            "base_correct": 112,
+            "new_correct": 93,
+            "base_accuracy": 0.14583333333333334,
+            "new_accuracy": 0.12109375,
+            "delta": -0.024739583333333332,
+            "retention": 0
+          },
+          "rewrite_normalization": {
+            "n": 768,
+            "both_wrong": 525,
+            "lost": 126,
+            "gained": 101,
+            "both_correct": 16,
+            "prediction_changed": 708,
+            "base_correct": 142,
+            "new_correct": 117,
+            "base_accuracy": 0.18489583333333334,
+            "new_accuracy": 0.15234375,
+            "delta": -0.032552083333333336,
+            "retention": 0.11267605633802817
+          }
+        }
+      },
+      "8_to_16": {
+        "all": {
+          "n": 2304,
+          "both_wrong": 1859,
+          "lost": 233,
+          "gained": 155,
+          "both_correct": 57,
+          "prediction_changed": 1782,
+          "base_correct": 290,
+          "new_correct": 212,
+          "base_accuracy": 0.12586805555555555,
+          "new_accuracy": 0.0920138888888889,
+          "delta": -0.033854166666666664,
+          "retention": 0.19655172413793104
+        },
+        "families": {
+          "modular_recurrence": {
+            "n": 768,
+            "both_wrong": 713,
+            "lost": 27,
+            "gained": 19,
+            "both_correct": 9,
+            "prediction_changed": 512,
+            "base_correct": 36,
+            "new_correct": 28,
+            "base_accuracy": 0.046875,
+            "new_accuracy": 0.036458333333333336,
+            "delta": -0.010416666666666666,
+            "retention": 0.25
+          },
+          "pointer_chase": {
+            "n": 768,
+            "both_wrong": 591,
+            "lost": 112,
+            "gained": 65,
+            "both_correct": 0,
+            "prediction_changed": 768,
+            "base_correct": 112,
+            "new_correct": 65,
+            "base_accuracy": 0.14583333333333334,
+            "new_accuracy": 0.08463541666666667,
+            "delta": -0.061197916666666664,
+            "retention": 0
+          },
+          "rewrite_normalization": {
+            "n": 768,
+            "both_wrong": 555,
+            "lost": 94,
+            "gained": 71,
+            "both_correct": 48,
+            "prediction_changed": 502,
+            "base_correct": 142,
+            "new_correct": 119,
+            "base_accuracy": 0.18489583333333334,
+            "new_accuracy": 0.15494791666666666,
+            "delta": -0.029947916666666668,
+            "retention": 0.3380281690140845
+          }
+        }
+      }
+    },
+    "LSAD-B1-K4L8-02": {
+      "8_to_12": {
+        "all": {
+          "n": 2304,
+          "both_wrong": 1819,
+          "lost": 240,
+          "gained": 190,
+          "both_correct": 55,
+          "prediction_changed": 1820,
+          "base_correct": 295,
+          "new_correct": 245,
+          "base_accuracy": 0.12803819444444445,
+          "new_accuracy": 0.10633680555555555,
+          "delta": -0.021701388888888888,
+          "retention": 0.1864406779661017
+        },
+        "families": {
+          "modular_recurrence": {
+            "n": 768,
+            "both_wrong": 695,
+            "lost": 41,
+            "gained": 27,
+            "both_correct": 5,
+            "prediction_changed": 575,
+            "base_correct": 46,
+            "new_correct": 32,
+            "base_accuracy": 0.059895833333333336,
+            "new_accuracy": 0.041666666666666664,
+            "delta": -0.018229166666666668,
+            "retention": 0.10869565217391304
+          },
+          "pointer_chase": {
+            "n": 768,
+            "both_wrong": 560,
+            "lost": 116,
+            "gained": 92,
+            "both_correct": 0,
+            "prediction_changed": 763,
+            "base_correct": 116,
+            "new_correct": 92,
+            "base_accuracy": 0.15104166666666666,
+            "new_accuracy": 0.11979166666666667,
+            "delta": -0.03125,
+            "retention": 0
+          },
+          "rewrite_normalization": {
+            "n": 768,
+            "both_wrong": 564,
+            "lost": 83,
+            "gained": 71,
+            "both_correct": 50,
+            "prediction_changed": 482,
+            "base_correct": 133,
+            "new_correct": 121,
+            "base_accuracy": 0.17317708333333334,
+            "new_accuracy": 0.15755208333333334,
+            "delta": -0.015625,
+            "retention": 0.37593984962406013
+          }
+        }
+      },
+      "8_to_16": {
+        "all": {
+          "n": 2304,
+          "both_wrong": 1904,
+          "lost": 253,
+          "gained": 105,
+          "both_correct": 42,
+          "prediction_changed": 2061,
+          "base_correct": 295,
+          "new_correct": 147,
+          "base_accuracy": 0.12803819444444445,
+          "new_accuracy": 0.06380208333333333,
+          "delta": -0.0642361111111111,
+          "retention": 0.1423728813559322
+        },
+        "families": {
+          "modular_recurrence": {
+            "n": 768,
+            "both_wrong": 689,
+            "lost": 46,
+            "gained": 33,
+            "both_correct": 0,
+            "prediction_changed": 768,
+            "base_correct": 46,
+            "new_correct": 33,
+            "base_accuracy": 0.059895833333333336,
+            "new_accuracy": 0.04296875,
+            "delta": -0.016927083333333332,
+            "retention": 0
+          },
+          "pointer_chase": {
+            "n": 768,
+            "both_wrong": 624,
+            "lost": 116,
+            "gained": 28,
+            "both_correct": 0,
+            "prediction_changed": 768,
+            "base_correct": 116,
+            "new_correct": 28,
+            "base_accuracy": 0.15104166666666666,
+            "new_accuracy": 0.036458333333333336,
+            "delta": -0.11458333333333333,
+            "retention": 0
+          },
+          "rewrite_normalization": {
+            "n": 768,
+            "both_wrong": 591,
+            "lost": 91,
+            "gained": 44,
+            "both_correct": 42,
+            "prediction_changed": 525,
+            "base_correct": 133,
+            "new_correct": 86,
+            "base_accuracy": 0.17317708333333334,
+            "new_accuracy": 0.11197916666666667,
+            "delta": -0.061197916666666664,
+            "retention": 0.3157894736842105
+          }
+        }
+      }
+    },
+    "LSAD-C-K4L8": {
+      "8_to_12": {
+        "all": {
+          "n": 2304,
+          "both_wrong": 1807,
+          "lost": 252,
+          "gained": 195,
+          "both_correct": 50,
+          "prediction_changed": 1902,
+          "base_correct": 302,
+          "new_correct": 245,
+          "base_accuracy": 0.1310763888888889,
+          "new_accuracy": 0.10633680555555555,
+          "delta": -0.024739583333333332,
+          "retention": 0.16556291390728478
+        },
+        "families": {
+          "modular_recurrence": {
+            "n": 768,
+            "both_wrong": 693,
+            "lost": 42,
+            "gained": 30,
+            "both_correct": 3,
+            "prediction_changed": 630,
+            "base_correct": 45,
+            "new_correct": 33,
+            "base_accuracy": 0.05859375,
+            "new_accuracy": 0.04296875,
+            "delta": -0.015625,
+            "retention": 0.06666666666666667
+          },
+          "pointer_chase": {
+            "n": 768,
+            "both_wrong": 561,
+            "lost": 116,
+            "gained": 91,
+            "both_correct": 0,
+            "prediction_changed": 768,
+            "base_correct": 116,
+            "new_correct": 91,
+            "base_accuracy": 0.15104166666666666,
+            "new_accuracy": 0.11848958333333333,
+            "delta": -0.032552083333333336,
+            "retention": 0
+          },
+          "rewrite_normalization": {
+            "n": 768,
+            "both_wrong": 553,
+            "lost": 94,
+            "gained": 74,
+            "both_correct": 47,
+            "prediction_changed": 504,
+            "base_correct": 141,
+            "new_correct": 121,
+            "base_accuracy": 0.18359375,
+            "new_accuracy": 0.15755208333333334,
+            "delta": -0.026041666666666668,
+            "retention": 0.3333333333333333
+          }
+        }
+      },
+      "8_to_16": {
+        "all": {
+          "n": 2304,
+          "both_wrong": 1898,
+          "lost": 261,
+          "gained": 104,
+          "both_correct": 41,
+          "prediction_changed": 2081,
+          "base_correct": 302,
+          "new_correct": 145,
+          "base_accuracy": 0.1310763888888889,
+          "new_accuracy": 0.06293402777777778,
+          "delta": -0.0681423611111111,
+          "retention": 0.1357615894039735
+        },
+        "families": {
+          "modular_recurrence": {
+            "n": 768,
+            "both_wrong": 690,
+            "lost": 45,
+            "gained": 33,
+            "both_correct": 0,
+            "prediction_changed": 768,
+            "base_correct": 45,
+            "new_correct": 33,
+            "base_accuracy": 0.05859375,
+            "new_accuracy": 0.04296875,
+            "delta": -0.015625,
+            "retention": 0
+          },
+          "pointer_chase": {
+            "n": 768,
+            "both_wrong": 624,
+            "lost": 116,
+            "gained": 28,
+            "both_correct": 0,
+            "prediction_changed": 768,
+            "base_correct": 116,
+            "new_correct": 28,
+            "base_accuracy": 0.15104166666666666,
+            "new_accuracy": 0.036458333333333336,
+            "delta": -0.11458333333333333,
+            "retention": 0
+          },
+          "rewrite_normalization": {
+            "n": 768,
+            "both_wrong": 584,
+            "lost": 100,
+            "gained": 43,
+            "both_correct": 41,
+            "prediction_changed": 545,
+            "base_correct": 141,
+            "new_correct": 84,
+            "base_accuracy": 0.18359375,
+            "new_accuracy": 0.109375,
+            "delta": -0.07421875,
+            "retention": 0.2907801418439716
+          }
+        }
+      }
+    }
+  },
+  "by_seed": {
+    "401": {
+      "8_to_12": {
+        "all": {
+          "n": 2304,
+          "both_wrong": 1771,
+          "lost": 290,
+          "gained": 234,
+          "both_correct": 9,
+          "prediction_changed": 2256,
+          "base_correct": 299,
+          "new_correct": 243,
+          "base_accuracy": 0.12977430555555555,
+          "new_accuracy": 0.10546875,
+          "delta": -0.024305555555555556,
+          "retention": 0.030100334448160536
+        },
+        "families": {
+          "modular_recurrence": {
+            "n": 768,
+            "both_wrong": 666,
+            "lost": 65,
+            "gained": 37,
+            "both_correct": 0,
+            "prediction_changed": 768,
+            "base_correct": 65,
+            "new_correct": 37,
+            "base_accuracy": 0.08463541666666667,
+            "new_accuracy": 0.048177083333333336,
+            "delta": -0.036458333333333336,
+            "retention": 0
+          },
+          "pointer_chase": {
+            "n": 768,
+            "both_wrong": 591,
+            "lost": 97,
+            "gained": 80,
+            "both_correct": 0,
+            "prediction_changed": 754,
+            "base_correct": 97,
+            "new_correct": 80,
+            "base_accuracy": 0.12630208333333334,
+            "new_accuracy": 0.10416666666666667,
+            "delta": -0.022135416666666668,
+            "retention": 0
+          },
+          "rewrite_normalization": {
+            "n": 768,
+            "both_wrong": 514,
+            "lost": 128,
+            "gained": 117,
+            "both_correct": 9,
+            "prediction_changed": 734,
+            "base_correct": 137,
+            "new_correct": 126,
+            "base_accuracy": 0.17838541666666666,
+            "new_accuracy": 0.1640625,
+            "delta": -0.014322916666666666,
+            "retention": 0.06569343065693431
+          }
+        }
+      },
+      "8_to_16": {
+        "all": {
+          "n": 2304,
+          "both_wrong": 1846,
+          "lost": 299,
+          "gained": 159,
+          "both_correct": 0,
+          "prediction_changed": 2304,
+          "base_correct": 299,
+          "new_correct": 159,
+          "base_accuracy": 0.12977430555555555,
+          "new_accuracy": 0.06901041666666667,
+          "delta": -0.06076388888888889,
+          "retention": 0
+        },
+        "families": {
+          "modular_recurrence": {
+            "n": 768,
+            "both_wrong": 673,
+            "lost": 65,
+            "gained": 30,
+            "both_correct": 0,
+            "prediction_changed": 768,
+            "base_correct": 65,
+            "new_correct": 30,
+            "base_accuracy": 0.08463541666666667,
+            "new_accuracy": 0.0390625,
+            "delta": -0.045572916666666664,
+            "retention": 0
+          },
+          "pointer_chase": {
+            "n": 768,
+            "both_wrong": 671,
+            "lost": 97,
+            "gained": 0,
+            "both_correct": 0,
+            "prediction_changed": 768,
+            "base_correct": 97,
+            "new_correct": 0,
+            "base_accuracy": 0.12630208333333334,
+            "new_accuracy": 0,
+            "delta": -0.12630208333333334,
+            "retention": 0
+          },
+          "rewrite_normalization": {
+            "n": 768,
+            "both_wrong": 502,
+            "lost": 137,
+            "gained": 129,
+            "both_correct": 0,
+            "prediction_changed": 768,
+            "base_correct": 137,
+            "new_correct": 129,
+            "base_accuracy": 0.17838541666666666,
+            "new_accuracy": 0.16796875,
+            "delta": -0.010416666666666666,
+            "retention": 0
+          }
+        }
+      }
+    },
+    "409": {
+      "8_to_12": {
+        "all": {
+          "n": 2304,
+          "both_wrong": 1840,
+          "lost": 208,
+          "gained": 172,
+          "both_correct": 84,
+          "prediction_changed": 1810,
+          "base_correct": 292,
+          "new_correct": 256,
+          "base_accuracy": 0.1267361111111111,
+          "new_accuracy": 0.1111111111111111,
+          "delta": -0.015625,
+          "retention": 0.2876712328767123
+        },
+        "families": {
+          "modular_recurrence": {
+            "n": 768,
+            "both_wrong": 690,
+            "lost": 35,
+            "gained": 43,
+            "both_correct": 0,
+            "prediction_changed": 768,
+            "base_correct": 35,
+            "new_correct": 43,
+            "base_accuracy": 0.045572916666666664,
+            "new_accuracy": 0.055989583333333336,
+            "delta": 0.010416666666666666,
+            "retention": 0
+          },
+          "pointer_chase": {
+            "n": 768,
+            "both_wrong": 559,
+            "lost": 124,
+            "gained": 85,
+            "both_correct": 0,
+            "prediction_changed": 767,
+            "base_correct": 124,
+            "new_correct": 85,
+            "base_accuracy": 0.16145833333333334,
+            "new_accuracy": 0.11067708333333333,
+            "delta": -0.05078125,
+            "retention": 0
+          },
+          "rewrite_normalization": {
+            "n": 768,
+            "both_wrong": 591,
+            "lost": 49,
+            "gained": 44,
+            "both_correct": 84,
+            "prediction_changed": 275,
+            "base_correct": 133,
+            "new_correct": 128,
+            "base_accuracy": 0.17317708333333334,
+            "new_accuracy": 0.16666666666666666,
+            "delta": -0.006510416666666667,
+            "retention": 0.631578947368421
+          }
+        }
+      },
+      "8_to_16": {
+        "all": {
+          "n": 2304,
+          "both_wrong": 1888,
+          "lost": 168,
+          "gained": 124,
+          "both_correct": 124,
+          "prediction_changed": 1598,
+          "base_correct": 292,
+          "new_correct": 248,
+          "base_accuracy": 0.1267361111111111,
+          "new_accuracy": 0.1076388888888889,
+          "delta": -0.019097222222222224,
+          "retention": 0.4246575342465753
+        },
+        "families": {
+          "modular_recurrence": {
+            "n": 768,
+            "both_wrong": 696,
+            "lost": 35,
+            "gained": 37,
+            "both_correct": 0,
+            "prediction_changed": 768,
+            "base_correct": 35,
+            "new_correct": 37,
+            "base_accuracy": 0.045572916666666664,
+            "new_accuracy": 0.048177083333333336,
+            "delta": 0.0026041666666666665,
+            "retention": 0
+          },
+          "pointer_chase": {
+            "n": 768,
+            "both_wrong": 560,
+            "lost": 124,
+            "gained": 84,
+            "both_correct": 0,
+            "prediction_changed": 768,
+            "base_correct": 124,
+            "new_correct": 84,
+            "base_accuracy": 0.16145833333333334,
+            "new_accuracy": 0.109375,
+            "delta": -0.052083333333333336,
+            "retention": 0
+          },
+          "rewrite_normalization": {
+            "n": 768,
+            "both_wrong": 632,
+            "lost": 9,
+            "gained": 3,
+            "both_correct": 124,
+            "prediction_changed": 62,
+            "base_correct": 133,
+            "new_correct": 127,
+            "base_accuracy": 0.17317708333333334,
+            "new_accuracy": 0.16536458333333334,
+            "delta": -0.0078125,
+            "retention": 0.9323308270676691
+          }
+        }
+      }
+    },
+    "419": {
+      "8_to_12": {
+        "all": {
+          "n": 2304,
+          "both_wrong": 1788,
+          "lost": 266,
+          "gained": 220,
+          "both_correct": 30,
+          "prediction_changed": 1783,
+          "base_correct": 296,
+          "new_correct": 250,
+          "base_accuracy": 0.1284722222222222,
+          "new_accuracy": 0.10850694444444445,
+          "delta": -0.019965277777777776,
+          "retention": 0.10135135135135136
+        },
+        "families": {
+          "modular_recurrence": {
+            "n": 768,
+            "both_wrong": 717,
+            "lost": 17,
+            "gained": 24,
+            "both_correct": 10,
+            "prediction_changed": 330,
+            "base_correct": 27,
+            "new_correct": 34,
+            "base_accuracy": 0.03515625,
+            "new_accuracy": 0.044270833333333336,
+            "delta": 0.009114583333333334,
+            "retention": 0.37037037037037035
+          },
+          "pointer_chase": {
+            "n": 768,
+            "both_wrong": 534,
+            "lost": 123,
+            "gained": 111,
+            "both_correct": 0,
+            "prediction_changed": 768,
+            "base_correct": 123,
+            "new_correct": 111,
+            "base_accuracy": 0.16015625,
+            "new_accuracy": 0.14453125,
+            "delta": -0.015625,
+            "retention": 0
+          },
+          "rewrite_normalization": {
+            "n": 768,
+            "both_wrong": 537,
+            "lost": 126,
+            "gained": 85,
+            "both_correct": 20,
+            "prediction_changed": 685,
+            "base_correct": 146,
+            "new_correct": 105,
+            "base_accuracy": 0.19010416666666666,
+            "new_accuracy": 0.13671875,
+            "delta": -0.053385416666666664,
+            "retention": 0.136986301369863
+          }
+        }
+      },
+      "8_to_16": {
+        "all": {
+          "n": 2304,
+          "both_wrong": 1927,
+          "lost": 280,
+          "gained": 81,
+          "both_correct": 16,
+          "prediction_changed": 2022,
+          "base_correct": 296,
+          "new_correct": 97,
+          "base_accuracy": 0.1284722222222222,
+          "new_accuracy": 0.04210069444444445,
+          "delta": -0.08637152777777778,
+          "retention": 0.05405405405405406
+        },
+        "families": {
+          "modular_recurrence": {
+            "n": 768,
+            "both_wrong": 723,
+            "lost": 18,
+            "gained": 18,
+            "both_correct": 9,
+            "prediction_changed": 512,
+            "base_correct": 27,
+            "new_correct": 27,
+            "base_accuracy": 0.03515625,
+            "new_accuracy": 0.03515625,
+            "delta": 0,
+            "retention": 0.3333333333333333
+          },
+          "pointer_chase": {
+            "n": 768,
+            "both_wrong": 608,
+            "lost": 123,
+            "gained": 37,
+            "both_correct": 0,
+            "prediction_changed": 768,
+            "base_correct": 123,
+            "new_correct": 37,
+            "base_accuracy": 0.16015625,
+            "new_accuracy": 0.048177083333333336,
+            "delta": -0.11197916666666667,
+            "retention": 0
+          },
+          "rewrite_normalization": {
+            "n": 768,
+            "both_wrong": 596,
+            "lost": 139,
+            "gained": 26,
+            "both_correct": 7,
+            "prediction_changed": 742,
+            "base_correct": 146,
+            "new_correct": 33,
+            "base_accuracy": 0.19010416666666666,
+            "new_accuracy": 0.04296875,
+            "delta": -0.14713541666666666,
+            "retention": 0.04794520547945205
+          }
+        }
+      }
+    }
+  },
+  "checks": "passed"
+}
