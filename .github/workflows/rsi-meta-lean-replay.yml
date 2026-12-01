@@ -1,0 +1,61 @@
+name: RSI META Lean certificate replay
+on:
+  pull_request:
+    paths:
+      - 'research/rsi_meta_07/**'
+      - '.github/workflows/rsi-meta-lean-replay.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  lean-replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        group: [lean_ram02, lean_ram03]
+    steps:
+      - name: Checkout original MathCan
+        uses: actions/checkout@v4
+        with:
+          repository: patrickdugan/MathCan
+          ref: c84e2025334e9a967c1297425a490f98d5b3d189
+          persist-credentials: false
+      - name: Build historical Lean library
+        uses: leanprover/lean-action@v1
+        with:
+          auto-config: false
+          build: true
+          build-args: MathCan
+          test: false
+          lint: false
+          use-mathlib-cache: false
+      - name: Checkout audit
+        uses: actions/checkout@v4
+        with:
+          path: audit
+          persist-credentials: false
+      - name: Checkout original certificate archive
+        uses: actions/checkout@v4
+        with:
+          repository: MoralityLabAI/LoopedTransformers
+          ref: 68eb6f1c2cca99809e83142f6802c429decb6d3a
+          path: looped
+          persist-credentials: false
+          sparse-checkout: |
+            experiments/lean_ram02/certificates
+            experiments/lean_ram03/certificates
+      - name: Verify parser and compile exact archived sources
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 audit/research/rsi_meta_07/replay_lean.py --self-test
+          python3 audit/research/rsi_meta_07/replay_lean.py --mathcan . --looped looped --group ${{ matrix.group }} --output "audit/replay-${{ matrix.group }}"
+      - name: Preserve replay evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: meta07-${{ matrix.group }}
+          path: audit/replay-${{ matrix.group }}
+          if-no-files-found: warn
