@@ -597,3 +597,47 @@ The verified posterior gains .026632 relative to the fixed-prior policy with the
 ### Consequences for CSM-16
 
 The positive result is limited to environments with a fixed or sufficiently persistent latent mechanism, genuine future decision opportunities and externally verified capability feedback. The next native-model experiment should isolate this opportunity before fitting costly components: a competent pinned recurrent core with an independently specified hidden capability condition, a bounded choice between additional reasoning or a diagnostic, and a verifier-only controller matched in feature access, training budget and total measured cost. Train on offline checkpoint-bound native BPD effects only when they help forecast the marginal value of acquiring diagnostic information. Compare against ordinary telemetry, known-law or fitted-law planning, equal-dose random probes, shuffled attribution, and an explicit table/analytic baseline. Measure multi-episode calibration and stale-scope failures separately; keep evaluator and checkpoint promotion external. CSM-15/15B do not justify an unrestricted model-editing loop, native mechanism-specific advantage, or a Baby Goblin release.
+
+## CSM-16: Native active diagnostic acquisition under persistent carry faults
+
+[Executable](../../research/causal_self_model/csm16_active_native.py), [development protocol](../../research/causal_self_model/CSM16_PROTOCOL.md), [native CPU workflow](https://github.com/MoralityLabAI/SelfModels/actions/runs/46576569967), [aggregate audit](../../research/causal_self_model/csm16_aggregate.json). Complete seed receipts: [503](../../research/causal_self_model/csm16_seed503.json), [509](../../research/causal_self_model/csm16_seed509.json), [521](../../research/causal_self_model/csm16_seed521.json), [523](../../research/causal_self_model/csm16_seed523.json).
+
+The CSM-15/15B information-value opportunity is translated into a native tied-transformer engineering study. Recreate the four previously qualified CSM-13 clamped-hop cores using their original seeds and warmup data; this is not a new independent initialization replication. Deliberately inject a persistent carry condition (healthy, full reset before visit two, full reset before visit three, or cursor reset before both later visits). The OOD conditions are cursor reset before visit two only and full reset before both later visits; OOD graphs also have long starting cycles. These are synthetic runtime faults rather than observed natural model failure modes. The learned controller receives no fault label. The first visit is identical across fault conditions. Each new cohort contains six independently verified task graphs with public query depths 1–3 and two calibration graphs. The 928 cohorts (256 router train, 160 acquisition gate train, 128 development, 192 ordinary test, 192 OOD) have 7,424 new labeled graph identities disjoint from all CSM-13 graph pools and each other.
+
+Qualification requires clean competence at least .90 and a known-mode versus pooled action-schedule development advantage at least .02 before native decomposition. All four seeds qualify. Fit the actual BPDTrainer at the tied MLP output site with 32 components, native warmup and 64 factor updates, and qualify reconstruction on the original clean competence pool. These clean fidelity gates do not establish component reconstruction fidelity under faults. Additive interventions use the exact frozen target weight plus a selected fitted rank-one write. The native probe subtracts .25 times the top product-norm component's write at the second visit. The rotated control uses a fixed orthogonal random read direction, the same output direction and per-root norm matching; the sham repeats a zero-dose intervention. Audit realized write norms, the earlier readout, pre-intervention input, and sham/clean parity. The factors and core remain frozen. Probe feature vectors exclude verifier answers and fault labels.
+
+| Seed | Clean competence | Development mode-information opportunity | Clean factor final KL |
+|---|---:|---:|---:|
+| 503 | .989583 | .086823 | .175317 |
+| 509 | .994792 | .084219 | .000748 |
+| 521 | 1.000000 | .086823 | .000936 |
+| 523 | .994792 | .085521 | .002966 |
+
+Train per-query-depth ridge action-value routers for depth one, two, three and a modeled fallback of .68 utility. The first task visit is a common sunk cost, and extra visits cost .04 each. A clean inspection costs three visits; two clean inspections on separate graphs, native inspection, rotated inspection, and sham inspection each cost six planned visits. Fit acquisition gains against the no-probe router on distinct gate-training cohorts and choose margins on development. All candidate diagnostic banks are computed offline, so planned probe counts are not physically selected diagnostic execution counts. The selected task path is actually executed and checked against the counterfactual bank, with no extra task visits hidden in its dispatch. Fallback is a stipulated reward, not execution of an external solver. An exact symbolic graph algorithm can solve this constructed task directly; the engineering comparison restricts learned controllers to the declared action set.
+
+| Policy | Ordinary utility | OOD utility | Equal-split mean utility | Planned probe visits/task |
+|---|---:|---:|---:|---:|
+| Dense | .573429 | .225556 | .399492 | 0 |
+| Query depth | .634566 | .291866 | .463216 | 0 |
+| Pooled schedule | .782500 | .785000 | .783750 | 0 |
+| No-probe ridge | .783472 | .744349 | .763911 | 0 |
+| Fixed clean1 | .753542 | .649844 | .701693 | .500000 |
+| Fixed clean2 | .746285 | .596797 | .671541 | 1.000000 |
+| Fixed native | .738073 | .617335 | .677704 | 1.000000 |
+| Fixed rotated | .738464 | .617656 | .678060 | 1.000000 |
+| Fixed sham | .737222 | .616424 | .676823 | 1.000000 |
+| Dev-selected static | .779054 | .721293 | .750174 | .125000 |
+| Active clean1 | .782639 | .725200 | .753919 | .085938 |
+| Active clean2 | .783333 | .736337 | .759835 | .056641 |
+| Active native | .783264 | .741840 | .762552 | .013672 |
+| Active rotated | .783029 | .740668 | .761849 | .025391 |
+| Active sham | .782595 | .741198 | .761897 | .024740 |
+| Active all | .782370 | .724644 | .753507 | .104818 |
+
+Ordinary test known-mode reference, fit on training outcomes, achieves .868611 (the OOD modes are absent from training and have no such reference). This confirms the intended decision opportunity, while the fitted diagnostic routers fail to exploit it robustly. Active native minus active clean2, rotated and sham gives mean differences +.002717, +.000703, +.000655. The corresponding paired positive-seed counts are 2,2,1. Native is .001359 below the no-probe ridge and .021198 below the pooled schedule. The registered incremental-mechanism screen fails. Three seeds' dev-selected native margin declines the probe entirely; the remaining seed accounts for all 21 native acquisitions among 1,536 seed/cohort evaluations. The small active-native advantage over rotated and sham primarily reflects nearly universal abstention from acquisition, not a demonstrated contribution of the fitted mechanism.
+
+All four CPU jobs complete; the arithmetic audit verifies competence, opportunity, clean factor fidelity, frozen hashes, physical-dose tolerances, task execution parity and utility accounting. The comparison uses identical held-out cohorts across seeds, synthetic faults, symbolic prices, different OOD fault and graph distributions, and deliberately strong fallback utility. It does not measure end-to-end physically selective probe execution or latency. There is no evidence here of a specific BPD benefit, a deployment improvement, or a pretrained Baby Goblin result.
+
+### Next architectural test: CSM-16B
+
+Preserve the pooled schedule and require any learned router to improve over it on separate development laws. Introduce a constrained posterior over a small fault-model bank, learned from label-free probe features and released verifier outcomes. Compare analytic per-mode action tables with learned ridge action values; distinguish classifier calibration error from utility loss. Use a held-out family of fault mechanisms crossed with ordinary and long-cycle graphs so that mechanism generalization and task-law transfer can be separated. Test the value of a one-visit calibration feature, the exact cost of a paired component probe and cohort-length amortization. Reuse no final outcomes for training or margin selection. Physically execute only the chosen probes and count all work including the acquisition head, fallback and task verification, before making hardware claims. These are bounded research directions, with checkpoint replacement and external promotion remaining separate.
