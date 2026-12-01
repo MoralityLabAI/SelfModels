@@ -484,8 +484,8 @@ def run(checkout,seed):
             # Timed actual paths, no offline reference banks used during timing.
             for name in ("pooled","posterior_no_probe","active_all","active_native","active_clean_pair"):
                 policy,margin,allowed,feedback=policies[name]
-                vals[name]["timings"]=[vals[name]["cpu_seconds"]]
-                for _ in range(2):
+                vals[name]["timings"]=[]
+                for _ in range(3):
                     q=live(core,bpd,ci,rotation,p,table,models,L,policy,t,m,margin,allowed,feedback)
                     if abs(q["utility"]-vals[name]["utility"])>1e-12 or q["total_executed_visits"]!=vals[name]["total_executed_visits"]:
                         raise AssertionError("timed replay differs")
