@@ -39,3 +39,6 @@ The manuscript and evidence are maintained together in SelfModels PR #15. This i
 - [CSM-16C exact feedback-planning audit](../../research/causal_self_model/csm16c_planning_report.json)
 - [CSM-17 native task-feedback exploration protocol](../../research/causal_self_model/CSM17_PROTOCOL.md)
 - [CSM-17 executed native exploration and crossed-transfer audit](../../research/causal_self_model/csm17_aggregate.json)
+- [CSM-18 open-set posterior and pathwise exploration-budget protocol](../../research/causal_self_model/CSM18_PROTOCOL.md)
+- [CSM-18 native results and transfer audit](../../research/causal_self_model/csm18_aggregate.json)
+- [CSM-18 independent integer envelope audit](../../research/causal_self_model/csm18_envelope_audit.json)
