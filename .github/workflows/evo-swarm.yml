@@ -27,7 +27,7 @@ jobs:
         run: |
           apt-get update -qq && apt-get install -y --no-install-recommends zstd libseccomp2
           pip install -r research/evo_swarm/requirements.txt
-          curl --fail --location --retry 3 https://github.com/leanprover/lean4/releases/download/v4.19.0/lean-4.19.0-linux.tar.zst -o /tmp/lean.tar.zst
+          curl --fail --location --retry 3 --retry-all-errors https://github.com/leanprover/lean4/releases/download/v4.19.0/lean-4.19.0-linux.tar.zst -o /tmp/lean.tar.zst
           echo '6fe3ce97a58f44e2b3567d455b994eacec5bfe9ae7774f2a573444480ba813fe  /tmp/lean.tar.zst' | sha256sum -c -
           tar --zstd -xf /tmp/lean.tar.zst -C /tmp lean-4.19.0-linux/bin lean-4.19.0-linux/lib/lean
       - name: Verify proofs, boundaries and replay receipts
