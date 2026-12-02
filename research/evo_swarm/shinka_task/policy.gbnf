@@ -1,0 +1,5 @@
+root ::= "<NAME>priority</NAME>\n<DESCRIPTION>Bounded audit ordering.</DESCRIPTION>\n<CODE>\n```python\n# EVOLVE-BLOCK-START\nPOLICY = " expr "\n# EVOLVE-BLOCK-END\n```\n</CODE>"
+leaf ::= "\"fragile\"" | "\"warning\"" | "\"mass\"" | "-1" | "0" | "1"
+binary ::= "\"add\"" | "\"min\"" | "\"max\"" | "\"mul\""
+term ::= leaf | "(\"neg\", " leaf ")" | "(" binary ", " leaf ", " leaf ")"
+expr ::= "(\"neg\", " term ")" | "(" binary ", " term ", " term ")"
