@@ -30,6 +30,7 @@ jobs:
       - name: Attempt one mutation generation on loopback
         run: |
           cd "$RUNNER_TEMP/evo"
+          python3 "$GITHUB_WORKSPACE/research/evo_swarm/shinka_task/evict_checkpoint.py" model/inkling.gguf | tee output/cold-cache.json
           docker run --rm --network=none --memory=6g --memory-swap=6g --cpus=4 \
             --security-opt=no-new-privileges -v "$PWD/engine:/engine:ro" -v "$PWD/model:/model:ro" \
             -v "$PWD/deps:/deps:ro" -v "$PWD/output:/output" \
@@ -43,5 +44,6 @@ jobs:
             ${{ runner.temp }}/evo/output/*.log
             ${{ runner.temp }}/evo/output/*.txt
             ${{ runner.temp }}/evo/output/models.json
+            ${{ runner.temp }}/evo/output/cold-cache.json
             ${{ runner.temp }}/evo/output/search/gen_*/main.py
             ${{ runner.temp }}/evo/output/search/gen_*/results/*.json
