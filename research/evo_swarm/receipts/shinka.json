@@ -69,5 +69,26 @@
     "valid_candidate": true,
     "same_as_seed": true,
     "artifact_sha256": "2725da6c9a42e0f060598a5a1539430f308c9242415d7ff5ee544f89131f2a1e"
+  },
+  "seeded_cold_repeat": {
+    "run": 46889821454,
+    "model_seed": 17,
+    "numpy_proposal_seed": 17,
+    "python_proposal_seed": 17,
+    "python_hash_seed": 17,
+    "before": {
+      "file_bytes": 7764293056,
+      "page_bytes": 4096,
+      "resident_pages": 0,
+      "total_pages": 1895580
+    },
+    "peak_bytes": 6442450944,
+    "limit_bytes": 6442450944,
+    "swap_bytes": 0,
+    "prompt_tokens": 513,
+    "eval_tokens": 90,
+    "valid_candidate": true,
+    "same_as_seed": true,
+    "artifact_sha256": "5612a0ed05b3b7b9a2524d8f03c24914726694b8f1a909f6fda0e17d35711be2"
   }
 }
