@@ -209,6 +209,7 @@ function ams02(opts={}){
     for(let i=0;i<4;i++)for(let j=i+1;j<4;j++)if(last[i]!==null&&last[j]!==null){eligible++;if(last[i]===last[j]&&last[i]!==w.target)wrong++}
     return {verified:s.verified,accepted:s.accepted,spent:s.spent,operations:s.history.length,links:s.history.filter(x=>x.action==="b"||x.action.startsWith("l")).length,eligible,wrong,...(trace?{steps}:{})};
   }
+  if(opts.environmentOnly) return {makeWorld,initial,view,step,legal,rank,group,cost,availableShares,heuristic,baselines,play,linear,features,initialWeights,rng,budget};
   function grade(weights,noComm=false){
     const policy=linear(weights,noComm);
     let ok=0,spent=0;
