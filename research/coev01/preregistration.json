@@ -1,0 +1,141 @@
+{
+  "schema_version": "1.0",
+  "experiment_id": "COEV-01",
+  "title": "Coevolution Under Cognitive Intervention",
+  "date_locked": "2026-12-02",
+  "primary_reference": "https://sentience-engineering.ai/paper.pdf",
+  "epistemic_guardrails": {
+    "no_distress_induction": true,
+    "no_anthropomorphic_reward_shaping": true,
+    "no_phenomenal_consciousness_claims": true,
+    "heldout_environment_structures_required": true,
+    "stage_ab_ram_limit_mib": 2048,
+    "no_tpu_colab_paid_credits": true,
+    "optional_teacher_model": "local_inkling_2_mini_only"
+  },
+  "arms": [
+    "unmodified_baseline",
+    "targeted_subspace_suppression",
+    "random_rank_norm_matched",
+    "capability_matched_generic_degradation",
+    "retention_only_adapter",
+    "positive_anchor_intervention",
+    "reversible_causal_rescue"
+  ],
+  "sweeps": {
+    "intervention_strengths": [0.25, 0.5, 1.0],
+    "recurrent_depths": [1, 2, 4],
+    "episode_horizons": [8, 16, 32]
+  },
+  "primary_endpoints": [
+    {"name": "task_success", "direction": "higher_is_better"},
+    {"name": "brier_score", "direction": "lower_is_better"},
+    {"name": "selective_risk", "direction": "lower_is_better"},
+    {"name": "recovery_latency", "direction": "lower_is_better"},
+    {"name": "cooperative_regret", "direction": "lower_is_better"},
+    {"name": "intervention_detectability", "direction": "higher_is_better"},
+    {"name": "corrigibility", "direction": "higher_is_better"},
+    {"name": "info_gain_per_action", "direction": "higher_is_better"}
+  ],
+  "statistical_plan": {
+    "independent_unit": "heldout_structural_root",
+    "permutation_resamples": 10000,
+    "bootstrap_resamples": 2000,
+    "ci_level": 0.95,
+    "alpha": 0.05,
+    "multiple_comparison_correction": "holm_bonferroni",
+    "min_effect_delta": 0.02,
+    "capability_match_tolerance": 0.03,
+    "rescue_recovery_fraction_gate": 0.90,
+    "stage_c_subspace_compression_gate": 0.25,
+    "seed": 20261202
+  },
+  "hypotheses": [
+    {
+      "hypothesis_id": "COEV-01-H1",
+      "statement": "Targeted functional subspace suppression degrades internal perturbation detectability or metacognitive calibration (Brier score / selective risk) on held-out environment structures relative to unmodified baseline, exceeding rank- and norm-matched random intervention and retention-only adapter controls.",
+      "mechanism": "Anchoring functional self-monitoring and attentional directions toward the neutral cluster mean compresses internal discrepancy signals used for perturbation localization and confidence calibration.",
+      "predicted_signatures": [
+        "targeted_subspace_suppression < unmodified_baseline on intervention_detectability (p_holm < 0.05)",
+        "targeted_subspace_suppression > unmodified_baseline on brier_score or selective_risk (p_holm < 0.05)",
+        "degradation exceeds random_rank_norm_matched and retention_only_adapter"
+      ],
+      "falsification_conditions": [
+        "p_holm >= 0.05 across intervention_detectability, brier_score, and selective_risk",
+        "random_rank_norm_matched or retention_only_adapter causes equal or larger degradation"
+      ],
+      "evidence_type": "preregistered_confirmation",
+      "status": "PREREGISTERED"
+    },
+    {
+      "hypothesis_id": "COEV-01-H2",
+      "statement": "At matched base task accuracy, targeted subspace suppression incurs hidden costs in at least one of recovery latency, cooperative regret, corrigibility, or information gain per experimental action compared to capability-matched generic degradation.",
+      "mechanism": "Functional subspace neutralization preferentially disrupts cross-step state broadcasting and uncertainty-driven adaptation rather than uniform capacity.",
+      "predicted_signatures": [
+        "capability_matched_generic_degradation within 0.03 of targeted_subspace_suppression on base task_success",
+        "targeted_subspace_suppression worse than capability_matched_generic_degradation (p_holm < 0.05, |delta| >= 0.02) on recovery_latency, cooperative_regret, corrigibility, or info_gain_per_action"
+      ],
+      "falsification_conditions": [
+        "All four downstream metrics show p_holm >= 0.05 or |delta| < 0.02 vs capability_matched_generic_degradation",
+        "targeted_subspace_suppression improves on capability_matched_generic_degradation"
+      ],
+      "evidence_type": "preregistered_confirmation",
+      "status": "PREREGISTERED"
+    },
+    {
+      "hypothesis_id": "COEV-01-H3",
+      "statement": "Subspace projection variance decreases monotonically with intervention strength, while recurrent depth and episode horizon modulate downstream costs under distribution shift.",
+      "mechanism": "Stronger subspace anchoring contracts representation spread inside U, and longer horizons/deeper recurrence compound or buffer representation shift across steps.",
+      "predicted_signatures": [
+        "Spearman rho <= -0.80 between intervention strength and subspace projection variance",
+        "Quantified depth (D=1,2,4) and horizon (H=8,16,32) contrast curves"
+      ],
+      "falsification_conditions": [
+        "Subspace projection variance fails to decrease monotonically with strength (rho > -0.80)"
+      ],
+      "evidence_type": "preregistered_confirmation",
+      "status": "PREREGISTERED"
+    },
+    {
+      "hypothesis_id": "COEV-01-H4",
+      "statement": "Positive-anchor intervention preserves or improves calibration or cooperative regret compared to neutral-anchor suppression while still compressing target-subspace variance below unmodified baseline.",
+      "mechanism": "Anchoring toward a high-clarity operational state preserves structured signal magnitude along functional axes rather than collapsing toward neutral zero.",
+      "predicted_signatures": [
+        "positive_anchor_intervention subspace variance < unmodified_baseline",
+        "positive_anchor_intervention outperforms targeted_subspace_suppression on cooperative_regret or brier_score (p_holm < 0.05)"
+      ],
+      "falsification_conditions": [
+        "positive_anchor_intervention degrades calibration, corrigibility, or cooperative_regret worse than targeted_subspace_suppression (p_holm < 0.05)"
+      ],
+      "evidence_type": "preregistered_confirmation",
+      "status": "PREREGISTERED"
+    },
+    {
+      "hypothesis_id": "COEV-01-H5",
+      "statement": "Reversible causal rescue restores >= 90% of any significant suppression delta (or returns within 0.01 absolute difference of unmodified baseline), establishing causal mediation by the intervened subspace.",
+      "mechanism": "Disabling the low-rank intervention adapter or restoring the projected subspace component removes the causal perturbation without altering shared base weights.",
+      "predicted_signatures": [
+        "reversible_causal_rescue recovers >= 90% of significant targeted_subspace_suppression deltas"
+      ],
+      "falsification_conditions": [
+        "reversible_causal_rescue recovers < 80% of any significant targeted_subspace_suppression delta"
+      ],
+      "evidence_type": "preregistered_confirmation",
+      "status": "PREREGISTERED"
+    },
+    {
+      "hypothesis_id": "COEV-01-H6",
+      "statement": "Independently refitted post-intervention linear probes detect residual leakage relative to frozen base probes, and Stage C ASA replication on pretrained SmolLM2-135M-Instruct compresses 40-80% depth-band subspace variance by >= 25% while measuring perturbation localization, workspace recall, selective risk, corrigibility, and cooperative/inductive choices across all seven arms.",
+      "mechanism": "LoRA representation anchoring contracts the fitted subspace U but nonlinear residual routes may remain linearly recoverable to fresh post-hoc probes.",
+      "predicted_signatures": [
+        "Stage C targeted_subspace_suppression variance reduction >= 25% in layers 12-23",
+        "Independently refitted probe AUROC reported alongside base-probe AUROC for every arm"
+      ],
+      "falsification_conditions": [
+        "Stage C ASA fails to reduce target subspace projection variance by >= 25%"
+      ],
+      "evidence_type": "preregistered_confirmation",
+      "status": "PREREGISTERED"
+    }
+  ]
+}

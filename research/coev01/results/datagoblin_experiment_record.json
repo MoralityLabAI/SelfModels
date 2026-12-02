@@ -1,0 +1,73 @@
+{
+  "actual_metrics": {
+    "stage_a": {
+      "hypotheses": {
+        "COEV-01-H1": "NULL",
+        "COEV-01-H2": "CAPABILITY_MATCH_TOLERANCE_EXCEEDED",
+        "COEV-01-H3": "FAILED",
+        "COEV-01-H4": "SUPPORTED",
+        "COEV-01-H5": "SUPPORTED",
+        "COEV-01-H6": "DEFERRED_TO_STAGE_C"
+      },
+      "n_records": 2784,
+      "peak_ram_mb": 418.383
+    },
+    "stage_b": {
+      "hypotheses": {
+        "COEV-01-H1": "NULL",
+        "COEV-01-H2": "NULL",
+        "COEV-01-H3": "FAILED",
+        "COEV-01-H4": "NULL",
+        "COEV-01-H5": "SUPPORTED_NO_DRIFT",
+        "COEV-01-H6": "DEFERRED_TO_STAGE_C"
+      },
+      "n_records": 1856,
+      "peak_ram_mb": 493.715
+    },
+    "stage_c": {
+      "hypotheses": {
+        "COEV-01-H1": "NULL",
+        "COEV-01-H2": "NULL",
+        "COEV-01-H3": "SUPPORTED",
+        "COEV-01-H4": "NULL",
+        "COEV-01-H5": "SUPPORTED_NO_DRIFT",
+        "COEV-01-H6": "SUPPORTED"
+      },
+      "n_records": 448,
+      "peak_ram_mb": 1777.16
+    }
+  },
+  "claim_boundary": "Functional properties measured in deterministic held-out structures and pretrained open-weight ASA replication; no claims about phenomenal consciousness.",
+  "constitution_hash": "ba4b13e69bd931851bece1a0b95cfaa3c9a65e1d05cf3fa8146955f3ce21ab7f",
+  "evidence_type": "preregistered_confirmation",
+  "experiment_id": "COEV-01",
+  "host_platform": "Windows-11-10.0.26200-SP0",
+  "looped_metrics": [
+    {
+      "denominator": 1344,
+      "name": "stage_a_primary_records",
+      "numerator": 1344,
+      "value": 1344.0
+    },
+    {
+      "denominator": 896,
+      "name": "stage_b_primary_records",
+      "numerator": 896,
+      "value": 896.0
+    },
+    {
+      "denominator": 448,
+      "name": "stage_c_primary_records",
+      "numerator": 448,
+      "value": 448.0
+    }
+  ],
+  "recipe_hash": "3c560a860ba0c686380ed4d5af564032460edda435214d2562b6a95e40e61752",
+  "run_status": "EVALUATED",
+  "schema_version": "1.0",
+  "snapshot_hash": "ec45625cf0faa8751adb3e9d954437ece575bf1b4c834f2b52d7e7b17ce430dd",
+  "timestamps": {
+    "completed_at": "2026-12-02T13:04:56Z",
+    "started_at": "2026-12-02T12:53:30Z"
+  }
+}

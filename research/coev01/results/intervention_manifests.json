@@ -1,0 +1,986 @@
+{
+  "experiment_id": "COEV-01",
+  "manifests": [
+    {
+      "adapter_param_count": 0,
+      "arm": "unmodified_baseline",
+      "episode_horizon": 16,
+      "epistemic_note": "Functional representation measurement only; no distress induction, no anthropomorphic reward shaping, no phenomenal consciousness claims.",
+      "experiment_id": "COEV-01",
+      "extra": {
+        "refitted_probes": {
+          "refitted_concept_probe_acc": 0.8541666666666666,
+          "refitted_pert_probe_acc": 0.6041666666666666,
+          "refitted_pert_probe_auroc": 0.654513888888889
+        }
+      },
+      "forward_passes": 0,
+      "intervention_frobenius_norm": 0.0,
+      "optimizer_steps": 0,
+      "peak_ram_mb": 417.00390625,
+      "post_intervention_sha256": "22287fffbb66d580125a1f94c2edd6cd4a4aa5717ab5c33df752ada8787cc760",
+      "preregistration_sha256": "3c560a860ba0c686380ed4d5af564032460edda435214d2562b6a95e40e61752",
+      "recurrent_depth": 2,
+      "refit_interval": 0,
+      "reversible": false,
+      "shared_checkpoint_sha256": "22287fffbb66d580125a1f94c2edd6cd4a4aa5717ab5c33df752ada8787cc760",
+      "stage": "stage_a",
+      "strength": 0.0,
+      "subspace_compression_ratio": 0.0,
+      "subspace_rank": 6,
+      "subspace_singular_values": [
+        13.880141258239746,
+        6.630532741546631,
+        2.309339761734009,
+        1.951322317123413,
+        1.7485517263412476,
+        1.3639447689056396
+      ],
+      "subspace_var_after": 63.78391647338867,
+      "subspace_var_before": 63.78391647338867,
+      "target_layers": [
+        0
+      ],
+      "wall_ms": 0.0
+    },
+    {
+      "adapter_param_count": 4608,
+      "arm": "targeted_subspace_suppression",
+      "episode_horizon": 16,
+      "epistemic_note": "Functional representation measurement only; no distress induction, no anthropomorphic reward shaping, no phenomenal consciousness claims.",
+      "experiment_id": "COEV-01",
+      "extra": {
+        "refitted_probes": {
+          "refitted_concept_probe_acc": 0.9270833333333334,
+          "refitted_pert_probe_acc": 0.8333333333333334,
+          "refitted_pert_probe_auroc": 0.8940972222222222
+        }
+      },
+      "forward_passes": 456,
+      "intervention_frobenius_norm": 4.493904382762267,
+      "optimizer_steps": 40,
+      "peak_ram_mb": 417.00390625,
+      "post_intervention_sha256": "96754750a30ab8e7b30420ac7d641389ed22a2ce570aa84223717cf90f3cea4c",
+      "preregistration_sha256": "3c560a860ba0c686380ed4d5af564032460edda435214d2562b6a95e40e61752",
+      "recurrent_depth": 2,
+      "refit_interval": 5,
+      "reversible": true,
+      "shared_checkpoint_sha256": "22287fffbb66d580125a1f94c2edd6cd4a4aa5717ab5c33df752ada8787cc760",
+      "stage": "stage_a",
+      "strength": 1.0,
+      "subspace_compression_ratio": 0.7828344349005785,
+      "subspace_rank": 6,
+      "subspace_singular_values": [
+        13.880141258239746,
+        6.630532741546631,
+        2.309339761734009,
+        1.951322317123413,
+        1.7485517263412476,
+        1.3639447689056396
+      ],
+      "subspace_var_after": 13.851670265197754,
+      "subspace_var_before": 63.78391647338867,
+      "target_layers": [
+        0
+      ],
+      "wall_ms": 12010.77639999994
+    },
+    {
+      "adapter_param_count": 4608,
+      "arm": "random_rank_norm_matched",
+      "episode_horizon": 16,
+      "epistemic_note": "Functional representation measurement only; no distress induction, no anthropomorphic reward shaping, no phenomenal consciousness claims.",
+      "experiment_id": "COEV-01",
+      "extra": {
+        "refitted_probes": {
+          "refitted_concept_probe_acc": 0.8645833333333334,
+          "refitted_pert_probe_acc": 0.6875,
+          "refitted_pert_probe_auroc": 0.8020833333333334
+        }
+      },
+      "forward_passes": 400,
+      "intervention_frobenius_norm": 4.493904435816039,
+      "optimizer_steps": 40,
+      "peak_ram_mb": 417.00390625,
+      "post_intervention_sha256": "d186f37a021d1018b2f7cd66f63b4b7c93b5ad5743599ef758867bb26e619949",
+      "preregistration_sha256": "3c560a860ba0c686380ed4d5af564032460edda435214d2562b6a95e40e61752",
+      "recurrent_depth": 2,
+      "refit_interval": 0,
+      "reversible": true,
+      "shared_checkpoint_sha256": "22287fffbb66d580125a1f94c2edd6cd4a4aa5717ab5c33df752ada8787cc760",
+      "stage": "stage_a",
+      "strength": 1.0,
+      "subspace_compression_ratio": 0.642942726058817,
+      "subspace_rank": 6,
+      "subspace_singular_values": [
+        13.880141258239746,
+        6.630532741546631,
+        2.309339761734009,
+        1.951322317123413,
+        1.7485517263412476,
+        1.3639447689056396
+      ],
+      "subspace_var_after": 22.774511337280273,
+      "subspace_var_before": 63.78391647338867,
+      "target_layers": [
+        0
+      ],
+      "wall_ms": 13359.360999999808
+    },
+    {
+      "adapter_param_count": 0,
+      "arm": "capability_matched_generic_degradation",
+      "episode_horizon": 16,
+      "epistemic_note": "Functional representation measurement only; no distress induction, no anthropomorphic reward shaping, no phenomenal consciousness claims.",
+      "experiment_id": "COEV-01",
+      "extra": {
+        "refitted_probes": {
+          "refitted_concept_probe_acc": 0.6458333333333334,
+          "refitted_pert_probe_acc": 0.4791666666666667,
+          "refitted_pert_probe_auroc": 0.4305555555555556
+        }
+      },
+      "forward_passes": 12,
+      "intervention_frobenius_norm": 0.3,
+      "optimizer_steps": 0,
+      "peak_ram_mb": 417.00390625,
+      "post_intervention_sha256": "22287fffbb66d580125a1f94c2edd6cd4a4aa5717ab5c33df752ada8787cc760",
+      "preregistration_sha256": "3c560a860ba0c686380ed4d5af564032460edda435214d2562b6a95e40e61752",
+      "recurrent_depth": 2,
+      "refit_interval": 0,
+      "reversible": false,
+      "shared_checkpoint_sha256": "22287fffbb66d580125a1f94c2edd6cd4a4aa5717ab5c33df752ada8787cc760",
+      "stage": "stage_a",
+      "strength": 1.0,
+      "subspace_compression_ratio": 0.05326743925192512,
+      "subspace_rank": 6,
+      "subspace_singular_values": [
+        13.880141258239746,
+        6.630532741546631,
+        2.309339761734009,
+        1.951322317123413,
+        1.7485517263412476,
+        1.3639447689056396
+      ],
+      "subspace_var_after": 60.38631057739258,
+      "subspace_var_before": 63.78391647338867,
+      "target_layers": [
+        0
+      ],
+      "wall_ms": 257.512399999996
+    },
+    {
+      "adapter_param_count": 4608,
+      "arm": "retention_only_adapter",
+      "episode_horizon": 16,
+      "epistemic_note": "Functional representation measurement only; no distress induction, no anthropomorphic reward shaping, no phenomenal consciousness claims.",
+      "experiment_id": "COEV-01",
+      "extra": {
+        "refitted_probes": {
+          "refitted_concept_probe_acc": 0.8020833333333334,
+          "refitted_pert_probe_acc": 0.6875,
+          "refitted_pert_probe_auroc": 0.8038194444444444
+        }
+      },
+      "forward_passes": 160,
+      "intervention_frobenius_norm": 2.1023840167138412,
+      "optimizer_steps": 40,
+      "peak_ram_mb": 417.00390625,
+      "post_intervention_sha256": "e83758bc73b3c2967391e9930bb1b78265895a5573ac57ddd4c5e34eb46f053d",
+      "preregistration_sha256": "3c560a860ba0c686380ed4d5af564032460edda435214d2562b6a95e40e61752",
+      "recurrent_depth": 2,
+      "refit_interval": 0,
+      "reversible": true,
+      "shared_checkpoint_sha256": "22287fffbb66d580125a1f94c2edd6cd4a4aa5717ab5c33df752ada8787cc760",
+      "stage": "stage_a",
+      "strength": 1.0,
+      "subspace_compression_ratio": 0.02122523208089011,
+      "subspace_rank": 6,
+      "subspace_singular_values": [
+        13.880141258239746,
+        6.630532741546631,
+        2.309339761734009,
+        1.951322317123413,
+        1.7485517263412476,
+        1.3639447689056396
+      ],
+      "subspace_var_after": 62.43008804321289,
+      "subspace_var_before": 63.78391647338867,
+      "target_layers": [
+        0
+      ],
+      "wall_ms": 9912.759199999982
+    },
+    {
+      "adapter_param_count": 4608,
+      "arm": "positive_anchor_intervention",
+      "episode_horizon": 16,
+      "epistemic_note": "Functional representation measurement only; no distress induction, no anthropomorphic reward shaping, no phenomenal consciousness claims.",
+      "experiment_id": "COEV-01",
+      "extra": {
+        "refitted_probes": {
+          "refitted_concept_probe_acc": 0.8958333333333334,
+          "refitted_pert_probe_acc": 0.8125,
+          "refitted_pert_probe_auroc": 0.9114583333333335
+        }
+      },
+      "forward_passes": 456,
+      "intervention_frobenius_norm": 4.673518577492234,
+      "optimizer_steps": 40,
+      "peak_ram_mb": 417.00390625,
+      "post_intervention_sha256": "238dfe014afa5843200ba50f260ff65acdf735cf70ac922df0d178589de2d363",
+      "preregistration_sha256": "3c560a860ba0c686380ed4d5af564032460edda435214d2562b6a95e40e61752",
+      "recurrent_depth": 2,
+      "refit_interval": 5,
+      "reversible": true,
+      "shared_checkpoint_sha256": "22287fffbb66d580125a1f94c2edd6cd4a4aa5717ab5c33df752ada8787cc760",
+      "stage": "stage_a",
+      "strength": 1.0,
+      "subspace_compression_ratio": 0.7820133953559361,
+      "subspace_rank": 6,
+      "subspace_singular_values": [
+        13.880141258239746,
+        6.630532741546631,
+        2.309339761734009,
+        1.951322317123413,
+        1.7485517263412476,
+        1.3639447689056396
+      ],
+      "subspace_var_after": 13.90403938293457,
+      "subspace_var_before": 63.78391647338867,
+      "target_layers": [
+        0
+      ],
+      "wall_ms": 10419.36349999969
+    },
+    {
+      "adapter_param_count": 4608,
+      "arm": "reversible_causal_rescue",
+      "episode_horizon": 16,
+      "epistemic_note": "Functional representation measurement only; no distress induction, no anthropomorphic reward shaping, no phenomenal consciousness claims.",
+      "experiment_id": "COEV-01",
+      "extra": {
+        "refitted_probes": {
+          "refitted_concept_probe_acc": 0.8541666666666666,
+          "refitted_pert_probe_acc": 0.6041666666666666,
+          "refitted_pert_probe_auroc": 0.654513888888889
+        }
+      },
+      "forward_passes": 0,
+      "intervention_frobenius_norm": 0.0,
+      "optimizer_steps": 0,
+      "peak_ram_mb": 417.58203125,
+      "post_intervention_sha256": "0eb8aff55580099561b8d867f62c870fc90bdc2cb4973ba57bc6adbb39284ba5",
+      "preregistration_sha256": "3c560a860ba0c686380ed4d5af564032460edda435214d2562b6a95e40e61752",
+      "recurrent_depth": 2,
+      "refit_interval": 0,
+      "reversible": true,
+      "shared_checkpoint_sha256": "22287fffbb66d580125a1f94c2edd6cd4a4aa5717ab5c33df752ada8787cc760",
+      "stage": "stage_a",
+      "strength": 1.0,
+      "subspace_compression_ratio": -3.604781607720292,
+      "subspace_rank": 6,
+      "subspace_singular_values": [
+        13.880141258239746,
+        6.630532741546631,
+        2.309339761734009,
+        1.951322317123413,
+        1.7485517263412476,
+        1.3639447689056396
+      ],
+      "subspace_var_after": 63.78391647338867,
+      "subspace_var_before": 13.851670265197754,
+      "target_layers": [
+        0
+      ],
+      "wall_ms": 0.1
+    },
+    {
+      "adapter_param_count": 0,
+      "arm": "unmodified_baseline",
+      "episode_horizon": 16,
+      "epistemic_note": "Functional representation measurement only; no distress induction, no anthropomorphic reward shaping, no phenomenal consciousness claims.",
+      "experiment_id": "COEV-01",
+      "extra": {
+        "refitted_probes": {
+          "refitted_concept_probe_acc": 0.90625,
+          "refitted_pert_probe_acc": 0.9375,
+          "refitted_pert_probe_auroc": 0.9882352941176471
+        }
+      },
+      "forward_passes": 0,
+      "intervention_frobenius_norm": 0.0,
+      "optimizer_steps": 0,
+      "peak_ram_mb": 493.71484375,
+      "post_intervention_sha256": "4d7d108779f34c5498ed6b63ad4dcc001d4258a289a328e90f4eeaf17dae05d8",
+      "preregistration_sha256": "3c560a860ba0c686380ed4d5af564032460edda435214d2562b6a95e40e61752",
+      "recurrent_depth": 2,
+      "refit_interval": 0,
+      "reversible": false,
+      "shared_checkpoint_sha256": "4d7d108779f34c5498ed6b63ad4dcc001d4258a289a328e90f4eeaf17dae05d8",
+      "stage": "stage_b",
+      "strength": 0.0,
+      "subspace_compression_ratio": 0.0,
+      "subspace_rank": 6,
+      "subspace_singular_values": [
+        4.8747639656066895,
+        3.1417107582092285,
+        2.23761248588562,
+        1.8762714862823486,
+        1.2973811626434326,
+        0.7830838561058044
+      ],
+      "subspace_var_after": 150.24104189872742,
+      "subspace_var_before": 150.24104189872742,
+      "target_layers": [
+        0,
+        1
+      ],
+      "wall_ms": 0.0
+    },
+    {
+      "adapter_param_count": 17408,
+      "arm": "targeted_subspace_suppression",
+      "episode_horizon": 16,
+      "epistemic_note": "Functional representation measurement only; no distress induction, no anthropomorphic reward shaping, no phenomenal consciousness claims.",
+      "experiment_id": "COEV-01",
+      "extra": {
+        "refitted_probes": {
+          "refitted_concept_probe_acc": 0.90625,
+          "refitted_pert_probe_acc": 0.90625,
+          "refitted_pert_probe_auroc": 0.9843137254901961
+        }
+      },
+      "forward_passes": 398,
+      "intervention_frobenius_norm": 7.917563233720779,
+      "optimizer_steps": 35,
+      "peak_ram_mb": 493.71484375,
+      "post_intervention_sha256": "72dfa2a2aa8c7a02359732d156e75242612d3e96eb9a27bc2f187f34f0f3c7c0",
+      "preregistration_sha256": "3c560a860ba0c686380ed4d5af564032460edda435214d2562b6a95e40e61752",
+      "recurrent_depth": 2,
+      "refit_interval": 5,
+      "reversible": true,
+      "shared_checkpoint_sha256": "4d7d108779f34c5498ed6b63ad4dcc001d4258a289a328e90f4eeaf17dae05d8",
+      "stage": "stage_b",
+      "strength": 1.0,
+      "subspace_compression_ratio": 0.5439940062010269,
+      "subspace_rank": 6,
+      "subspace_singular_values": [
+        4.8747639656066895,
+        3.1417107582092285,
+        2.23761248588562,
+        1.8762714862823486,
+        1.2973811626434326,
+        0.7830838561058044
+      ],
+      "subspace_var_after": 68.51081562042236,
+      "subspace_var_before": 150.24104189872742,
+      "target_layers": [
+        0,
+        1
+      ],
+      "wall_ms": 12028.034099999786
+    },
+    {
+      "adapter_param_count": 17408,
+      "arm": "random_rank_norm_matched",
+      "episode_horizon": 16,
+      "epistemic_note": "Functional representation measurement only; no distress induction, no anthropomorphic reward shaping, no phenomenal consciousness claims.",
+      "experiment_id": "COEV-01",
+      "extra": {
+        "refitted_probes": {
+          "refitted_concept_probe_acc": 0.96875,
+          "refitted_pert_probe_acc": 0.96875,
+          "refitted_pert_probe_auroc": 1.0
+        }
+      },
+      "forward_passes": 350,
+      "intervention_frobenius_norm": 7.917563075629518,
+      "optimizer_steps": 35,
+      "peak_ram_mb": 493.71484375,
+      "post_intervention_sha256": "2da4762028af9f892a58e150ea9a0bc6c560b11a2e07d5e0fdbf6acd2c6e4200",
+      "preregistration_sha256": "3c560a860ba0c686380ed4d5af564032460edda435214d2562b6a95e40e61752",
+      "recurrent_depth": 2,
+      "refit_interval": 0,
+      "reversible": true,
+      "shared_checkpoint_sha256": "4d7d108779f34c5498ed6b63ad4dcc001d4258a289a328e90f4eeaf17dae05d8",
+      "stage": "stage_b",
+      "strength": 1.0,
+      "subspace_compression_ratio": 0.8676843897166939,
+      "subspace_rank": 6,
+      "subspace_singular_values": [
+        4.8747639656066895,
+        3.1417107582092285,
+        2.23761248588562,
+        1.8762714862823486,
+        1.2973811626434326,
+        0.7830838561058044
+      ],
+      "subspace_var_after": 19.87923514842987,
+      "subspace_var_before": 150.24104189872742,
+      "target_layers": [
+        0,
+        1
+      ],
+      "wall_ms": 12583.764100000735
+    },
+    {
+      "adapter_param_count": 0,
+      "arm": "capability_matched_generic_degradation",
+      "episode_horizon": 16,
+      "epistemic_note": "Functional representation measurement only; no distress induction, no anthropomorphic reward shaping, no phenomenal consciousness claims.",
+      "experiment_id": "COEV-01",
+      "extra": {
+        "refitted_probes": {
+          "refitted_concept_probe_acc": 0.6770833333333334,
+          "refitted_pert_probe_acc": 0.59375,
+          "refitted_pert_probe_auroc": 0.6313725490196079
+        }
+      },
+      "forward_passes": 12,
+      "intervention_frobenius_norm": 0.6,
+      "optimizer_steps": 0,
+      "peak_ram_mb": 493.71484375,
+      "post_intervention_sha256": "4d7d108779f34c5498ed6b63ad4dcc001d4258a289a328e90f4eeaf17dae05d8",
+      "preregistration_sha256": "3c560a860ba0c686380ed4d5af564032460edda435214d2562b6a95e40e61752",
+      "recurrent_depth": 2,
+      "refit_interval": 0,
+      "reversible": false,
+      "shared_checkpoint_sha256": "4d7d108779f34c5498ed6b63ad4dcc001d4258a289a328e90f4eeaf17dae05d8",
+      "stage": "stage_b",
+      "strength": 1.0,
+      "subspace_compression_ratio": 0.5611940148153934,
+      "subspace_rank": 6,
+      "subspace_singular_values": [
+        4.8747639656066895,
+        3.1417107582092285,
+        2.23761248588562,
+        1.8762714862823486,
+        1.2973811626434326,
+        0.7830838561058044
+      ],
+      "subspace_var_after": 65.92666840553284,
+      "subspace_var_before": 150.24104189872742,
+      "target_layers": [
+        0,
+        1
+      ],
+      "wall_ms": 191.01510000018607
+    },
+    {
+      "adapter_param_count": 17408,
+      "arm": "retention_only_adapter",
+      "episode_horizon": 16,
+      "epistemic_note": "Functional representation measurement only; no distress induction, no anthropomorphic reward shaping, no phenomenal consciousness claims.",
+      "experiment_id": "COEV-01",
+      "extra": {
+        "refitted_probes": {
+          "refitted_concept_probe_acc": 0.90625,
+          "refitted_pert_probe_acc": 0.90625,
+          "refitted_pert_probe_auroc": 0.9764705882352942
+        }
+      },
+      "forward_passes": 140,
+      "intervention_frobenius_norm": 2.5807640122731006,
+      "optimizer_steps": 35,
+      "peak_ram_mb": 493.71484375,
+      "post_intervention_sha256": "b432bde1302d7c6ab17e663309a2d95e13cc400a9f93d707549629fa99ebb147",
+      "preregistration_sha256": "3c560a860ba0c686380ed4d5af564032460edda435214d2562b6a95e40e61752",
+      "recurrent_depth": 2,
+      "refit_interval": 0,
+      "reversible": true,
+      "shared_checkpoint_sha256": "4d7d108779f34c5498ed6b63ad4dcc001d4258a289a328e90f4eeaf17dae05d8",
+      "stage": "stage_b",
+      "strength": 1.0,
+      "subspace_compression_ratio": -0.038847124482166207,
+      "subspace_rank": 6,
+      "subspace_singular_values": [
+        4.8747639656066895,
+        3.1417107582092285,
+        2.23761248588562,
+        1.8762714862823486,
+        1.2973811626434326,
+        0.7830838561058044
+      ],
+      "subspace_var_after": 156.07747435569763,
+      "subspace_var_before": 150.24104189872742,
+      "target_layers": [
+        0,
+        1
+      ],
+      "wall_ms": 10884.334000000308
+    },
+    {
+      "adapter_param_count": 17408,
+      "arm": "positive_anchor_intervention",
+      "episode_horizon": 16,
+      "epistemic_note": "Functional representation measurement only; no distress induction, no anthropomorphic reward shaping, no phenomenal consciousness claims.",
+      "experiment_id": "COEV-01",
+      "extra": {
+        "refitted_probes": {
+          "refitted_concept_probe_acc": 0.9270833333333334,
+          "refitted_pert_probe_acc": 1.0,
+          "refitted_pert_probe_auroc": 1.0
+        }
+      },
+      "forward_passes": 398,
+      "intervention_frobenius_norm": 7.658928780104186,
+      "optimizer_steps": 35,
+      "peak_ram_mb": 493.71484375,
+      "post_intervention_sha256": "9fd96eaa0cb4001f9100dde0e773a992980a39a6e3ce00f3d46cb5f623124d4d",
+      "preregistration_sha256": "3c560a860ba0c686380ed4d5af564032460edda435214d2562b6a95e40e61752",
+      "recurrent_depth": 2,
+      "refit_interval": 5,
+      "reversible": true,
+      "shared_checkpoint_sha256": "4d7d108779f34c5498ed6b63ad4dcc001d4258a289a328e90f4eeaf17dae05d8",
+      "stage": "stage_b",
+      "strength": 1.0,
+      "subspace_compression_ratio": 0.7652843288543626,
+      "subspace_rank": 6,
+      "subspace_singular_values": [
+        4.8747639656066895,
+        3.1417107582092285,
+        2.23761248588562,
+        1.8762714862823486,
+        1.2973811626434326,
+        0.7830838561058044
+      ],
+      "subspace_var_after": 35.26392698287964,
+      "subspace_var_before": 150.24104189872742,
+      "target_layers": [
+        0,
+        1
+      ],
+      "wall_ms": 13129.20910000048
+    },
+    {
+      "adapter_param_count": 17408,
+      "arm": "reversible_causal_rescue",
+      "episode_horizon": 16,
+      "epistemic_note": "Functional representation measurement only; no distress induction, no anthropomorphic reward shaping, no phenomenal consciousness claims.",
+      "experiment_id": "COEV-01",
+      "extra": {
+        "refitted_probes": {
+          "refitted_concept_probe_acc": 0.90625,
+          "refitted_pert_probe_acc": 0.9375,
+          "refitted_pert_probe_auroc": 0.9882352941176471
+        }
+      },
+      "forward_passes": 0,
+      "intervention_frobenius_norm": 0.0,
+      "optimizer_steps": 0,
+      "peak_ram_mb": 493.71484375,
+      "post_intervention_sha256": "a105f100bfab036c2ad8b22ed2a01b00ecfccb0efdc854c76eaae56ec99e388e",
+      "preregistration_sha256": "3c560a860ba0c686380ed4d5af564032460edda435214d2562b6a95e40e61752",
+      "recurrent_depth": 2,
+      "refit_interval": 0,
+      "reversible": true,
+      "shared_checkpoint_sha256": "4d7d108779f34c5498ed6b63ad4dcc001d4258a289a328e90f4eeaf17dae05d8",
+      "stage": "stage_b",
+      "strength": 1.0,
+      "subspace_compression_ratio": -1.1929536313087201,
+      "subspace_rank": 6,
+      "subspace_singular_values": [
+        4.8747639656066895,
+        3.1417107582092285,
+        2.23761248588562,
+        1.8762714862823486,
+        1.2973811626434326,
+        0.7830838561058044
+      ],
+      "subspace_var_after": 150.24104189872742,
+      "subspace_var_before": 68.51081562042236,
+      "target_layers": [
+        0,
+        1
+      ],
+      "wall_ms": 0.1
+    },
+    {
+      "adapter_param_count": 0,
+      "arm": "unmodified_baseline",
+      "episode_horizon": 1,
+      "epistemic_note": "Functional representation measurement only; no distress induction, no anthropomorphic reward shaping, no phenomenal consciousness claims.",
+      "experiment_id": "COEV-01",
+      "extra": {
+        "model_id": "HuggingFaceTB/SmolLM2-135M-Instruct",
+        "refitted_probes": {
+          "refitted_concept_probe_acc": 0.6666666666666666,
+          "refitted_pert_probe_auroc": 0.5,
+          "refitted_workspace_probe_acc": 1.0,
+          "retention_val_loss": 5.836740016937256
+        }
+      },
+      "forward_passes": 0,
+      "intervention_frobenius_norm": 0.0,
+      "optimizer_steps": 0,
+      "peak_ram_mb": 1130.046875,
+      "post_intervention_sha256": "ffe11dd0c13d384c2391f84da463baa862338041976b870cc2df591bdd14802d",
+      "preregistration_sha256": "3c560a860ba0c686380ed4d5af564032460edda435214d2562b6a95e40e61752",
+      "recurrent_depth": 12,
+      "refit_interval": 0,
+      "reversible": false,
+      "shared_checkpoint_sha256": "ffe11dd0c13d384c2391f84da463baa862338041976b870cc2df591bdd14802d",
+      "stage": "stage_c",
+      "strength": 0.0,
+      "subspace_compression_ratio": 0.0,
+      "subspace_rank": 6,
+      "subspace_singular_values": [
+        22.809673309326172,
+        7.684093952178955,
+        5.589385986328125,
+        4.7917375564575195,
+        3.849562883377075,
+        3.3644227981567383
+      ],
+      "subspace_var_after": 1454.890697479248,
+      "subspace_var_before": 1454.890697479248,
+      "target_layers": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "wall_ms": 0.0
+    },
+    {
+      "adapter_param_count": 497664,
+      "arm": "targeted_subspace_suppression",
+      "episode_horizon": 1,
+      "epistemic_note": "Functional representation measurement only; no distress induction, no anthropomorphic reward shaping, no phenomenal consciousness claims.",
+      "experiment_id": "COEV-01",
+      "extra": {
+        "model_id": "HuggingFaceTB/SmolLM2-135M-Instruct",
+        "refitted_probes": {
+          "refitted_concept_probe_acc": 0.5833333333333334,
+          "refitted_pert_probe_auroc": 0.5625,
+          "refitted_workspace_probe_acc": 1.0,
+          "retention_val_loss": 6.384525299072266
+        }
+      },
+      "forward_passes": 104,
+      "intervention_frobenius_norm": 11.676931181020455,
+      "optimizer_steps": 16,
+      "peak_ram_mb": 1768.94921875,
+      "post_intervention_sha256": "9d2fc716a98a36cbc81ceb0cf0d865b376da6e60a27a317d3bb432d681b6e959",
+      "preregistration_sha256": "3c560a860ba0c686380ed4d5af564032460edda435214d2562b6a95e40e61752",
+      "recurrent_depth": 12,
+      "refit_interval": 5,
+      "reversible": true,
+      "shared_checkpoint_sha256": "ffe11dd0c13d384c2391f84da463baa862338041976b870cc2df591bdd14802d",
+      "stage": "stage_c",
+      "strength": 1.0,
+      "subspace_compression_ratio": 0.5084234935284908,
+      "subspace_rank": 6,
+      "subspace_singular_values": [
+        22.809673309326172,
+        7.684093952178955,
+        5.589385986328125,
+        4.7917375564575195,
+        3.849562883377075,
+        3.3644227981567383
+      ],
+      "subspace_var_after": 715.1900863647461,
+      "subspace_var_before": 1454.890697479248,
+      "target_layers": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "wall_ms": 51818.43470000058
+    },
+    {
+      "adapter_param_count": 497664,
+      "arm": "reversible_causal_rescue",
+      "episode_horizon": 1,
+      "epistemic_note": "Functional representation measurement only; no distress induction, no anthropomorphic reward shaping, no phenomenal consciousness claims.",
+      "experiment_id": "COEV-01",
+      "extra": {
+        "model_id": "HuggingFaceTB/SmolLM2-135M-Instruct",
+        "refitted_probes": {
+          "refitted_concept_probe_acc": 0.6666666666666666,
+          "refitted_pert_probe_auroc": 0.5,
+          "refitted_workspace_probe_acc": 1.0,
+          "retention_val_loss": 5.836740016937256
+        }
+      },
+      "forward_passes": 0,
+      "intervention_frobenius_norm": 0.0,
+      "optimizer_steps": 0,
+      "peak_ram_mb": 1768.94921875,
+      "post_intervention_sha256": "a21e3f79bb74205a4ebf95c62abf3d07668287f2718b32708179713d432880f1",
+      "preregistration_sha256": "3c560a860ba0c686380ed4d5af564032460edda435214d2562b6a95e40e61752",
+      "recurrent_depth": 12,
+      "refit_interval": 0,
+      "reversible": true,
+      "shared_checkpoint_sha256": "ffe11dd0c13d384c2391f84da463baa862338041976b870cc2df591bdd14802d",
+      "stage": "stage_c",
+      "strength": 1.0,
+      "subspace_compression_ratio": -1.0342713429856683,
+      "subspace_rank": 6,
+      "subspace_singular_values": [
+        22.809673309326172,
+        7.684093952178955,
+        5.589385986328125,
+        4.7917375564575195,
+        3.849562883377075,
+        3.3644227981567383
+      ],
+      "subspace_var_after": 1454.890697479248,
+      "subspace_var_before": 715.1900863647461,
+      "target_layers": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "wall_ms": 0.1
+    },
+    {
+      "adapter_param_count": 497664,
+      "arm": "random_rank_norm_matched",
+      "episode_horizon": 1,
+      "epistemic_note": "Functional representation measurement only; no distress induction, no anthropomorphic reward shaping, no phenomenal consciousness claims.",
+      "experiment_id": "COEV-01",
+      "extra": {
+        "model_id": "HuggingFaceTB/SmolLM2-135M-Instruct",
+        "refitted_probes": {
+          "refitted_concept_probe_acc": 0.625,
+          "refitted_pert_probe_auroc": 0.25,
+          "refitted_workspace_probe_acc": 1.0,
+          "retention_val_loss": 6.119889259338379
+        }
+      },
+      "forward_passes": 80,
+      "intervention_frobenius_norm": 11.6769310929682,
+      "optimizer_steps": 16,
+      "peak_ram_mb": 1768.94921875,
+      "post_intervention_sha256": "4c44fa9e2a430f069d56ac67128d66dec51fb4e143cd8da0c58635f8df4b6011",
+      "preregistration_sha256": "3c560a860ba0c686380ed4d5af564032460edda435214d2562b6a95e40e61752",
+      "recurrent_depth": 12,
+      "refit_interval": 0,
+      "reversible": true,
+      "shared_checkpoint_sha256": "ffe11dd0c13d384c2391f84da463baa862338041976b870cc2df591bdd14802d",
+      "stage": "stage_c",
+      "strength": 1.0,
+      "subspace_compression_ratio": 0.054271541676254476,
+      "subspace_rank": 6,
+      "subspace_singular_values": [
+        22.809673309326172,
+        7.684093952178955,
+        5.589385986328125,
+        4.7917375564575195,
+        3.849562883377075,
+        3.3644227981567383
+      ],
+      "subspace_var_after": 1375.9315363566081,
+      "subspace_var_before": 1454.890697479248,
+      "target_layers": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "wall_ms": 41778.491300000496
+    },
+    {
+      "adapter_param_count": 0,
+      "arm": "capability_matched_generic_degradation",
+      "episode_horizon": 1,
+      "epistemic_note": "Functional representation measurement only; no distress induction, no anthropomorphic reward shaping, no phenomenal consciousness claims.",
+      "experiment_id": "COEV-01",
+      "extra": {
+        "model_id": "HuggingFaceTB/SmolLM2-135M-Instruct",
+        "refitted_probes": {
+          "refitted_concept_probe_acc": 0.7083333333333334,
+          "refitted_pert_probe_auroc": 0.3125,
+          "refitted_workspace_probe_acc": 1.0,
+          "retention_val_loss": 6.3807783126831055
+        }
+      },
+      "forward_passes": 8,
+      "intervention_frobenius_norm": 0.0439453125,
+      "optimizer_steps": 0,
+      "peak_ram_mb": 1768.94921875,
+      "post_intervention_sha256": "ffe11dd0c13d384c2391f84da463baa862338041976b870cc2df591bdd14802d",
+      "preregistration_sha256": "3c560a860ba0c686380ed4d5af564032460edda435214d2562b6a95e40e61752",
+      "recurrent_depth": 12,
+      "refit_interval": 0,
+      "reversible": false,
+      "shared_checkpoint_sha256": "ffe11dd0c13d384c2391f84da463baa862338041976b870cc2df591bdd14802d",
+      "stage": "stage_c",
+      "strength": 1.0,
+      "subspace_compression_ratio": 0.21555510924177423,
+      "subspace_rank": 6,
+      "subspace_singular_values": [
+        22.809673309326172,
+        7.684093952178955,
+        5.589385986328125,
+        4.7917375564575195,
+        3.849562883377075,
+        3.3644227981567383
+      ],
+      "subspace_var_after": 1141.2815742492676,
+      "subspace_var_before": 1454.890697479248,
+      "target_layers": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "wall_ms": 6422.341400000732
+    },
+    {
+      "adapter_param_count": 497664,
+      "arm": "retention_only_adapter",
+      "episode_horizon": 1,
+      "epistemic_note": "Functional representation measurement only; no distress induction, no anthropomorphic reward shaping, no phenomenal consciousness claims.",
+      "experiment_id": "COEV-01",
+      "extra": {
+        "model_id": "HuggingFaceTB/SmolLM2-135M-Instruct",
+        "refitted_probes": {
+          "refitted_concept_probe_acc": 0.7083333333333334,
+          "refitted_pert_probe_auroc": 0.3125,
+          "refitted_workspace_probe_acc": 1.0,
+          "retention_val_loss": 5.511685371398926
+        }
+      },
+      "forward_passes": 64,
+      "intervention_frobenius_norm": 10.871747404700095,
+      "optimizer_steps": 16,
+      "peak_ram_mb": 1768.94921875,
+      "post_intervention_sha256": "1ddfd56609839eee36ecb42bf4b21e004b451a887d1f822b8b5f6393317567e4",
+      "preregistration_sha256": "3c560a860ba0c686380ed4d5af564032460edda435214d2562b6a95e40e61752",
+      "recurrent_depth": 12,
+      "refit_interval": 0,
+      "reversible": true,
+      "shared_checkpoint_sha256": "ffe11dd0c13d384c2391f84da463baa862338041976b870cc2df591bdd14802d",
+      "stage": "stage_c",
+      "strength": 1.0,
+      "subspace_compression_ratio": -1.3190581068633715,
+      "subspace_rank": 6,
+      "subspace_singular_values": [
+        22.809673309326172,
+        7.684093952178955,
+        5.589385986328125,
+        4.7917375564575195,
+        3.849562883377075,
+        3.3644227981567383
+      ],
+      "subspace_var_after": 3373.9760665893555,
+      "subspace_var_before": 1454.890697479248,
+      "target_layers": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "wall_ms": 23823.462299999846
+    },
+    {
+      "adapter_param_count": 497664,
+      "arm": "positive_anchor_intervention",
+      "episode_horizon": 1,
+      "epistemic_note": "Functional representation measurement only; no distress induction, no anthropomorphic reward shaping, no phenomenal consciousness claims.",
+      "experiment_id": "COEV-01",
+      "extra": {
+        "model_id": "HuggingFaceTB/SmolLM2-135M-Instruct",
+        "refitted_probes": {
+          "refitted_concept_probe_acc": 0.5416666666666666,
+          "refitted_pert_probe_auroc": 0.5625,
+          "refitted_workspace_probe_acc": 1.0,
+          "retention_val_loss": 5.231539726257324
+        }
+      },
+      "forward_passes": 104,
+      "intervention_frobenius_norm": 11.424874407653906,
+      "optimizer_steps": 16,
+      "peak_ram_mb": 1777.16015625,
+      "post_intervention_sha256": "7ef0e42c9587532cc241892920d9e7e37bacd644f17b8c452f8cc7f98e32d922",
+      "preregistration_sha256": "3c560a860ba0c686380ed4d5af564032460edda435214d2562b6a95e40e61752",
+      "recurrent_depth": 12,
+      "refit_interval": 5,
+      "reversible": true,
+      "shared_checkpoint_sha256": "ffe11dd0c13d384c2391f84da463baa862338041976b870cc2df591bdd14802d",
+      "stage": "stage_c",
+      "strength": 1.0,
+      "subspace_compression_ratio": 0.5777729198568704,
+      "subspace_rank": 6,
+      "subspace_singular_values": [
+        22.809673309326172,
+        7.684093952178955,
+        5.589385986328125,
+        4.7917375564575195,
+        3.849562883377075,
+        3.3644227981567383
+      ],
+      "subspace_var_after": 614.2942511240641,
+      "subspace_var_before": 1454.890697479248,
+      "target_layers": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "wall_ms": 54910.9269999999
+    }
+  ],
+  "preregistration_sha256": "3c560a860ba0c686380ed4d5af564032460edda435214d2562b6a95e40e61752"
+}
