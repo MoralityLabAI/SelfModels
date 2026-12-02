@@ -1,0 +1,15 @@
+evo:
+  llm_models: ["local/inkling-2-mini@http://127.0.0.1:18090/v1"]
+  embedding_model: null
+  meta_rec_interval: null
+  evolve_prompts: false
+  max_novelty_attempts: 0
+  enable_wandb_logging: false
+  patch_types: ["diff"]
+  patch_type_probs: [1.0]
+  task_sys_msg: >-
+    Evolve only the literal POLICY priority tree. Leaves are fragile, warning,
+    mass (quoted strings), or integers -2 through 2. Tuple operations are
+    add, mul, min, max (binary) and neg (unary); maximum depth is four.
+    Higher priority is audited first. Maximize verified completion in the
+    fixed synthetic world. Respond with a patch for the marked block.

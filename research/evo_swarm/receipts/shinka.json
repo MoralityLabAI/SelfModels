@@ -1,0 +1,24 @@
+{
+  "upstream": "0f1ae6832551d8d0c8e74cdc6b019943cbcd0784",
+  "generations_requested": 1,
+  "local_cache_adjustment": "Redirected unused Slurm Docker cache to a writable temporary directory.",
+  "seed_program_sha256": "1d3b1c81c5ea6cc40510363d52181e61a9b5f8561e7896c09adf3539c91bf13b",
+  "result": {
+    "combined_score": 0.34782608695652173,
+    "public": {
+      "split": "train"
+    }
+  },
+  "validation": {
+    "correct": true,
+    "error": null
+  },
+  "mutation_generations": 0,
+  "model_proposals": 0,
+  "model": "inkling-2-mini",
+  "endpoint": "http://127.0.0.1:18090/v1",
+  "endpoint_probe": "connection refused",
+  "smallest_listed_base_GGUF_bytes": 7764293056,
+  "worker_address_space_cap_bytes": 6442450944,
+  "docker_aggregate_memory_limit_supported": false
+}

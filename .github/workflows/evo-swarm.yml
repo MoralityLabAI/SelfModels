@@ -1,0 +1,38 @@
+name: EVO-SWARM CPU verification
+on:
+  pull_request:
+    paths: ['research/evo_swarm/**', '.github/workflows/evo-swarm.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    container:
+      image: python:3.12-bookworm
+      options: --memory=6g --memory-swap=6g --cpus=2
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      CUDA_VISIBLE_DEVICES: ''
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: MoralityLabAI/DataGoblin
+          ref: b898566965882f26f2fc337e9d036a24eb64394a
+          path: datagoblin
+      - name: Install CPU dependencies and pinned Lean
+        run: |
+          apt-get update -qq && apt-get install -y --no-install-recommends zstd libseccomp2
+          pip install -r research/evo_swarm/requirements.txt
+          curl --fail --location --retry 3 https://github.com/leanprover/lean4/releases/download/v4.19.0/lean-4.19.0-linux.tar.zst -o /tmp/lean.tar.zst
+          echo '6fe3ce97a58f44e2b3567d455b994eacec5bfe9ae7774f2a573444480ba813fe  /tmp/lean.tar.zst' | sha256sum -c -
+          tar --zstd -xf /tmp/lean.tar.zst -C /tmp lean-4.19.0-linux/bin lean-4.19.0-linux/lib/lean
+      - name: Verify proofs, boundaries and replay receipts
+        working-directory: research/evo_swarm
+        run: |
+          /tmp/lean-4.19.0-linux/bin/lean CollectiveRisk.lean
+          python -m unittest -v
+          python verify.py ../../datagoblin

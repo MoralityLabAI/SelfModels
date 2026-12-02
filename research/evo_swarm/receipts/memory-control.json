@@ -1,0 +1,12 @@
+[
+  {
+    "shifted": false,
+    "episodes": 256,
+    "trace_differences": 0
+  },
+  {
+    "shifted": true,
+    "episodes": 256,
+    "trace_differences": 0
+  }
+]
