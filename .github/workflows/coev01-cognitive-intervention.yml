@@ -1,0 +1,35 @@
+name: COEV01 cognitive intervention qualification
+on:
+  pull_request:
+    paths:
+      - 'research/coev01/**'
+      - '.github/workflows/coev01-cognitive-intervention.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  qualify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install CPU dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install --index-url https://download.pytorch.org/whl/cpu torch
+          pip install numpy scipy scikit-learn psutil pytest
+      - name: Run COEV-01 regression tests and Stage A/B CPU qualification
+        run: python -m pytest research/coev01/test_coev01.py -q
+      - name: Verify preregistration and artifact integrity
+        run: |
+          python -c "
+          import json, pathlib
+          prereg = json.loads(pathlib.Path('research/coev01/preregistration.json').read_text())
+          assert prereg['epistemic_guardrails']['no_distress_induction'] is True
+          assert prereg['epistemic_guardrails']['no_phenomenal_consciousness_claims'] is True
+          assert len(prereg['arms']) == 7
+          assert len(prereg['primary_endpoints']) == 8
+          print('COEV-01 preregistration & schema checks passed')
+          "
