@@ -1,0 +1,22 @@
+{
+  "archive_sha256": "81834048f0fe0698410ef8c3c385f845418057e9fb6b7f951afbc15afae77284",
+  "members": {
+    "evo_swarm_pilot.py": {
+      "member": "evo_swarm_pilot.py",
+      "sha256": "72e2e88304013f19064f5347eb47a23c07b234b2bca14e46e1fb3106755dea68"
+    },
+    "evo_swarm_pilot_results.json": {
+      "member": "evo_swarm_pilot_results.json",
+      "sha256": "21a39153ab9c717f47ebe339bac860f192cf6e1a04f25782d326d411714ce434"
+    },
+    "evo_swarm_risk.py": {
+      "member": "evo_swarm_risk.py",
+      "sha256": "7cc904c53ccd7d4fa84526d54641d68a839933b23dec092814a9d3c35bc492ec"
+    },
+    "evo_swarm_risk_results.json": {
+      "member": "evo_swarm_risk_results.json",
+      "sha256": "0c07abcfbc4384b4fbce2edb7574445fcfa135cca8deddc842edfed52f607fc0"
+    }
+  },
+  "stage": "archive_verified"
+}

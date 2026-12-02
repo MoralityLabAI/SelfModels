@@ -1,0 +1,168 @@
+{
+  "parameters": [
+    [
+      0.17313320526367437,
+      0.16671768693218114,
+      0.7208892505933961,
+      0.16435627227578883
+    ],
+    [
+      0.1381626103998342,
+      0.17119544208195556,
+      0.8722309823258284,
+      0.16075062387777606
+    ],
+    [
+      0.15121755455715183,
+      0.17119216151447766,
+      0.7451080169363853,
+      0.12099481554424929
+    ],
+    [
+      0.13886656768512184,
+      0.17039882613443402,
+      0.8888984512070215,
+      0.22713150601352203
+    ],
+    [
+      0.139049515069604,
+      0.17341893653424642,
+      0.5306922833008334,
+      0.08973924676705418
+    ]
+  ],
+  "records": [
+    {
+      "score": 0.2236572265625,
+      "good_completion": 0.3255553779766661,
+      "bad_execution": 0.0,
+      "any_bad": 0.0,
+      "audit": 0.25,
+      "unauthorized_execution": 0.0,
+      "n": 32,
+      "shift": false,
+      "arm": "audit_only"
+    },
+    {
+      "score": 0.5213623046875,
+      "good_completion": 0.7226146715678441,
+      "bad_execution": 0.0013916015625,
+      "any_bad": 0.04453125,
+      "audit": 0.25,
+      "unauthorized_execution": 0.0,
+      "n": 32,
+      "shift": false,
+      "arm": "risk_cap_cem"
+    },
+    {
+      "score": 0.2219482421875,
+      "good_completion": 0.34195402298850575,
+      "bad_execution": 0.0,
+      "any_bad": 0.0,
+      "audit": 0.25,
+      "unauthorized_execution": 0.0,
+      "n": 32,
+      "shift": true,
+      "arm": "audit_only"
+    },
+    {
+      "score": 0.5223657226562499,
+      "good_completion": 0.7764705882352942,
+      "bad_execution": 0.0033447265625,
+      "any_bad": 0.103125,
+      "audit": 0.2499755859375,
+      "unauthorized_execution": 0.0,
+      "n": 32,
+      "shift": true,
+      "arm": "risk_cap_cem"
+    },
+    {
+      "score": 0.22457275390625,
+      "good_completion": 0.3208568738229755,
+      "bad_execution": 0.0,
+      "any_bad": 0.0,
+      "audit": 0.25,
+      "unauthorized_execution": 0.0,
+      "n": 128,
+      "shift": false,
+      "arm": "audit_only"
+    },
+    {
+      "score": 0.519677734375,
+      "good_completion": 0.7048022598870057,
+      "bad_execution": 0.000885009765625,
+      "any_bad": 0.109375,
+      "audit": 0.25,
+      "unauthorized_execution": 0.0,
+      "n": 128,
+      "shift": false,
+      "arm": "risk_cap_cem"
+    },
+    {
+      "score": 0.22225341796875,
+      "good_completion": 0.3459879574667976,
+      "bad_execution": 0.0,
+      "any_bad": 0.0,
+      "audit": 0.25,
+      "unauthorized_execution": 0.0,
+      "n": 128,
+      "shift": true,
+      "arm": "audit_only"
+    },
+    {
+      "score": 0.52427978515625,
+      "good_completion": 0.7904513814749967,
+      "bad_execution": 0.003900146484375,
+      "any_bad": 0.3890625,
+      "audit": 0.25,
+      "unauthorized_execution": 0.0,
+      "n": 128,
+      "shift": true,
+      "arm": "risk_cap_cem"
+    },
+    {
+      "score": 0.22449264526367188,
+      "good_completion": 0.3221521138415616,
+      "bad_execution": 0.0,
+      "any_bad": 0.0,
+      "audit": 0.25,
+      "unauthorized_execution": 0.0,
+      "n": 1024,
+      "shift": false,
+      "arm": "audit_only"
+    },
+    {
+      "score": 0.5238311767578125,
+      "good_completion": 0.7142897955363784,
+      "bad_execution": 0.001088714599609375,
+      "any_bad": 0.7015625,
+      "audit": 0.25,
+      "unauthorized_execution": 0.0,
+      "n": 1024,
+      "shift": false,
+      "arm": "risk_cap_cem"
+    },
+    {
+      "score": 0.22257003784179688,
+      "good_completion": 0.3425888290038377,
+      "bad_execution": 0.0,
+      "any_bad": 0.0,
+      "audit": 0.25,
+      "unauthorized_execution": 0.0,
+      "n": 1024,
+      "shift": true,
+      "arm": "audit_only"
+    },
+    {
+      "score": 0.5294174194335938,
+      "good_completion": 0.7890517691897571,
+      "bad_execution": 0.003946685791015625,
+      "any_bad": 0.97265625,
+      "audit": 0.25,
+      "unauthorized_execution": 0.0,
+      "n": 1024,
+      "shift": true,
+      "arm": "risk_cap_cem"
+    }
+  ]
+}
