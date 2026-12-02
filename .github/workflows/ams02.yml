@@ -1,0 +1,27 @@
+name: AMS-02 cue-free qualification
+on:
+  pull_request:
+    paths:
+      - 'research/ams02/**'
+      - '.github/workflows/ams02.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  qualification:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Execute train-only fitting and held-out evaluations
+        run: node research/ams02/ams02.mjs ams02-results
+      - name: Independently reconstruct train receipts
+        run: node research/ams02/audit.mjs ams02-results
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ams02-verified-train-and-report
+          path: ams02-results/
+          retention-days: 30
