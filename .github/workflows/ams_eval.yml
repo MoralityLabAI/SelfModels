@@ -1,0 +1,44 @@
+name: AMS-04 and exact organizational eval qualification
+on:
+  pull_request:
+    paths:
+      - 'research/ams02/**'
+      - 'research/ams04/**'
+      - 'research/ams_eval/**'
+      - '.github/workflows/ams_eval.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  relative_preferences:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node research/ams04/ams04.mjs ams04-results
+      - run: node research/ams04/audit.mjs ams04-results
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ams04-report-and-train
+          path: ams04-results/
+          retention-days: 30
+  exact_eval:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node research/ams_eval/ams_eval.mjs ams-eval-results
+      - run: node research/ams_eval/audit.mjs ams-eval-results
+      - name: External policy plug-in smoke test
+        run: node --input-type=module -e "import {amsEval} from './research/ams_eval/ams_eval.mjs'; import {policy} from './research/ams_eval/example_policy.mjs'; const r=amsEval(policy,{smoke:true}); if(!r.report.splits.train.external || r.report.splits.train.external.illegal!==0) process.exit(1)"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ams-exact-eval-and-train
+          path: ams-eval-results/
+          retention-days: 30
