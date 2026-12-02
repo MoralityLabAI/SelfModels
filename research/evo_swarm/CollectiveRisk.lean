@@ -100,4 +100,29 @@ theorem adaptive_budget {α : Type} (ws : List (α × Nat)) (scale cap : Nat)
     scale * mass (anyFailure (ds.map Decision.failed)) ws ≤ integral (fun _ => cap) ws :=
   Nat.le_trans (charged_union ws scale ds cal) (integral_mono quota ws)
 
+/- A transfer across one binary separator. Unnormalized integer factors
+   suffice for rational tables by clearing a common denominator per layer. -/
+structure Layer where
+  w00 : Nat
+  w01 : Nat
+  w10 : Nat
+  w11 : Nat
+
+def pathSum : List Layer → Bool → Nat
+  | [], _ => 1
+  | k :: ks, false => k.w00 * pathSum ks false + k.w01 * pathSum ks true
+  | k :: ks, true  => k.w10 * pathSum ks false + k.w11 * pathSum ks true
+
+def forward : List Layer → Nat → Nat → Nat
+  | [], a, b => a + b
+  | k :: ks, a, b => forward ks (a*k.w00 + b*k.w10) (a*k.w01 + b*k.w11)
+
+theorem boundary_exact (ks : List Layer) (a b : Nat) :
+    forward ks a b = a * pathSum ks false + b * pathSum ks true := by
+  induction ks generalizing a b with
+  | nil => simp [forward, pathSum]
+  | cons k ks ih =>
+    simp only [forward, ih, pathSum, Nat.mul_add, Nat.add_mul, Nat.mul_assoc]
+    omega
+
 end EvoSwarm

@@ -52,6 +52,7 @@ def verify(datagoblin):
         adapters = run("adapters-frozen.json", "adapters.py")
         run("adapters-confirm.json", "adapters.py", adapters)
         run("exact.json", "exact.py")
+        run("boundary.json", "boundary.py")
         run("memory-control.json", "memory_control.py")
 
 
