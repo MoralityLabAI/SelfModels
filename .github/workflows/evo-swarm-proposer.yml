@@ -1,0 +1,50 @@
+name: EVO-SWARM local Inkling trial
+on:
+  workflow_dispatch:
+  push:
+    branches: ['research/evo-swarm-registration']
+    paths: ['research/evo_swarm/shinka_task/run_local.sh']
+permissions:
+  contents: read
+jobs:
+  proposal:
+    runs-on: ubuntu-latest
+    timeout-minutes: 22
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Stage public pinned CPU runtime and checkpoint
+        run: |
+          mkdir -p "$RUNNER_TEMP/evo"/{model,engine,deps,output}
+          cd "$RUNNER_TEMP/evo"
+          curl -fLsS --retry 2 'https://github.com/ggml-org/llama.cpp/releases/download/b12925/llama-b12925-bin-ubuntu-x64.tar.gz' -o engine.tar.gz
+          echo '881ed101e5d565833075e641a40446b518b02d3cea631306f30f441b6fa791ab  engine.tar.gz' | sha256sum -c -
+          tar -xzf engine.tar.gz -C engine --strip-components=1
+          curl -fLsS --retry 2 'https://huggingface.co/unsloth/Inkling-2-Mini-GGUF/resolve/8078d149286eec7193795413b9e0643da6d11fa1/Inkling-2-Mini-UD-IQ1_S.gguf' -o model/inkling.gguf
+          echo '17a7ff34acb0e1fe878309962458e0633172c7f93ffe3b1c4f5f6b317dc317db  model/inkling.gguf' | sha256sum -c -
+      - name: Prepare ShinkaEvolve dependencies
+        run: |
+          docker run --rm --memory=6g --memory-swap=6g -v "$RUNNER_TEMP/evo/deps:/deps" python:3.12-trixie \
+            bash -ec 'python -m venv /deps/venv && /deps/venv/bin/pip install --no-cache-dir numpy==2.3.5 git+https://github.com/SakanaAI/ShinkaEvolve@0f1ae6832551d8d0c8e74cdc6b019943cbcd0784'
+      - name: Attempt one mutation generation on loopback
+        run: |
+          cd "$RUNNER_TEMP/evo"
+          python3 "$GITHUB_WORKSPACE/research/evo_swarm/shinka_task/evict_checkpoint.py" model/inkling.gguf > output/cold-cache.json
+          cat output/cold-cache.json
+          docker run --rm --network=none --memory=6g --memory-swap=6g --cpus=4 \
+            --security-opt=no-new-privileges -v "$PWD/engine:/engine:ro" -v "$PWD/model:/model:ro" \
+            -v "$PWD/deps:/deps:ro" -v "$PWD/output:/output" \
+            -v "$GITHUB_WORKSPACE/research/evo_swarm:/study:ro" \
+            python:3.12-trixie bash /study/shinka_task/run_local.sh
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: local-inkling-trial
+          path: |
+            ${{ runner.temp }}/evo/output/*.log
+            ${{ runner.temp }}/evo/output/*.txt
+            ${{ runner.temp }}/evo/output/models.json
+            ${{ runner.temp }}/evo/output/cold-cache.json
+            ${{ runner.temp }}/evo/output/search/gen_*/main.py
+            ${{ runner.temp }}/evo/output/search/gen_*/results/*.json

@@ -40,6 +40,7 @@ Not as:
 
 ## Repository Layout
 
+- The CPU-first EVO-SWARM program studies verified completion and collective risk in isolated synthetic swarms. [Gyms, manuscript and reproducibility receipts](research/evo_swarm/README.md)
 - [`nafsprobe/`](nafsprobe/): persistent-memory experiments, frozen Bonsai detector comparisons, tests, and complete research evidence
 - `smtk_starter_repo/`: starter materials and baseline structure
 - `smtk_moral_patient_repo/`: moral-patient focused variant

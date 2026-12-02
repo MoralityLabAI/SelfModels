@@ -1,0 +1,103 @@
+{
+  "pilot": {
+    "identical_parameters": true,
+    "rows_with_differences": [
+      {
+        "n": 1024,
+        "arm": "random",
+        "shift": false,
+        "differences": {
+          "score": {
+            "archived": 0.7024674987792968,
+            "portable": 0.7024667358398438
+          },
+          "good_completion": {
+            "archived": 0.9917296493008682,
+            "portable": 0.9917286639141532
+          },
+          "score_sd": {
+            "archived": 0.002005890147127272,
+            "portable": 0.002006456418708955
+          }
+        }
+      },
+      {
+        "n": 1024,
+        "arm": "cem",
+        "shift": false,
+        "differences": {
+          "score": {
+            "archived": 0.7011253356933593,
+            "portable": 0.7011268615722657
+          },
+          "good_completion": {
+            "archived": 0.9964181192909157,
+            "portable": 0.9964200900643458
+          },
+          "score_sd": {
+            "archived": 0.00014205022961003128,
+            "portable": 0.00013983662469921907
+          }
+        }
+      },
+      {
+        "n": 1024,
+        "arm": "random",
+        "shift": true,
+        "differences": {
+          "score": {
+            "archived": 0.5670274353027344,
+            "portable": 0.5670259094238281
+          },
+          "good_completion": {
+            "archived": 0.9951756054266514,
+            "portable": 0.9951734922446219
+          },
+          "score_sd": {
+            "archived": 0.018914554142350354,
+            "portable": 0.01891471480967768
+          }
+        }
+      },
+      {
+        "n": 1024,
+        "arm": "cem",
+        "shift": true,
+        "differences": {
+          "score": {
+            "archived": 0.5732234954833985,
+            "portable": 0.5732242584228515
+          },
+          "good_completion": {
+            "archived": 0.9977568572756859,
+            "portable": 0.9977579138667003
+          },
+          "score_sd": {
+            "archived": 0.0027598949553590633,
+            "portable": 0.0027593860992940677
+          }
+        }
+      }
+    ]
+  },
+  "risk": {
+    "identical_parameters": true,
+    "rows_with_differences": [
+      {
+        "n": 1024,
+        "arm": "audit_only",
+        "shift": true,
+        "differences": {
+          "score": {
+            "archived": 0.22257003784179688,
+            "portable": 0.2225738525390625
+          },
+          "good_completion": {
+            "archived": 0.3425888290038377,
+            "portable": 0.34259410780364974
+          }
+        }
+      }
+    ]
+  }
+}

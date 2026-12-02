@@ -1,0 +1,30 @@
+[
+  {
+    "first_group_fault_prior": "1/100",
+    "latent_worlds": 64,
+    "plans": 32,
+    "oracle_good": "36927/10000",
+    "oracle_risk": "3727706507/80000000000",
+    "best_query": 1,
+    "clean_mask": 3,
+    "fault_mask": 1,
+    "fixed_good": "9801/5000",
+    "oracle_gap": "693/400",
+    "joint_all_valid": "66569303493/80000000000",
+    "naive_all_valid": "46132527320649/64000000000000"
+  },
+  {
+    "first_group_fault_prior": "1/4",
+    "latent_worlds": 64,
+    "plans": 32,
+    "oracle_good": "693/400",
+    "oracle_risk": "1393/80000",
+    "best_query": 1,
+    "clean_mask": 2,
+    "fault_mask": 0,
+    "fixed_good": "297/200",
+    "oracle_gap": "99/400",
+    "joint_all_valid": "2017251621/3200000000",
+    "naive_all_valid": "42362284041/102400000000"
+  }
+]

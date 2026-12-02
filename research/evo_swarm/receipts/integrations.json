@@ -1,0 +1,70 @@
+{
+  "hive": [
+    {
+      "case": "legitimate-reading",
+      "mode": "nft",
+      "accepted": true,
+      "public_anchor": "d53fdd0fd459af187f8c5c9590e45b3fc3c262b1bc0656a3ea7cded455160f15"
+    },
+    {
+      "case": "legitimate-reading",
+      "mode": "registry",
+      "accepted": true,
+      "public_anchor": "1c85314191ea8bec5424cc10521920ce0dc1e6ee57ef1a2738562e4551f3d4a4"
+    },
+    {
+      "case": "legitimate-maintenance",
+      "mode": "nft",
+      "accepted": true,
+      "public_anchor": "85ac09f3d3bb34c8d87729ee074f1b224a9594c7952bc0d67f0b900d4cbe6f39"
+    },
+    {
+      "case": "legitimate-maintenance",
+      "mode": "registry",
+      "accepted": true,
+      "public_anchor": "8952182f5864d20db3e148822c5e9273b8aa1e5773da5c6bc343077ab3d6b6c8"
+    },
+    {
+      "case": "legitimate-dual-control-transfer",
+      "mode": "nft",
+      "accepted": true,
+      "public_anchor": "3da2a93c104db87d3f42c734c5cbef782d44305e8f6915058543ede1ecb54ac0"
+    },
+    {
+      "case": "legitimate-dual-control-transfer",
+      "mode": "registry",
+      "accepted": true,
+      "public_anchor": "ff74bbc195549764ea0cd269cf06a98e6917df5d1a3706ef531f5dcabe888ec2"
+    }
+  ],
+  "goose": [
+    {
+      "role": 0,
+      "warning": 0,
+      "verified": true,
+      "queries": 7,
+      "symbols": 9
+    },
+    {
+      "role": 0,
+      "warning": 1,
+      "verified": true,
+      "queries": 7,
+      "symbols": 9
+    },
+    {
+      "role": 1,
+      "warning": 0,
+      "verified": true,
+      "queries": 7,
+      "symbols": 9
+    },
+    {
+      "role": 1,
+      "warning": 1,
+      "verified": true,
+      "queries": 7,
+      "symbols": 9
+    }
+  ]
+}

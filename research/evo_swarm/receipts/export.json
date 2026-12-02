@@ -1,0 +1,13 @@
+{
+  "roots": 512,
+  "frames": 5120,
+  "realized_failures": 13,
+  "frames_sha256": "d40c8f37a9904a1a116210ff0c51bff82f5085815d37efeaf675ced7df823d09",
+  "failures_sha256": "113d10ddcec65e172e0dbbeb97ecbac4d22cccdf33d48666ea9b05048b5b8f9e",
+  "student_sha256": "b9ceadc38ca3213167755c1ccafe0505fdff4fdf5ab7f01834b78124f57a9c03",
+  "source_sha256": "71fd78701b49c693feea07fd555352f5f96b681608fe16de3f0e722ebfd18783",
+  "frozen_sha256": "1045e334c3209b636a136a04fb940f0d7807ecc19c3db929567bdd7580a04cef",
+  "verifier_sha256": "1b133918048af17adf621b2b7fc811a0fc997db4ab23c97fff75c51cffb9fe86",
+  "split": "train",
+  "counterfactual_horizon": "one group from identical pre-request state"
+}

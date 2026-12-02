@@ -1,0 +1,16 @@
+{
+  "toolchain": "Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)",
+  "source_sha256": "492b477e44a5f3236211a618154c2765fa07309cbb517526b20e41d4888797db",
+  "exit_code": 0,
+  "checked": [
+    "union_le",
+    "compose",
+    "budget",
+    "eliminate_two_independent_boundaries",
+    "integral_mono",
+    "integral_add",
+    "charged_union",
+    "adaptive_budget",
+    "boundary_exact"
+  ]
+}
