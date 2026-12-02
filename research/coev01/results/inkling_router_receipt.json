@@ -1,0 +1,12 @@
+{
+  "available": false,
+  "base_url": "http://127.0.0.1:8080/v1",
+  "detected_models": [],
+  "max_context_tokens": 12288,
+  "prompt_sha256": null,
+  "reason": "Offline / no resident local Inkling-2-Mini daemon (URLError)",
+  "requested_model": "Inkling-2-Mini",
+  "response_sha256": null,
+  "status": "local_endpoint_unavailable",
+  "timestamp": "2026-12-02T12:53:31Z"
+}

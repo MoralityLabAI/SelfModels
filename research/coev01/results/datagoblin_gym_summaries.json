@@ -1,0 +1,124 @@
+{
+  "events": [
+    {
+      "event": "start",
+      "reason": "",
+      "run_id": "coev01_stage_a",
+      "step": 0,
+      "ts": "2026-12-02T12:53:31Z"
+    },
+    {
+      "event": "checkpoint",
+      "reason": "shared_base_sha256=22287fffbb66d580",
+      "run_id": "coev01_stage_a",
+      "step": 160,
+      "ts": "2026-12-02T12:53:58Z"
+    },
+    {
+      "event": "complete",
+      "reason": "peak_ram_mb=418.4",
+      "run_id": "coev01_stage_a",
+      "step": 320,
+      "ts": "2026-12-02T12:55:50Z"
+    },
+    {
+      "event": "start",
+      "reason": "",
+      "run_id": "coev01_stage_b",
+      "step": 0,
+      "ts": "2026-12-02T12:55:51Z"
+    },
+    {
+      "event": "checkpoint",
+      "reason": "shared_base_sha256=4d7d108779f34c54",
+      "run_id": "coev01_stage_b",
+      "step": 130,
+      "ts": "2026-12-02T12:56:08Z"
+    },
+    {
+      "event": "complete",
+      "reason": "peak_ram_mb=493.7",
+      "run_id": "coev01_stage_b",
+      "step": 270,
+      "ts": "2026-12-02T12:58:18Z"
+    },
+    {
+      "event": "start",
+      "reason": "",
+      "run_id": "coev01_stage_c",
+      "step": 0,
+      "ts": "2026-12-02T12:58:23Z"
+    },
+    {
+      "event": "checkpoint",
+      "reason": "pretrained=HuggingFaceTB/SmolLM2-135M-Instruct,layers=12..23,sha256=ffe11dd0c13d384c",
+      "run_id": "coev01_stage_c",
+      "step": 0,
+      "ts": "2026-12-02T12:58:27Z"
+    },
+    {
+      "event": "complete",
+      "reason": "model=HuggingFaceTB/SmolLM2-135M-Instruct,compression=0.508,peak_ram_mb=1777.2",
+      "run_id": "coev01_stage_c",
+      "step": 64,
+      "ts": "2026-12-02T13:04:55Z"
+    }
+  ],
+  "summaries": {
+    "stage_a": {
+      "avg_ram_mb": 406.661,
+      "cleanup_passed": true,
+      "cpu_pct": 0.0,
+      "peak_io_mb_s": 0.0,
+      "peak_ram_mb": 418.383,
+      "ram_limit_mb": 2048.0,
+      "run_id": "coev01_stage_a",
+      "schema_version": "1.0",
+      "status": "completed",
+      "steps_completed": 320,
+      "weights_loaded": true,
+      "within_budget": true
+    },
+    "stage_b": {
+      "avg_ram_mb": 431.869,
+      "cleanup_passed": true,
+      "cpu_pct": 0.0,
+      "peak_io_mb_s": 0.0,
+      "peak_ram_mb": 493.715,
+      "ram_limit_mb": 2048.0,
+      "run_id": "coev01_stage_b",
+      "schema_version": "1.0",
+      "status": "completed",
+      "steps_completed": 270,
+      "weights_loaded": true,
+      "within_budget": true
+    },
+    "stage_c": {
+      "avg_ram_mb": 1425.972,
+      "cleanup_passed": true,
+      "cpu_pct": 0.0,
+      "model_id": "HuggingFaceTB/SmolLM2-135M-Instruct",
+      "peak_io_mb_s": 0.0,
+      "peak_ram_mb": 1777.16,
+      "run_id": "coev01_stage_c",
+      "schema_version": "1.0",
+      "status": "completed",
+      "steps_completed": 64,
+      "target_layers": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "weights_loaded": true
+    }
+  }
+}
