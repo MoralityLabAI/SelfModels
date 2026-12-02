@@ -1,0 +1,31 @@
+{
+  "arms": {
+    "cooperative": [
+      4,
+      3
+    ],
+    "random": [
+      4,
+      2
+    ],
+    "exhaustive": [
+      3,
+      5
+    ],
+    "blind": [
+      0,
+      0
+    ]
+  },
+  "training": {
+    "cooperative": 0.5293051359516616,
+    "random": 0.5268882175226586,
+    "exhaustive": 0.5293051359516616,
+    "blind": 0.3861027190332326
+  },
+  "search_budget": {
+    "cooperative": 12,
+    "random": 12,
+    "exhaustive": 36
+  }
+}
