@@ -12,10 +12,10 @@ From this directory, with DataGoblin revision `b898566965882f26f2fc337e9d036a24e
 python -m pip install -r requirements.txt
 python -m unittest -v
 lean CollectiveRisk.lean
-python verify.py ../../../DataGoblin
+python verify.py --portable ../../../DataGoblin
 ```
 
-The verifier reproduces the archive, refits the optimizers, recomputes the development freeze, regenerates the DataGoblin bundle and compares all scientific fields with the published receipts. Timing and machine-dependent peak RSS are separate. To export a durable dataset, see the [DataGoblin workflow](https://github.com/MoralityLabAI/DataGoblin/pull/275). The original ZIP is preserved verbatim under `original/`. To inspect an independently obtained copy, run `python intake.py path/to/evo_swarm_01.zip /tmp/evo-original` with an unused output directory. Exact replay runs both original scripts without editing them.
+The verifier reproduces the archive, refits the optimizers, recomputes the development freeze, regenerates the DataGoblin bundle and compares all scientific fields with the published receipts. The portable x86 profile pins NumPy dispatch and BLAS kernels. Its archive mismatches are preserved and must reproduce exactly. Omitting `--portable` checks the original native receipts from an AVX-512 host. Timing and machine-dependent peak RSS are separate. To export a durable dataset, see the [DataGoblin workflow](https://github.com/MoralityLabAI/DataGoblin/pull/275). The original ZIP is preserved verbatim under `original/`. To inspect an independently obtained copy, run `python intake.py path/to/evo_swarm_01.zip /tmp/evo-original` with an unused output directory. Exact replay runs both original scripts without editing them.
 
 ## Integrations
 

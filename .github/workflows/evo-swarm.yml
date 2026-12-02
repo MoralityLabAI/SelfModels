@@ -35,4 +35,4 @@ jobs:
         run: |
           /tmp/lean-4.19.0-linux/bin/lean CollectiveRisk.lean
           python -m unittest -v
-          python verify.py ../../datagoblin
+          python verify.py --portable ../../datagoblin

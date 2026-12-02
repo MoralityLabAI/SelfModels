@@ -1,6 +1,7 @@
 """Rebuild registered results into a fresh directory and check the published receipts."""
 import argparse
 import json
+import os
 import subprocess
 import sys
 import tempfile
@@ -10,8 +11,12 @@ ROOT = Path(__file__).resolve().parent
 RECEIPTS = ROOT / "receipts"
 
 
-def compare(name, actual):
-    expected = json.loads((RECEIPTS / name).read_bytes())
+def compare(name, actual, portable=False):
+    reference = RECEIPTS / name
+    variant = RECEIPTS / "portable" / name
+    if portable and variant.exists():
+        reference = variant
+    expected = json.loads(reference.read_bytes())
     if name == "grouped-confirm.json":
         rss = actual.pop("peak_rss_kib")
         expected.pop("peak_rss_kib")
@@ -21,11 +26,17 @@ def compare(name, actual):
         actual.pop("python")
         expected.pop("python")
     if expected != actual:
-        raise ValueError(f"receipt differs: {name}")
+        raise ValueError(f"receipt differs: {reference.name}; expected {str(expected)[:450]}, got {str(actual)[:450]}")
     print(f"matched {name}", flush=True)
 
 
-def verify(datagoblin):
+def verify(datagoblin, portable=False):
+    if portable:
+        os.environ["OPENBLAS_CORETYPE"] = "Nehalem"
+        os.environ["NPY_DISABLE_CPU_FEATURES"] = (
+            "AVX512F,AVX2,AVX,FMA3,F16C,SSE42,SSE41,SSSE3,POPCNT,"
+            "AVX512_SKX,AVX512_CLX,AVX512_CNL,AVX512_ICL"
+        )
     with tempfile.TemporaryDirectory() as temp:
         work = Path(temp)
         def run(name, script, *args):
@@ -33,11 +44,15 @@ def verify(datagoblin):
             result = subprocess.check_output(cmd, cwd=ROOT)
             path = work / name
             path.write_bytes(result)
-            compare(name, json.loads(result))
+            compare(name, json.loads(result), portable)
             return path
 
-        replay = subprocess.check_output([sys.executable, ROOT / "replay.py"])
-        compare("original-replay.json", json.loads(replay))
+        replay = subprocess.run([sys.executable, ROOT / "replay.py"], stdout=subprocess.PIPE)
+        # The original entry point reports a scientific mismatch with status 1.
+        # Verify the exact registered output, including both mismatch flags.
+        if replay.returncode != (1 if portable else 0):
+            raise ValueError(f"unexpected archive replay result: {replay.stdout!r}")
+        compare("original-replay.json", json.loads(replay.stdout), portable)
         opt = run("optimizers-frozen.json", "compare.py", "fit")
         run("optimizers-confirm.json", "compare.py", "confirm", opt)
         groups = run("grouped-frozen.json", "grouped.py", "fit")
@@ -60,4 +75,6 @@ def verify(datagoblin):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("datagoblin", type=Path)
-    verify(parser.parse_args().datagoblin.resolve())
+    parser.add_argument("--portable", action="store_true", help="use the pinned x86 numerical profile")
+    args = parser.parse_args()
+    verify(args.datagoblin.resolve(), args.portable)

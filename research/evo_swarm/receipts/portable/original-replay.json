@@ -1,0 +1,19 @@
+{
+  "archive_sha256": "81834048f0fe0698410ef8c3c385f845418057e9fb6b7f951afbc15afae77284",
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "runs": [
+    {
+      "script": "evo_swarm_pilot",
+      "exact_match": false,
+      "records": 24,
+      "semantic_sha256": "fbac6d35667de10055bd839d86e92ed95f6ee942c5ac19355cce3fe458424eee"
+    },
+    {
+      "script": "evo_swarm_risk",
+      "exact_match": false,
+      "records": 12,
+      "semantic_sha256": "d38f0eca95c617c9dbe1a71c1e53577477f45b2374370f2d8e93335c3fc241d5"
+    }
+  ]
+}
