@@ -1,24 +1,73 @@
 {
-  "upstream": "0f1ae6832551d8d0c8e74cdc6b019943cbcd0784",
-  "generations_requested": 1,
-  "local_cache_adjustment": "Redirected unused Slurm Docker cache to a writable temporary directory.",
-  "seed_program_sha256": "1d3b1c81c5ea6cc40510363d52181e61a9b5f8561e7896c09adf3539c91bf13b",
-  "result": {
-    "combined_score": 0.34782608695652173,
-    "public": {
-      "split": "train"
-    }
+  "initial_workspace_smoke": {
+    "upstream": "0f1ae6832551d8d0c8e74cdc6b019943cbcd0784",
+    "generations_requested": 1,
+    "local_cache_adjustment": "Redirected unused Slurm Docker cache to a writable temporary directory.",
+    "seed_program_sha256": "1d3b1c81c5ea6cc40510363d52181e61a9b5f8561e7896c09adf3539c91bf13b",
+    "result": {
+      "combined_score": 0.34782608695652173,
+      "public": {
+        "split": "train"
+      }
+    },
+    "validation": {
+      "correct": true,
+      "error": null
+    },
+    "mutation_generations": 0,
+    "model_proposals": 0,
+    "model": "inkling-2-mini",
+    "endpoint": "http://127.0.0.1:18090/v1",
+    "endpoint_probe": "connection refused",
+    "smallest_listed_base_GGUF_bytes": 7764293056,
+    "worker_address_space_cap_bytes": 6442450944,
+    "docker_aggregate_memory_limit_supported": false
   },
-  "validation": {
-    "correct": true,
-    "error": null
+  "first_ci_attempt": {
+    "run": 46887236093,
+    "server_loaded": true,
+    "generation_attempts": 0,
+    "reason": "max_novelty_attempts=0 suppressed outer loop"
   },
-  "mutation_generations": 0,
-  "model_proposals": 0,
-  "model": "inkling-2-mini",
-  "endpoint": "http://127.0.0.1:18090/v1",
-  "endpoint_probe": "connection refused",
-  "smallest_listed_base_GGUF_bytes": 7764293056,
-  "worker_address_space_cap_bytes": 6442450944,
-  "docker_aggregate_memory_limit_supported": false
+  "local_cpu_trial": {
+    "run": 46888083263,
+    "shinka_commit": "0f1ae6832551d8d0c8e74cdc6b019943cbcd0784",
+    "llama_cpp_release": "b12925",
+    "checkpoint_revision": "8078d149286eec7193795413b9e0643da6d11fa1",
+    "checkpoint": "Inkling-2-Mini-UD-IQ1_S.gguf",
+    "checkpoint_sha256": "17a7ff34acb0e1fe878309962458e0633172c7f93ffe3b1c4f5f6b317dc317db",
+    "external_network": false,
+    "swap_bytes": 0,
+    "cgroup_limit_bytes": 6442450944,
+    "measured_cgroup_peak_bytes": 1028231168,
+    "cache_condition": "checkpoint checksum read on host before container launch; existing file cache can be charged outside the worker",
+    "model": "local/inkling-2-mini@http://127.0.0.1:18090/v1",
+    "llama_seed": 17,
+    "temperature": 0,
+    "prompt_tokens": 513,
+    "eval_tokens": 90,
+    "model_proposals": 1,
+    "valid_candidates": 1,
+    "distinct_new_policies": 0,
+    "score": 0.34782608695652173,
+    "candidate_sha256": "1d3b1c81c5ea6cc40510363d52181e61a9b5f8561e7896c09adf3539c91bf13b",
+    "artifact_sha256": "9e237ed91c472a64245e29c9f259c6d8118c7ec6f985093c1f721903546d05ea"
+  },
+  "cold_cache_repeat": {
+    "run": 46888982527,
+    "before": {
+      "file_bytes": 7764293056,
+      "page_bytes": 4096,
+      "resident_pages": 0,
+      "total_pages": 1895580
+    },
+    "peak_bytes": 6442450944,
+    "limit_bytes": 6442450944,
+    "swap_bytes": 0,
+    "prompt_tokens": 523,
+    "eval_tokens": 90,
+    "valid_candidate": true,
+    "same_as_seed": true,
+    "artifact_sha256": "2725da6c9a42e0f060598a5a1539430f308c9242415d7ff5ee544f89131f2a1e"
+  }
 }

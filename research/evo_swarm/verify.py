@@ -54,6 +54,7 @@ def verify(datagoblin):
         run("exact.json", "exact.py")
         run("boundary.json", "boundary.py")
         run("memory-control.json", "memory_control.py")
+        run("shinka-confirm.json", "synthesis_check.py", RECEIPTS / "inkling-proposal.txt")
 
 
 if __name__ == "__main__":

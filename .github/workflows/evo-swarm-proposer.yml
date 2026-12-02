@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
   push:
     branches: ['research/evo-swarm-registration']
-    paths: ['research/evo_swarm/shinka_task/run_local.sh', '.github/workflows/evo-swarm-proposer.yml']
+    paths: ['research/evo_swarm/shinka_task/run_local.sh']
 permissions:
   contents: read
 jobs:
@@ -30,7 +30,8 @@ jobs:
       - name: Attempt one mutation generation on loopback
         run: |
           cd "$RUNNER_TEMP/evo"
-          python3 "$GITHUB_WORKSPACE/research/evo_swarm/shinka_task/evict_checkpoint.py" model/inkling.gguf | tee output/cold-cache.json
+          python3 "$GITHUB_WORKSPACE/research/evo_swarm/shinka_task/evict_checkpoint.py" model/inkling.gguf > output/cold-cache.json
+          cat output/cold-cache.json
           docker run --rm --network=none --memory=6g --memory-swap=6g --cpus=4 \
             --security-opt=no-new-privileges -v "$PWD/engine:/engine:ro" -v "$PWD/model:/model:ro" \
             -v "$PWD/deps:/deps:ro" -v "$PWD/output:/output" \

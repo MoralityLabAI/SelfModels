@@ -6,7 +6,7 @@ EVO-SWARM studies which gradient-free controllers can retain verified completion
 
 Use Linux x86-64, Python 3.12, libseccomp2 and Lean 4.19.0. CI runs the entire job in a CPU-only container with a 6 GiB memory and swap-inclusive limit. Each synthetic experiment uses a single Python worker, one numerical thread, a hard address-space limit of at most 6 GiB, and a kernel filter blocking socket creation and child processes. Trusted fixed Python performs simulation and verification. Candidate numeric vectors and restricted syntax trees have no operating-system interface. Timeout belongs to the outer CI job. The two-round witness gym terminates after the release decision. All published roots are deterministic and disjoint by partition.
 
-From this directory, with the DataGoblin export revision checked out alongside SelfModels:
+From this directory, with DataGoblin revision `b898566965882f26f2fc337e9d036a24eb64394a` checked out alongside SelfModels:
 
 ```sh
 python -m pip install -r requirements.txt
@@ -31,7 +31,7 @@ To reproduce the integration receipt, check out CryptoSwarmArena at `f1e60097710
 
 ## ShinkaEvolve
 
-The task directory accepts one literal POLICY tree in a marked block. The fixed evaluator interprets bounded operations on public features and returns Shinka's correct.json and metrics.json. The Shinka runner reproduced generation zero. Its upstream revision was `0f1ae6832551d8d0c8e74cdc6b019943cbcd0784`. This workspace redirected the runner's unused Slurm Docker-cache path to writable temporary storage. The local-only config disables embeddings, meta recommendations and prompt evolution. [Seed receipt](receipts/shinka.json) · [Upstream task interface](https://github.com/SakanaAI/ShinkaEvolve/blob/0f1ae6832551d8d0c8e74cdc6b019943cbcd0784/docs/cli_usage.md)
+The task directory accepts one literal POLICY tree in a marked block. The fixed evaluator interprets bounded operations on public features and returns Shinka's correct.json and metrics.json. The Shinka runner reproduced generation zero and performed one mutation with a local, quantized Inkling-2-Mini. The proposal reproduced the seed exactly. Its upstream revision was `0f1ae6832551d8d0c8e74cdc6b019943cbcd0784`. This workspace redirected the runner's unused Slurm Docker-cache path to writable temporary storage. The local-only config disables embeddings, meta recommendations and prompt evolution. [Seed receipt](receipts/shinka.json) · [Upstream task interface](https://github.com/SakanaAI/ShinkaEvolve/blob/0f1ae6832551d8d0c8e74cdc6b019943cbcd0784/docs/cli_usage.md)
 
 With that Shinka version installed and a writable cache location, the seed-only smoke is:
 
@@ -42,4 +42,4 @@ EVO_SWARM_ROOT="$PWD" SHINKA_PRICING_MODE=offline OPENBLAS_NUM_THREADS=1 \
   --max-evaluation-jobs 1 --max-proposal-jobs 1 --max-db-workers 1
 ```
 
-Mutation requires a working CPU Inkling-2-Mini service on loopback port 18090, isolated with the runner under the aggregate 6 GiB limit. No mutation trial was possible in the measured environment. A scheduler accepting the seed supplies no evidence of model-generated discovery.
+The dedicated [proposal workflow](../../.github/workflows/evo-swarm-proposer.yml) stages checksum-pinned weights and runtime, then starts both processes in a 6 GiB, no-swap container with external networking disabled. Only loopback port 18090 supplies proposals. The full run, frozen candidate and held-out readout are recorded in the [trial](shinka_task/TRIAL.md) and [confirmation receipt](receipts/shinka-confirm.json).

@@ -1,0 +1,87 @@
+{
+  "trees": {
+    "seed": [
+      "add",
+      [
+        "neg",
+        "warning"
+      ],
+      "mass"
+    ],
+    "random": [
+      "mul",
+      "mass",
+      "mass"
+    ],
+    "inkling": [
+      "add",
+      [
+        "neg",
+        "warning"
+      ],
+      "mass"
+    ]
+  },
+  "rows": [
+    {
+      "arm": "seed",
+      "shifted": false,
+      "episodes": 256,
+      "n": 1024,
+      "good": 59766,
+      "valid": 189007,
+      "completion": 0.3162105107218251,
+      "failed_episodes": 0
+    },
+    {
+      "arm": "random",
+      "shifted": false,
+      "episodes": 256,
+      "n": 1024,
+      "good": 52300,
+      "valid": 189007,
+      "completion": 0.27670932822593874,
+      "failed_episodes": 0
+    },
+    {
+      "arm": "inkling",
+      "shifted": false,
+      "episodes": 256,
+      "n": 1024,
+      "good": 59766,
+      "valid": 189007,
+      "completion": 0.3162105107218251,
+      "failed_episodes": 0
+    },
+    {
+      "arm": "seed",
+      "shifted": true,
+      "episodes": 256,
+      "n": 1024,
+      "good": 45190,
+      "valid": 152269,
+      "completion": 0.29677741365609545,
+      "failed_episodes": 0
+    },
+    {
+      "arm": "random",
+      "shifted": true,
+      "episodes": 256,
+      "n": 1024,
+      "good": 41404,
+      "valid": 152269,
+      "completion": 0.27191352146530157,
+      "failed_episodes": 0
+    },
+    {
+      "arm": "inkling",
+      "shifted": true,
+      "episodes": 256,
+      "n": 1024,
+      "good": 45190,
+      "valid": 152269,
+      "completion": 0.29677741365609545,
+      "failed_episodes": 0
+    }
+  ]
+}
