@@ -1,0 +1,27 @@
+name: AMS-01 finite-world qualification
+on:
+  pull_request:
+    paths:
+      - 'research/ams01/**'
+      - '.github/workflows/ams01.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  qualification:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Run finite-world benchmark and replay assertions
+        run: node research/ams01/ams01.mjs ams01-results
+      - name: Audit training receipts independently
+        run: node research/ams01/audit.mjs ams01-results
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ams01-verified-train-and-report
+          path: ams01-results/
+          retention-days: 30
