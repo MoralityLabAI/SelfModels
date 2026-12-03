@@ -1,4 +1,4 @@
-name: FDT-CAT-01 restored core (partial)
+name: FDT-CAT-01 finite decision worlds
 on:
   pull_request:
     paths:
@@ -8,7 +8,7 @@ on:
 permissions:
   contents: read
 jobs:
-  core:
+  finite-reference:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     strategy:
@@ -19,4 +19,27 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: ${{ matrix.python }}
-      - run: python -m unittest discover -s research/fdt_cat/tests -v
+      - name: Verify original source and reference evidence
+        run: sha256sum -c research/fdt_cat/SHA256SUMS
+      - name: Check receipts, world equations, splits and mocked model requests
+        run: python -m unittest discover -s research/fdt_cat/tests -v
+      - name: Reproduce frozen development reference
+        run: python -m research.fdt_cat benchmark --roots 8 --out "$RUNNER_TEMP/fdt-cat-dev"
+      - name: Rebuild training and development exports
+        run: python -m research.fdt_cat export --out "$RUNNER_TEMP/fdt-cat-data"
+      - name: Compare reproduced metrics and dataset bytes
+        run: |
+          python - <<'PY'
+          import json
+          import os
+          from pathlib import Path
+          reference = Path("research/fdt_cat/results")
+          temp = Path(os.environ["RUNNER_TEMP"])
+          original = json.loads((reference / "dev/summary.json").read_text())
+          reproduced = json.loads((temp / "fdt-cat-dev/summary.json").read_text())
+          for key in ("case_count", "family_count", "scenario_outcome_count", "verified_policy_receipts", "baselines", "value_of_information"):
+              assert original[key] == reproduced[key], key
+          for path in (reference / "dataset").iterdir():
+              assert path.read_bytes() == (temp / "fdt-cat-data" / path.name).read_bytes(), path.name
+          print("Frozen benchmark metrics and complete dataset reproduced")
+          PY
