@@ -14,7 +14,7 @@ BUDGET = 394
 ARMS = ("base", "static", "bag", "context", "recency", "multiscale",
         "gru", "diagonal", "oracle_state")
 WIDTHS = {"base": 8, "static": 8, "bag": 26, "context": 43,
-          "recency": 18, "multiscale": 12, "gru": 8, "diagonal": 30,
+          "recency": 18, "multiscale": 11, "gru": 8, "diagonal": 30,
           "oracle_state": 8}
 
 
