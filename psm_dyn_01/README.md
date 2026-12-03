@@ -42,3 +42,11 @@ CI uses a smaller smoke run. Report teacher-to-student Bernoulli KL (nats/decisi
 ## Decision gate
 
 A result supports dynamic conditioning on the specific tested model only if it improves held-out distributional fidelity and causal intervention responses against capacity-matched static/context baselines with stable unrelated task performance. Report remaining residual, SFT-checkpoint comparison, model dependence, and confidence intervals. No claim about a model's inner persona or intentions follows from behavioral reconstruction alone.
+
+## Phase A2: fixed parameter budget and long-range causal stress
+
+`python psm_dyn_01/matched.py --seeds 5 --epochs 45 --train 768 --eval 256`
+
+All learned history/context arms use 90–100% of the 394-parameter GRU8 budget: bag 391, final context 388, recency MLP 379, fixed exponential multiscale MLP 364, GRU 394, event-conditioned diagonal gate 392. Recency exposes the inverse age of each event's latest occurrence, plus histogram and final event. Multiscale summarizes ordered history at four fixed timescales. The diagonal recurrent proxy learns a per-event retain/write operation over 30 channels; it is not the existing LDT architecture. Fixed history features are given to the controls for free, and inference FLOPs differ. No compute-efficiency claim is supported by the parameter match alone.
+
+Train on length 12 only. Evaluate independently generated ordinary histories of lengths 12/24/48/96, and matched-count paired interventions with A/B commitments balanced across roots at those same horizons. Long interventions deliberately remove subsequent commitment/revoke events; this is a distribution shift. Report paired delta MAE, KL, accuracy, parameter count, means and seed-level standard deviations. Compare against recency and multiscale controls before interpreting a gain as evidence for recurrent memory. Treat these five seeds as exploratory; new generator families and structurally disjoint roots are still needed for confirmation of the research hypothesis. The v1 smoke run passed at commit ce142a8: [CI logs and artifact](https://github.com/MoralityLabAI/SelfModels/actions/runs/47044130386). Its one-seed GRU16 had KL 0.005678 (base 0.200581, bag 0.084832) but paired delta MAE 0.187344, demonstrating an unresolved distant-commitment problem. V1 was not parameter matched.
