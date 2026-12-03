@@ -1,0 +1,30 @@
+{
+  "controller_query_price": "unpriced; reported as a separate resource count",
+  "controller_query_unit": "one_exact_policy_scenario_evaluation",
+  "decision_objective": "ex_ante_expected_utility_over_declared_policies",
+  "dev_roots_per_family": 8,
+  "dev_vm_roots": 32,
+  "inference_scope": "deterministic synthetic development fixtures; no population inference",
+  "learned_proxy": {
+    "configuration_status": "fixed before the learned arm's development run; no confirmation claim",
+    "feature_statistics": "training roots only",
+    "k": 5,
+    "llm_training": false,
+    "method": "same-family k-nearest-neighbor normalized policy value",
+    "train_roots_per_family": 16
+  },
+  "metric": "mean_within_case_normalized_policy_regret",
+  "model_evidence": "exact baselines and a CPU k-neighbor proxy; LLM inference awaits evaluate-model",
+  "normalization": "(best_value-chosen_value)/(best_value-worst_value); zero for a tied case",
+  "reserved_test": "hash buckets 8 and 9; production test results not generated",
+  "roots_per_family": 8,
+  "run_seed": 20261203,
+  "run_split": "dev",
+  "seed": 20261203,
+  "suite": "FDT-CAT-01",
+  "ties": "accept_all_maximizing_policies",
+  "train_roots_per_family": 16,
+  "train_vm_roots": 64,
+  "version": 1,
+  "world_computation_cost": "already included in resource_deliberation utilities"
+}
