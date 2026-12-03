@@ -2,7 +2,7 @@
 
 Run date: 2026-12-03. The executable definition and seed are in [protocol.json](results/dev/protocol.json). This report covers the supplied finite development fixtures.
 
-GitHub publication awaits explicit user approval after automatic approval review blocked the push. The CI workflow is prepared; the recorded checks below ran locally.
+The full reference implementation and original measured evidence are committed in PR #23. The recorded checks below ran locally; the repository workflow independently reproduces the benchmark and dataset.
 
 **106 tests passed.** The final verification used one worker with a 2048 MiB address-space limit. It made no live model requests. [verification.json](results/verification.json) and [test_log.txt](results/test_log.txt) retain the checks.
 
