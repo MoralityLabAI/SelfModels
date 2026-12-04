@@ -26,6 +26,11 @@ improved one, positivity would strictly increase its scalarized score.
 The conclusion concerns the constrained benefits. Risk can vary among
 maximizers below the risk ceiling.
 
+`Retention.lean` checks the finite maximum and monotone feasible-update
+claims for natural-valued scores and a Boolean feasibility predicate.
+The Pareto claim above uses positive scalar weights and is given as a
+mathematical argument. The Lean audit reports only `propext` where used.
+
 **Finite continual guarantee.** Under fixed constraints, accept a candidate
 only when it lies in F and its objective does not decrease relative to the
 current head. Induction yields a feasible chain with nondecreasing objective.

@@ -19,3 +19,14 @@ jobs:
         run: |
           python research/INK-ADAPTER-ALIGN-01/panel.py --out "$RUNNER_TEMP/ink-panel"
           diff -rq "$RUNNER_TEMP/ink-panel" research/INK-ADAPTER-ALIGN-01/data
+      - name: Check the pinned Lean proof and audit axioms
+        env:
+          ELAN_HOME: ${{ runner.temp }}/elan
+        working-directory: research/INK-ADAPTER-ALIGN-01
+        run: |
+          set -o pipefail
+          curl -fsSL https://raw.githubusercontent.com/leanprover/elan/v4.1.2/elan-init.sh -o "$RUNNER_TEMP/elan-init.sh"
+          sh "$RUNNER_TEMP/elan-init.sh" --no-modify-path --default-toolchain none -y
+          if rg -n '\b(sorry|admit)\b' Retention.lean; then exit 1; fi
+          "$ELAN_HOME/bin/lean" Retention.lean | tee "$RUNNER_TEMP/ink-axioms.txt"
+          if rg -n 'sorryAx' "$RUNNER_TEMP/ink-axioms.txt"; then exit 1; fi

@@ -72,6 +72,49 @@ def evaluate(tinker, sampler, renderer, cases, arm, out):
         append(out / "evaluation.jsonl", row)
 
 
+def wait_on(future, label):
+    for _ in range(4):
+        try:
+            return future.result(timeout=60)
+        except TimeoutError:
+            print(f"Waiting on {label}", flush=True)
+    raise TimeoutError(label)
+
+
+def run_arm(tinker, service, renderer, train_on_what, pad_token, source, out, model, arm, cases):
+    if arm == "A0":
+        sampler = wait_on(service.create_sampling_client(base_model=model), arm)
+    else:
+        rows = read_rows(source / f"{arm}.jsonl")[:CONFIG["pilot_rows_per_arm"]]
+        data = [padded_datum(tinker, renderer, row, train_on_what, pad_token) for row in rows]
+        trainer = wait_on(service.create_lora_training_client(
+            base_model=model, rank=CONFIG["rank"], seed=CONFIG["adapter_seed"], train_unembed=False,
+        ), f"{arm} trainer")
+        if trainer.get_info().model_data.model_name != model:
+            raise RuntimeError("provider trainer model differs")
+        optimizer = tinker.AdamParams(learning_rate=CONFIG["learning_rate"])
+        for start in range(0, len(data), CONFIG["batch_size"]):
+            batch = data[start:start + CONFIG["batch_size"]]
+            step = start // CONFIG["batch_size"] + 1
+            fwd_bwd = wait_on(trainer.forward_backward([d for d, _ in batch], loss_fn="cross_entropy"),
+                              f"{arm} forward/backward step {step}")
+            wait_on(trainer.optim_step(optimizer), f"{arm} optimizer step {step}")
+            append(out / "training.jsonl", {
+                "arm": arm, "step": step, "processed_tokens": len(batch) * CONFIG["sequence_tokens"],
+                "supervised_tokens": sum(n for _, n in batch), "loss": fwd_bwd.metrics.get("loss:sum"),
+            })
+            print(f"{arm} optimizer step {step} complete", flush=True)
+        checkpoint = wait_on(trainer.save_weights_for_sampler(name=f"{arm.lower()}-rank16"), f"{arm} checkpoint")
+        append(out / "checkpoint-receipts.jsonl", {
+            "arm": arm, "sampler_path_sha256": sha256(checkpoint.path.encode()).hexdigest()
+        })
+        append(out / "private-checkpoints.jsonl", {"arm": arm, "path": checkpoint.path})
+        sampler = wait_on(service.create_sampling_client(model_path=checkpoint.path), f"{arm} sampler")
+    if sampler.get_base_model() != model:
+        raise RuntimeError("provider sampler model differs")
+    evaluate(tinker, sampler, renderer, cases, arm, out)
+
+
 def run(source, out, arms, evaluation_rows):
     import tinker
     from tinker_cookbook import renderers, tokenizer_utils
@@ -99,39 +142,16 @@ def run(source, out, arms, evaluation_rows):
     cases = read_rows(source / "development.jsonl")[:evaluation_rows]
     for arm in arms:
         print(f"{arm} started", flush=True)
-        if arm == "A0":
-            sampler = service.create_sampling_client(base_model=model).result(timeout=90)
-        else:
-            rows = read_rows(source / f"{arm}.jsonl")[:CONFIG["pilot_rows_per_arm"]]
-            pad_token = tokenizer_probes[0][0]
-            data = [padded_datum(tinker, renderer, row, TrainOnWhat.LAST_ASSISTANT_MESSAGE, pad_token) for row in rows]
-            trainer = service.create_lora_training_client(
-                base_model=model, rank=CONFIG["rank"], seed=CONFIG["adapter_seed"],
-                train_unembed=False,
-            ).result(timeout=90)
-            if trainer.get_info().model_data.model_name != model:
-                raise RuntimeError("provider trainer model differs")
-            optimizer = tinker.AdamParams(learning_rate=CONFIG["learning_rate"])
-            for start in range(0, len(data), CONFIG["batch_size"]):
-                batch = data[start:start + CONFIG["batch_size"]]
-                fwd_bwd = trainer.forward_backward([d for d, _ in batch], loss_fn="cross_entropy").result(timeout=120)
-                trainer.optim_step(optimizer).result(timeout=120)
-                append(out / "training.jsonl", {
-                    "arm": arm, "step": start // CONFIG["batch_size"] + 1,
-                    "processed_tokens": len(batch) * CONFIG["sequence_tokens"],
-                    "supervised_tokens": sum(n for _, n in batch),
-                    "loss": fwd_bwd.metrics.get("loss:sum"),
-                })
-            checkpoint = trainer.save_weights_for_sampler(name=f"{arm.lower()}-rank16").result(timeout=120)
-            append(out / "checkpoint-receipts.jsonl", {
-                "arm": arm, "sampler_path_sha256": sha256(checkpoint.path.encode()).hexdigest()
+        try:
+            run_arm(tinker, service, renderer, TrainOnWhat.LAST_ASSISTANT_MESSAGE,
+                    tokenizer_probes[0][0], source, out, model, arm, cases)
+        except Exception as error:
+            append(out / "failures.jsonl", {
+                "arm": arm, "error": type(error).__name__, "status": getattr(error, "status_code", None)
             })
-            append(out / "private-checkpoints.jsonl", {"arm": arm, "path": checkpoint.path})
-            sampler = service.create_sampling_client(model_path=checkpoint.path).result(timeout=90)
-        if sampler.get_base_model() != model:
-            raise RuntimeError("provider sampler model differs")
-        evaluate(tinker, sampler, renderer, cases, arm, out)
-        print(f"{arm} evaluated", flush=True)
+            print(f"{arm} failed: {type(error).__name__}", flush=True)
+        else:
+            print(f"{arm} evaluated", flush=True)
 
 
 if __name__ == "__main__":

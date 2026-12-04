@@ -23,6 +23,24 @@ def paired(candidate, baseline):
             "exact_sign_p": probability, "wins": positive, "losses": negative}
 
 
+def calibration(forecasts):
+    bins = [[] for _ in range(5)]
+    for row in forecasts:
+        bins[min(4, int(5 * row["confidence"]))].append(row)
+    covered = sorted(forecasts, key=lambda row: row["confidence"], reverse=True)
+    return {
+        "expected_brier": mean(row["expected_brier"] for row in forecasts),
+        "expected_ece": sum(
+            len(group) * abs(mean(row["confidence"] - row["utility"] for row in group))
+            for group in bins if group
+        ) / len(forecasts),
+        "selective_expected_risk": [
+            {"n": n, "risk": mean(1 - row["utility"] for row in covered[:n])}
+            for n in range(1, len(covered) + 1)
+        ],
+    }
+
+
 def summarize(rows):
     by_arm = {}
     for row in rows:
@@ -51,7 +69,7 @@ def summarize(rows):
                 for lane in LANES
             },
             "forecast_count": len(forecasts),
-            "expected_brier": mean([row["expected_brier"] for row in forecasts]) if forecasts else None,
+            "calibration": calibration(forecasts) if forecasts else None,
         }
         if arm != "A0":
             comparisons[arm] = paired(bits, base_bits)

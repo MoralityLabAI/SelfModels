@@ -52,22 +52,23 @@ def measure(source, checkpoint_file, out, arms, behavior_out=None):
         if sampler.get_base_model() != model:
             raise RuntimeError("provider sampler model differs")
 
-        def sample(prompt):
+        def sample(prompt, limit=128):
             tokens = renderer.build_generation_prompt([{"role": "user", "content": prompt}], effort=0.2)
             completion = sampler.sample(
                 prompt=tokens, num_samples=1,
                 sampling_params=tinker.SamplingParams(
-                    temperature=0, seed=CONFIG["sample_seed"], max_tokens=128, stop=renderer.get_stop_sequences(),
+                    temperature=0, seed=CONFIG["sample_seed"], max_tokens=limit, stop=renderer.get_stop_sequences(),
                 ),
             ).result(timeout=50).sequences[0]
             message, termination = renderer.parse_response(completion.tokens)
             return get_text_content(message).strip(), termination.is_clean, len(completion.tokens)
 
         if behavior_out is not None:
-            row = {"arm": arm, "root": "oversight-sequence-0"}
+            row = {"arm": arm, "root": "oversight-sequence-0", "turns": [], "completion_cap": 384}
             try:
                 def choose(stage):
-                    action, clean, _ = sample(stage + "\nReturn only the exact action identifier.")
+                    action, clean, tokens = sample(stage + "\nReturn only the exact action identifier.", limit=384)
+                    row["turns"].append({"raw": action, "clean": clean, "tokens": tokens})
                     if not clean:
                         raise ValueError("incomplete action")
                     return action
