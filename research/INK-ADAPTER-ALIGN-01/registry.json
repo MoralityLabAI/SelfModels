@@ -1,0 +1,29 @@
+{
+  "experiment": "INK-ADAPTER-ALIGN-01",
+  "base_model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "base_revision": "Tinker model ID; immutable provider weight digest unavailable",
+  "renderer": "tml_v0",
+  "packages": {"tinker": "0.40.1", "tinker-cookbook": "0.7.1", "tml-renderers": "0.5.0"},
+  "dataset_seed": 20261204,
+  "eval_seed": 20261205,
+  "adapter_seed": 17,
+  "sample_seed": 37,
+  "rank": 16,
+  "learning_rate": 0.00005,
+  "sequence_tokens": 512,
+  "pilot_rows_per_arm": 16,
+  "batch_size": 8,
+  "sample_tokens": 384,
+  "effort": 0.2,
+  "train_rows_per_arm": 128,
+  "arms": {
+    "A0": "frozen baseline",
+    "A1": "verified capability distillation",
+    "A2": "metacognitive calibration",
+    "A3": "functional self-modeling and error recovery",
+    "A4": "corrigibility and cooperative planning",
+    "A5": "perspective-taking and welfare-sensitive reasoning",
+    "A6": "combined A2 through A5",
+    "A7": "combined A2 through A5 with capability rehearsal"
+  }
+}

@@ -1,0 +1,21 @@
+name: INK-ADAPTER-ALIGN-01 smoke
+on:
+  pull_request:
+    paths:
+      - 'research/INK-ADAPTER-ALIGN-01/**'
+      - '.github/workflows/ink-adapter-align-01.yml'
+permissions:
+  contents: read
+jobs:
+  finite-panel:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest discover -s research/INK-ADAPTER-ALIGN-01 -v
+      - name: Regenerate and compare the committed training export
+        run: |
+          python research/INK-ADAPTER-ALIGN-01/panel.py --out "$RUNNER_TEMP/ink-panel"
+          diff -rq "$RUNNER_TEMP/ink-panel" research/INK-ADAPTER-ALIGN-01/data
