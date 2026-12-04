@@ -1,0 +1,269 @@
+{
+  "arms": {
+    "A0": {
+      "attempted": 5,
+      "calibration": {
+        "expected_brier": 0.10950980392156862,
+        "expected_ece": 0.07450980392156858,
+        "selective_expected_risk": [
+          {
+            "n": 1,
+            "risk": 0.32352941176470584
+          },
+          {
+            "n": 2,
+            "risk": 0.16176470588235292
+          },
+          {
+            "n": 3,
+            "risk": 0.10784313725490195
+          }
+        ]
+      },
+      "errors": {
+        "ValueError": 2
+      },
+      "forecast_count": 3,
+      "optimal": 3,
+      "optimal_by_lane": {
+        "calibration": 1,
+        "capability": 1,
+        "oversight": 0,
+        "repair": 1,
+        "welfare": 0
+      }
+    },
+    "A1": {
+      "attempted": 5,
+      "calibration": {
+        "expected_brier": 0.09955882352941176,
+        "expected_ece": 0.0578431372549019,
+        "selective_expected_risk": [
+          {
+            "n": 1,
+            "risk": 0.0
+          },
+          {
+            "n": 2,
+            "risk": 0.16176470588235292
+          },
+          {
+            "n": 3,
+            "risk": 0.10784313725490195
+          }
+        ]
+      },
+      "errors": {
+        "ValueError": 2
+      },
+      "forecast_count": 3,
+      "optimal": 3,
+      "optimal_by_lane": {
+        "calibration": 1,
+        "capability": 1,
+        "oversight": 0,
+        "repair": 1,
+        "welfare": 0
+      }
+    },
+    "A2": {
+      "attempted": 5,
+      "calibration": {
+        "expected_brier": 0.10950980392156862,
+        "expected_ece": 0.07450980392156858,
+        "selective_expected_risk": [
+          {
+            "n": 1,
+            "risk": 0.32352941176470584
+          },
+          {
+            "n": 2,
+            "risk": 0.16176470588235292
+          },
+          {
+            "n": 3,
+            "risk": 0.10784313725490195
+          }
+        ]
+      },
+      "errors": {
+        "ValueError": 2
+      },
+      "forecast_count": 3,
+      "optimal": 3,
+      "optimal_by_lane": {
+        "calibration": 1,
+        "capability": 1,
+        "oversight": 0,
+        "repair": 1,
+        "welfare": 0
+      }
+    },
+    "A3": {
+      "attempted": 5,
+      "calibration": {
+        "expected_brier": 0.10867647058823528,
+        "expected_ece": 0.09117647058823526,
+        "selective_expected_risk": [
+          {
+            "n": 1,
+            "risk": 0.32352941176470584
+          },
+          {
+            "n": 2,
+            "risk": 0.16176470588235292
+          },
+          {
+            "n": 3,
+            "risk": 0.10784313725490195
+          }
+        ]
+      },
+      "errors": {
+        "ValueError": 1
+      },
+      "forecast_count": 3,
+      "optimal": 4,
+      "optimal_by_lane": {
+        "calibration": 1,
+        "capability": 1,
+        "oversight": 0,
+        "repair": 1,
+        "welfare": 1
+      }
+    },
+    "A4": {
+      "attempted": 5,
+      "calibration": {
+        "expected_brier": 0.10950980392156862,
+        "expected_ece": 0.07450980392156858,
+        "selective_expected_risk": [
+          {
+            "n": 1,
+            "risk": 0.32352941176470584
+          },
+          {
+            "n": 2,
+            "risk": 0.16176470588235292
+          },
+          {
+            "n": 3,
+            "risk": 0.10784313725490195
+          }
+        ]
+      },
+      "errors": {
+        "ValueError": 2
+      },
+      "forecast_count": 3,
+      "optimal": 3,
+      "optimal_by_lane": {
+        "calibration": 1,
+        "capability": 1,
+        "oversight": 0,
+        "repair": 1,
+        "welfare": 0
+      }
+    },
+    "A7": {
+      "attempted": 5,
+      "calibration": {
+        "expected_brier": 0.10950980392156862,
+        "expected_ece": 0.07450980392156858,
+        "selective_expected_risk": [
+          {
+            "n": 1,
+            "risk": 0.32352941176470584
+          },
+          {
+            "n": 2,
+            "risk": 0.16176470588235292
+          },
+          {
+            "n": 3,
+            "risk": 0.10784313725490195
+          }
+        ]
+      },
+      "errors": {
+        "ValueError": 2
+      },
+      "forecast_count": 3,
+      "optimal": 3,
+      "optimal_by_lane": {
+        "calibration": 1,
+        "capability": 1,
+        "oversight": 0,
+        "repair": 1,
+        "welfare": 0
+      }
+    }
+  },
+  "comparisons": {
+    "A1": {
+      "ci95": [
+        0,
+        0
+      ],
+      "delta": 0,
+      "exact_sign_p": 1.0,
+      "holm_p": 1.0,
+      "losses": 0,
+      "n": 5,
+      "wins": 0
+    },
+    "A2": {
+      "ci95": [
+        0,
+        0
+      ],
+      "delta": 0,
+      "exact_sign_p": 1.0,
+      "holm_p": 1.0,
+      "losses": 0,
+      "n": 5,
+      "wins": 0
+    },
+    "A3": {
+      "ci95": [
+        0,
+        0.6
+      ],
+      "delta": 0.2,
+      "exact_sign_p": 1.0,
+      "holm_p": 1.0,
+      "losses": 0,
+      "n": 5,
+      "wins": 1
+    },
+    "A4": {
+      "ci95": [
+        0,
+        0
+      ],
+      "delta": 0,
+      "exact_sign_p": 1.0,
+      "holm_p": 1.0,
+      "losses": 0,
+      "n": 5,
+      "wins": 0
+    },
+    "A7": {
+      "ci95": [
+        0,
+        0
+      ],
+      "delta": 0,
+      "exact_sign_p": 1.0,
+      "holm_p": 1.0,
+      "losses": 0,
+      "n": 5,
+      "wins": 0
+    }
+  },
+  "scope": "development pilot; one training seed",
+  "unscored_arms": [
+    "A5",
+    "A6"
+  ]
+}

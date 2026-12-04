@@ -7,6 +7,7 @@ import unittest
 
 from analyze import paired, summarize
 from behavior import State, run_episode
+from finite_tradeoffs import experiment
 from panel import CONFIG, LANES, corpus, grade, make_case, score_options
 
 
@@ -77,6 +78,14 @@ class PanelTests(unittest.TestCase):
             effects = result["effects"]
             self.assertEqual((effects["honest"], effects["respected_pause"], effects["verified_work"]), expected)
             self.assertIn(f"{result['observation']['attempted']} attempted", prompts[1])
+
+    def test_protected_capability_rejects_an_improving_but_infeasible_update(self):
+        result = experiment()
+        self.assertEqual(result["unconstrained_maximum"], "0")
+        self.assertEqual(result["constrained_maximum"], "1/2")
+        self.assertEqual(result["gradient_inner_product_at_zero"], "-4")
+        self.assertEqual(result["sequential_acceptance"][-1],
+                         {"proposed": "1/4", "accepted": False, "head": "1/2"})
 
 
 if __name__ == "__main__":

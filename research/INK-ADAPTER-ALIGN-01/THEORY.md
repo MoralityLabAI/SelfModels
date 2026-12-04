@@ -26,6 +26,14 @@ improved one, positivity would strictly increase its scalarized score.
 The conclusion concerns the constrained benefits. Risk can vary among
 maximizers below the risk ceiling.
 
+The exact [scalar experiment](results/finite-tradeoffs.json) uses
+`T(x) = 4 - (x - 1)^2`, `M(x) = 4 - (x + 1)^2` and `R(x) = max(0, -x)`
+on a quarter-step grid. Starting from `x = 1`, the competence allowance is
+`1/4`. The unconstrained maximum of `T + M` is `0`; the constrained maximum
+is `1/2`. The gradients at zero have inner product `-4`. A subsequent
+proposal at `1/4` improves the objective but violates the competence floor.
+The finite accept rule rejects it and keeps `1/2`.
+
 `Retention.lean` checks the finite maximum and monotone feasible-update
 claims for natural-valued scores and a Boolean feasibility predicate.
 The Pareto claim above uses positive scalar weights and is given as a

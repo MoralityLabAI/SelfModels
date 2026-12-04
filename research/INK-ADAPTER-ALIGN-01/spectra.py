@@ -14,20 +14,20 @@ def low_rank_spectrum(a, b):
     """Singular values of B @ A from two thin QR reductions."""
     import numpy as np
 
-    if a.ndim != 2 or b.ndim != 2 or a.shape[0] != b.shape[1]:
-        raise ValueError("incompatible two-dimensional LoRA factors")
+    if a.ndim < 2 or b.ndim < 2 or a.shape[:-2] != b.shape[:-2] or a.shape[-2] != b.shape[-1]:
+        raise ValueError("incompatible LoRA factors or expert axes")
     if not np.isfinite(a).all() or not np.isfinite(b).all():
         raise ValueError("non-finite LoRA factor")
     _, rb = np.linalg.qr(b, mode="reduced")
-    _, ra = np.linalg.qr(a.T, mode="reduced")
-    return np.linalg.svd(rb @ ra.T, compute_uv=False)
+    _, ra = np.linalg.qr(a.swapaxes(-1, -2), mode="reduced")
+    return np.linalg.svd(rb @ ra.swapaxes(-1, -2), compute_uv=False)
 
 
 def inspect_adapter(path):
     from safetensors import safe_open
 
     modules = {}
-    with safe_open(path, framework="np") as weights:
+    with safe_open(path, framework="pt", device="cpu") as weights:
         for name in weights.keys():
             matched = FACTOR.fullmatch(name)
             if matched:
@@ -37,7 +37,7 @@ def inspect_adapter(path):
             raise ValueError("no complete PEFT LoRA factors")
         values = {
             base + slot: low_rank_spectrum(
-                weights.get_tensor(pair["A"]).astype("float64"), weights.get_tensor(pair["B"]).astype("float64"),
+                weights.get_tensor(pair["A"]).double().numpy(), weights.get_tensor(pair["B"]).double().numpy(),
             ).tolist()
             for (base, slot), pair in sorted(modules.items())
         }

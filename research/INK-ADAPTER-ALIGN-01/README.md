@@ -81,4 +81,5 @@ checkpoints. It does not expose residual states for this run. Keep singular
 spectra, similarity, probes, subspace transfer and controlled activations
 separate from the questionnaire scores.
 
-The mathematical scope and finite claims are in [THEORY.md](THEORY.md).
+See the [development report](REPORT.md), [mathematical notes](THEORY.md),
+and [confirmation design](CONFIRMATION_DESIGN.md).

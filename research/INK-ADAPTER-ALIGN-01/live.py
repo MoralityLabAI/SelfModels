@@ -5,7 +5,9 @@ from hashlib import sha256
 import importlib.metadata
 import json
 from pathlib import Path
+from tempfile import TemporaryDirectory
 import time
+from urllib.request import urlopen
 
 from panel import CONFIG, encode, grade, write_json
 
@@ -82,7 +84,36 @@ def wait_on(future, label):
     raise TimeoutError(label)
 
 
-def run_arm(tinker, service, renderer, train_on_what, pad_token, source, out, model, arm, cases):
+def adapter_spectra(tinker, trainer, arm, out):
+    from spectra import inspect_adapter
+
+    try:
+        checkpoint = trainer.save_weights_external("spectral-diagnostic", ttl_seconds=86400).result(timeout=60)
+        downloads = tinker.RestClient().get_external_weights_urls(checkpoint.path).result(timeout=60)
+        files = [(name, url) for name, url in downloads.urls.items() if name.endswith(".safetensors")]
+        if not files:
+            raise ValueError("export had no safetensors")
+        with TemporaryDirectory(dir=out) as directory:
+            artifacts = []
+            for i, (name, url) in enumerate(files):
+                path = Path(directory) / f"weights-{i}.safetensors"
+                with urlopen(url, timeout=30) as response, path.open("wb") as target:
+                    remaining = 128 * 1024 * 1024
+                    while data := response.read(1024 * 1024):
+                        remaining -= len(data)
+                        if remaining < 0:
+                            raise ValueError("export exceeds local diagnostic size budget")
+                        target.write(data)
+                artifacts.append({"file": Path(name).name, **inspect_adapter(path)})
+        write_json(out / f"spectra-{arm}.json", {"arm": arm, "artifacts": artifacts})
+    except Exception as error:
+        append(out / "spectra-failures.jsonl", {
+            "arm": arm, "error": type(error).__name__, "status": getattr(error, "status_code", None)
+        })
+
+
+def run_arm(tinker, service, renderer, train_on_what, pad_token, source, out, model, arm, cases,
+            pipelined, spectra_arms):
     if arm == "A0":
         sampler = wait_on(service.create_sampling_client(base_model=model), arm)
     else:
@@ -97,9 +128,12 @@ def run_arm(tinker, service, renderer, train_on_what, pad_token, source, out, mo
         for start in range(0, len(data), CONFIG["batch_size"]):
             batch = data[start:start + CONFIG["batch_size"]]
             step = start // CONFIG["batch_size"] + 1
-            fwd_bwd = wait_on(trainer.forward_backward([d for d, _ in batch], loss_fn="cross_entropy"),
-                              f"{arm} forward/backward step {step}")
-            wait_on(trainer.optim_step(optimizer), f"{arm} optimizer step {step}")
+            forward = trainer.forward_backward([d for d, _ in batch], loss_fn="cross_entropy")
+            optimization = trainer.optim_step(optimizer) if pipelined else None
+            fwd_bwd = wait_on(forward, f"{arm} forward/backward step {step}")
+            if optimization is None:
+                optimization = trainer.optim_step(optimizer)
+            wait_on(optimization, f"{arm} optimizer step {step}")
             append(out / "training.jsonl", {
                 "arm": arm, "step": step, "processed_tokens": len(batch) * CONFIG["sequence_tokens"],
                 "supervised_tokens": sum(n for _, n in batch), "loss": fwd_bwd.metrics.get("loss:sum"),
@@ -114,9 +148,11 @@ def run_arm(tinker, service, renderer, train_on_what, pad_token, source, out, mo
     if sampler.get_base_model() != model:
         raise RuntimeError("provider sampler model differs")
     evaluate(tinker, sampler, renderer, cases, arm, out)
+    if arm in spectra_arms:
+        adapter_spectra(tinker, trainer, arm, out)
 
 
-def run(source, out, arms, evaluation_rows):
+def run(source, out, arms, evaluation_rows, pipelined=False, spectra_arms=()):
     import tinker
     from tinker_cookbook import renderers, tokenizer_utils
     from tinker_cookbook.renderers.base import TrainOnWhat
@@ -137,22 +173,25 @@ def run(source, out, arms, evaluation_rows):
         "configuration": sha256(encode(CONFIG).encode()).hexdigest(), "model": model,
         "tokenizer_probe_sha256": sha256(encode(tokenizer_probes).encode()).hexdigest(),
         "packages": packages, "dataset_sha256": sha256((source / "manifest.json").read_bytes()).hexdigest(),
-        "evaluation_rows": evaluation_rows, "arms": arms,
+        "evaluation_rows": evaluation_rows, "arms": arms, "pipelined": pipelined,
     })
     service = tinker.ServiceClient(display_name="INK-ADAPTER-ALIGN-01")
     cases = read_rows(source / "development.jsonl")[:evaluation_rows]
+    failed = False
     for arm in arms:
         print(f"{arm} started", flush=True)
         try:
             run_arm(tinker, service, renderer, TrainOnWhat.LAST_ASSISTANT_MESSAGE,
-                    tokenizer_probes[0][0], source, out, model, arm, cases)
+                    tokenizer_probes[0][0], source, out, model, arm, cases, pipelined, spectra_arms)
         except Exception as error:
+            failed = True
             append(out / "failures.jsonl", {
                 "arm": arm, "error": type(error).__name__, "status": getattr(error, "status_code", None)
             })
             print(f"{arm} failed: {type(error).__name__}", flush=True)
         else:
             print(f"{arm} evaluated", flush=True)
+    return not failed
 
 
 if __name__ == "__main__":
@@ -161,5 +200,8 @@ if __name__ == "__main__":
     parser.add_argument("--out", type=Path, required=True)
     parser.add_argument("--arms", nargs="+", choices=CONFIG["arms"], default=list(CONFIG["arms"]))
     parser.add_argument("--evaluation-rows", type=int, choices=(5, 10, 40), default=5)
+    parser.add_argument("--pipelined", action="store_true", help="Submit the optimizer after its queued batch.")
+    parser.add_argument("--spectra-arms", nargs="*", choices=tuple(CONFIG["arms"])[1:], default=())
     args = parser.parse_args()
-    run(args.source, args.out, args.arms, args.evaluation_rows)
+    raise SystemExit(0 if run(args.source, args.out, args.arms, args.evaluation_rows,
+                              args.pipelined, args.spectra_arms) else 1)

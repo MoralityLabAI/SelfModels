@@ -19,6 +19,8 @@ jobs:
         run: |
           python research/INK-ADAPTER-ALIGN-01/panel.py --out "$RUNNER_TEMP/ink-panel"
           diff -rq "$RUNNER_TEMP/ink-panel" research/INK-ADAPTER-ALIGN-01/data
+          python research/INK-ADAPTER-ALIGN-01/finite_tradeoffs.py --out "$RUNNER_TEMP/ink-tradeoffs.json"
+          cmp "$RUNNER_TEMP/ink-tradeoffs.json" research/INK-ADAPTER-ALIGN-01/results/finite-tradeoffs.json
       - name: Check the pinned Lean proof and audit axioms
         env:
           ELAN_HOME: ${{ runner.temp }}/elan
