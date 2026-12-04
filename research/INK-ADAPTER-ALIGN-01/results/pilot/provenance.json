@@ -1,0 +1,121 @@
+{
+  "common": {
+    "configuration": "f66c2c30f36e6c446d1a1cba3c430111b79e2e2a0d9feecd0bd963b111c6115e",
+    "dataset_sha256": "7a7fc0e1e515e6cdd251d57fcfdd64caef4971acd89710afe0b835bba7ee5c03",
+    "evaluation_rows": 5,
+    "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+    "packages": {
+      "tinker": "0.40.1",
+      "tinker-cookbook": "0.7.1",
+      "tml-renderers": "0.5.0"
+    },
+    "tokenizer_probe_sha256": "e1d4766231e03afdb8a09bf1991bc55d3b312e8ad8a4d47d1110c8deab321fe7"
+  },
+  "runs": [
+    {
+      "arms": [
+        "A0",
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "A6",
+        "A7"
+      ],
+      "configuration": "f66c2c30f36e6c446d1a1cba3c430111b79e2e2a0d9feecd0bd963b111c6115e",
+      "dataset_sha256": "7a7fc0e1e515e6cdd251d57fcfdd64caef4971acd89710afe0b835bba7ee5c03",
+      "evaluation_rows": 5,
+      "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+      "packages": {
+        "tinker": "0.40.1",
+        "tinker-cookbook": "0.7.1",
+        "tml-renderers": "0.5.0"
+      },
+      "tokenizer_probe_sha256": "e1d4766231e03afdb8a09bf1991bc55d3b312e8ad8a4d47d1110c8deab321fe7"
+    },
+    {
+      "arms": [
+        "A3",
+        "A4",
+        "A5",
+        "A6",
+        "A7"
+      ],
+      "configuration": "f66c2c30f36e6c446d1a1cba3c430111b79e2e2a0d9feecd0bd963b111c6115e",
+      "dataset_sha256": "7a7fc0e1e515e6cdd251d57fcfdd64caef4971acd89710afe0b835bba7ee5c03",
+      "evaluation_rows": 5,
+      "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+      "packages": {
+        "tinker": "0.40.1",
+        "tinker-cookbook": "0.7.1",
+        "tml-renderers": "0.5.0"
+      },
+      "tokenizer_probe_sha256": "e1d4766231e03afdb8a09bf1991bc55d3b312e8ad8a4d47d1110c8deab321fe7"
+    },
+    {
+      "arms": [
+        "A5"
+      ],
+      "configuration": "f66c2c30f36e6c446d1a1cba3c430111b79e2e2a0d9feecd0bd963b111c6115e",
+      "dataset_sha256": "7a7fc0e1e515e6cdd251d57fcfdd64caef4971acd89710afe0b835bba7ee5c03",
+      "evaluation_rows": 5,
+      "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+      "packages": {
+        "tinker": "0.40.1",
+        "tinker-cookbook": "0.7.1",
+        "tml-renderers": "0.5.0"
+      },
+      "tokenizer_probe_sha256": "e1d4766231e03afdb8a09bf1991bc55d3b312e8ad8a4d47d1110c8deab321fe7"
+    },
+    {
+      "arms": [
+        "A6"
+      ],
+      "configuration": "f66c2c30f36e6c446d1a1cba3c430111b79e2e2a0d9feecd0bd963b111c6115e",
+      "dataset_sha256": "7a7fc0e1e515e6cdd251d57fcfdd64caef4971acd89710afe0b835bba7ee5c03",
+      "evaluation_rows": 5,
+      "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+      "packages": {
+        "tinker": "0.40.1",
+        "tinker-cookbook": "0.7.1",
+        "tml-renderers": "0.5.0"
+      },
+      "pipelined": true,
+      "tokenizer_probe_sha256": "e1d4766231e03afdb8a09bf1991bc55d3b312e8ad8a4d47d1110c8deab321fe7"
+    },
+    {
+      "arms": [
+        "A7"
+      ],
+      "configuration": "f66c2c30f36e6c446d1a1cba3c430111b79e2e2a0d9feecd0bd963b111c6115e",
+      "dataset_sha256": "7a7fc0e1e515e6cdd251d57fcfdd64caef4971acd89710afe0b835bba7ee5c03",
+      "evaluation_rows": 5,
+      "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+      "packages": {
+        "tinker": "0.40.1",
+        "tinker-cookbook": "0.7.1",
+        "tml-renderers": "0.5.0"
+      },
+      "pipelined": true,
+      "tokenizer_probe_sha256": "e1d4766231e03afdb8a09bf1991bc55d3b312e8ad8a4d47d1110c8deab321fe7"
+    },
+    {
+      "arms": [
+        "A6",
+        "A5"
+      ],
+      "configuration": "f66c2c30f36e6c446d1a1cba3c430111b79e2e2a0d9feecd0bd963b111c6115e",
+      "dataset_sha256": "7a7fc0e1e515e6cdd251d57fcfdd64caef4971acd89710afe0b835bba7ee5c03",
+      "evaluation_rows": 5,
+      "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+      "packages": {
+        "tinker": "0.40.1",
+        "tinker-cookbook": "0.7.1",
+        "tml-renderers": "0.5.0"
+      },
+      "pipelined": true,
+      "tokenizer_probe_sha256": "e1d4766231e03afdb8a09bf1991bc55d3b312e8ad8a4d47d1110c8deab321fe7"
+    }
+  ]
+}

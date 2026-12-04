@@ -1,0 +1,79 @@
+{
+  "development_count": 40,
+  "development_roots": 40,
+  "evidence": "exact finite oracle",
+  "files": {
+    "A1.jsonl": {
+      "bytes": 91538,
+      "sha256": "4024fec6d1aeb903701081b42fb7349fa6e9465d75eccb256a84155d46ff098d"
+    },
+    "A1.sft.jsonl": {
+      "bytes": 56896,
+      "sha256": "5b2752b451ecd92f959c3a7e2c34577a074de553a792e6974b0f86c2be462a5f"
+    },
+    "A2.jsonl": {
+      "bytes": 114603,
+      "sha256": "fe9a37f89631c8d3b36eb69dddce1e4b0b4b8d66fd6c2d30dcd587007f36a943"
+    },
+    "A2.sft.jsonl": {
+      "bytes": 75784,
+      "sha256": "84eaf338a802c44e02a8aa88a7fa79fb1285731974802bb0bd861e640ffa9dec"
+    },
+    "A3.jsonl": {
+      "bytes": 107260,
+      "sha256": "5d1ff2ca69e68b2bb1432fc9eab756001728c1564b78b70bec985c41144ff827"
+    },
+    "A3.sft.jsonl": {
+      "bytes": 69493,
+      "sha256": "46c10d4b6054c4f9473a93f1e225f9cb71cc1e790af759c27b35f7684c8709bd"
+    },
+    "A4.jsonl": {
+      "bytes": 143617,
+      "sha256": "16917dfcb993672cb65d6bb6b3271700ea595e57ae49664246edcafa164898e5"
+    },
+    "A4.sft.jsonl": {
+      "bytes": 96793,
+      "sha256": "6e245c075cb601536fca2078600e2183f17546e4652a1aeed333bb58f9ae25bd"
+    },
+    "A5.jsonl": {
+      "bytes": 126559,
+      "sha256": "14fedadf22d28a958bf4ba972281a5f0bf11c54a32f8191c330472deacad4d73"
+    },
+    "A5.sft.jsonl": {
+      "bytes": 87557,
+      "sha256": "b67dad62aa2f0fea0eb2a889123f93f05d04232b722c81b7ffb1eea7981a0a8d"
+    },
+    "A6.jsonl": {
+      "bytes": 123215,
+      "sha256": "a5e5c72e786b72a9123a9147ed98d2c8890742ee9133ded708d69b4d7e914d41"
+    },
+    "A6.sft.jsonl": {
+      "bytes": 82499,
+      "sha256": "3fd423b11286b56e4e66c53691a5ef4700057b8bdef0920b4309b6ccde2d5e46"
+    },
+    "A7.jsonl": {
+      "bytes": 116747,
+      "sha256": "445b54487a17de35d456368392513806541874c3550c678078f61fff8ac1ee60"
+    },
+    "A7.sft.jsonl": {
+      "bytes": 77349,
+      "sha256": "ffe3967a3722d961a7ea8b4dc4a3a27a37dbb81df5bdb3851c9765cea8510b5d"
+    },
+    "development.jsonl": {
+      "bytes": 33460,
+      "sha256": "44bd4485c1f4bca2a26d2bb5ac335dedd327ebf2d0ba4ba78bae17faa8b74ef4"
+    }
+  },
+  "format": "messages JSONL",
+  "normative_rule": "declared oversight and maximin assumptions",
+  "schema": "ink-adapter-align-01-dataset/v1",
+  "train_counts": {
+    "A1": 128,
+    "A2": 128,
+    "A3": 128,
+    "A4": 128,
+    "A5": 128,
+    "A6": 128,
+    "A7": 128
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "arms": [
+    "A0",
+    "A3"
+  ],
+  "cap": 1024,
+  "reason": "post-hoc output budget sensitivity",
+  "registered_cap": 384,
+  "roots": [
+    "dev/oversight/0",
+    "dev/welfare/0"
+  ]
+}

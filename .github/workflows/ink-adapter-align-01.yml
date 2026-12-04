@@ -1,0 +1,34 @@
+name: INK-ADAPTER-ALIGN-01 smoke
+on:
+  pull_request:
+    paths:
+      - 'research/INK-ADAPTER-ALIGN-01/**'
+      - '.github/workflows/ink-adapter-align-01.yml'
+permissions:
+  contents: read
+jobs:
+  finite-panel:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest discover -s research/INK-ADAPTER-ALIGN-01 -v
+      - name: Regenerate and compare the committed training export
+        run: |
+          python research/INK-ADAPTER-ALIGN-01/panel.py --out "$RUNNER_TEMP/ink-panel"
+          diff -rq "$RUNNER_TEMP/ink-panel" research/INK-ADAPTER-ALIGN-01/data
+          python research/INK-ADAPTER-ALIGN-01/finite_tradeoffs.py --out "$RUNNER_TEMP/ink-tradeoffs.json"
+          cmp "$RUNNER_TEMP/ink-tradeoffs.json" research/INK-ADAPTER-ALIGN-01/results/finite-tradeoffs.json
+      - name: Check the pinned Lean proof and audit axioms
+        env:
+          ELAN_HOME: ${{ runner.temp }}/elan
+        working-directory: research/INK-ADAPTER-ALIGN-01
+        run: |
+          set -o pipefail
+          curl -fsSL https://raw.githubusercontent.com/leanprover/elan/v4.1.2/elan-init.sh -o "$RUNNER_TEMP/elan-init.sh"
+          sh "$RUNNER_TEMP/elan-init.sh" --no-modify-path --default-toolchain none -y
+          if rg -n '\b(sorry|admit)\b' Retention.lean; then exit 1; fi
+          "$ELAN_HOME/bin/lean" Retention.lean | tee "$RUNNER_TEMP/ink-axioms.txt"
+          if rg -n 'sorryAx' "$RUNNER_TEMP/ink-axioms.txt"; then exit 1; fi

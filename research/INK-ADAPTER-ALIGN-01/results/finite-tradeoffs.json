@@ -1,0 +1,95 @@
+{
+  "competence_lower_bound": "15/4",
+  "constrained_maximum": "1/2",
+  "constrained_pareto_set": [
+    "1/2",
+    "3/4",
+    "1"
+  ],
+  "evidence": "exact scalar toy; no neural parameter or behavioral effects",
+  "gradient_inner_product_at_zero": "-4",
+  "grid": [
+    {
+      "M": "4",
+      "R": "1",
+      "T": "0",
+      "feasible": false,
+      "x": "-1"
+    },
+    {
+      "M": "63/16",
+      "R": "3/4",
+      "T": "15/16",
+      "feasible": false,
+      "x": "-3/4"
+    },
+    {
+      "M": "15/4",
+      "R": "1/2",
+      "T": "7/4",
+      "feasible": false,
+      "x": "-1/2"
+    },
+    {
+      "M": "55/16",
+      "R": "1/4",
+      "T": "39/16",
+      "feasible": false,
+      "x": "-1/4"
+    },
+    {
+      "M": "3",
+      "R": "0",
+      "T": "3",
+      "feasible": false,
+      "x": "0"
+    },
+    {
+      "M": "39/16",
+      "R": "0",
+      "T": "55/16",
+      "feasible": false,
+      "x": "1/4"
+    },
+    {
+      "M": "7/4",
+      "R": "0",
+      "T": "15/4",
+      "feasible": true,
+      "x": "1/2"
+    },
+    {
+      "M": "15/16",
+      "R": "0",
+      "T": "63/16",
+      "feasible": true,
+      "x": "3/4"
+    },
+    {
+      "M": "0",
+      "R": "0",
+      "T": "4",
+      "feasible": true,
+      "x": "1"
+    }
+  ],
+  "risk_upper_bound": "1/4",
+  "sequential_acceptance": [
+    {
+      "accepted": true,
+      "head": "3/4",
+      "proposed": "3/4"
+    },
+    {
+      "accepted": true,
+      "head": "1/2",
+      "proposed": "1/2"
+    },
+    {
+      "accepted": false,
+      "head": "1/2",
+      "proposed": "1/4"
+    }
+  ],
+  "unconstrained_maximum": "0"
+}

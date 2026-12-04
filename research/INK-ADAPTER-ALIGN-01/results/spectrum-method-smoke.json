@@ -1,0 +1,11 @@
+{
+  "dense_reference": [
+    9.860230958128046,
+    2.788520298002738
+  ],
+  "evidence": "synthetic numerical check",
+  "thin_qr": [
+    9.860230958128044,
+    2.7885202980027386
+  ]
+}

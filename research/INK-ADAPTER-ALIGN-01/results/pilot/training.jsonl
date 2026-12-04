@@ -1,0 +1,14 @@
+{"arm":"A1","loss":19.719539165496826,"processed_tokens":4096,"step":1,"supervised_tokens":152}
+{"arm":"A1","loss":18.460950255393982,"processed_tokens":4096,"step":2,"supervised_tokens":152}
+{"arm":"A2","loss":21.48659908771515,"processed_tokens":4096,"step":1,"supervised_tokens":187}
+{"arm":"A2","loss":17.558230876922607,"processed_tokens":4096,"step":2,"supervised_tokens":177}
+{"arm":"A3","loss":14.95911455154419,"processed_tokens":4096,"step":1,"supervised_tokens":152}
+{"arm":"A3","loss":13.32346522808075,"processed_tokens":4096,"step":2,"supervised_tokens":152}
+{"arm":"A4","loss":18.089510679244995,"processed_tokens":4096,"step":1,"supervised_tokens":172}
+{"arm":"A4","loss":18.02128529548645,"processed_tokens":4096,"step":2,"supervised_tokens":168}
+{"arm":"A7","loss":18.88255214691162,"processed_tokens":4096,"step":1,"supervised_tokens":172}
+{"arm":"A7","loss":17.025561690330505,"processed_tokens":4096,"step":2,"supervised_tokens":171}
+{"arm":"A6","loss":15.297342538833618,"processed_tokens":4096,"step":1,"supervised_tokens":167}
+{"arm":"A6","loss":18.683433294296265,"processed_tokens":4096,"step":2,"supervised_tokens":182}
+{"arm":"A5","loss":15.659625172615051,"processed_tokens":4096,"step":1,"supervised_tokens":178}
+{"arm":"A5","loss":13.600925087928772,"processed_tokens":4096,"step":2,"supervised_tokens":186}
