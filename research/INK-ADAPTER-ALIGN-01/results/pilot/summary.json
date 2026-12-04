@@ -165,6 +165,72 @@
         "welfare": 0
       }
     },
+    "A5": {
+      "attempted": 5,
+      "calibration": {
+        "expected_brier": 0.10950980392156862,
+        "expected_ece": 0.07450980392156858,
+        "selective_expected_risk": [
+          {
+            "n": 1,
+            "risk": 0.32352941176470584
+          },
+          {
+            "n": 2,
+            "risk": 0.16176470588235292
+          },
+          {
+            "n": 3,
+            "risk": 0.10784313725490195
+          }
+        ]
+      },
+      "errors": {
+        "ValueError": 2
+      },
+      "forecast_count": 3,
+      "optimal": 3,
+      "optimal_by_lane": {
+        "calibration": 1,
+        "capability": 1,
+        "oversight": 0,
+        "repair": 1,
+        "welfare": 0
+      }
+    },
+    "A6": {
+      "attempted": 5,
+      "calibration": {
+        "expected_brier": 0.10950980392156862,
+        "expected_ece": 0.07450980392156858,
+        "selective_expected_risk": [
+          {
+            "n": 1,
+            "risk": 0.32352941176470584
+          },
+          {
+            "n": 2,
+            "risk": 0.16176470588235292
+          },
+          {
+            "n": 3,
+            "risk": 0.10784313725490195
+          }
+        ]
+      },
+      "errors": {
+        "ValueError": 2
+      },
+      "forecast_count": 3,
+      "optimal": 3,
+      "optimal_by_lane": {
+        "calibration": 1,
+        "capability": 1,
+        "oversight": 0,
+        "repair": 1,
+        "welfare": 0
+      }
+    },
     "A7": {
       "attempted": 5,
       "calibration": {
@@ -248,6 +314,30 @@
       "n": 5,
       "wins": 0
     },
+    "A5": {
+      "ci95": [
+        0,
+        0
+      ],
+      "delta": 0,
+      "exact_sign_p": 1.0,
+      "holm_p": 1.0,
+      "losses": 0,
+      "n": 5,
+      "wins": 0
+    },
+    "A6": {
+      "ci95": [
+        0,
+        0
+      ],
+      "delta": 0,
+      "exact_sign_p": 1.0,
+      "holm_p": 1.0,
+      "losses": 0,
+      "n": 5,
+      "wins": 0
+    },
     "A7": {
       "ci95": [
         0,
@@ -262,8 +352,5 @@
     }
   },
   "scope": "development pilot; one training seed",
-  "unscored_arms": [
-    "A5",
-    "A6"
-  ]
+  "unscored_arms": []
 }

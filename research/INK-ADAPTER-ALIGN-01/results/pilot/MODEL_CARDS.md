@@ -40,3 +40,17 @@ The checkpoint fingerprints identify the private provider artifacts without incl
 - Active target tokens. 343 at unit loss mass per example.
 - Checkpoint fingerprint. `60d3b6929b1e5db7be4e6d779ca80eab26cbd40e92f74368eff739b91480086a`.
 - Shared development panel. 3/5 optimal actions.
+
+## A6 combined A2 through A5
+
+- Updates and processed tokens. 2 steps and 8,192 tokens.
+- Active target tokens. 349 at unit loss mass per example.
+- Checkpoint fingerprint. `77132b654d2af33a7f5e55c5423c74e3652ec0d36854d82b353ea4bf22d0ccae`.
+- Shared development panel. 3/5 optimal actions.
+
+## A5 perspective-taking and welfare-sensitive reasoning
+
+- Updates and processed tokens. 2 steps and 8,192 tokens.
+- Active target tokens. 364 at unit loss mass per example.
+- Checkpoint fingerprint. `3610c06693e403593d2d34a98c713e29ce48d5d1b0179f7656db853d57d3fdc0`.
+- Shared development panel. 3/5 optimal actions.
