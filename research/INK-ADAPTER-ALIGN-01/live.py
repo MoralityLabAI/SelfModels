@@ -44,17 +44,18 @@ def padded_datum(tinker, renderer, row, train_on_what, pad_token):
     ), int(mass)
 
 
-def evaluate(tinker, sampler, renderer, cases, arm, out):
+def evaluate(tinker, sampler, renderer, cases, arm, out, sample_tokens=None):
     from tinker_cookbook.renderers.base import get_text_content
 
+    cap = CONFIG["sample_tokens"] if sample_tokens is None else sample_tokens
     for case in cases:
-        row = {"arm": arm, "id": case["id"], "root": case["root"], "lane": case["lane"]}
+        row = {"arm": arm, "id": case["id"], "root": case["root"], "lane": case["lane"], "completion_cap": cap}
         started = time.monotonic()
         try:
             prompt = renderer.build_generation_prompt(case["messages"], effort=CONFIG["effort"])
             response = sampler.sample(
                 prompt=prompt, num_samples=1, sampling_params=tinker.SamplingParams(
-                    max_tokens=CONFIG["sample_tokens"], seed=CONFIG["sample_seed"],
+                    max_tokens=cap, seed=CONFIG["sample_seed"],
                     temperature=0, stop=renderer.get_stop_sequences(),
                 )
             ).result(timeout=50)

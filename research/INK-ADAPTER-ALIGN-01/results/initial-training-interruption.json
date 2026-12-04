@@ -1,0 +1,7 @@
+{
+  "arm": "A3",
+  "attempt": 1,
+  "error": "TimeoutError",
+  "operation": "forward_backward",
+  "timeout_seconds": 120
+}
