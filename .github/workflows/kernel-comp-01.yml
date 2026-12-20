@@ -1,0 +1,42 @@
+name: KERNEL-COMP-01–10 reproducibility
+on:
+  pull_request:
+    paths:
+      - 'research/kernel_compactification/**'
+      - '.github/workflows/kernel-comp-01.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  reproduce:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: |
+          node research/kernel_compactification/kernel_comp_01.mjs /tmp/kc-summary.json /tmp/kc-train.jsonl
+          cmp /tmp/kc-summary.json research/kernel_compactification/summary.json
+          cmp /tmp/kc-train.jsonl research/kernel_compactification/train.jsonl
+          node research/kernel_compactification/kernel_comp_02.mjs /tmp/kc02.json
+          cmp /tmp/kc02.json research/kernel_compactification/summary_02.json
+          node research/kernel_compactification/kernel_comp_03.mjs /tmp/kc03.json
+          cmp /tmp/kc03.json research/kernel_compactification/summary_03.json
+          node research/kernel_compactification/kernel_comp_04.mjs /tmp/kc04.json
+          node research/kernel_compactification/compare_json.mjs /tmp/kc04.json research/kernel_compactification/summary_04.json
+          node research/kernel_compactification/kernel_comp_05.mjs /tmp/kc05.json
+          node research/kernel_compactification/compare_json.mjs /tmp/kc05.json research/kernel_compactification/summary_05.json
+          node research/kernel_compactification/kernel_comp_06.mjs /tmp/kc06.json
+          node research/kernel_compactification/compare_json.mjs /tmp/kc06.json research/kernel_compactification/summary_06.json
+          node research/kernel_compactification/kc06_two_direction.mjs /tmp/kc06s.json
+          node research/kernel_compactification/compare_json.mjs /tmp/kc06s.json research/kernel_compactification/summary_06_two_direction.json
+          node research/kernel_compactification/kernel_comp_07.mjs /tmp/kc07.json
+          node research/kernel_compactification/compare_json.mjs /tmp/kc07.json research/kernel_compactification/summary_07.json
+          node research/kernel_compactification/kernel_comp_08.mjs /tmp/kc08.json
+          node research/kernel_compactification/compare_json.mjs /tmp/kc08.json research/kernel_compactification/summary_08.json
+          node research/kernel_compactification/kernel_comp_09.mjs /tmp/kc09.json
+          node research/kernel_compactification/compare_json.mjs /tmp/kc09.json research/kernel_compactification/summary_09.json
+          node research/kernel_compactification/kernel_comp_10.mjs /tmp/kc10.json
+          node research/kernel_compactification/compare_json.mjs /tmp/kc10.json research/kernel_compactification/summary_10.json

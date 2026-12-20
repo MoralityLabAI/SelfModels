@@ -1,0 +1,6881 @@
+{
+  "schema": "kernel-comp-21/v1",
+  "scope": "offline Boolean polynomial operator synthesis and conditional degree probes",
+  "widths": [
+    6,
+    8,
+    12,
+    16
+  ],
+  "library": [
+    "orL1",
+    "orL2",
+    "orR1",
+    "xorL1",
+    "xorR2",
+    "andL1",
+    "andR1",
+    "shL1",
+    "shR2",
+    "rotL1",
+    "rotL2",
+    "invert",
+    "evenMask"
+  ],
+  "domains": [
+    {
+      "width": 6,
+      "truth_table_queries": 64,
+      "binomial_probe_counts": [
+        1,
+        7,
+        22,
+        42,
+        57,
+        63,
+        64
+      ],
+      "cases": [
+        {
+          "name": "identity",
+          "program": [],
+          "special": null,
+          "actual_degree": 1,
+          "structural_degree_bound": 1,
+          "nonzero_vector_coefficients": 6,
+          "scalar_terms": 6,
+          "oracle_degree_queries": 7,
+          "structural_degree_queries": 7,
+          "local": {
+            "queries": 7,
+            "per_bit_probe_counts": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            "max_dependency_bits": 1,
+            "degree_bounds": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "dependency_masks": [
+              1,
+              2,
+              4,
+              8,
+              16,
+              32
+            ],
+            "exact": true
+          },
+          "misdeclared_degree": null,
+          "probe_results": [
+            {
+              "degree_cap": 0,
+              "queries": 1,
+              "exact": false,
+              "mismatches": 63,
+              "first_counterexample": {
+                "x": 1,
+                "expected": 1,
+                "actual": 0,
+                "weight": 1
+              }
+            },
+            {
+              "degree_cap": 1,
+              "queries": 7,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            },
+            {
+              "degree_cap": 2,
+              "queries": 22,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            },
+            {
+              "degree_cap": 3,
+              "queries": 42,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            },
+            {
+              "degree_cap": 4,
+              "queries": 57,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            }
+          ]
+        },
+        {
+          "name": "union-shift",
+          "program": [
+            "orL2"
+          ],
+          "special": null,
+          "actual_degree": 2,
+          "structural_degree_bound": 2,
+          "nonzero_vector_coefficients": 10,
+          "scalar_terms": 14,
+          "oracle_degree_queries": 22,
+          "structural_degree_queries": 22,
+          "local": {
+            "queries": 11,
+            "per_bit_probe_counts": [
+              2,
+              2,
+              4,
+              4,
+              4,
+              4
+            ],
+            "max_dependency_bits": 2,
+            "degree_bounds": [
+              1,
+              1,
+              2,
+              2,
+              2,
+              2
+            ],
+            "dependency_masks": [
+              1,
+              2,
+              5,
+              10,
+              20,
+              40
+            ],
+            "exact": true
+          },
+          "misdeclared_degree": null,
+          "probe_results": [
+            {
+              "degree_cap": 0,
+              "queries": 1,
+              "exact": false,
+              "mismatches": 63,
+              "first_counterexample": {
+                "x": 1,
+                "expected": 5,
+                "actual": 0,
+                "weight": 1
+              }
+            },
+            {
+              "degree_cap": 1,
+              "queries": 7,
+              "exact": false,
+              "mismatches": 39,
+              "first_counterexample": {
+                "x": 5,
+                "expected": 21,
+                "actual": 17,
+                "weight": 2
+              }
+            },
+            {
+              "degree_cap": 2,
+              "queries": 22,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            },
+            {
+              "degree_cap": 3,
+              "queries": 42,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            },
+            {
+              "degree_cap": 4,
+              "queries": 57,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            }
+          ]
+        },
+        {
+          "name": "xor-shift",
+          "program": [
+            "xorR2"
+          ],
+          "special": null,
+          "actual_degree": 1,
+          "structural_degree_bound": 1,
+          "nonzero_vector_coefficients": 6,
+          "scalar_terms": 10,
+          "oracle_degree_queries": 7,
+          "structural_degree_queries": 7,
+          "local": {
+            "queries": 7,
+            "per_bit_probe_counts": [
+              3,
+              3,
+              3,
+              3,
+              2,
+              2
+            ],
+            "max_dependency_bits": 2,
+            "degree_bounds": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "dependency_masks": [
+              5,
+              10,
+              20,
+              40,
+              16,
+              32
+            ],
+            "exact": true
+          },
+          "misdeclared_degree": null,
+          "probe_results": [
+            {
+              "degree_cap": 0,
+              "queries": 1,
+              "exact": false,
+              "mismatches": 63,
+              "first_counterexample": {
+                "x": 1,
+                "expected": 1,
+                "actual": 0,
+                "weight": 1
+              }
+            },
+            {
+              "degree_cap": 1,
+              "queries": 7,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            },
+            {
+              "degree_cap": 2,
+              "queries": 22,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            },
+            {
+              "degree_cap": 3,
+              "queries": 42,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            },
+            {
+              "degree_cap": 4,
+              "queries": 57,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            }
+          ]
+        },
+        {
+          "name": "intersection-shift",
+          "program": [
+            "andL1"
+          ],
+          "special": null,
+          "actual_degree": 2,
+          "structural_degree_bound": 2,
+          "nonzero_vector_coefficients": 5,
+          "scalar_terms": 5,
+          "oracle_degree_queries": 22,
+          "structural_degree_queries": 22,
+          "local": {
+            "queries": 12,
+            "per_bit_probe_counts": [
+              2,
+              4,
+              4,
+              4,
+              4,
+              4
+            ],
+            "max_dependency_bits": 2,
+            "degree_bounds": [
+              1,
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            "dependency_masks": [
+              1,
+              3,
+              6,
+              12,
+              24,
+              48
+            ],
+            "exact": true
+          },
+          "misdeclared_degree": null,
+          "probe_results": [
+            {
+              "degree_cap": 0,
+              "queries": 1,
+              "exact": false,
+              "mismatches": 43,
+              "first_counterexample": {
+                "x": 3,
+                "expected": 2,
+                "actual": 0,
+                "weight": 2
+              }
+            },
+            {
+              "degree_cap": 1,
+              "queries": 7,
+              "exact": false,
+              "mismatches": 43,
+              "first_counterexample": {
+                "x": 3,
+                "expected": 2,
+                "actual": 0,
+                "weight": 2
+              }
+            },
+            {
+              "degree_cap": 2,
+              "queries": 22,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            },
+            {
+              "degree_cap": 3,
+              "queries": 42,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            },
+            {
+              "degree_cap": 4,
+              "queries": 57,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            }
+          ]
+        },
+        {
+          "name": "rotation",
+          "program": [
+            "rotL2"
+          ],
+          "special": null,
+          "actual_degree": 1,
+          "structural_degree_bound": 1,
+          "nonzero_vector_coefficients": 6,
+          "scalar_terms": 6,
+          "oracle_degree_queries": 7,
+          "structural_degree_queries": 7,
+          "local": {
+            "queries": 7,
+            "per_bit_probe_counts": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            "max_dependency_bits": 1,
+            "degree_bounds": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "dependency_masks": [
+              16,
+              32,
+              1,
+              2,
+              4,
+              8
+            ],
+            "exact": true
+          },
+          "misdeclared_degree": null,
+          "probe_results": [
+            {
+              "degree_cap": 0,
+              "queries": 1,
+              "exact": false,
+              "mismatches": 63,
+              "first_counterexample": {
+                "x": 1,
+                "expected": 4,
+                "actual": 0,
+                "weight": 1
+              }
+            },
+            {
+              "degree_cap": 1,
+              "queries": 7,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            },
+            {
+              "degree_cap": 2,
+              "queries": 22,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            },
+            {
+              "degree_cap": 3,
+              "queries": 42,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            },
+            {
+              "degree_cap": 4,
+              "queries": 57,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            }
+          ]
+        },
+        {
+          "name": "complement",
+          "program": [
+            "invert"
+          ],
+          "special": null,
+          "actual_degree": 1,
+          "structural_degree_bound": 1,
+          "nonzero_vector_coefficients": 7,
+          "scalar_terms": 12,
+          "oracle_degree_queries": 7,
+          "structural_degree_queries": 7,
+          "local": {
+            "queries": 7,
+            "per_bit_probe_counts": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            "max_dependency_bits": 1,
+            "degree_bounds": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "dependency_masks": [
+              1,
+              2,
+              4,
+              8,
+              16,
+              32
+            ],
+            "exact": true
+          },
+          "misdeclared_degree": null,
+          "probe_results": [
+            {
+              "degree_cap": 0,
+              "queries": 1,
+              "exact": false,
+              "mismatches": 63,
+              "first_counterexample": {
+                "x": 1,
+                "expected": 62,
+                "actual": 63,
+                "weight": 1
+              }
+            },
+            {
+              "degree_cap": 1,
+              "queries": 7,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            },
+            {
+              "degree_cap": 2,
+              "queries": 22,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            },
+            {
+              "degree_cap": 3,
+              "queries": 42,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            },
+            {
+              "degree_cap": 4,
+              "queries": 57,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            }
+          ]
+        },
+        {
+          "name": "union-intersection",
+          "program": [
+            "orL2",
+            "andR1"
+          ],
+          "special": null,
+          "actual_degree": 4,
+          "structural_degree_bound": 4,
+          "nonzero_vector_coefficients": 21,
+          "scalar_terms": 31,
+          "oracle_degree_queries": 57,
+          "structural_degree_queries": 57,
+          "local": {
+            "queries": 32,
+            "per_bit_probe_counts": [
+              4,
+              8,
+              16,
+              16,
+              16,
+              4
+            ],
+            "max_dependency_bits": 4,
+            "degree_bounds": [
+              2,
+              3,
+              4,
+              4,
+              4,
+              2
+            ],
+            "dependency_masks": [
+              3,
+              7,
+              15,
+              30,
+              60,
+              40
+            ],
+            "exact": true
+          },
+          "misdeclared_degree": null,
+          "probe_results": [
+            {
+              "degree_cap": 0,
+              "queries": 1,
+              "exact": false,
+              "mismatches": 48,
+              "first_counterexample": {
+                "x": 3,
+                "expected": 7,
+                "actual": 0,
+                "weight": 2
+              }
+            },
+            {
+              "degree_cap": 1,
+              "queries": 7,
+              "exact": false,
+              "mismatches": 48,
+              "first_counterexample": {
+                "x": 3,
+                "expected": 7,
+                "actual": 0,
+                "weight": 2
+              }
+            },
+            {
+              "degree_cap": 2,
+              "queries": 22,
+              "exact": false,
+              "mismatches": 31,
+              "first_counterexample": {
+                "x": 7,
+                "expected": 15,
+                "actual": 9,
+                "weight": 3
+              }
+            },
+            {
+              "degree_cap": 3,
+              "queries": 42,
+              "exact": false,
+              "mismatches": 8,
+              "first_counterexample": {
+                "x": 15,
+                "expected": 31,
+                "actual": 27,
+                "weight": 4
+              }
+            },
+            {
+              "degree_cap": 4,
+              "queries": 57,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            }
+          ]
+        },
+        {
+          "name": "xor-union",
+          "program": [
+            "xorL1",
+            "orR1"
+          ],
+          "special": null,
+          "actual_degree": 2,
+          "structural_degree_bound": 2,
+          "nonzero_vector_coefficients": 15,
+          "scalar_terms": 29,
+          "oracle_degree_queries": 22,
+          "structural_degree_queries": 22,
+          "local": {
+            "queries": 16,
+            "per_bit_probe_counts": [
+              4,
+              7,
+              7,
+              7,
+              7,
+              3
+            ],
+            "max_dependency_bits": 3,
+            "degree_bounds": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              1
+            ],
+            "dependency_masks": [
+              3,
+              7,
+              14,
+              28,
+              56,
+              48
+            ],
+            "exact": true
+          },
+          "misdeclared_degree": null,
+          "probe_results": [
+            {
+              "degree_cap": 0,
+              "queries": 1,
+              "exact": false,
+              "mismatches": 63,
+              "first_counterexample": {
+                "x": 1,
+                "expected": 3,
+                "actual": 0,
+                "weight": 1
+              }
+            },
+            {
+              "degree_cap": 1,
+              "queries": 7,
+              "exact": false,
+              "mismatches": 51,
+              "first_counterexample": {
+                "x": 3,
+                "expected": 7,
+                "actual": 4,
+                "weight": 2
+              }
+            },
+            {
+              "degree_cap": 2,
+              "queries": 22,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            },
+            {
+              "degree_cap": 3,
+              "queries": 42,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            },
+            {
+              "degree_cap": 4,
+              "queries": 57,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            }
+          ]
+        },
+        {
+          "name": "rotation-intersection",
+          "program": [
+            "rotL2",
+            "andL1"
+          ],
+          "special": null,
+          "actual_degree": 2,
+          "structural_degree_bound": 2,
+          "nonzero_vector_coefficients": 5,
+          "scalar_terms": 5,
+          "oracle_degree_queries": 22,
+          "structural_degree_queries": 22,
+          "local": {
+            "queries": 12,
+            "per_bit_probe_counts": [
+              2,
+              4,
+              4,
+              4,
+              4,
+              4
+            ],
+            "max_dependency_bits": 2,
+            "degree_bounds": [
+              1,
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            "dependency_masks": [
+              16,
+              48,
+              33,
+              3,
+              6,
+              12
+            ],
+            "exact": true
+          },
+          "misdeclared_degree": null,
+          "probe_results": [
+            {
+              "degree_cap": 0,
+              "queries": 1,
+              "exact": false,
+              "mismatches": 43,
+              "first_counterexample": {
+                "x": 3,
+                "expected": 8,
+                "actual": 0,
+                "weight": 2
+              }
+            },
+            {
+              "degree_cap": 1,
+              "queries": 7,
+              "exact": false,
+              "mismatches": 43,
+              "first_counterexample": {
+                "x": 3,
+                "expected": 8,
+                "actual": 0,
+                "weight": 2
+              }
+            },
+            {
+              "degree_cap": 2,
+              "queries": 22,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            },
+            {
+              "degree_cap": 3,
+              "queries": 42,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            },
+            {
+              "degree_cap": 4,
+              "queries": 57,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            }
+          ]
+        },
+        {
+          "name": "complement-union",
+          "program": [
+            "invert",
+            "orL1"
+          ],
+          "special": null,
+          "actual_degree": 2,
+          "structural_degree_bound": 2,
+          "nonzero_vector_coefficients": 7,
+          "scalar_terms": 12,
+          "oracle_degree_queries": 22,
+          "structural_degree_queries": 22,
+          "local": {
+            "queries": 12,
+            "per_bit_probe_counts": [
+              2,
+              4,
+              4,
+              4,
+              4,
+              4
+            ],
+            "max_dependency_bits": 2,
+            "degree_bounds": [
+              1,
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            "dependency_masks": [
+              1,
+              3,
+              6,
+              12,
+              24,
+              48
+            ],
+            "exact": true
+          },
+          "misdeclared_degree": null,
+          "probe_results": [
+            {
+              "degree_cap": 0,
+              "queries": 1,
+              "exact": false,
+              "mismatches": 51,
+              "first_counterexample": {
+                "x": 1,
+                "expected": 62,
+                "actual": 63,
+                "weight": 1
+              }
+            },
+            {
+              "degree_cap": 1,
+              "queries": 7,
+              "exact": false,
+              "mismatches": 43,
+              "first_counterexample": {
+                "x": 3,
+                "expected": 60,
+                "actual": 62,
+                "weight": 2
+              }
+            },
+            {
+              "degree_cap": 2,
+              "queries": 22,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            },
+            {
+              "degree_cap": 3,
+              "queries": 42,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            },
+            {
+              "degree_cap": 4,
+              "queries": 57,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            }
+          ]
+        },
+        {
+          "name": "three-composition-a",
+          "program": [
+            "orL1",
+            "xorR2",
+            "andL1"
+          ],
+          "special": null,
+          "actual_degree": 4,
+          "structural_degree_bound": 4,
+          "nonzero_vector_coefficients": 29,
+          "scalar_terms": 49,
+          "oracle_degree_queries": 57,
+          "structural_degree_queries": 57,
+          "local": {
+            "queries": 46,
+            "per_bit_probe_counts": [
+              7,
+              16,
+              31,
+              31,
+              16,
+              8
+            ],
+            "max_dependency_bits": 5,
+            "degree_bounds": [
+              2,
+              4,
+              4,
+              4,
+              4,
+              3
+            ],
+            "dependency_masks": [
+              7,
+              15,
+              31,
+              62,
+              60,
+              56
+            ],
+            "exact": true
+          },
+          "misdeclared_degree": null,
+          "probe_results": [
+            {
+              "degree_cap": 0,
+              "queries": 1,
+              "exact": false,
+              "mismatches": 59,
+              "first_counterexample": {
+                "x": 1,
+                "expected": 2,
+                "actual": 0,
+                "weight": 1
+              }
+            },
+            {
+              "degree_cap": 1,
+              "queries": 7,
+              "exact": false,
+              "mismatches": 47,
+              "first_counterexample": {
+                "x": 5,
+                "expected": 8,
+                "actual": 12,
+                "weight": 2
+              }
+            },
+            {
+              "degree_cap": 2,
+              "queries": 22,
+              "exact": false,
+              "mismatches": 35,
+              "first_counterexample": {
+                "x": 7,
+                "expected": 8,
+                "actual": 14,
+                "weight": 3
+              }
+            },
+            {
+              "degree_cap": 3,
+              "queries": 42,
+              "exact": false,
+              "mismatches": 7,
+              "first_counterexample": {
+                "x": 27,
+                "expected": 32,
+                "actual": 36,
+                "weight": 4
+              }
+            },
+            {
+              "degree_cap": 4,
+              "queries": 57,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            }
+          ]
+        },
+        {
+          "name": "three-composition-b",
+          "program": [
+            "rotL2",
+            "xorL1",
+            "orR1"
+          ],
+          "special": null,
+          "actual_degree": 2,
+          "structural_degree_bound": 2,
+          "nonzero_vector_coefficients": 15,
+          "scalar_terms": 29,
+          "oracle_degree_queries": 22,
+          "structural_degree_queries": 22,
+          "local": {
+            "queries": 16,
+            "per_bit_probe_counts": [
+              4,
+              7,
+              7,
+              7,
+              7,
+              3
+            ],
+            "max_dependency_bits": 3,
+            "degree_bounds": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              1
+            ],
+            "dependency_masks": [
+              48,
+              49,
+              35,
+              7,
+              14,
+              12
+            ],
+            "exact": true
+          },
+          "misdeclared_degree": null,
+          "probe_results": [
+            {
+              "degree_cap": 0,
+              "queries": 1,
+              "exact": false,
+              "mismatches": 63,
+              "first_counterexample": {
+                "x": 1,
+                "expected": 14,
+                "actual": 0,
+                "weight": 1
+              }
+            },
+            {
+              "degree_cap": 1,
+              "queries": 7,
+              "exact": false,
+              "mismatches": 51,
+              "first_counterexample": {
+                "x": 3,
+                "expected": 30,
+                "actual": 18,
+                "weight": 2
+              }
+            },
+            {
+              "degree_cap": 2,
+              "queries": 22,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            },
+            {
+              "degree_cap": 3,
+              "queries": 42,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            },
+            {
+              "degree_cap": 4,
+              "queries": 57,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            }
+          ]
+        },
+        {
+          "name": "increment",
+          "program": null,
+          "special": "increment",
+          "actual_degree": 5,
+          "structural_degree_bound": null,
+          "nonzero_vector_coefficients": 11,
+          "scalar_terms": 12,
+          "oracle_degree_queries": 63,
+          "structural_degree_queries": null,
+          "local": null,
+          "misdeclared_degree": null,
+          "probe_results": [
+            {
+              "degree_cap": 0,
+              "queries": 1,
+              "exact": false,
+              "mismatches": 63,
+              "first_counterexample": {
+                "x": 1,
+                "expected": 2,
+                "actual": 1,
+                "weight": 1
+              }
+            },
+            {
+              "degree_cap": 1,
+              "queries": 7,
+              "exact": false,
+              "mismatches": 16,
+              "first_counterexample": {
+                "x": 3,
+                "expected": 4,
+                "actual": 0,
+                "weight": 2
+              }
+            },
+            {
+              "degree_cap": 2,
+              "queries": 22,
+              "exact": false,
+              "mismatches": 8,
+              "first_counterexample": {
+                "x": 7,
+                "expected": 8,
+                "actual": 0,
+                "weight": 3
+              }
+            },
+            {
+              "degree_cap": 3,
+              "queries": 42,
+              "exact": false,
+              "mismatches": 4,
+              "first_counterexample": {
+                "x": 15,
+                "expected": 16,
+                "actual": 0,
+                "weight": 4
+              }
+            },
+            {
+              "degree_cap": 4,
+              "queries": 57,
+              "exact": false,
+              "mismatches": 2,
+              "first_counterexample": {
+                "x": 31,
+                "expected": 32,
+                "actual": 0,
+                "weight": 5
+              }
+            },
+            {
+              "degree_cap": 5,
+              "queries": 63,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            }
+          ]
+        },
+        {
+          "name": "conjunction-broadcast",
+          "program": null,
+          "special": "conjunction",
+          "actual_degree": 2,
+          "structural_degree_bound": null,
+          "nonzero_vector_coefficients": 1,
+          "scalar_terms": 6,
+          "oracle_degree_queries": 22,
+          "structural_degree_queries": null,
+          "local": null,
+          "misdeclared_degree": null,
+          "probe_results": [
+            {
+              "degree_cap": 0,
+              "queries": 1,
+              "exact": false,
+              "mismatches": 16,
+              "first_counterexample": {
+                "x": 3,
+                "expected": 63,
+                "actual": 0,
+                "weight": 2
+              }
+            },
+            {
+              "degree_cap": 1,
+              "queries": 7,
+              "exact": false,
+              "mismatches": 16,
+              "first_counterexample": {
+                "x": 3,
+                "expected": 63,
+                "actual": 0,
+                "weight": 2
+              }
+            },
+            {
+              "degree_cap": 2,
+              "queries": 22,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            },
+            {
+              "degree_cap": 3,
+              "queries": 42,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            },
+            {
+              "degree_cap": 4,
+              "queries": 57,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            }
+          ]
+        },
+        {
+          "name": "hidden-cubic",
+          "program": null,
+          "special": "cubic",
+          "actual_degree": 3,
+          "structural_degree_bound": null,
+          "nonzero_vector_coefficients": 11,
+          "scalar_terms": 15,
+          "oracle_degree_queries": 42,
+          "structural_degree_queries": null,
+          "local": null,
+          "misdeclared_degree": 2,
+          "probe_results": [
+            {
+              "degree_cap": 0,
+              "queries": 1,
+              "exact": false,
+              "mismatches": 63,
+              "first_counterexample": {
+                "x": 1,
+                "expected": 5,
+                "actual": 0,
+                "weight": 1
+              }
+            },
+            {
+              "degree_cap": 1,
+              "queries": 7,
+              "exact": false,
+              "mismatches": 39,
+              "first_counterexample": {
+                "x": 5,
+                "expected": 21,
+                "actual": 17,
+                "weight": 2
+              }
+            },
+            {
+              "degree_cap": 2,
+              "queries": 22,
+              "exact": false,
+              "mismatches": 8,
+              "first_counterexample": {
+                "x": 7,
+                "expected": 30,
+                "actual": 31,
+                "weight": 3
+              }
+            },
+            {
+              "degree_cap": 3,
+              "queries": 42,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            },
+            {
+              "degree_cap": 4,
+              "queries": 57,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            }
+          ]
+        },
+        {
+          "name": "hidden-quartic",
+          "program": null,
+          "special": "quartic",
+          "actual_degree": 4,
+          "structural_degree_bound": null,
+          "nonzero_vector_coefficients": 7,
+          "scalar_terms": 11,
+          "oracle_degree_queries": 57,
+          "structural_degree_queries": null,
+          "local": null,
+          "misdeclared_degree": 3,
+          "probe_results": [
+            {
+              "degree_cap": 0,
+              "queries": 1,
+              "exact": false,
+              "mismatches": 63,
+              "first_counterexample": {
+                "x": 1,
+                "expected": 1,
+                "actual": 0,
+                "weight": 1
+              }
+            },
+            {
+              "degree_cap": 1,
+              "queries": 7,
+              "exact": false,
+              "mismatches": 4,
+              "first_counterexample": {
+                "x": 15,
+                "expected": 13,
+                "actual": 12,
+                "weight": 4
+              }
+            },
+            {
+              "degree_cap": 2,
+              "queries": 22,
+              "exact": false,
+              "mismatches": 4,
+              "first_counterexample": {
+                "x": 15,
+                "expected": 13,
+                "actual": 12,
+                "weight": 4
+              }
+            },
+            {
+              "degree_cap": 3,
+              "queries": 42,
+              "exact": false,
+              "mismatches": 4,
+              "first_counterexample": {
+                "x": 15,
+                "expected": 13,
+                "actual": 12,
+                "weight": 4
+              }
+            },
+            {
+              "degree_cap": 4,
+              "queries": 57,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            }
+          ]
+        }
+      ],
+      "equivalences": [
+        {
+          "name": "double-complement",
+          "left": [],
+          "right": [
+            "invert",
+            "invert"
+          ],
+          "equivalent": true,
+          "actual_max_degree": 1,
+          "structural_degree_bound": 1,
+          "structural_probe_count": 7,
+          "basis_equal": true,
+          "mismatches": 0,
+          "first_counterexample": null
+        },
+        {
+          "name": "rotation-square",
+          "left": [
+            "rotL2"
+          ],
+          "right": [
+            "rotL1",
+            "rotL1"
+          ],
+          "equivalent": true,
+          "actual_max_degree": 1,
+          "structural_degree_bound": 1,
+          "structural_probe_count": 7,
+          "basis_equal": true,
+          "mismatches": 0,
+          "first_counterexample": null
+        },
+        {
+          "name": "union-shift-commute",
+          "left": [
+            "orL1",
+            "orL2"
+          ],
+          "right": [
+            "orL2",
+            "orL1"
+          ],
+          "equivalent": true,
+          "actual_max_degree": 4,
+          "structural_degree_bound": 4,
+          "structural_probe_count": 57,
+          "basis_equal": true,
+          "mismatches": 0,
+          "first_counterexample": null
+        },
+        {
+          "name": "rotation-commute",
+          "left": [
+            "rotL1",
+            "rotL2"
+          ],
+          "right": [
+            "rotL2",
+            "rotL1"
+          ],
+          "equivalent": true,
+          "actual_max_degree": 1,
+          "structural_degree_bound": 1,
+          "structural_probe_count": 7,
+          "basis_equal": true,
+          "mismatches": 0,
+          "first_counterexample": null
+        },
+        {
+          "name": "complement-rotation",
+          "left": [
+            "invert",
+            "rotL1"
+          ],
+          "right": [
+            "rotL1",
+            "invert"
+          ],
+          "equivalent": true,
+          "actual_max_degree": 1,
+          "structural_degree_bound": 1,
+          "structural_probe_count": 7,
+          "basis_equal": true,
+          "mismatches": 0,
+          "first_counterexample": null
+        },
+        {
+          "name": "even-mask-idempotent",
+          "left": [
+            "evenMask"
+          ],
+          "right": [
+            "evenMask",
+            "evenMask"
+          ],
+          "equivalent": true,
+          "actual_max_degree": 1,
+          "structural_degree_bound": 1,
+          "structural_probe_count": 7,
+          "basis_equal": true,
+          "mismatches": 0,
+          "first_counterexample": null
+        },
+        {
+          "name": "union-vs-xor",
+          "left": [
+            "orL1"
+          ],
+          "right": [
+            "xorL1"
+          ],
+          "equivalent": false,
+          "actual_max_degree": 2,
+          "structural_degree_bound": 2,
+          "structural_probe_count": 22,
+          "basis_equal": true,
+          "mismatches": 43,
+          "first_counterexample": {
+            "x": 3,
+            "expected": 5,
+            "actual": 7,
+            "weight": 2
+          }
+        },
+        {
+          "name": "intersection-direction",
+          "left": [
+            "andL1"
+          ],
+          "right": [
+            "andR1"
+          ],
+          "equivalent": false,
+          "actual_max_degree": 2,
+          "structural_degree_bound": 2,
+          "structural_probe_count": 22,
+          "basis_equal": true,
+          "mismatches": 43,
+          "first_counterexample": {
+            "x": 3,
+            "expected": 1,
+            "actual": 2,
+            "weight": 2
+          }
+        },
+        {
+          "name": "intersection-square",
+          "left": [
+            "andL1"
+          ],
+          "right": [
+            "andL1",
+            "andL1"
+          ],
+          "equivalent": false,
+          "actual_max_degree": 3,
+          "structural_degree_bound": 3,
+          "structural_probe_count": 42,
+          "basis_equal": true,
+          "mismatches": 43,
+          "first_counterexample": {
+            "x": 3,
+            "expected": 0,
+            "actual": 2,
+            "weight": 2
+          }
+        }
+      ]
+    },
+    {
+      "width": 8,
+      "truth_table_queries": 256,
+      "binomial_probe_counts": [
+        1,
+        9,
+        37,
+        93,
+        163,
+        219,
+        247,
+        255,
+        256
+      ],
+      "cases": [
+        {
+          "name": "identity",
+          "program": [],
+          "special": null,
+          "actual_degree": 1,
+          "structural_degree_bound": 1,
+          "nonzero_vector_coefficients": 8,
+          "scalar_terms": 8,
+          "oracle_degree_queries": 9,
+          "structural_degree_queries": 9,
+          "local": {
+            "queries": 9,
+            "per_bit_probe_counts": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            "max_dependency_bits": 1,
+            "degree_bounds": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "dependency_masks": [
+              1,
+              2,
+              4,
+              8,
+              16,
+              32,
+              64,
+              128
+            ],
+            "exact": true
+          },
+          "misdeclared_degree": null,
+          "probe_results": [
+            {
+              "degree_cap": 0,
+              "queries": 1,
+              "exact": false,
+              "mismatches": 255,
+              "first_counterexample": {
+                "x": 1,
+                "expected": 1,
+                "actual": 0,
+                "weight": 1
+              }
+            },
+            {
+              "degree_cap": 1,
+              "queries": 9,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            },
+            {
+              "degree_cap": 2,
+              "queries": 37,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            },
+            {
+              "degree_cap": 3,
+              "queries": 93,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            },
+            {
+              "degree_cap": 4,
+              "queries": 163,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            }
+          ]
+        },
+        {
+          "name": "union-shift",
+          "program": [
+            "orL2"
+          ],
+          "special": null,
+          "actual_degree": 2,
+          "structural_degree_bound": 2,
+          "nonzero_vector_coefficients": 14,
+          "scalar_terms": 20,
+          "oracle_degree_queries": 37,
+          "structural_degree_queries": 37,
+          "local": {
+            "queries": 15,
+            "per_bit_probe_counts": [
+              2,
+              2,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4
+            ],
+            "max_dependency_bits": 2,
+            "degree_bounds": [
+              1,
+              1,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            "dependency_masks": [
+              1,
+              2,
+              5,
+              10,
+              20,
+              40,
+              80,
+              160
+            ],
+            "exact": true
+          },
+          "misdeclared_degree": null,
+          "probe_results": [
+            {
+              "degree_cap": 0,
+              "queries": 1,
+              "exact": false,
+              "mismatches": 255,
+              "first_counterexample": {
+                "x": 1,
+                "expected": 5,
+                "actual": 0,
+                "weight": 1
+              }
+            },
+            {
+              "degree_cap": 1,
+              "queries": 9,
+              "exact": false,
+              "mismatches": 192,
+              "first_counterexample": {
+                "x": 5,
+                "expected": 21,
+                "actual": 17,
+                "weight": 2
+              }
+            },
+            {
+              "degree_cap": 2,
+              "queries": 37,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            },
+            {
+              "degree_cap": 3,
+              "queries": 93,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            },
+            {
+              "degree_cap": 4,
+              "queries": 163,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            }
+          ]
+        },
+        {
+          "name": "xor-shift",
+          "program": [
+            "xorR2"
+          ],
+          "special": null,
+          "actual_degree": 1,
+          "structural_degree_bound": 1,
+          "nonzero_vector_coefficients": 8,
+          "scalar_terms": 14,
+          "oracle_degree_queries": 9,
+          "structural_degree_queries": 9,
+          "local": {
+            "queries": 9,
+            "per_bit_probe_counts": [
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              2,
+              2
+            ],
+            "max_dependency_bits": 2,
+            "degree_bounds": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "dependency_masks": [
+              5,
+              10,
+              20,
+              40,
+              80,
+              160,
+              64,
+              128
+            ],
+            "exact": true
+          },
+          "misdeclared_degree": null,
+          "probe_results": [
+            {
+              "degree_cap": 0,
+              "queries": 1,
+              "exact": false,
+              "mismatches": 255,
+              "first_counterexample": {
+                "x": 1,
+                "expected": 1,
+                "actual": 0,
+                "weight": 1
+              }
+            },
+            {
+              "degree_cap": 1,
+              "queries": 9,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            },
+            {
+              "degree_cap": 2,
+              "queries": 37,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            },
+            {
+              "degree_cap": 3,
+              "queries": 93,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            },
+            {
+              "degree_cap": 4,
+              "queries": 163,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            }
+          ]
+        },
+        {
+          "name": "intersection-shift",
+          "program": [
+            "andL1"
+          ],
+          "special": null,
+          "actual_degree": 2,
+          "structural_degree_bound": 2,
+          "nonzero_vector_coefficients": 7,
+          "scalar_terms": 7,
+          "oracle_degree_queries": 37,
+          "structural_degree_queries": 37,
+          "local": {
+            "queries": 16,
+            "per_bit_probe_counts": [
+              2,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4
+            ],
+            "max_dependency_bits": 2,
+            "degree_bounds": [
+              1,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            "dependency_masks": [
+              1,
+              3,
+              6,
+              12,
+              24,
+              48,
+              96,
+              192
+            ],
+            "exact": true
+          },
+          "misdeclared_degree": null,
+          "probe_results": [
+            {
+              "degree_cap": 0,
+              "queries": 1,
+              "exact": false,
+              "mismatches": 201,
+              "first_counterexample": {
+                "x": 3,
+                "expected": 2,
+                "actual": 0,
+                "weight": 2
+              }
+            },
+            {
+              "degree_cap": 1,
+              "queries": 9,
+              "exact": false,
+              "mismatches": 201,
+              "first_counterexample": {
+                "x": 3,
+                "expected": 2,
+                "actual": 0,
+                "weight": 2
+              }
+            },
+            {
+              "degree_cap": 2,
+              "queries": 37,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            },
+            {
+              "degree_cap": 3,
+              "queries": 93,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            },
+            {
+              "degree_cap": 4,
+              "queries": 163,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            }
+          ]
+        },
+        {
+          "name": "rotation",
+          "program": [
+            "rotL2"
+          ],
+          "special": null,
+          "actual_degree": 1,
+          "structural_degree_bound": 1,
+          "nonzero_vector_coefficients": 8,
+          "scalar_terms": 8,
+          "oracle_degree_queries": 9,
+          "structural_degree_queries": 9,
+          "local": {
+            "queries": 9,
+            "per_bit_probe_counts": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            "max_dependency_bits": 1,
+            "degree_bounds": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "dependency_masks": [
+              64,
+              128,
+              1,
+              2,
+              4,
+              8,
+              16,
+              32
+            ],
+            "exact": true
+          },
+          "misdeclared_degree": null,
+          "probe_results": [
+            {
+              "degree_cap": 0,
+              "queries": 1,
+              "exact": false,
+              "mismatches": 255,
+              "first_counterexample": {
+                "x": 1,
+                "expected": 4,
+                "actual": 0,
+                "weight": 1
+              }
+            },
+            {
+              "degree_cap": 1,
+              "queries": 9,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            },
+            {
+              "degree_cap": 2,
+              "queries": 37,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            },
+            {
+              "degree_cap": 3,
+              "queries": 93,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            },
+            {
+              "degree_cap": 4,
+              "queries": 163,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            }
+          ]
+        },
+        {
+          "name": "complement",
+          "program": [
+            "invert"
+          ],
+          "special": null,
+          "actual_degree": 1,
+          "structural_degree_bound": 1,
+          "nonzero_vector_coefficients": 9,
+          "scalar_terms": 16,
+          "oracle_degree_queries": 9,
+          "structural_degree_queries": 9,
+          "local": {
+            "queries": 9,
+            "per_bit_probe_counts": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            "max_dependency_bits": 1,
+            "degree_bounds": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "dependency_masks": [
+              1,
+              2,
+              4,
+              8,
+              16,
+              32,
+              64,
+              128
+            ],
+            "exact": true
+          },
+          "misdeclared_degree": null,
+          "probe_results": [
+            {
+              "degree_cap": 0,
+              "queries": 1,
+              "exact": false,
+              "mismatches": 255,
+              "first_counterexample": {
+                "x": 1,
+                "expected": 254,
+                "actual": 255,
+                "weight": 1
+              }
+            },
+            {
+              "degree_cap": 1,
+              "queries": 9,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            },
+            {
+              "degree_cap": 2,
+              "queries": 37,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            },
+            {
+              "degree_cap": 3,
+              "queries": 93,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            },
+            {
+              "degree_cap": 4,
+              "queries": 163,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            }
+          ]
+        },
+        {
+          "name": "union-intersection",
+          "program": [
+            "orL2",
+            "andR1"
+          ],
+          "special": null,
+          "actual_degree": 4,
+          "structural_degree_bound": 4,
+          "nonzero_vector_coefficients": 33,
+          "scalar_terms": 49,
+          "oracle_degree_queries": 163,
+          "structural_degree_queries": 163,
+          "local": {
+            "queries": 48,
+            "per_bit_probe_counts": [
+              4,
+              8,
+              16,
+              16,
+              16,
+              16,
+              16,
+              4
+            ],
+            "max_dependency_bits": 4,
+            "degree_bounds": [
+              2,
+              3,
+              4,
+              4,
+              4,
+              4,
+              4,
+              2
+            ],
+            "dependency_masks": [
+              3,
+              7,
+              15,
+              30,
+              60,
+              120,
+              240,
+              160
+            ],
+            "exact": true
+          },
+          "misdeclared_degree": null,
+          "probe_results": [
+            {
+              "degree_cap": 0,
+              "queries": 1,
+              "exact": false,
+              "mismatches": 219,
+              "first_counterexample": {
+                "x": 3,
+                "expected": 7,
+                "actual": 0,
+                "weight": 2
+              }
+            },
+            {
+              "degree_cap": 1,
+              "queries": 9,
+              "exact": false,
+              "mismatches": 219,
+              "first_counterexample": {
+                "x": 3,
+                "expected": 7,
+                "actual": 0,
+                "weight": 2
+              }
+            },
+            {
+              "degree_cap": 2,
+              "queries": 37,
+              "exact": false,
+              "mismatches": 159,
+              "first_counterexample": {
+                "x": 7,
+                "expected": 15,
+                "actual": 9,
+                "weight": 3
+              }
+            },
+            {
+              "degree_cap": 3,
+              "queries": 93,
+              "exact": false,
+              "mismatches": 48,
+              "first_counterexample": {
+                "x": 15,
+                "expected": 31,
+                "actual": 27,
+                "weight": 4
+              }
+            },
+            {
+              "degree_cap": 4,
+              "queries": 163,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            }
+          ]
+        },
+        {
+          "name": "xor-union",
+          "program": [
+            "xorL1",
+            "orR1"
+          ],
+          "special": null,
+          "actual_degree": 2,
+          "structural_degree_bound": 2,
+          "nonzero_vector_coefficients": 21,
+          "scalar_terms": 41,
+          "oracle_degree_queries": 37,
+          "structural_degree_queries": 37,
+          "local": {
+            "queries": 22,
+            "per_bit_probe_counts": [
+              4,
+              7,
+              7,
+              7,
+              7,
+              7,
+              7,
+              3
+            ],
+            "max_dependency_bits": 3,
+            "degree_bounds": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              1
+            ],
+            "dependency_masks": [
+              3,
+              7,
+              14,
+              28,
+              56,
+              112,
+              224,
+              192
+            ],
+            "exact": true
+          },
+          "misdeclared_degree": null,
+          "probe_results": [
+            {
+              "degree_cap": 0,
+              "queries": 1,
+              "exact": false,
+              "mismatches": 255,
+              "first_counterexample": {
+                "x": 1,
+                "expected": 3,
+                "actual": 0,
+                "weight": 1
+              }
+            },
+            {
+              "degree_cap": 1,
+              "queries": 9,
+              "exact": false,
+              "mismatches": 228,
+              "first_counterexample": {
+                "x": 3,
+                "expected": 7,
+                "actual": 4,
+                "weight": 2
+              }
+            },
+            {
+              "degree_cap": 2,
+              "queries": 37,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            },
+            {
+              "degree_cap": 3,
+              "queries": 93,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            },
+            {
+              "degree_cap": 4,
+              "queries": 163,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            }
+          ]
+        },
+        {
+          "name": "rotation-intersection",
+          "program": [
+            "rotL2",
+            "andL1"
+          ],
+          "special": null,
+          "actual_degree": 2,
+          "structural_degree_bound": 2,
+          "nonzero_vector_coefficients": 7,
+          "scalar_terms": 7,
+          "oracle_degree_queries": 37,
+          "structural_degree_queries": 37,
+          "local": {
+            "queries": 16,
+            "per_bit_probe_counts": [
+              2,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4
+            ],
+            "max_dependency_bits": 2,
+            "degree_bounds": [
+              1,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            "dependency_masks": [
+              64,
+              192,
+              129,
+              3,
+              6,
+              12,
+              24,
+              48
+            ],
+            "exact": true
+          },
+          "misdeclared_degree": null,
+          "probe_results": [
+            {
+              "degree_cap": 0,
+              "queries": 1,
+              "exact": false,
+              "mismatches": 201,
+              "first_counterexample": {
+                "x": 3,
+                "expected": 8,
+                "actual": 0,
+                "weight": 2
+              }
+            },
+            {
+              "degree_cap": 1,
+              "queries": 9,
+              "exact": false,
+              "mismatches": 201,
+              "first_counterexample": {
+                "x": 3,
+                "expected": 8,
+                "actual": 0,
+                "weight": 2
+              }
+            },
+            {
+              "degree_cap": 2,
+              "queries": 37,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            },
+            {
+              "degree_cap": 3,
+              "queries": 93,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            },
+            {
+              "degree_cap": 4,
+              "queries": 163,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            }
+          ]
+        },
+        {
+          "name": "complement-union",
+          "program": [
+            "invert",
+            "orL1"
+          ],
+          "special": null,
+          "actual_degree": 2,
+          "structural_degree_bound": 2,
+          "nonzero_vector_coefficients": 9,
+          "scalar_terms": 16,
+          "oracle_degree_queries": 37,
+          "structural_degree_queries": 37,
+          "local": {
+            "queries": 16,
+            "per_bit_probe_counts": [
+              2,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4
+            ],
+            "max_dependency_bits": 2,
+            "degree_bounds": [
+              1,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            "dependency_masks": [
+              1,
+              3,
+              6,
+              12,
+              24,
+              48,
+              96,
+              192
+            ],
+            "exact": true
+          },
+          "misdeclared_degree": null,
+          "probe_results": [
+            {
+              "degree_cap": 0,
+              "queries": 1,
+              "exact": false,
+              "mismatches": 222,
+              "first_counterexample": {
+                "x": 1,
+                "expected": 254,
+                "actual": 255,
+                "weight": 1
+              }
+            },
+            {
+              "degree_cap": 1,
+              "queries": 9,
+              "exact": false,
+              "mismatches": 201,
+              "first_counterexample": {
+                "x": 3,
+                "expected": 252,
+                "actual": 254,
+                "weight": 2
+              }
+            },
+            {
+              "degree_cap": 2,
+              "queries": 37,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            },
+            {
+              "degree_cap": 3,
+              "queries": 93,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            },
+            {
+              "degree_cap": 4,
+              "queries": 163,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            }
+          ]
+        },
+        {
+          "name": "three-composition-a",
+          "program": [
+            "orL1",
+            "xorR2",
+            "andL1"
+          ],
+          "special": null,
+          "actual_degree": 4,
+          "structural_degree_bound": 4,
+          "nonzero_vector_coefficients": 49,
+          "scalar_terms": 81,
+          "oracle_degree_queries": 163,
+          "structural_degree_queries": 163,
+          "local": {
+            "queries": 76,
+            "per_bit_probe_counts": [
+              7,
+              16,
+              31,
+              31,
+              31,
+              31,
+              16,
+              8
+            ],
+            "max_dependency_bits": 5,
+            "degree_bounds": [
+              2,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              3
+            ],
+            "dependency_masks": [
+              7,
+              15,
+              31,
+              62,
+              124,
+              248,
+              240,
+              224
+            ],
+            "exact": true
+          },
+          "misdeclared_degree": null,
+          "probe_results": [
+            {
+              "degree_cap": 0,
+              "queries": 1,
+              "exact": false,
+              "mismatches": 245,
+              "first_counterexample": {
+                "x": 1,
+                "expected": 2,
+                "actual": 0,
+                "weight": 1
+              }
+            },
+            {
+              "degree_cap": 1,
+              "queries": 9,
+              "exact": false,
+              "mismatches": 218,
+              "first_counterexample": {
+                "x": 5,
+                "expected": 8,
+                "actual": 12,
+                "weight": 2
+              }
+            },
+            {
+              "degree_cap": 2,
+              "queries": 37,
+              "exact": false,
+              "mismatches": 175,
+              "first_counterexample": {
+                "x": 7,
+                "expected": 8,
+                "actual": 14,
+                "weight": 3
+              }
+            },
+            {
+              "degree_cap": 3,
+              "queries": 93,
+              "exact": false,
+              "mismatches": 49,
+              "first_counterexample": {
+                "x": 27,
+                "expected": 32,
+                "actual": 36,
+                "weight": 4
+              }
+            },
+            {
+              "degree_cap": 4,
+              "queries": 163,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            }
+          ]
+        },
+        {
+          "name": "three-composition-b",
+          "program": [
+            "rotL2",
+            "xorL1",
+            "orR1"
+          ],
+          "special": null,
+          "actual_degree": 2,
+          "structural_degree_bound": 2,
+          "nonzero_vector_coefficients": 21,
+          "scalar_terms": 41,
+          "oracle_degree_queries": 37,
+          "structural_degree_queries": 37,
+          "local": {
+            "queries": 22,
+            "per_bit_probe_counts": [
+              4,
+              7,
+              7,
+              7,
+              7,
+              7,
+              7,
+              3
+            ],
+            "max_dependency_bits": 3,
+            "degree_bounds": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              1
+            ],
+            "dependency_masks": [
+              192,
+              193,
+              131,
+              7,
+              14,
+              28,
+              56,
+              48
+            ],
+            "exact": true
+          },
+          "misdeclared_degree": null,
+          "probe_results": [
+            {
+              "degree_cap": 0,
+              "queries": 1,
+              "exact": false,
+              "mismatches": 255,
+              "first_counterexample": {
+                "x": 1,
+                "expected": 14,
+                "actual": 0,
+                "weight": 1
+              }
+            },
+            {
+              "degree_cap": 1,
+              "queries": 9,
+              "exact": false,
+              "mismatches": 228,
+              "first_counterexample": {
+                "x": 3,
+                "expected": 30,
+                "actual": 18,
+                "weight": 2
+              }
+            },
+            {
+              "degree_cap": 2,
+              "queries": 37,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            },
+            {
+              "degree_cap": 3,
+              "queries": 93,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            },
+            {
+              "degree_cap": 4,
+              "queries": 163,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            }
+          ]
+        },
+        {
+          "name": "increment",
+          "program": null,
+          "special": "increment",
+          "actual_degree": 7,
+          "structural_degree_bound": null,
+          "nonzero_vector_coefficients": 15,
+          "scalar_terms": 16,
+          "oracle_degree_queries": 255,
+          "structural_degree_queries": null,
+          "local": null,
+          "misdeclared_degree": null,
+          "probe_results": [
+            {
+              "degree_cap": 0,
+              "queries": 1,
+              "exact": false,
+              "mismatches": 255,
+              "first_counterexample": {
+                "x": 1,
+                "expected": 2,
+                "actual": 1,
+                "weight": 1
+              }
+            },
+            {
+              "degree_cap": 1,
+              "queries": 9,
+              "exact": false,
+              "mismatches": 64,
+              "first_counterexample": {
+                "x": 3,
+                "expected": 4,
+                "actual": 0,
+                "weight": 2
+              }
+            },
+            {
+              "degree_cap": 2,
+              "queries": 37,
+              "exact": false,
+              "mismatches": 32,
+              "first_counterexample": {
+                "x": 7,
+                "expected": 8,
+                "actual": 0,
+                "weight": 3
+              }
+            },
+            {
+              "degree_cap": 3,
+              "queries": 93,
+              "exact": false,
+              "mismatches": 16,
+              "first_counterexample": {
+                "x": 15,
+                "expected": 16,
+                "actual": 0,
+                "weight": 4
+              }
+            },
+            {
+              "degree_cap": 4,
+              "queries": 163,
+              "exact": false,
+              "mismatches": 8,
+              "first_counterexample": {
+                "x": 31,
+                "expected": 32,
+                "actual": 0,
+                "weight": 5
+              }
+            },
+            {
+              "degree_cap": 7,
+              "queries": 255,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            }
+          ]
+        },
+        {
+          "name": "conjunction-broadcast",
+          "program": null,
+          "special": "conjunction",
+          "actual_degree": 2,
+          "structural_degree_bound": null,
+          "nonzero_vector_coefficients": 1,
+          "scalar_terms": 8,
+          "oracle_degree_queries": 37,
+          "structural_degree_queries": null,
+          "local": null,
+          "misdeclared_degree": null,
+          "probe_results": [
+            {
+              "degree_cap": 0,
+              "queries": 1,
+              "exact": false,
+              "mismatches": 64,
+              "first_counterexample": {
+                "x": 3,
+                "expected": 255,
+                "actual": 0,
+                "weight": 2
+              }
+            },
+            {
+              "degree_cap": 1,
+              "queries": 9,
+              "exact": false,
+              "mismatches": 64,
+              "first_counterexample": {
+                "x": 3,
+                "expected": 255,
+                "actual": 0,
+                "weight": 2
+              }
+            },
+            {
+              "degree_cap": 2,
+              "queries": 37,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            },
+            {
+              "degree_cap": 3,
+              "queries": 93,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            },
+            {
+              "degree_cap": 4,
+              "queries": 163,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            }
+          ]
+        },
+        {
+          "name": "hidden-cubic",
+          "program": null,
+          "special": "cubic",
+          "actual_degree": 3,
+          "structural_degree_bound": null,
+          "nonzero_vector_coefficients": 15,
+          "scalar_terms": 21,
+          "oracle_degree_queries": 93,
+          "structural_degree_queries": null,
+          "local": null,
+          "misdeclared_degree": 2,
+          "probe_results": [
+            {
+              "degree_cap": 0,
+              "queries": 1,
+              "exact": false,
+              "mismatches": 255,
+              "first_counterexample": {
+                "x": 1,
+                "expected": 5,
+                "actual": 0,
+                "weight": 1
+              }
+            },
+            {
+              "degree_cap": 1,
+              "queries": 9,
+              "exact": false,
+              "mismatches": 192,
+              "first_counterexample": {
+                "x": 5,
+                "expected": 21,
+                "actual": 17,
+                "weight": 2
+              }
+            },
+            {
+              "degree_cap": 2,
+              "queries": 37,
+              "exact": false,
+              "mismatches": 32,
+              "first_counterexample": {
+                "x": 7,
+                "expected": 30,
+                "actual": 31,
+                "weight": 3
+              }
+            },
+            {
+              "degree_cap": 3,
+              "queries": 93,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            },
+            {
+              "degree_cap": 4,
+              "queries": 163,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            }
+          ]
+        },
+        {
+          "name": "hidden-quartic",
+          "program": null,
+          "special": "quartic",
+          "actual_degree": 4,
+          "structural_degree_bound": null,
+          "nonzero_vector_coefficients": 9,
+          "scalar_terms": 15,
+          "oracle_degree_queries": 163,
+          "structural_degree_queries": null,
+          "local": null,
+          "misdeclared_degree": 3,
+          "probe_results": [
+            {
+              "degree_cap": 0,
+              "queries": 1,
+              "exact": false,
+              "mismatches": 255,
+              "first_counterexample": {
+                "x": 1,
+                "expected": 1,
+                "actual": 0,
+                "weight": 1
+              }
+            },
+            {
+              "degree_cap": 1,
+              "queries": 9,
+              "exact": false,
+              "mismatches": 16,
+              "first_counterexample": {
+                "x": 15,
+                "expected": 13,
+                "actual": 12,
+                "weight": 4
+              }
+            },
+            {
+              "degree_cap": 2,
+              "queries": 37,
+              "exact": false,
+              "mismatches": 16,
+              "first_counterexample": {
+                "x": 15,
+                "expected": 13,
+                "actual": 12,
+                "weight": 4
+              }
+            },
+            {
+              "degree_cap": 3,
+              "queries": 93,
+              "exact": false,
+              "mismatches": 16,
+              "first_counterexample": {
+                "x": 15,
+                "expected": 13,
+                "actual": 12,
+                "weight": 4
+              }
+            },
+            {
+              "degree_cap": 4,
+              "queries": 163,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            }
+          ]
+        }
+      ],
+      "equivalences": [
+        {
+          "name": "double-complement",
+          "left": [],
+          "right": [
+            "invert",
+            "invert"
+          ],
+          "equivalent": true,
+          "actual_max_degree": 1,
+          "structural_degree_bound": 1,
+          "structural_probe_count": 9,
+          "basis_equal": true,
+          "mismatches": 0,
+          "first_counterexample": null
+        },
+        {
+          "name": "rotation-square",
+          "left": [
+            "rotL2"
+          ],
+          "right": [
+            "rotL1",
+            "rotL1"
+          ],
+          "equivalent": true,
+          "actual_max_degree": 1,
+          "structural_degree_bound": 1,
+          "structural_probe_count": 9,
+          "basis_equal": true,
+          "mismatches": 0,
+          "first_counterexample": null
+        },
+        {
+          "name": "union-shift-commute",
+          "left": [
+            "orL1",
+            "orL2"
+          ],
+          "right": [
+            "orL2",
+            "orL1"
+          ],
+          "equivalent": true,
+          "actual_max_degree": 4,
+          "structural_degree_bound": 4,
+          "structural_probe_count": 163,
+          "basis_equal": true,
+          "mismatches": 0,
+          "first_counterexample": null
+        },
+        {
+          "name": "rotation-commute",
+          "left": [
+            "rotL1",
+            "rotL2"
+          ],
+          "right": [
+            "rotL2",
+            "rotL1"
+          ],
+          "equivalent": true,
+          "actual_max_degree": 1,
+          "structural_degree_bound": 1,
+          "structural_probe_count": 9,
+          "basis_equal": true,
+          "mismatches": 0,
+          "first_counterexample": null
+        },
+        {
+          "name": "complement-rotation",
+          "left": [
+            "invert",
+            "rotL1"
+          ],
+          "right": [
+            "rotL1",
+            "invert"
+          ],
+          "equivalent": true,
+          "actual_max_degree": 1,
+          "structural_degree_bound": 1,
+          "structural_probe_count": 9,
+          "basis_equal": true,
+          "mismatches": 0,
+          "first_counterexample": null
+        },
+        {
+          "name": "even-mask-idempotent",
+          "left": [
+            "evenMask"
+          ],
+          "right": [
+            "evenMask",
+            "evenMask"
+          ],
+          "equivalent": true,
+          "actual_max_degree": 1,
+          "structural_degree_bound": 1,
+          "structural_probe_count": 9,
+          "basis_equal": true,
+          "mismatches": 0,
+          "first_counterexample": null
+        },
+        {
+          "name": "union-vs-xor",
+          "left": [
+            "orL1"
+          ],
+          "right": [
+            "xorL1"
+          ],
+          "equivalent": false,
+          "actual_max_degree": 2,
+          "structural_degree_bound": 2,
+          "structural_probe_count": 37,
+          "basis_equal": true,
+          "mismatches": 201,
+          "first_counterexample": {
+            "x": 3,
+            "expected": 5,
+            "actual": 7,
+            "weight": 2
+          }
+        },
+        {
+          "name": "intersection-direction",
+          "left": [
+            "andL1"
+          ],
+          "right": [
+            "andR1"
+          ],
+          "equivalent": false,
+          "actual_max_degree": 2,
+          "structural_degree_bound": 2,
+          "structural_probe_count": 37,
+          "basis_equal": true,
+          "mismatches": 201,
+          "first_counterexample": {
+            "x": 3,
+            "expected": 1,
+            "actual": 2,
+            "weight": 2
+          }
+        },
+        {
+          "name": "intersection-square",
+          "left": [
+            "andL1"
+          ],
+          "right": [
+            "andL1",
+            "andL1"
+          ],
+          "equivalent": false,
+          "actual_max_degree": 3,
+          "structural_degree_bound": 3,
+          "structural_probe_count": 93,
+          "basis_equal": true,
+          "mismatches": 201,
+          "first_counterexample": {
+            "x": 3,
+            "expected": 0,
+            "actual": 2,
+            "weight": 2
+          }
+        }
+      ]
+    },
+    {
+      "width": 12,
+      "truth_table_queries": 4096,
+      "binomial_probe_counts": [
+        1,
+        13,
+        79,
+        299,
+        794,
+        1586,
+        2510,
+        3302,
+        3797,
+        4017,
+        4083,
+        4095,
+        4096
+      ],
+      "cases": [
+        {
+          "name": "identity",
+          "program": [],
+          "special": null,
+          "actual_degree": 1,
+          "structural_degree_bound": 1,
+          "nonzero_vector_coefficients": 12,
+          "scalar_terms": 12,
+          "oracle_degree_queries": 13,
+          "structural_degree_queries": 13,
+          "local": {
+            "queries": 13,
+            "per_bit_probe_counts": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            "max_dependency_bits": 1,
+            "degree_bounds": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "dependency_masks": [
+              1,
+              2,
+              4,
+              8,
+              16,
+              32,
+              64,
+              128,
+              256,
+              512,
+              1024,
+              2048
+            ],
+            "exact": true
+          },
+          "misdeclared_degree": null,
+          "probe_results": [
+            {
+              "degree_cap": 0,
+              "queries": 1,
+              "exact": false,
+              "mismatches": 4095,
+              "first_counterexample": {
+                "x": 1,
+                "expected": 1,
+                "actual": 0,
+                "weight": 1
+              }
+            },
+            {
+              "degree_cap": 1,
+              "queries": 13,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            },
+            {
+              "degree_cap": 2,
+              "queries": 79,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            },
+            {
+              "degree_cap": 3,
+              "queries": 299,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            },
+            {
+              "degree_cap": 4,
+              "queries": 794,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            }
+          ]
+        },
+        {
+          "name": "union-shift",
+          "program": [
+            "orL2"
+          ],
+          "special": null,
+          "actual_degree": 2,
+          "structural_degree_bound": 2,
+          "nonzero_vector_coefficients": 22,
+          "scalar_terms": 32,
+          "oracle_degree_queries": 79,
+          "structural_degree_queries": 79,
+          "local": {
+            "queries": 23,
+            "per_bit_probe_counts": [
+              2,
+              2,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4
+            ],
+            "max_dependency_bits": 2,
+            "degree_bounds": [
+              1,
+              1,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            "dependency_masks": [
+              1,
+              2,
+              5,
+              10,
+              20,
+              40,
+              80,
+              160,
+              320,
+              640,
+              1280,
+              2560
+            ],
+            "exact": true
+          },
+          "misdeclared_degree": null,
+          "probe_results": [
+            {
+              "degree_cap": 0,
+              "queries": 1,
+              "exact": false,
+              "mismatches": 4095,
+              "first_counterexample": {
+                "x": 1,
+                "expected": 5,
+                "actual": 0,
+                "weight": 1
+              }
+            },
+            {
+              "degree_cap": 1,
+              "queries": 13,
+              "exact": false,
+              "mismatches": 3655,
+              "first_counterexample": {
+                "x": 5,
+                "expected": 21,
+                "actual": 17,
+                "weight": 2
+              }
+            },
+            {
+              "degree_cap": 2,
+              "queries": 79,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            },
+            {
+              "degree_cap": 3,
+              "queries": 299,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            },
+            {
+              "degree_cap": 4,
+              "queries": 794,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            }
+          ]
+        },
+        {
+          "name": "xor-shift",
+          "program": [
+            "xorR2"
+          ],
+          "special": null,
+          "actual_degree": 1,
+          "structural_degree_bound": 1,
+          "nonzero_vector_coefficients": 12,
+          "scalar_terms": 22,
+          "oracle_degree_queries": 13,
+          "structural_degree_queries": 13,
+          "local": {
+            "queries": 13,
+            "per_bit_probe_counts": [
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              2,
+              2
+            ],
+            "max_dependency_bits": 2,
+            "degree_bounds": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "dependency_masks": [
+              5,
+              10,
+              20,
+              40,
+              80,
+              160,
+              320,
+              640,
+              1280,
+              2560,
+              1024,
+              2048
+            ],
+            "exact": true
+          },
+          "misdeclared_degree": null,
+          "probe_results": [
+            {
+              "degree_cap": 0,
+              "queries": 1,
+              "exact": false,
+              "mismatches": 4095,
+              "first_counterexample": {
+                "x": 1,
+                "expected": 1,
+                "actual": 0,
+                "weight": 1
+              }
+            },
+            {
+              "degree_cap": 1,
+              "queries": 13,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            },
+            {
+              "degree_cap": 2,
+              "queries": 79,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            },
+            {
+              "degree_cap": 3,
+              "queries": 299,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            },
+            {
+              "degree_cap": 4,
+              "queries": 794,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            }
+          ]
+        },
+        {
+          "name": "intersection-shift",
+          "program": [
+            "andL1"
+          ],
+          "special": null,
+          "actual_degree": 2,
+          "structural_degree_bound": 2,
+          "nonzero_vector_coefficients": 11,
+          "scalar_terms": 11,
+          "oracle_degree_queries": 79,
+          "structural_degree_queries": 79,
+          "local": {
+            "queries": 24,
+            "per_bit_probe_counts": [
+              2,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4
+            ],
+            "max_dependency_bits": 2,
+            "degree_bounds": [
+              1,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            "dependency_masks": [
+              1,
+              3,
+              6,
+              12,
+              24,
+              48,
+              96,
+              192,
+              384,
+              768,
+              1536,
+              3072
+            ],
+            "exact": true
+          },
+          "misdeclared_degree": null,
+          "probe_results": [
+            {
+              "degree_cap": 0,
+              "queries": 1,
+              "exact": false,
+              "mismatches": 3719,
+              "first_counterexample": {
+                "x": 3,
+                "expected": 2,
+                "actual": 0,
+                "weight": 2
+              }
+            },
+            {
+              "degree_cap": 1,
+              "queries": 13,
+              "exact": false,
+              "mismatches": 3719,
+              "first_counterexample": {
+                "x": 3,
+                "expected": 2,
+                "actual": 0,
+                "weight": 2
+              }
+            },
+            {
+              "degree_cap": 2,
+              "queries": 79,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            },
+            {
+              "degree_cap": 3,
+              "queries": 299,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            },
+            {
+              "degree_cap": 4,
+              "queries": 794,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            }
+          ]
+        },
+        {
+          "name": "rotation",
+          "program": [
+            "rotL2"
+          ],
+          "special": null,
+          "actual_degree": 1,
+          "structural_degree_bound": 1,
+          "nonzero_vector_coefficients": 12,
+          "scalar_terms": 12,
+          "oracle_degree_queries": 13,
+          "structural_degree_queries": 13,
+          "local": {
+            "queries": 13,
+            "per_bit_probe_counts": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            "max_dependency_bits": 1,
+            "degree_bounds": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "dependency_masks": [
+              1024,
+              2048,
+              1,
+              2,
+              4,
+              8,
+              16,
+              32,
+              64,
+              128,
+              256,
+              512
+            ],
+            "exact": true
+          },
+          "misdeclared_degree": null,
+          "probe_results": [
+            {
+              "degree_cap": 0,
+              "queries": 1,
+              "exact": false,
+              "mismatches": 4095,
+              "first_counterexample": {
+                "x": 1,
+                "expected": 4,
+                "actual": 0,
+                "weight": 1
+              }
+            },
+            {
+              "degree_cap": 1,
+              "queries": 13,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            },
+            {
+              "degree_cap": 2,
+              "queries": 79,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            },
+            {
+              "degree_cap": 3,
+              "queries": 299,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            },
+            {
+              "degree_cap": 4,
+              "queries": 794,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            }
+          ]
+        },
+        {
+          "name": "complement",
+          "program": [
+            "invert"
+          ],
+          "special": null,
+          "actual_degree": 1,
+          "structural_degree_bound": 1,
+          "nonzero_vector_coefficients": 13,
+          "scalar_terms": 24,
+          "oracle_degree_queries": 13,
+          "structural_degree_queries": 13,
+          "local": {
+            "queries": 13,
+            "per_bit_probe_counts": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            "max_dependency_bits": 1,
+            "degree_bounds": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "dependency_masks": [
+              1,
+              2,
+              4,
+              8,
+              16,
+              32,
+              64,
+              128,
+              256,
+              512,
+              1024,
+              2048
+            ],
+            "exact": true
+          },
+          "misdeclared_degree": null,
+          "probe_results": [
+            {
+              "degree_cap": 0,
+              "queries": 1,
+              "exact": false,
+              "mismatches": 4095,
+              "first_counterexample": {
+                "x": 1,
+                "expected": 4094,
+                "actual": 4095,
+                "weight": 1
+              }
+            },
+            {
+              "degree_cap": 1,
+              "queries": 13,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            },
+            {
+              "degree_cap": 2,
+              "queries": 79,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            },
+            {
+              "degree_cap": 3,
+              "queries": 299,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            },
+            {
+              "degree_cap": 4,
+              "queries": 794,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            }
+          ]
+        },
+        {
+          "name": "union-intersection",
+          "program": [
+            "orL2",
+            "andR1"
+          ],
+          "special": null,
+          "actual_degree": 4,
+          "structural_degree_bound": 4,
+          "nonzero_vector_coefficients": 57,
+          "scalar_terms": 85,
+          "oracle_degree_queries": 794,
+          "structural_degree_queries": 794,
+          "local": {
+            "queries": 80,
+            "per_bit_probe_counts": [
+              4,
+              8,
+              16,
+              16,
+              16,
+              16,
+              16,
+              16,
+              16,
+              16,
+              16,
+              4
+            ],
+            "max_dependency_bits": 4,
+            "degree_bounds": [
+              2,
+              3,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              2
+            ],
+            "dependency_masks": [
+              3,
+              7,
+              15,
+              30,
+              60,
+              120,
+              240,
+              480,
+              960,
+              1920,
+              3840,
+              2560
+            ],
+            "exact": true
+          },
+          "misdeclared_degree": null,
+          "probe_results": [
+            {
+              "degree_cap": 0,
+              "queries": 1,
+              "exact": false,
+              "mismatches": 3901,
+              "first_counterexample": {
+                "x": 3,
+                "expected": 7,
+                "actual": 0,
+                "weight": 2
+              }
+            },
+            {
+              "degree_cap": 1,
+              "queries": 13,
+              "exact": false,
+              "mismatches": 3901,
+              "first_counterexample": {
+                "x": 3,
+                "expected": 7,
+                "actual": 0,
+                "weight": 2
+              }
+            },
+            {
+              "degree_cap": 2,
+              "queries": 79,
+              "exact": false,
+              "mismatches": 3258,
+              "first_counterexample": {
+                "x": 7,
+                "expected": 15,
+                "actual": 9,
+                "weight": 3
+              }
+            },
+            {
+              "degree_cap": 3,
+              "queries": 299,
+              "exact": false,
+              "mismatches": 1224,
+              "first_counterexample": {
+                "x": 15,
+                "expected": 31,
+                "actual": 27,
+                "weight": 4
+              }
+            },
+            {
+              "degree_cap": 4,
+              "queries": 794,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            }
+          ]
+        },
+        {
+          "name": "xor-union",
+          "program": [
+            "xorL1",
+            "orR1"
+          ],
+          "special": null,
+          "actual_degree": 2,
+          "structural_degree_bound": 2,
+          "nonzero_vector_coefficients": 33,
+          "scalar_terms": 65,
+          "oracle_degree_queries": 79,
+          "structural_degree_queries": 79,
+          "local": {
+            "queries": 34,
+            "per_bit_probe_counts": [
+              4,
+              7,
+              7,
+              7,
+              7,
+              7,
+              7,
+              7,
+              7,
+              7,
+              7,
+              3
+            ],
+            "max_dependency_bits": 3,
+            "degree_bounds": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              1
+            ],
+            "dependency_masks": [
+              3,
+              7,
+              14,
+              28,
+              56,
+              112,
+              224,
+              448,
+              896,
+              1792,
+              3584,
+              3072
+            ],
+            "exact": true
+          },
+          "misdeclared_degree": null,
+          "probe_results": [
+            {
+              "degree_cap": 0,
+              "queries": 1,
+              "exact": false,
+              "mismatches": 4095,
+              "first_counterexample": {
+                "x": 1,
+                "expected": 3,
+                "actual": 0,
+                "weight": 1
+              }
+            },
+            {
+              "degree_cap": 1,
+              "queries": 13,
+              "exact": false,
+              "mismatches": 3967,
+              "first_counterexample": {
+                "x": 3,
+                "expected": 7,
+                "actual": 4,
+                "weight": 2
+              }
+            },
+            {
+              "degree_cap": 2,
+              "queries": 79,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            },
+            {
+              "degree_cap": 3,
+              "queries": 299,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            },
+            {
+              "degree_cap": 4,
+              "queries": 794,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            }
+          ]
+        },
+        {
+          "name": "rotation-intersection",
+          "program": [
+            "rotL2",
+            "andL1"
+          ],
+          "special": null,
+          "actual_degree": 2,
+          "structural_degree_bound": 2,
+          "nonzero_vector_coefficients": 11,
+          "scalar_terms": 11,
+          "oracle_degree_queries": 79,
+          "structural_degree_queries": 79,
+          "local": {
+            "queries": 24,
+            "per_bit_probe_counts": [
+              2,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4
+            ],
+            "max_dependency_bits": 2,
+            "degree_bounds": [
+              1,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            "dependency_masks": [
+              1024,
+              3072,
+              2049,
+              3,
+              6,
+              12,
+              24,
+              48,
+              96,
+              192,
+              384,
+              768
+            ],
+            "exact": true
+          },
+          "misdeclared_degree": null,
+          "probe_results": [
+            {
+              "degree_cap": 0,
+              "queries": 1,
+              "exact": false,
+              "mismatches": 3719,
+              "first_counterexample": {
+                "x": 3,
+                "expected": 8,
+                "actual": 0,
+                "weight": 2
+              }
+            },
+            {
+              "degree_cap": 1,
+              "queries": 13,
+              "exact": false,
+              "mismatches": 3719,
+              "first_counterexample": {
+                "x": 3,
+                "expected": 8,
+                "actual": 0,
+                "weight": 2
+              }
+            },
+            {
+              "degree_cap": 2,
+              "queries": 79,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            },
+            {
+              "degree_cap": 3,
+              "queries": 299,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            },
+            {
+              "degree_cap": 4,
+              "queries": 794,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            }
+          ]
+        },
+        {
+          "name": "complement-union",
+          "program": [
+            "invert",
+            "orL1"
+          ],
+          "special": null,
+          "actual_degree": 2,
+          "structural_degree_bound": 2,
+          "nonzero_vector_coefficients": 13,
+          "scalar_terms": 24,
+          "oracle_degree_queries": 79,
+          "structural_degree_queries": 79,
+          "local": {
+            "queries": 24,
+            "per_bit_probe_counts": [
+              2,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4
+            ],
+            "max_dependency_bits": 2,
+            "degree_bounds": [
+              1,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            "dependency_masks": [
+              1,
+              3,
+              6,
+              12,
+              24,
+              48,
+              96,
+              192,
+              384,
+              768,
+              1536,
+              3072
+            ],
+            "exact": true
+          },
+          "misdeclared_degree": null,
+          "probe_results": [
+            {
+              "degree_cap": 0,
+              "queries": 1,
+              "exact": false,
+              "mismatches": 3863,
+              "first_counterexample": {
+                "x": 1,
+                "expected": 4094,
+                "actual": 4095,
+                "weight": 1
+              }
+            },
+            {
+              "degree_cap": 1,
+              "queries": 13,
+              "exact": false,
+              "mismatches": 3719,
+              "first_counterexample": {
+                "x": 3,
+                "expected": 4092,
+                "actual": 4094,
+                "weight": 2
+              }
+            },
+            {
+              "degree_cap": 2,
+              "queries": 79,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            },
+            {
+              "degree_cap": 3,
+              "queries": 299,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            },
+            {
+              "degree_cap": 4,
+              "queries": 794,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            }
+          ]
+        },
+        {
+          "name": "three-composition-a",
+          "program": [
+            "orL1",
+            "xorR2",
+            "andL1"
+          ],
+          "special": null,
+          "actual_degree": 4,
+          "structural_degree_bound": 4,
+          "nonzero_vector_coefficients": 89,
+          "scalar_terms": 145,
+          "oracle_degree_queries": 794,
+          "structural_degree_queries": 794,
+          "local": {
+            "queries": 136,
+            "per_bit_probe_counts": [
+              7,
+              16,
+              31,
+              31,
+              31,
+              31,
+              31,
+              31,
+              31,
+              31,
+              16,
+              8
+            ],
+            "max_dependency_bits": 5,
+            "degree_bounds": [
+              2,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              3
+            ],
+            "dependency_masks": [
+              7,
+              15,
+              31,
+              62,
+              124,
+              248,
+              496,
+              992,
+              1984,
+              3968,
+              3840,
+              3584
+            ],
+            "exact": true
+          },
+          "misdeclared_degree": null,
+          "probe_results": [
+            {
+              "degree_cap": 0,
+              "queries": 1,
+              "exact": false,
+              "mismatches": 3998,
+              "first_counterexample": {
+                "x": 1,
+                "expected": 2,
+                "actual": 0,
+                "weight": 1
+              }
+            },
+            {
+              "degree_cap": 1,
+              "queries": 13,
+              "exact": false,
+              "mismatches": 3926,
+              "first_counterexample": {
+                "x": 5,
+                "expected": 8,
+                "actual": 12,
+                "weight": 2
+              }
+            },
+            {
+              "degree_cap": 2,
+              "queries": 79,
+              "exact": false,
+              "mismatches": 3487,
+              "first_counterexample": {
+                "x": 7,
+                "expected": 8,
+                "actual": 14,
+                "weight": 3
+              }
+            },
+            {
+              "degree_cap": 3,
+              "queries": 299,
+              "exact": false,
+              "mismatches": 1312,
+              "first_counterexample": {
+                "x": 27,
+                "expected": 32,
+                "actual": 36,
+                "weight": 4
+              }
+            },
+            {
+              "degree_cap": 4,
+              "queries": 794,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            }
+          ]
+        },
+        {
+          "name": "three-composition-b",
+          "program": [
+            "rotL2",
+            "xorL1",
+            "orR1"
+          ],
+          "special": null,
+          "actual_degree": 2,
+          "structural_degree_bound": 2,
+          "nonzero_vector_coefficients": 33,
+          "scalar_terms": 65,
+          "oracle_degree_queries": 79,
+          "structural_degree_queries": 79,
+          "local": {
+            "queries": 34,
+            "per_bit_probe_counts": [
+              4,
+              7,
+              7,
+              7,
+              7,
+              7,
+              7,
+              7,
+              7,
+              7,
+              7,
+              3
+            ],
+            "max_dependency_bits": 3,
+            "degree_bounds": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              1
+            ],
+            "dependency_masks": [
+              3072,
+              3073,
+              2051,
+              7,
+              14,
+              28,
+              56,
+              112,
+              224,
+              448,
+              896,
+              768
+            ],
+            "exact": true
+          },
+          "misdeclared_degree": null,
+          "probe_results": [
+            {
+              "degree_cap": 0,
+              "queries": 1,
+              "exact": false,
+              "mismatches": 4095,
+              "first_counterexample": {
+                "x": 1,
+                "expected": 14,
+                "actual": 0,
+                "weight": 1
+              }
+            },
+            {
+              "degree_cap": 1,
+              "queries": 13,
+              "exact": false,
+              "mismatches": 3967,
+              "first_counterexample": {
+                "x": 3,
+                "expected": 30,
+                "actual": 18,
+                "weight": 2
+              }
+            },
+            {
+              "degree_cap": 2,
+              "queries": 79,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            },
+            {
+              "degree_cap": 3,
+              "queries": 299,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            },
+            {
+              "degree_cap": 4,
+              "queries": 794,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            }
+          ]
+        },
+        {
+          "name": "increment",
+          "program": null,
+          "special": "increment",
+          "actual_degree": 11,
+          "structural_degree_bound": null,
+          "nonzero_vector_coefficients": 23,
+          "scalar_terms": 24,
+          "oracle_degree_queries": 4095,
+          "structural_degree_queries": null,
+          "local": null,
+          "misdeclared_degree": null,
+          "probe_results": [
+            {
+              "degree_cap": 0,
+              "queries": 1,
+              "exact": false,
+              "mismatches": 4095,
+              "first_counterexample": {
+                "x": 1,
+                "expected": 2,
+                "actual": 1,
+                "weight": 1
+              }
+            },
+            {
+              "degree_cap": 1,
+              "queries": 13,
+              "exact": false,
+              "mismatches": 1024,
+              "first_counterexample": {
+                "x": 3,
+                "expected": 4,
+                "actual": 0,
+                "weight": 2
+              }
+            },
+            {
+              "degree_cap": 2,
+              "queries": 79,
+              "exact": false,
+              "mismatches": 512,
+              "first_counterexample": {
+                "x": 7,
+                "expected": 8,
+                "actual": 0,
+                "weight": 3
+              }
+            },
+            {
+              "degree_cap": 3,
+              "queries": 299,
+              "exact": false,
+              "mismatches": 256,
+              "first_counterexample": {
+                "x": 15,
+                "expected": 16,
+                "actual": 0,
+                "weight": 4
+              }
+            },
+            {
+              "degree_cap": 4,
+              "queries": 794,
+              "exact": false,
+              "mismatches": 128,
+              "first_counterexample": {
+                "x": 31,
+                "expected": 32,
+                "actual": 0,
+                "weight": 5
+              }
+            },
+            {
+              "degree_cap": 11,
+              "queries": 4095,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            }
+          ]
+        },
+        {
+          "name": "conjunction-broadcast",
+          "program": null,
+          "special": "conjunction",
+          "actual_degree": 2,
+          "structural_degree_bound": null,
+          "nonzero_vector_coefficients": 1,
+          "scalar_terms": 12,
+          "oracle_degree_queries": 79,
+          "structural_degree_queries": null,
+          "local": null,
+          "misdeclared_degree": null,
+          "probe_results": [
+            {
+              "degree_cap": 0,
+              "queries": 1,
+              "exact": false,
+              "mismatches": 1024,
+              "first_counterexample": {
+                "x": 3,
+                "expected": 4095,
+                "actual": 0,
+                "weight": 2
+              }
+            },
+            {
+              "degree_cap": 1,
+              "queries": 13,
+              "exact": false,
+              "mismatches": 1024,
+              "first_counterexample": {
+                "x": 3,
+                "expected": 4095,
+                "actual": 0,
+                "weight": 2
+              }
+            },
+            {
+              "degree_cap": 2,
+              "queries": 79,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            },
+            {
+              "degree_cap": 3,
+              "queries": 299,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            },
+            {
+              "degree_cap": 4,
+              "queries": 794,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            }
+          ]
+        },
+        {
+          "name": "hidden-cubic",
+          "program": null,
+          "special": "cubic",
+          "actual_degree": 3,
+          "structural_degree_bound": null,
+          "nonzero_vector_coefficients": 23,
+          "scalar_terms": 33,
+          "oracle_degree_queries": 299,
+          "structural_degree_queries": null,
+          "local": null,
+          "misdeclared_degree": 2,
+          "probe_results": [
+            {
+              "degree_cap": 0,
+              "queries": 1,
+              "exact": false,
+              "mismatches": 4095,
+              "first_counterexample": {
+                "x": 1,
+                "expected": 5,
+                "actual": 0,
+                "weight": 1
+              }
+            },
+            {
+              "degree_cap": 1,
+              "queries": 13,
+              "exact": false,
+              "mismatches": 3655,
+              "first_counterexample": {
+                "x": 5,
+                "expected": 21,
+                "actual": 17,
+                "weight": 2
+              }
+            },
+            {
+              "degree_cap": 2,
+              "queries": 79,
+              "exact": false,
+              "mismatches": 512,
+              "first_counterexample": {
+                "x": 7,
+                "expected": 30,
+                "actual": 31,
+                "weight": 3
+              }
+            },
+            {
+              "degree_cap": 3,
+              "queries": 299,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            },
+            {
+              "degree_cap": 4,
+              "queries": 794,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            }
+          ]
+        },
+        {
+          "name": "hidden-quartic",
+          "program": null,
+          "special": "quartic",
+          "actual_degree": 4,
+          "structural_degree_bound": null,
+          "nonzero_vector_coefficients": 13,
+          "scalar_terms": 23,
+          "oracle_degree_queries": 794,
+          "structural_degree_queries": null,
+          "local": null,
+          "misdeclared_degree": 3,
+          "probe_results": [
+            {
+              "degree_cap": 0,
+              "queries": 1,
+              "exact": false,
+              "mismatches": 4095,
+              "first_counterexample": {
+                "x": 1,
+                "expected": 1,
+                "actual": 0,
+                "weight": 1
+              }
+            },
+            {
+              "degree_cap": 1,
+              "queries": 13,
+              "exact": false,
+              "mismatches": 256,
+              "first_counterexample": {
+                "x": 15,
+                "expected": 13,
+                "actual": 12,
+                "weight": 4
+              }
+            },
+            {
+              "degree_cap": 2,
+              "queries": 79,
+              "exact": false,
+              "mismatches": 256,
+              "first_counterexample": {
+                "x": 15,
+                "expected": 13,
+                "actual": 12,
+                "weight": 4
+              }
+            },
+            {
+              "degree_cap": 3,
+              "queries": 299,
+              "exact": false,
+              "mismatches": 256,
+              "first_counterexample": {
+                "x": 15,
+                "expected": 13,
+                "actual": 12,
+                "weight": 4
+              }
+            },
+            {
+              "degree_cap": 4,
+              "queries": 794,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            }
+          ]
+        }
+      ],
+      "equivalences": [
+        {
+          "name": "double-complement",
+          "left": [],
+          "right": [
+            "invert",
+            "invert"
+          ],
+          "equivalent": true,
+          "actual_max_degree": 1,
+          "structural_degree_bound": 1,
+          "structural_probe_count": 13,
+          "basis_equal": true,
+          "mismatches": 0,
+          "first_counterexample": null
+        },
+        {
+          "name": "rotation-square",
+          "left": [
+            "rotL2"
+          ],
+          "right": [
+            "rotL1",
+            "rotL1"
+          ],
+          "equivalent": true,
+          "actual_max_degree": 1,
+          "structural_degree_bound": 1,
+          "structural_probe_count": 13,
+          "basis_equal": true,
+          "mismatches": 0,
+          "first_counterexample": null
+        },
+        {
+          "name": "union-shift-commute",
+          "left": [
+            "orL1",
+            "orL2"
+          ],
+          "right": [
+            "orL2",
+            "orL1"
+          ],
+          "equivalent": true,
+          "actual_max_degree": 4,
+          "structural_degree_bound": 4,
+          "structural_probe_count": 794,
+          "basis_equal": true,
+          "mismatches": 0,
+          "first_counterexample": null
+        },
+        {
+          "name": "rotation-commute",
+          "left": [
+            "rotL1",
+            "rotL2"
+          ],
+          "right": [
+            "rotL2",
+            "rotL1"
+          ],
+          "equivalent": true,
+          "actual_max_degree": 1,
+          "structural_degree_bound": 1,
+          "structural_probe_count": 13,
+          "basis_equal": true,
+          "mismatches": 0,
+          "first_counterexample": null
+        },
+        {
+          "name": "complement-rotation",
+          "left": [
+            "invert",
+            "rotL1"
+          ],
+          "right": [
+            "rotL1",
+            "invert"
+          ],
+          "equivalent": true,
+          "actual_max_degree": 1,
+          "structural_degree_bound": 1,
+          "structural_probe_count": 13,
+          "basis_equal": true,
+          "mismatches": 0,
+          "first_counterexample": null
+        },
+        {
+          "name": "even-mask-idempotent",
+          "left": [
+            "evenMask"
+          ],
+          "right": [
+            "evenMask",
+            "evenMask"
+          ],
+          "equivalent": true,
+          "actual_max_degree": 1,
+          "structural_degree_bound": 1,
+          "structural_probe_count": 13,
+          "basis_equal": true,
+          "mismatches": 0,
+          "first_counterexample": null
+        },
+        {
+          "name": "union-vs-xor",
+          "left": [
+            "orL1"
+          ],
+          "right": [
+            "xorL1"
+          ],
+          "equivalent": false,
+          "actual_max_degree": 2,
+          "structural_degree_bound": 2,
+          "structural_probe_count": 79,
+          "basis_equal": true,
+          "mismatches": 3719,
+          "first_counterexample": {
+            "x": 3,
+            "expected": 5,
+            "actual": 7,
+            "weight": 2
+          }
+        },
+        {
+          "name": "intersection-direction",
+          "left": [
+            "andL1"
+          ],
+          "right": [
+            "andR1"
+          ],
+          "equivalent": false,
+          "actual_max_degree": 2,
+          "structural_degree_bound": 2,
+          "structural_probe_count": 79,
+          "basis_equal": true,
+          "mismatches": 3719,
+          "first_counterexample": {
+            "x": 3,
+            "expected": 1,
+            "actual": 2,
+            "weight": 2
+          }
+        },
+        {
+          "name": "intersection-square",
+          "left": [
+            "andL1"
+          ],
+          "right": [
+            "andL1",
+            "andL1"
+          ],
+          "equivalent": false,
+          "actual_max_degree": 3,
+          "structural_degree_bound": 3,
+          "structural_probe_count": 299,
+          "basis_equal": true,
+          "mismatches": 3719,
+          "first_counterexample": {
+            "x": 3,
+            "expected": 0,
+            "actual": 2,
+            "weight": 2
+          }
+        }
+      ]
+    },
+    {
+      "width": 16,
+      "truth_table_queries": 65536,
+      "binomial_probe_counts": [
+        1,
+        17,
+        137,
+        697,
+        2517,
+        6885,
+        14893,
+        26333,
+        39203,
+        50643,
+        58651,
+        63019,
+        64839,
+        65399,
+        65519,
+        65535,
+        65536
+      ],
+      "cases": [
+        {
+          "name": "identity",
+          "program": [],
+          "special": null,
+          "actual_degree": 1,
+          "structural_degree_bound": 1,
+          "nonzero_vector_coefficients": 16,
+          "scalar_terms": 16,
+          "oracle_degree_queries": 17,
+          "structural_degree_queries": 17,
+          "local": {
+            "queries": 17,
+            "per_bit_probe_counts": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            "max_dependency_bits": 1,
+            "degree_bounds": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "dependency_masks": [
+              1,
+              2,
+              4,
+              8,
+              16,
+              32,
+              64,
+              128,
+              256,
+              512,
+              1024,
+              2048,
+              4096,
+              8192,
+              16384,
+              32768
+            ],
+            "exact": true
+          },
+          "misdeclared_degree": null,
+          "probe_results": [
+            {
+              "degree_cap": 0,
+              "queries": 1,
+              "exact": false,
+              "mismatches": 65535,
+              "first_counterexample": {
+                "x": 1,
+                "expected": 1,
+                "actual": 0,
+                "weight": 1
+              }
+            },
+            {
+              "degree_cap": 1,
+              "queries": 17,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            },
+            {
+              "degree_cap": 2,
+              "queries": 137,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            },
+            {
+              "degree_cap": 3,
+              "queries": 697,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            },
+            {
+              "degree_cap": 4,
+              "queries": 2517,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            }
+          ]
+        },
+        {
+          "name": "union-shift",
+          "program": [
+            "orL2"
+          ],
+          "special": null,
+          "actual_degree": 2,
+          "structural_degree_bound": 2,
+          "nonzero_vector_coefficients": 30,
+          "scalar_terms": 44,
+          "oracle_degree_queries": 137,
+          "structural_degree_queries": 137,
+          "local": {
+            "queries": 31,
+            "per_bit_probe_counts": [
+              2,
+              2,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4
+            ],
+            "max_dependency_bits": 2,
+            "degree_bounds": [
+              1,
+              1,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            "dependency_masks": [
+              1,
+              2,
+              5,
+              10,
+              20,
+              40,
+              80,
+              160,
+              320,
+              640,
+              1280,
+              2560,
+              5120,
+              10240,
+              20480,
+              40960
+            ],
+            "exact": true
+          },
+          "misdeclared_degree": null,
+          "probe_results": [
+            {
+              "degree_cap": 0,
+              "queries": 1,
+              "exact": false,
+              "mismatches": 65535,
+              "first_counterexample": {
+                "x": 1,
+                "expected": 5,
+                "actual": 0,
+                "weight": 1
+              }
+            },
+            {
+              "degree_cap": 1,
+              "queries": 17,
+              "exact": false,
+              "mismatches": 62511,
+              "first_counterexample": {
+                "x": 5,
+                "expected": 21,
+                "actual": 17,
+                "weight": 2
+              }
+            },
+            {
+              "degree_cap": 2,
+              "queries": 137,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            },
+            {
+              "degree_cap": 3,
+              "queries": 697,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            },
+            {
+              "degree_cap": 4,
+              "queries": 2517,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            }
+          ]
+        },
+        {
+          "name": "xor-shift",
+          "program": [
+            "xorR2"
+          ],
+          "special": null,
+          "actual_degree": 1,
+          "structural_degree_bound": 1,
+          "nonzero_vector_coefficients": 16,
+          "scalar_terms": 30,
+          "oracle_degree_queries": 17,
+          "structural_degree_queries": 17,
+          "local": {
+            "queries": 17,
+            "per_bit_probe_counts": [
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              2,
+              2
+            ],
+            "max_dependency_bits": 2,
+            "degree_bounds": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "dependency_masks": [
+              5,
+              10,
+              20,
+              40,
+              80,
+              160,
+              320,
+              640,
+              1280,
+              2560,
+              5120,
+              10240,
+              20480,
+              40960,
+              16384,
+              32768
+            ],
+            "exact": true
+          },
+          "misdeclared_degree": null,
+          "probe_results": [
+            {
+              "degree_cap": 0,
+              "queries": 1,
+              "exact": false,
+              "mismatches": 65535,
+              "first_counterexample": {
+                "x": 1,
+                "expected": 1,
+                "actual": 0,
+                "weight": 1
+              }
+            },
+            {
+              "degree_cap": 1,
+              "queries": 17,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            },
+            {
+              "degree_cap": 2,
+              "queries": 137,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            },
+            {
+              "degree_cap": 3,
+              "queries": 697,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            },
+            {
+              "degree_cap": 4,
+              "queries": 2517,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            }
+          ]
+        },
+        {
+          "name": "intersection-shift",
+          "program": [
+            "andL1"
+          ],
+          "special": null,
+          "actual_degree": 2,
+          "structural_degree_bound": 2,
+          "nonzero_vector_coefficients": 15,
+          "scalar_terms": 15,
+          "oracle_degree_queries": 137,
+          "structural_degree_queries": 137,
+          "local": {
+            "queries": 32,
+            "per_bit_probe_counts": [
+              2,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4
+            ],
+            "max_dependency_bits": 2,
+            "degree_bounds": [
+              1,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            "dependency_masks": [
+              1,
+              3,
+              6,
+              12,
+              24,
+              48,
+              96,
+              192,
+              384,
+              768,
+              1536,
+              3072,
+              6144,
+              12288,
+              24576,
+              49152
+            ],
+            "exact": true
+          },
+          "misdeclared_degree": null,
+          "probe_results": [
+            {
+              "degree_cap": 0,
+              "queries": 1,
+              "exact": false,
+              "mismatches": 62952,
+              "first_counterexample": {
+                "x": 3,
+                "expected": 2,
+                "actual": 0,
+                "weight": 2
+              }
+            },
+            {
+              "degree_cap": 1,
+              "queries": 17,
+              "exact": false,
+              "mismatches": 62952,
+              "first_counterexample": {
+                "x": 3,
+                "expected": 2,
+                "actual": 0,
+                "weight": 2
+              }
+            },
+            {
+              "degree_cap": 2,
+              "queries": 137,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            },
+            {
+              "degree_cap": 3,
+              "queries": 697,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            },
+            {
+              "degree_cap": 4,
+              "queries": 2517,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            }
+          ]
+        },
+        {
+          "name": "rotation",
+          "program": [
+            "rotL2"
+          ],
+          "special": null,
+          "actual_degree": 1,
+          "structural_degree_bound": 1,
+          "nonzero_vector_coefficients": 16,
+          "scalar_terms": 16,
+          "oracle_degree_queries": 17,
+          "structural_degree_queries": 17,
+          "local": {
+            "queries": 17,
+            "per_bit_probe_counts": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            "max_dependency_bits": 1,
+            "degree_bounds": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "dependency_masks": [
+              16384,
+              32768,
+              1,
+              2,
+              4,
+              8,
+              16,
+              32,
+              64,
+              128,
+              256,
+              512,
+              1024,
+              2048,
+              4096,
+              8192
+            ],
+            "exact": true
+          },
+          "misdeclared_degree": null,
+          "probe_results": [
+            {
+              "degree_cap": 0,
+              "queries": 1,
+              "exact": false,
+              "mismatches": 65535,
+              "first_counterexample": {
+                "x": 1,
+                "expected": 4,
+                "actual": 0,
+                "weight": 1
+              }
+            },
+            {
+              "degree_cap": 1,
+              "queries": 17,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            },
+            {
+              "degree_cap": 2,
+              "queries": 137,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            },
+            {
+              "degree_cap": 3,
+              "queries": 697,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            },
+            {
+              "degree_cap": 4,
+              "queries": 2517,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            }
+          ]
+        },
+        {
+          "name": "complement",
+          "program": [
+            "invert"
+          ],
+          "special": null,
+          "actual_degree": 1,
+          "structural_degree_bound": 1,
+          "nonzero_vector_coefficients": 17,
+          "scalar_terms": 32,
+          "oracle_degree_queries": 17,
+          "structural_degree_queries": 17,
+          "local": {
+            "queries": 17,
+            "per_bit_probe_counts": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            "max_dependency_bits": 1,
+            "degree_bounds": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "dependency_masks": [
+              1,
+              2,
+              4,
+              8,
+              16,
+              32,
+              64,
+              128,
+              256,
+              512,
+              1024,
+              2048,
+              4096,
+              8192,
+              16384,
+              32768
+            ],
+            "exact": true
+          },
+          "misdeclared_degree": null,
+          "probe_results": [
+            {
+              "degree_cap": 0,
+              "queries": 1,
+              "exact": false,
+              "mismatches": 65535,
+              "first_counterexample": {
+                "x": 1,
+                "expected": 65534,
+                "actual": 65535,
+                "weight": 1
+              }
+            },
+            {
+              "degree_cap": 1,
+              "queries": 17,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            },
+            {
+              "degree_cap": 2,
+              "queries": 137,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            },
+            {
+              "degree_cap": 3,
+              "queries": 697,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            },
+            {
+              "degree_cap": 4,
+              "queries": 2517,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            }
+          ]
+        },
+        {
+          "name": "union-intersection",
+          "program": [
+            "orL2",
+            "andR1"
+          ],
+          "special": null,
+          "actual_degree": 4,
+          "structural_degree_bound": 4,
+          "nonzero_vector_coefficients": 81,
+          "scalar_terms": 121,
+          "oracle_degree_queries": 2517,
+          "structural_degree_queries": 2517,
+          "local": {
+            "queries": 112,
+            "per_bit_probe_counts": [
+              4,
+              8,
+              16,
+              16,
+              16,
+              16,
+              16,
+              16,
+              16,
+              16,
+              16,
+              16,
+              16,
+              16,
+              16,
+              4
+            ],
+            "max_dependency_bits": 4,
+            "degree_bounds": [
+              2,
+              3,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              2
+            ],
+            "dependency_masks": [
+              3,
+              7,
+              15,
+              30,
+              60,
+              120,
+              240,
+              480,
+              960,
+              1920,
+              3840,
+              7680,
+              15360,
+              30720,
+              61440,
+              40960
+            ],
+            "exact": true
+          },
+          "misdeclared_degree": null,
+          "probe_results": [
+            {
+              "degree_cap": 0,
+              "queries": 1,
+              "exact": false,
+              "mismatches": 64512,
+              "first_counterexample": {
+                "x": 3,
+                "expected": 7,
+                "actual": 0,
+                "weight": 2
+              }
+            },
+            {
+              "degree_cap": 1,
+              "queries": 17,
+              "exact": false,
+              "mismatches": 64512,
+              "first_counterexample": {
+                "x": 3,
+                "expected": 7,
+                "actual": 0,
+                "weight": 2
+              }
+            },
+            {
+              "degree_cap": 2,
+              "queries": 137,
+              "exact": false,
+              "mismatches": 58300,
+              "first_counterexample": {
+                "x": 7,
+                "expected": 15,
+                "actual": 9,
+                "weight": 3
+              }
+            },
+            {
+              "degree_cap": 3,
+              "queries": 697,
+              "exact": false,
+              "mismatches": 25888,
+              "first_counterexample": {
+                "x": 15,
+                "expected": 31,
+                "actual": 27,
+                "weight": 4
+              }
+            },
+            {
+              "degree_cap": 4,
+              "queries": 2517,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            }
+          ]
+        },
+        {
+          "name": "xor-union",
+          "program": [
+            "xorL1",
+            "orR1"
+          ],
+          "special": null,
+          "actual_degree": 2,
+          "structural_degree_bound": 2,
+          "nonzero_vector_coefficients": 45,
+          "scalar_terms": 89,
+          "oracle_degree_queries": 137,
+          "structural_degree_queries": 137,
+          "local": {
+            "queries": 46,
+            "per_bit_probe_counts": [
+              4,
+              7,
+              7,
+              7,
+              7,
+              7,
+              7,
+              7,
+              7,
+              7,
+              7,
+              7,
+              7,
+              7,
+              7,
+              3
+            ],
+            "max_dependency_bits": 3,
+            "degree_bounds": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              1
+            ],
+            "dependency_masks": [
+              3,
+              7,
+              14,
+              28,
+              56,
+              112,
+              224,
+              448,
+              896,
+              1792,
+              3584,
+              7168,
+              14336,
+              28672,
+              57344,
+              49152
+            ],
+            "exact": true
+          },
+          "misdeclared_degree": null,
+          "probe_results": [
+            {
+              "degree_cap": 0,
+              "queries": 1,
+              "exact": false,
+              "mismatches": 65535,
+              "first_counterexample": {
+                "x": 1,
+                "expected": 3,
+                "actual": 0,
+                "weight": 1
+              }
+            },
+            {
+              "degree_cap": 1,
+              "queries": 17,
+              "exact": false,
+              "mismatches": 64941,
+              "first_counterexample": {
+                "x": 3,
+                "expected": 7,
+                "actual": 4,
+                "weight": 2
+              }
+            },
+            {
+              "degree_cap": 2,
+              "queries": 137,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            },
+            {
+              "degree_cap": 3,
+              "queries": 697,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            },
+            {
+              "degree_cap": 4,
+              "queries": 2517,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            }
+          ]
+        },
+        {
+          "name": "rotation-intersection",
+          "program": [
+            "rotL2",
+            "andL1"
+          ],
+          "special": null,
+          "actual_degree": 2,
+          "structural_degree_bound": 2,
+          "nonzero_vector_coefficients": 15,
+          "scalar_terms": 15,
+          "oracle_degree_queries": 137,
+          "structural_degree_queries": 137,
+          "local": {
+            "queries": 32,
+            "per_bit_probe_counts": [
+              2,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4
+            ],
+            "max_dependency_bits": 2,
+            "degree_bounds": [
+              1,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            "dependency_masks": [
+              16384,
+              49152,
+              32769,
+              3,
+              6,
+              12,
+              24,
+              48,
+              96,
+              192,
+              384,
+              768,
+              1536,
+              3072,
+              6144,
+              12288
+            ],
+            "exact": true
+          },
+          "misdeclared_degree": null,
+          "probe_results": [
+            {
+              "degree_cap": 0,
+              "queries": 1,
+              "exact": false,
+              "mismatches": 62952,
+              "first_counterexample": {
+                "x": 3,
+                "expected": 8,
+                "actual": 0,
+                "weight": 2
+              }
+            },
+            {
+              "degree_cap": 1,
+              "queries": 17,
+              "exact": false,
+              "mismatches": 62952,
+              "first_counterexample": {
+                "x": 3,
+                "expected": 8,
+                "actual": 0,
+                "weight": 2
+              }
+            },
+            {
+              "degree_cap": 2,
+              "queries": 137,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            },
+            {
+              "degree_cap": 3,
+              "queries": 697,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            },
+            {
+              "degree_cap": 4,
+              "queries": 2517,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            }
+          ]
+        },
+        {
+          "name": "complement-union",
+          "program": [
+            "invert",
+            "orL1"
+          ],
+          "special": null,
+          "actual_degree": 2,
+          "structural_degree_bound": 2,
+          "nonzero_vector_coefficients": 17,
+          "scalar_terms": 32,
+          "oracle_degree_queries": 137,
+          "structural_degree_queries": 137,
+          "local": {
+            "queries": 32,
+            "per_bit_probe_counts": [
+              2,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4
+            ],
+            "max_dependency_bits": 2,
+            "degree_bounds": [
+              1,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            "dependency_masks": [
+              1,
+              3,
+              6,
+              12,
+              24,
+              48,
+              96,
+              192,
+              384,
+              768,
+              1536,
+              3072,
+              6144,
+              12288,
+              24576,
+              49152
+            ],
+            "exact": true
+          },
+          "misdeclared_degree": null,
+          "probe_results": [
+            {
+              "degree_cap": 0,
+              "queries": 1,
+              "exact": false,
+              "mismatches": 63939,
+              "first_counterexample": {
+                "x": 1,
+                "expected": 65534,
+                "actual": 65535,
+                "weight": 1
+              }
+            },
+            {
+              "degree_cap": 1,
+              "queries": 17,
+              "exact": false,
+              "mismatches": 62952,
+              "first_counterexample": {
+                "x": 3,
+                "expected": 65532,
+                "actual": 65534,
+                "weight": 2
+              }
+            },
+            {
+              "degree_cap": 2,
+              "queries": 137,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            },
+            {
+              "degree_cap": 3,
+              "queries": 697,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            },
+            {
+              "degree_cap": 4,
+              "queries": 2517,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            }
+          ]
+        },
+        {
+          "name": "three-composition-a",
+          "program": [
+            "orL1",
+            "xorR2",
+            "andL1"
+          ],
+          "special": null,
+          "actual_degree": 4,
+          "structural_degree_bound": 4,
+          "nonzero_vector_coefficients": 129,
+          "scalar_terms": 209,
+          "oracle_degree_queries": 2517,
+          "structural_degree_queries": 2517,
+          "local": {
+            "queries": 196,
+            "per_bit_probe_counts": [
+              7,
+              16,
+              31,
+              31,
+              31,
+              31,
+              31,
+              31,
+              31,
+              31,
+              31,
+              31,
+              31,
+              31,
+              16,
+              8
+            ],
+            "max_dependency_bits": 5,
+            "degree_bounds": [
+              2,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              3
+            ],
+            "dependency_masks": [
+              7,
+              15,
+              31,
+              62,
+              124,
+              248,
+              496,
+              992,
+              1984,
+              3968,
+              7936,
+              15872,
+              31744,
+              63488,
+              61440,
+              57344
+            ],
+            "exact": true
+          },
+          "misdeclared_degree": null,
+          "probe_results": [
+            {
+              "degree_cap": 0,
+              "queries": 1,
+              "exact": false,
+              "mismatches": 64499,
+              "first_counterexample": {
+                "x": 1,
+                "expected": 2,
+                "actual": 0,
+                "weight": 1
+              }
+            },
+            {
+              "degree_cap": 1,
+              "queries": 17,
+              "exact": false,
+              "mismatches": 64774,
+              "first_counterexample": {
+                "x": 5,
+                "expected": 8,
+                "actual": 12,
+                "weight": 2
+              }
+            },
+            {
+              "degree_cap": 2,
+              "queries": 137,
+              "exact": false,
+              "mismatches": 60923,
+              "first_counterexample": {
+                "x": 7,
+                "expected": 8,
+                "actual": 14,
+                "weight": 3
+              }
+            },
+            {
+              "degree_cap": 3,
+              "queries": 697,
+              "exact": false,
+              "mismatches": 28248,
+              "first_counterexample": {
+                "x": 27,
+                "expected": 32,
+                "actual": 36,
+                "weight": 4
+              }
+            },
+            {
+              "degree_cap": 4,
+              "queries": 2517,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            }
+          ]
+        },
+        {
+          "name": "three-composition-b",
+          "program": [
+            "rotL2",
+            "xorL1",
+            "orR1"
+          ],
+          "special": null,
+          "actual_degree": 2,
+          "structural_degree_bound": 2,
+          "nonzero_vector_coefficients": 45,
+          "scalar_terms": 89,
+          "oracle_degree_queries": 137,
+          "structural_degree_queries": 137,
+          "local": {
+            "queries": 46,
+            "per_bit_probe_counts": [
+              4,
+              7,
+              7,
+              7,
+              7,
+              7,
+              7,
+              7,
+              7,
+              7,
+              7,
+              7,
+              7,
+              7,
+              7,
+              3
+            ],
+            "max_dependency_bits": 3,
+            "degree_bounds": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              1
+            ],
+            "dependency_masks": [
+              49152,
+              49153,
+              32771,
+              7,
+              14,
+              28,
+              56,
+              112,
+              224,
+              448,
+              896,
+              1792,
+              3584,
+              7168,
+              14336,
+              12288
+            ],
+            "exact": true
+          },
+          "misdeclared_degree": null,
+          "probe_results": [
+            {
+              "degree_cap": 0,
+              "queries": 1,
+              "exact": false,
+              "mismatches": 65535,
+              "first_counterexample": {
+                "x": 1,
+                "expected": 14,
+                "actual": 0,
+                "weight": 1
+              }
+            },
+            {
+              "degree_cap": 1,
+              "queries": 17,
+              "exact": false,
+              "mismatches": 64941,
+              "first_counterexample": {
+                "x": 3,
+                "expected": 30,
+                "actual": 18,
+                "weight": 2
+              }
+            },
+            {
+              "degree_cap": 2,
+              "queries": 137,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            },
+            {
+              "degree_cap": 3,
+              "queries": 697,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            },
+            {
+              "degree_cap": 4,
+              "queries": 2517,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            }
+          ]
+        },
+        {
+          "name": "increment",
+          "program": null,
+          "special": "increment",
+          "actual_degree": 15,
+          "structural_degree_bound": null,
+          "nonzero_vector_coefficients": 31,
+          "scalar_terms": 32,
+          "oracle_degree_queries": 65535,
+          "structural_degree_queries": null,
+          "local": null,
+          "misdeclared_degree": null,
+          "probe_results": [
+            {
+              "degree_cap": 0,
+              "queries": 1,
+              "exact": false,
+              "mismatches": 65535,
+              "first_counterexample": {
+                "x": 1,
+                "expected": 2,
+                "actual": 1,
+                "weight": 1
+              }
+            },
+            {
+              "degree_cap": 1,
+              "queries": 17,
+              "exact": false,
+              "mismatches": 16384,
+              "first_counterexample": {
+                "x": 3,
+                "expected": 4,
+                "actual": 0,
+                "weight": 2
+              }
+            },
+            {
+              "degree_cap": 2,
+              "queries": 137,
+              "exact": false,
+              "mismatches": 8192,
+              "first_counterexample": {
+                "x": 7,
+                "expected": 8,
+                "actual": 0,
+                "weight": 3
+              }
+            },
+            {
+              "degree_cap": 3,
+              "queries": 697,
+              "exact": false,
+              "mismatches": 4096,
+              "first_counterexample": {
+                "x": 15,
+                "expected": 16,
+                "actual": 0,
+                "weight": 4
+              }
+            },
+            {
+              "degree_cap": 4,
+              "queries": 2517,
+              "exact": false,
+              "mismatches": 2048,
+              "first_counterexample": {
+                "x": 31,
+                "expected": 32,
+                "actual": 0,
+                "weight": 5
+              }
+            },
+            {
+              "degree_cap": 15,
+              "queries": 65535,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            }
+          ]
+        },
+        {
+          "name": "conjunction-broadcast",
+          "program": null,
+          "special": "conjunction",
+          "actual_degree": 2,
+          "structural_degree_bound": null,
+          "nonzero_vector_coefficients": 1,
+          "scalar_terms": 16,
+          "oracle_degree_queries": 137,
+          "structural_degree_queries": null,
+          "local": null,
+          "misdeclared_degree": null,
+          "probe_results": [
+            {
+              "degree_cap": 0,
+              "queries": 1,
+              "exact": false,
+              "mismatches": 16384,
+              "first_counterexample": {
+                "x": 3,
+                "expected": 65535,
+                "actual": 0,
+                "weight": 2
+              }
+            },
+            {
+              "degree_cap": 1,
+              "queries": 17,
+              "exact": false,
+              "mismatches": 16384,
+              "first_counterexample": {
+                "x": 3,
+                "expected": 65535,
+                "actual": 0,
+                "weight": 2
+              }
+            },
+            {
+              "degree_cap": 2,
+              "queries": 137,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            },
+            {
+              "degree_cap": 3,
+              "queries": 697,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            },
+            {
+              "degree_cap": 4,
+              "queries": 2517,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            }
+          ]
+        },
+        {
+          "name": "hidden-cubic",
+          "program": null,
+          "special": "cubic",
+          "actual_degree": 3,
+          "structural_degree_bound": null,
+          "nonzero_vector_coefficients": 31,
+          "scalar_terms": 45,
+          "oracle_degree_queries": 697,
+          "structural_degree_queries": null,
+          "local": null,
+          "misdeclared_degree": 2,
+          "probe_results": [
+            {
+              "degree_cap": 0,
+              "queries": 1,
+              "exact": false,
+              "mismatches": 65535,
+              "first_counterexample": {
+                "x": 1,
+                "expected": 5,
+                "actual": 0,
+                "weight": 1
+              }
+            },
+            {
+              "degree_cap": 1,
+              "queries": 17,
+              "exact": false,
+              "mismatches": 62511,
+              "first_counterexample": {
+                "x": 5,
+                "expected": 21,
+                "actual": 17,
+                "weight": 2
+              }
+            },
+            {
+              "degree_cap": 2,
+              "queries": 137,
+              "exact": false,
+              "mismatches": 8192,
+              "first_counterexample": {
+                "x": 7,
+                "expected": 30,
+                "actual": 31,
+                "weight": 3
+              }
+            },
+            {
+              "degree_cap": 3,
+              "queries": 697,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            },
+            {
+              "degree_cap": 4,
+              "queries": 2517,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            }
+          ]
+        },
+        {
+          "name": "hidden-quartic",
+          "program": null,
+          "special": "quartic",
+          "actual_degree": 4,
+          "structural_degree_bound": null,
+          "nonzero_vector_coefficients": 17,
+          "scalar_terms": 31,
+          "oracle_degree_queries": 2517,
+          "structural_degree_queries": null,
+          "local": null,
+          "misdeclared_degree": 3,
+          "probe_results": [
+            {
+              "degree_cap": 0,
+              "queries": 1,
+              "exact": false,
+              "mismatches": 65535,
+              "first_counterexample": {
+                "x": 1,
+                "expected": 1,
+                "actual": 0,
+                "weight": 1
+              }
+            },
+            {
+              "degree_cap": 1,
+              "queries": 17,
+              "exact": false,
+              "mismatches": 4096,
+              "first_counterexample": {
+                "x": 15,
+                "expected": 13,
+                "actual": 12,
+                "weight": 4
+              }
+            },
+            {
+              "degree_cap": 2,
+              "queries": 137,
+              "exact": false,
+              "mismatches": 4096,
+              "first_counterexample": {
+                "x": 15,
+                "expected": 13,
+                "actual": 12,
+                "weight": 4
+              }
+            },
+            {
+              "degree_cap": 3,
+              "queries": 697,
+              "exact": false,
+              "mismatches": 4096,
+              "first_counterexample": {
+                "x": 15,
+                "expected": 13,
+                "actual": 12,
+                "weight": 4
+              }
+            },
+            {
+              "degree_cap": 4,
+              "queries": 2517,
+              "exact": true,
+              "mismatches": 0,
+              "first_counterexample": null
+            }
+          ]
+        }
+      ],
+      "equivalences": [
+        {
+          "name": "double-complement",
+          "left": [],
+          "right": [
+            "invert",
+            "invert"
+          ],
+          "equivalent": true,
+          "actual_max_degree": 1,
+          "structural_degree_bound": 1,
+          "structural_probe_count": 17,
+          "basis_equal": true,
+          "mismatches": 0,
+          "first_counterexample": null
+        },
+        {
+          "name": "rotation-square",
+          "left": [
+            "rotL2"
+          ],
+          "right": [
+            "rotL1",
+            "rotL1"
+          ],
+          "equivalent": true,
+          "actual_max_degree": 1,
+          "structural_degree_bound": 1,
+          "structural_probe_count": 17,
+          "basis_equal": true,
+          "mismatches": 0,
+          "first_counterexample": null
+        },
+        {
+          "name": "union-shift-commute",
+          "left": [
+            "orL1",
+            "orL2"
+          ],
+          "right": [
+            "orL2",
+            "orL1"
+          ],
+          "equivalent": true,
+          "actual_max_degree": 4,
+          "structural_degree_bound": 4,
+          "structural_probe_count": 2517,
+          "basis_equal": true,
+          "mismatches": 0,
+          "first_counterexample": null
+        },
+        {
+          "name": "rotation-commute",
+          "left": [
+            "rotL1",
+            "rotL2"
+          ],
+          "right": [
+            "rotL2",
+            "rotL1"
+          ],
+          "equivalent": true,
+          "actual_max_degree": 1,
+          "structural_degree_bound": 1,
+          "structural_probe_count": 17,
+          "basis_equal": true,
+          "mismatches": 0,
+          "first_counterexample": null
+        },
+        {
+          "name": "complement-rotation",
+          "left": [
+            "invert",
+            "rotL1"
+          ],
+          "right": [
+            "rotL1",
+            "invert"
+          ],
+          "equivalent": true,
+          "actual_max_degree": 1,
+          "structural_degree_bound": 1,
+          "structural_probe_count": 17,
+          "basis_equal": true,
+          "mismatches": 0,
+          "first_counterexample": null
+        },
+        {
+          "name": "even-mask-idempotent",
+          "left": [
+            "evenMask"
+          ],
+          "right": [
+            "evenMask",
+            "evenMask"
+          ],
+          "equivalent": true,
+          "actual_max_degree": 1,
+          "structural_degree_bound": 1,
+          "structural_probe_count": 17,
+          "basis_equal": true,
+          "mismatches": 0,
+          "first_counterexample": null
+        },
+        {
+          "name": "union-vs-xor",
+          "left": [
+            "orL1"
+          ],
+          "right": [
+            "xorL1"
+          ],
+          "equivalent": false,
+          "actual_max_degree": 2,
+          "structural_degree_bound": 2,
+          "structural_probe_count": 137,
+          "basis_equal": true,
+          "mismatches": 62952,
+          "first_counterexample": {
+            "x": 3,
+            "expected": 5,
+            "actual": 7,
+            "weight": 2
+          }
+        },
+        {
+          "name": "intersection-direction",
+          "left": [
+            "andL1"
+          ],
+          "right": [
+            "andR1"
+          ],
+          "equivalent": false,
+          "actual_max_degree": 2,
+          "structural_degree_bound": 2,
+          "structural_probe_count": 137,
+          "basis_equal": true,
+          "mismatches": 62952,
+          "first_counterexample": {
+            "x": 3,
+            "expected": 1,
+            "actual": 2,
+            "weight": 2
+          }
+        },
+        {
+          "name": "intersection-square",
+          "left": [
+            "andL1"
+          ],
+          "right": [
+            "andL1",
+            "andL1"
+          ],
+          "equivalent": false,
+          "actual_max_degree": 3,
+          "structural_degree_bound": 3,
+          "structural_probe_count": 697,
+          "basis_equal": true,
+          "mismatches": 62952,
+          "first_counterexample": {
+            "x": 3,
+            "expected": 0,
+            "actual": 2,
+            "weight": 2
+          }
+        }
+      ]
+    }
+  ]
+}

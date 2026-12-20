@@ -1,0 +1,1940 @@
+{
+  "schema": "kernel-comp-15/v1",
+  "scope": "finite policy-relative subset-sum support compression",
+  "sizes": [
+    8,
+    12,
+    16
+  ],
+  "seeds": [
+    11,
+    29,
+    47,
+    71,
+    101,
+    131,
+    173,
+    211
+  ],
+  "horizons": [
+    0,
+    1,
+    2,
+    4,
+    6
+  ],
+  "families": [
+    {
+      "name": "low-grid",
+      "q": [
+        8,
+        16,
+        24,
+        32,
+        40,
+        48,
+        56,
+        64
+      ],
+      "a": [
+        3,
+        7
+      ],
+      "cells": [
+        {
+          "horizon": 0,
+          "query_count": 8,
+          "truncated_bits": 65,
+          "cone_bits": [
+            8
+          ],
+          "initial_packed_bytes": 1,
+          "truncated_bytes": 9,
+          "shared_coordinate_entries": 8,
+          "shared_route_pairs": 0,
+          "coordinate_necessity_witnesses": 8,
+          "counts": {
+            "roots": 24,
+            "nodes": 24,
+            "edges": 0,
+            "query_checks": 192,
+            "packed_mismatches": 0,
+            "truncated_mismatches": 0,
+            "naive_mismatches": 0,
+            "naive_roots_failed": 0,
+            "naive_nodes_failed": 0,
+            "packed_bit_updates": 0,
+            "truncated_bit_updates": 0
+          },
+          "by_size": [
+            {
+              "size": 8,
+              "roots": 8,
+              "nodes": 8,
+              "edges": 0,
+              "query_checks": 64,
+              "packed_mismatches": 0,
+              "truncated_mismatches": 0,
+              "naive_mismatches": 0,
+              "naive_roots_failed": 0,
+              "naive_nodes_failed": 0,
+              "packed_bit_updates": 0,
+              "truncated_bit_updates": 0
+            },
+            {
+              "size": 12,
+              "roots": 8,
+              "nodes": 8,
+              "edges": 0,
+              "query_checks": 64,
+              "packed_mismatches": 0,
+              "truncated_mismatches": 0,
+              "naive_mismatches": 0,
+              "naive_roots_failed": 0,
+              "naive_nodes_failed": 0,
+              "packed_bit_updates": 0,
+              "truncated_bit_updates": 0
+            },
+            {
+              "size": 16,
+              "roots": 8,
+              "nodes": 8,
+              "edges": 0,
+              "query_checks": 64,
+              "packed_mismatches": 0,
+              "truncated_mismatches": 0,
+              "naive_mismatches": 0,
+              "naive_roots_failed": 0,
+              "naive_nodes_failed": 0,
+              "packed_bit_updates": 0,
+              "truncated_bit_updates": 0
+            }
+          ],
+          "naive_counterexample": null
+        },
+        {
+          "horizon": 1,
+          "query_count": 8,
+          "truncated_bits": 65,
+          "cone_bits": [
+            8,
+            24
+          ],
+          "initial_packed_bytes": 3,
+          "truncated_bytes": 9,
+          "shared_coordinate_entries": 32,
+          "shared_route_pairs": 16,
+          "coordinate_necessity_witnesses": 32,
+          "counts": {
+            "roots": 24,
+            "nodes": 72,
+            "edges": 48,
+            "query_checks": 576,
+            "packed_mismatches": 0,
+            "truncated_mismatches": 0,
+            "naive_mismatches": 53,
+            "naive_roots_failed": 19,
+            "naive_nodes_failed": 33,
+            "packed_bit_updates": 384,
+            "truncated_bit_updates": 3120
+          },
+          "by_size": [
+            {
+              "size": 8,
+              "roots": 8,
+              "nodes": 24,
+              "edges": 16,
+              "query_checks": 192,
+              "packed_mismatches": 0,
+              "truncated_mismatches": 0,
+              "naive_mismatches": 21,
+              "naive_roots_failed": 8,
+              "naive_nodes_failed": 16,
+              "packed_bit_updates": 128,
+              "truncated_bit_updates": 1040
+            },
+            {
+              "size": 12,
+              "roots": 8,
+              "nodes": 24,
+              "edges": 16,
+              "query_checks": 192,
+              "packed_mismatches": 0,
+              "truncated_mismatches": 0,
+              "naive_mismatches": 21,
+              "naive_roots_failed": 7,
+              "naive_nodes_failed": 11,
+              "packed_bit_updates": 128,
+              "truncated_bit_updates": 1040
+            },
+            {
+              "size": 16,
+              "roots": 8,
+              "nodes": 24,
+              "edges": 16,
+              "query_checks": 192,
+              "packed_mismatches": 0,
+              "truncated_mismatches": 0,
+              "naive_mismatches": 11,
+              "naive_roots_failed": 4,
+              "naive_nodes_failed": 6,
+              "packed_bit_updates": 128,
+              "truncated_bit_updates": 1040
+            }
+          ],
+          "naive_counterexample": {
+            "size": 8,
+            "seed": 11,
+            "weights": [
+              52,
+              71,
+              86,
+              81,
+              5,
+              5,
+              38,
+              96
+            ],
+            "extension_counts": [
+              1,
+              0
+            ],
+            "target": 8,
+            "exact": 1,
+            "naive": 0
+          }
+        },
+        {
+          "horizon": 2,
+          "query_count": 8,
+          "truncated_bits": 65,
+          "cone_bits": [
+            8,
+            24,
+            39
+          ],
+          "initial_packed_bytes": 5,
+          "truncated_bytes": 9,
+          "shared_coordinate_entries": 71,
+          "shared_route_pairs": 64,
+          "coordinate_necessity_witnesses": 71,
+          "counts": {
+            "roots": 24,
+            "nodes": 144,
+            "edges": 144,
+            "query_checks": 1152,
+            "packed_mismatches": 0,
+            "truncated_mismatches": 0,
+            "naive_mismatches": 191,
+            "naive_roots_failed": 21,
+            "naive_nodes_failed": 92,
+            "packed_bit_updates": 1920,
+            "truncated_bit_updates": 9360
+          },
+          "by_size": [
+            {
+              "size": 8,
+              "roots": 8,
+              "nodes": 48,
+              "edges": 48,
+              "query_checks": 384,
+              "packed_mismatches": 0,
+              "truncated_mismatches": 0,
+              "naive_mismatches": 72,
+              "naive_roots_failed": 8,
+              "naive_nodes_failed": 40,
+              "packed_bit_updates": 640,
+              "truncated_bit_updates": 3120
+            },
+            {
+              "size": 12,
+              "roots": 8,
+              "nodes": 48,
+              "edges": 48,
+              "query_checks": 384,
+              "packed_mismatches": 0,
+              "truncated_mismatches": 0,
+              "naive_mismatches": 72,
+              "naive_roots_failed": 7,
+              "naive_nodes_failed": 31,
+              "packed_bit_updates": 640,
+              "truncated_bit_updates": 3120
+            },
+            {
+              "size": 16,
+              "roots": 8,
+              "nodes": 48,
+              "edges": 48,
+              "query_checks": 384,
+              "packed_mismatches": 0,
+              "truncated_mismatches": 0,
+              "naive_mismatches": 47,
+              "naive_roots_failed": 6,
+              "naive_nodes_failed": 21,
+              "packed_bit_updates": 640,
+              "truncated_bit_updates": 3120
+            }
+          ],
+          "naive_counterexample": {
+            "size": 8,
+            "seed": 11,
+            "weights": [
+              52,
+              71,
+              86,
+              81,
+              5,
+              5,
+              38,
+              96
+            ],
+            "extension_counts": [
+              1,
+              0
+            ],
+            "target": 8,
+            "exact": 1,
+            "naive": 0
+          }
+        },
+        {
+          "horizon": 4,
+          "query_count": 8,
+          "truncated_bits": 65,
+          "cone_bits": [
+            8,
+            24,
+            39,
+            53,
+            61
+          ],
+          "initial_packed_bytes": 8,
+          "truncated_bytes": 9,
+          "shared_coordinate_entries": 185,
+          "shared_route_pairs": 248,
+          "coordinate_necessity_witnesses": 185,
+          "counts": {
+            "roots": 24,
+            "nodes": 360,
+            "edges": 480,
+            "query_checks": 2880,
+            "packed_mismatches": 0,
+            "truncated_mismatches": 0,
+            "naive_mismatches": 790,
+            "naive_roots_failed": 23,
+            "naive_nodes_failed": 281,
+            "packed_bit_updates": 11280,
+            "truncated_bit_updates": 31200
+          },
+          "by_size": [
+            {
+              "size": 8,
+              "roots": 8,
+              "nodes": 120,
+              "edges": 160,
+              "query_checks": 960,
+              "packed_mismatches": 0,
+              "truncated_mismatches": 0,
+              "naive_mismatches": 301,
+              "naive_roots_failed": 8,
+              "naive_nodes_failed": 112,
+              "packed_bit_updates": 3760,
+              "truncated_bit_updates": 10400
+            },
+            {
+              "size": 12,
+              "roots": 8,
+              "nodes": 120,
+              "edges": 160,
+              "query_checks": 960,
+              "packed_mismatches": 0,
+              "truncated_mismatches": 0,
+              "naive_mismatches": 288,
+              "naive_roots_failed": 8,
+              "naive_nodes_failed": 99,
+              "packed_bit_updates": 3760,
+              "truncated_bit_updates": 10400
+            },
+            {
+              "size": 16,
+              "roots": 8,
+              "nodes": 120,
+              "edges": 160,
+              "query_checks": 960,
+              "packed_mismatches": 0,
+              "truncated_mismatches": 0,
+              "naive_mismatches": 201,
+              "naive_roots_failed": 7,
+              "naive_nodes_failed": 70,
+              "packed_bit_updates": 3760,
+              "truncated_bit_updates": 10400
+            }
+          ],
+          "naive_counterexample": {
+            "size": 8,
+            "seed": 11,
+            "weights": [
+              52,
+              71,
+              86,
+              81,
+              5,
+              5,
+              38,
+              96
+            ],
+            "extension_counts": [
+              1,
+              0
+            ],
+            "target": 8,
+            "exact": 1,
+            "naive": 0
+          }
+        },
+        {
+          "horizon": 6,
+          "query_count": 8,
+          "truncated_bits": 65,
+          "cone_bits": [
+            8,
+            24,
+            39,
+            53,
+            61,
+            61,
+            61
+          ],
+          "initial_packed_bytes": 8,
+          "truncated_bytes": 9,
+          "shared_coordinate_entries": 307,
+          "shared_route_pairs": 492,
+          "coordinate_necessity_witnesses": 307,
+          "counts": {
+            "roots": 24,
+            "nodes": 672,
+            "edges": 1008,
+            "query_checks": 5376,
+            "packed_mismatches": 0,
+            "truncated_mismatches": 0,
+            "naive_mismatches": 1909,
+            "naive_roots_failed": 23,
+            "naive_nodes_failed": 564,
+            "packed_bit_updates": 31968,
+            "truncated_bit_updates": 65520
+          },
+          "by_size": [
+            {
+              "size": 8,
+              "roots": 8,
+              "nodes": 224,
+              "edges": 336,
+              "query_checks": 1792,
+              "packed_mismatches": 0,
+              "truncated_mismatches": 0,
+              "naive_mismatches": 746,
+              "naive_roots_failed": 8,
+              "naive_nodes_failed": 216,
+              "packed_bit_updates": 10656,
+              "truncated_bit_updates": 21840
+            },
+            {
+              "size": 12,
+              "roots": 8,
+              "nodes": 224,
+              "edges": 336,
+              "query_checks": 1792,
+              "packed_mismatches": 0,
+              "truncated_mismatches": 0,
+              "naive_mismatches": 692,
+              "naive_roots_failed": 8,
+              "naive_nodes_failed": 201,
+              "packed_bit_updates": 10656,
+              "truncated_bit_updates": 21840
+            },
+            {
+              "size": 16,
+              "roots": 8,
+              "nodes": 224,
+              "edges": 336,
+              "query_checks": 1792,
+              "packed_mismatches": 0,
+              "truncated_mismatches": 0,
+              "naive_mismatches": 471,
+              "naive_roots_failed": 7,
+              "naive_nodes_failed": 147,
+              "packed_bit_updates": 10656,
+              "truncated_bit_updates": 21840
+            }
+          ],
+          "naive_counterexample": {
+            "size": 8,
+            "seed": 11,
+            "weights": [
+              52,
+              71,
+              86,
+              81,
+              5,
+              5,
+              38,
+              96
+            ],
+            "extension_counts": [
+              1,
+              0
+            ],
+            "target": 8,
+            "exact": 1,
+            "naive": 0
+          }
+        }
+      ]
+    },
+    {
+      "name": "sparse-high",
+      "q": [
+        101,
+        149,
+        197,
+        245,
+        293,
+        341,
+        389,
+        437
+      ],
+      "a": [
+        7,
+        13,
+        29
+      ],
+      "cells": [
+        {
+          "horizon": 0,
+          "query_count": 8,
+          "truncated_bits": 438,
+          "cone_bits": [
+            8
+          ],
+          "initial_packed_bytes": 1,
+          "truncated_bytes": 55,
+          "shared_coordinate_entries": 8,
+          "shared_route_pairs": 0,
+          "coordinate_necessity_witnesses": 8,
+          "counts": {
+            "roots": 24,
+            "nodes": 24,
+            "edges": 0,
+            "query_checks": 192,
+            "packed_mismatches": 0,
+            "truncated_mismatches": 0,
+            "naive_mismatches": 0,
+            "naive_roots_failed": 0,
+            "naive_nodes_failed": 0,
+            "packed_bit_updates": 0,
+            "truncated_bit_updates": 0
+          },
+          "by_size": [
+            {
+              "size": 8,
+              "roots": 8,
+              "nodes": 8,
+              "edges": 0,
+              "query_checks": 64,
+              "packed_mismatches": 0,
+              "truncated_mismatches": 0,
+              "naive_mismatches": 0,
+              "naive_roots_failed": 0,
+              "naive_nodes_failed": 0,
+              "packed_bit_updates": 0,
+              "truncated_bit_updates": 0
+            },
+            {
+              "size": 12,
+              "roots": 8,
+              "nodes": 8,
+              "edges": 0,
+              "query_checks": 64,
+              "packed_mismatches": 0,
+              "truncated_mismatches": 0,
+              "naive_mismatches": 0,
+              "naive_roots_failed": 0,
+              "naive_nodes_failed": 0,
+              "packed_bit_updates": 0,
+              "truncated_bit_updates": 0
+            },
+            {
+              "size": 16,
+              "roots": 8,
+              "nodes": 8,
+              "edges": 0,
+              "query_checks": 64,
+              "packed_mismatches": 0,
+              "truncated_mismatches": 0,
+              "naive_mismatches": 0,
+              "naive_roots_failed": 0,
+              "naive_nodes_failed": 0,
+              "packed_bit_updates": 0,
+              "truncated_bit_updates": 0
+            }
+          ],
+          "naive_counterexample": null
+        },
+        {
+          "horizon": 1,
+          "query_count": 8,
+          "truncated_bits": 438,
+          "cone_bits": [
+            8,
+            32
+          ],
+          "initial_packed_bytes": 4,
+          "truncated_bytes": 55,
+          "shared_coordinate_entries": 40,
+          "shared_route_pairs": 24,
+          "coordinate_necessity_witnesses": 40,
+          "counts": {
+            "roots": 24,
+            "nodes": 96,
+            "edges": 72,
+            "query_checks": 768,
+            "packed_mismatches": 0,
+            "truncated_mismatches": 0,
+            "naive_mismatches": 37,
+            "naive_roots_failed": 11,
+            "naive_nodes_failed": 20,
+            "packed_bit_updates": 576,
+            "truncated_bit_updates": 31536
+          },
+          "by_size": [
+            {
+              "size": 8,
+              "roots": 8,
+              "nodes": 32,
+              "edges": 24,
+              "query_checks": 256,
+              "packed_mismatches": 0,
+              "truncated_mismatches": 0,
+              "naive_mismatches": 31,
+              "naive_roots_failed": 7,
+              "naive_nodes_failed": 14,
+              "packed_bit_updates": 192,
+              "truncated_bit_updates": 10512
+            },
+            {
+              "size": 12,
+              "roots": 8,
+              "nodes": 32,
+              "edges": 24,
+              "query_checks": 256,
+              "packed_mismatches": 0,
+              "truncated_mismatches": 0,
+              "naive_mismatches": 4,
+              "naive_roots_failed": 3,
+              "naive_nodes_failed": 4,
+              "packed_bit_updates": 192,
+              "truncated_bit_updates": 10512
+            },
+            {
+              "size": 16,
+              "roots": 8,
+              "nodes": 32,
+              "edges": 24,
+              "query_checks": 256,
+              "packed_mismatches": 0,
+              "truncated_mismatches": 0,
+              "naive_mismatches": 2,
+              "naive_roots_failed": 1,
+              "naive_nodes_failed": 2,
+              "packed_bit_updates": 192,
+              "truncated_bit_updates": 10512
+            }
+          ],
+          "naive_counterexample": {
+            "size": 8,
+            "seed": 11,
+            "weights": [
+              52,
+              71,
+              86,
+              81,
+              5,
+              5,
+              38,
+              96
+            ],
+            "extension_counts": [
+              1,
+              0,
+              0
+            ],
+            "target": 197,
+            "exact": 1,
+            "naive": 0
+          }
+        },
+        {
+          "horizon": 2,
+          "query_count": 8,
+          "truncated_bits": 438,
+          "cone_bits": [
+            8,
+            32,
+            80
+          ],
+          "initial_packed_bytes": 10,
+          "truncated_bytes": 55,
+          "shared_coordinate_entries": 120,
+          "shared_route_pairs": 120,
+          "coordinate_necessity_witnesses": 120,
+          "counts": {
+            "roots": 24,
+            "nodes": 240,
+            "edges": 288,
+            "query_checks": 1920,
+            "packed_mismatches": 0,
+            "truncated_mismatches": 0,
+            "naive_mismatches": 167,
+            "naive_roots_failed": 11,
+            "naive_nodes_failed": 79,
+            "packed_bit_updates": 4032,
+            "truncated_bit_updates": 126144
+          },
+          "by_size": [
+            {
+              "size": 8,
+              "roots": 8,
+              "nodes": 80,
+              "edges": 96,
+              "query_checks": 640,
+              "packed_mismatches": 0,
+              "truncated_mismatches": 0,
+              "naive_mismatches": 141,
+              "naive_roots_failed": 7,
+              "naive_nodes_failed": 53,
+              "packed_bit_updates": 1344,
+              "truncated_bit_updates": 42048
+            },
+            {
+              "size": 12,
+              "roots": 8,
+              "nodes": 80,
+              "edges": 96,
+              "query_checks": 640,
+              "packed_mismatches": 0,
+              "truncated_mismatches": 0,
+              "naive_mismatches": 19,
+              "naive_roots_failed": 3,
+              "naive_nodes_failed": 19,
+              "packed_bit_updates": 1344,
+              "truncated_bit_updates": 42048
+            },
+            {
+              "size": 16,
+              "roots": 8,
+              "nodes": 80,
+              "edges": 96,
+              "query_checks": 640,
+              "packed_mismatches": 0,
+              "truncated_mismatches": 0,
+              "naive_mismatches": 7,
+              "naive_roots_failed": 1,
+              "naive_nodes_failed": 7,
+              "packed_bit_updates": 1344,
+              "truncated_bit_updates": 42048
+            }
+          ],
+          "naive_counterexample": {
+            "size": 8,
+            "seed": 11,
+            "weights": [
+              52,
+              71,
+              86,
+              81,
+              5,
+              5,
+              38,
+              96
+            ],
+            "extension_counts": [
+              1,
+              0,
+              0
+            ],
+            "target": 197,
+            "exact": 1,
+            "naive": 0
+          }
+        },
+        {
+          "horizon": 4,
+          "query_count": 8,
+          "truncated_bits": 438,
+          "cone_bits": [
+            8,
+            32,
+            80,
+            146,
+            223
+          ],
+          "initial_packed_bytes": 28,
+          "truncated_bytes": 55,
+          "shared_coordinate_entries": 489,
+          "shared_route_pairs": 798,
+          "coordinate_necessity_witnesses": 489,
+          "counts": {
+            "roots": 24,
+            "nodes": 840,
+            "edges": 1440,
+            "query_checks": 6720,
+            "packed_mismatches": 0,
+            "truncated_mismatches": 0,
+            "naive_mismatches": 889,
+            "naive_roots_failed": 12,
+            "naive_nodes_failed": 353,
+            "packed_bit_updates": 47376,
+            "truncated_bit_updates": 630720
+          },
+          "by_size": [
+            {
+              "size": 8,
+              "roots": 8,
+              "nodes": 280,
+              "edges": 480,
+              "query_checks": 2240,
+              "packed_mismatches": 0,
+              "truncated_mismatches": 0,
+              "naive_mismatches": 771,
+              "naive_roots_failed": 8,
+              "naive_nodes_failed": 235,
+              "packed_bit_updates": 15792,
+              "truncated_bit_updates": 210240
+            },
+            {
+              "size": 12,
+              "roots": 8,
+              "nodes": 280,
+              "edges": 480,
+              "query_checks": 2240,
+              "packed_mismatches": 0,
+              "truncated_mismatches": 0,
+              "naive_mismatches": 88,
+              "naive_roots_failed": 3,
+              "naive_nodes_failed": 88,
+              "packed_bit_updates": 15792,
+              "truncated_bit_updates": 210240
+            },
+            {
+              "size": 16,
+              "roots": 8,
+              "nodes": 280,
+              "edges": 480,
+              "query_checks": 2240,
+              "packed_mismatches": 0,
+              "truncated_mismatches": 0,
+              "naive_mismatches": 30,
+              "naive_roots_failed": 1,
+              "naive_nodes_failed": 30,
+              "packed_bit_updates": 15792,
+              "truncated_bit_updates": 210240
+            }
+          ],
+          "naive_counterexample": {
+            "size": 8,
+            "seed": 11,
+            "weights": [
+              52,
+              71,
+              86,
+              81,
+              5,
+              5,
+              38,
+              96
+            ],
+            "extension_counts": [
+              1,
+              0,
+              0
+            ],
+            "target": 197,
+            "exact": 1,
+            "naive": 0
+          }
+        },
+        {
+          "horizon": 6,
+          "query_count": 8,
+          "truncated_bits": 438,
+          "cone_bits": [
+            8,
+            32,
+            80,
+            146,
+            223,
+            301,
+            362
+          ],
+          "initial_packed_bytes": 46,
+          "truncated_bytes": 55,
+          "shared_coordinate_entries": 1152,
+          "shared_route_pairs": 2370,
+          "coordinate_necessity_witnesses": 1152,
+          "counts": {
+            "roots": 24,
+            "nodes": 2016,
+            "edges": 4032,
+            "query_checks": 16128,
+            "packed_mismatches": 0,
+            "truncated_mismatches": 0,
+            "naive_mismatches": 2577,
+            "naive_roots_failed": 12,
+            "naive_nodes_failed": 929,
+            "packed_bit_updates": 237168,
+            "truncated_bit_updates": 1766016
+          },
+          "by_size": [
+            {
+              "size": 8,
+              "roots": 8,
+              "nodes": 672,
+              "edges": 1344,
+              "query_checks": 5376,
+              "packed_mismatches": 0,
+              "truncated_mismatches": 0,
+              "naive_mismatches": 2271,
+              "naive_roots_failed": 8,
+              "naive_nodes_failed": 623,
+              "packed_bit_updates": 79056,
+              "truncated_bit_updates": 588672
+            },
+            {
+              "size": 12,
+              "roots": 8,
+              "nodes": 672,
+              "edges": 1344,
+              "query_checks": 5376,
+              "packed_mismatches": 0,
+              "truncated_mismatches": 0,
+              "naive_mismatches": 229,
+              "naive_roots_failed": 3,
+              "naive_nodes_failed": 229,
+              "packed_bit_updates": 79056,
+              "truncated_bit_updates": 588672
+            },
+            {
+              "size": 16,
+              "roots": 8,
+              "nodes": 672,
+              "edges": 1344,
+              "query_checks": 5376,
+              "packed_mismatches": 0,
+              "truncated_mismatches": 0,
+              "naive_mismatches": 77,
+              "naive_roots_failed": 1,
+              "naive_nodes_failed": 77,
+              "packed_bit_updates": 79056,
+              "truncated_bit_updates": 588672
+            }
+          ],
+          "naive_counterexample": {
+            "size": 8,
+            "seed": 11,
+            "weights": [
+              52,
+              71,
+              86,
+              81,
+              5,
+              5,
+              38,
+              96
+            ],
+            "extension_counts": [
+              1,
+              0,
+              0
+            ],
+            "target": 197,
+            "exact": 1,
+            "naive": 0
+          }
+        }
+      ]
+    },
+    {
+      "name": "clustered",
+      "q": [
+        160,
+        161,
+        162,
+        163,
+        164,
+        165,
+        166,
+        167,
+        168,
+        169,
+        170,
+        171,
+        172,
+        173,
+        174,
+        175
+      ],
+      "a": [
+        1,
+        2,
+        3
+      ],
+      "cells": [
+        {
+          "horizon": 0,
+          "query_count": 16,
+          "truncated_bits": 176,
+          "cone_bits": [
+            16
+          ],
+          "initial_packed_bytes": 2,
+          "truncated_bytes": 22,
+          "shared_coordinate_entries": 16,
+          "shared_route_pairs": 0,
+          "coordinate_necessity_witnesses": 16,
+          "counts": {
+            "roots": 24,
+            "nodes": 24,
+            "edges": 0,
+            "query_checks": 384,
+            "packed_mismatches": 0,
+            "truncated_mismatches": 0,
+            "naive_mismatches": 0,
+            "naive_roots_failed": 0,
+            "naive_nodes_failed": 0,
+            "packed_bit_updates": 0,
+            "truncated_bit_updates": 0
+          },
+          "by_size": [
+            {
+              "size": 8,
+              "roots": 8,
+              "nodes": 8,
+              "edges": 0,
+              "query_checks": 128,
+              "packed_mismatches": 0,
+              "truncated_mismatches": 0,
+              "naive_mismatches": 0,
+              "naive_roots_failed": 0,
+              "naive_nodes_failed": 0,
+              "packed_bit_updates": 0,
+              "truncated_bit_updates": 0
+            },
+            {
+              "size": 12,
+              "roots": 8,
+              "nodes": 8,
+              "edges": 0,
+              "query_checks": 128,
+              "packed_mismatches": 0,
+              "truncated_mismatches": 0,
+              "naive_mismatches": 0,
+              "naive_roots_failed": 0,
+              "naive_nodes_failed": 0,
+              "packed_bit_updates": 0,
+              "truncated_bit_updates": 0
+            },
+            {
+              "size": 16,
+              "roots": 8,
+              "nodes": 8,
+              "edges": 0,
+              "query_checks": 128,
+              "packed_mismatches": 0,
+              "truncated_mismatches": 0,
+              "naive_mismatches": 0,
+              "naive_roots_failed": 0,
+              "naive_nodes_failed": 0,
+              "packed_bit_updates": 0,
+              "truncated_bit_updates": 0
+            }
+          ],
+          "naive_counterexample": null
+        },
+        {
+          "horizon": 1,
+          "query_count": 16,
+          "truncated_bits": 176,
+          "cone_bits": [
+            16,
+            19
+          ],
+          "initial_packed_bytes": 3,
+          "truncated_bytes": 22,
+          "shared_coordinate_entries": 35,
+          "shared_route_pairs": 48,
+          "coordinate_necessity_witnesses": 35,
+          "counts": {
+            "roots": 24,
+            "nodes": 96,
+            "edges": 72,
+            "query_checks": 1536,
+            "packed_mismatches": 0,
+            "truncated_mismatches": 0,
+            "naive_mismatches": 7,
+            "naive_roots_failed": 4,
+            "naive_nodes_failed": 7,
+            "packed_bit_updates": 1152,
+            "truncated_bit_updates": 12672
+          },
+          "by_size": [
+            {
+              "size": 8,
+              "roots": 8,
+              "nodes": 32,
+              "edges": 24,
+              "query_checks": 512,
+              "packed_mismatches": 0,
+              "truncated_mismatches": 0,
+              "naive_mismatches": 7,
+              "naive_roots_failed": 4,
+              "naive_nodes_failed": 7,
+              "packed_bit_updates": 384,
+              "truncated_bit_updates": 4224
+            },
+            {
+              "size": 12,
+              "roots": 8,
+              "nodes": 32,
+              "edges": 24,
+              "query_checks": 512,
+              "packed_mismatches": 0,
+              "truncated_mismatches": 0,
+              "naive_mismatches": 0,
+              "naive_roots_failed": 0,
+              "naive_nodes_failed": 0,
+              "packed_bit_updates": 384,
+              "truncated_bit_updates": 4224
+            },
+            {
+              "size": 16,
+              "roots": 8,
+              "nodes": 32,
+              "edges": 24,
+              "query_checks": 512,
+              "packed_mismatches": 0,
+              "truncated_mismatches": 0,
+              "naive_mismatches": 0,
+              "naive_roots_failed": 0,
+              "naive_nodes_failed": 0,
+              "packed_bit_updates": 384,
+              "truncated_bit_updates": 4224
+            }
+          ],
+          "naive_counterexample": {
+            "size": 8,
+            "seed": 11,
+            "weights": [
+              52,
+              71,
+              86,
+              81,
+              5,
+              5,
+              38,
+              96
+            ],
+            "extension_counts": [
+              0,
+              1,
+              0
+            ],
+            "target": 160,
+            "exact": 1,
+            "naive": 0
+          }
+        },
+        {
+          "horizon": 2,
+          "query_count": 16,
+          "truncated_bits": 176,
+          "cone_bits": [
+            16,
+            19,
+            22
+          ],
+          "initial_packed_bytes": 3,
+          "truncated_bytes": 22,
+          "shared_coordinate_entries": 57,
+          "shared_route_pairs": 105,
+          "coordinate_necessity_witnesses": 57,
+          "counts": {
+            "roots": 24,
+            "nodes": 240,
+            "edges": 288,
+            "query_checks": 3840,
+            "packed_mismatches": 0,
+            "truncated_mismatches": 0,
+            "naive_mismatches": 27,
+            "naive_roots_failed": 4,
+            "naive_nodes_failed": 21,
+            "packed_bit_updates": 4824,
+            "truncated_bit_updates": 50688
+          },
+          "by_size": [
+            {
+              "size": 8,
+              "roots": 8,
+              "nodes": 80,
+              "edges": 96,
+              "query_checks": 1280,
+              "packed_mismatches": 0,
+              "truncated_mismatches": 0,
+              "naive_mismatches": 27,
+              "naive_roots_failed": 4,
+              "naive_nodes_failed": 21,
+              "packed_bit_updates": 1608,
+              "truncated_bit_updates": 16896
+            },
+            {
+              "size": 12,
+              "roots": 8,
+              "nodes": 80,
+              "edges": 96,
+              "query_checks": 1280,
+              "packed_mismatches": 0,
+              "truncated_mismatches": 0,
+              "naive_mismatches": 0,
+              "naive_roots_failed": 0,
+              "naive_nodes_failed": 0,
+              "packed_bit_updates": 1608,
+              "truncated_bit_updates": 16896
+            },
+            {
+              "size": 16,
+              "roots": 8,
+              "nodes": 80,
+              "edges": 96,
+              "query_checks": 1280,
+              "packed_mismatches": 0,
+              "truncated_mismatches": 0,
+              "naive_mismatches": 0,
+              "naive_roots_failed": 0,
+              "naive_nodes_failed": 0,
+              "packed_bit_updates": 1608,
+              "truncated_bit_updates": 16896
+            }
+          ],
+          "naive_counterexample": {
+            "size": 8,
+            "seed": 11,
+            "weights": [
+              52,
+              71,
+              86,
+              81,
+              5,
+              5,
+              38,
+              96
+            ],
+            "extension_counts": [
+              0,
+              1,
+              0
+            ],
+            "target": 160,
+            "exact": 1,
+            "naive": 0
+          }
+        },
+        {
+          "horizon": 4,
+          "query_count": 16,
+          "truncated_bits": 176,
+          "cone_bits": [
+            16,
+            19,
+            22,
+            25,
+            28
+          ],
+          "initial_packed_bytes": 4,
+          "truncated_bytes": 22,
+          "shared_coordinate_entries": 110,
+          "shared_route_pairs": 246,
+          "coordinate_necessity_witnesses": 110,
+          "counts": {
+            "roots": 24,
+            "nodes": 840,
+            "edges": 1440,
+            "query_checks": 13440,
+            "packed_mismatches": 0,
+            "truncated_mismatches": 0,
+            "naive_mismatches": 101,
+            "naive_roots_failed": 4,
+            "naive_nodes_failed": 75,
+            "packed_bit_updates": 26280,
+            "truncated_bit_updates": 253440
+          },
+          "by_size": [
+            {
+              "size": 8,
+              "roots": 8,
+              "nodes": 280,
+              "edges": 480,
+              "query_checks": 4480,
+              "packed_mismatches": 0,
+              "truncated_mismatches": 0,
+              "naive_mismatches": 101,
+              "naive_roots_failed": 4,
+              "naive_nodes_failed": 75,
+              "packed_bit_updates": 8760,
+              "truncated_bit_updates": 84480
+            },
+            {
+              "size": 12,
+              "roots": 8,
+              "nodes": 280,
+              "edges": 480,
+              "query_checks": 4480,
+              "packed_mismatches": 0,
+              "truncated_mismatches": 0,
+              "naive_mismatches": 0,
+              "naive_roots_failed": 0,
+              "naive_nodes_failed": 0,
+              "packed_bit_updates": 8760,
+              "truncated_bit_updates": 84480
+            },
+            {
+              "size": 16,
+              "roots": 8,
+              "nodes": 280,
+              "edges": 480,
+              "query_checks": 4480,
+              "packed_mismatches": 0,
+              "truncated_mismatches": 0,
+              "naive_mismatches": 0,
+              "naive_roots_failed": 0,
+              "naive_nodes_failed": 0,
+              "packed_bit_updates": 8760,
+              "truncated_bit_updates": 84480
+            }
+          ],
+          "naive_counterexample": {
+            "size": 8,
+            "seed": 11,
+            "weights": [
+              52,
+              71,
+              86,
+              81,
+              5,
+              5,
+              38,
+              96
+            ],
+            "extension_counts": [
+              0,
+              1,
+              0
+            ],
+            "target": 160,
+            "exact": 1,
+            "naive": 0
+          }
+        },
+        {
+          "horizon": 6,
+          "query_count": 16,
+          "truncated_bits": 176,
+          "cone_bits": [
+            16,
+            19,
+            22,
+            25,
+            28,
+            31,
+            34
+          ],
+          "initial_packed_bytes": 5,
+          "truncated_bytes": 22,
+          "shared_coordinate_entries": 175,
+          "shared_route_pairs": 423,
+          "coordinate_necessity_witnesses": 175,
+          "counts": {
+            "roots": 24,
+            "nodes": 2016,
+            "edges": 4032,
+            "query_checks": 32256,
+            "packed_mismatches": 0,
+            "truncated_mismatches": 0,
+            "naive_mismatches": 232,
+            "naive_roots_failed": 4,
+            "naive_nodes_failed": 177,
+            "packed_bit_updates": 79632,
+            "truncated_bit_updates": 709632
+          },
+          "by_size": [
+            {
+              "size": 8,
+              "roots": 8,
+              "nodes": 672,
+              "edges": 1344,
+              "query_checks": 10752,
+              "packed_mismatches": 0,
+              "truncated_mismatches": 0,
+              "naive_mismatches": 232,
+              "naive_roots_failed": 4,
+              "naive_nodes_failed": 177,
+              "packed_bit_updates": 26544,
+              "truncated_bit_updates": 236544
+            },
+            {
+              "size": 12,
+              "roots": 8,
+              "nodes": 672,
+              "edges": 1344,
+              "query_checks": 10752,
+              "packed_mismatches": 0,
+              "truncated_mismatches": 0,
+              "naive_mismatches": 0,
+              "naive_roots_failed": 0,
+              "naive_nodes_failed": 0,
+              "packed_bit_updates": 26544,
+              "truncated_bit_updates": 236544
+            },
+            {
+              "size": 16,
+              "roots": 8,
+              "nodes": 672,
+              "edges": 1344,
+              "query_checks": 10752,
+              "packed_mismatches": 0,
+              "truncated_mismatches": 0,
+              "naive_mismatches": 0,
+              "naive_roots_failed": 0,
+              "naive_nodes_failed": 0,
+              "packed_bit_updates": 26544,
+              "truncated_bit_updates": 236544
+            }
+          ],
+          "naive_counterexample": {
+            "size": 8,
+            "seed": 11,
+            "weights": [
+              52,
+              71,
+              86,
+              81,
+              5,
+              5,
+              38,
+              96
+            ],
+            "extension_counts": [
+              0,
+              1,
+              0
+            ],
+            "target": 160,
+            "exact": 1,
+            "naive": 0
+          }
+        }
+      ]
+    },
+    {
+      "name": "wide",
+      "q": [
+        40,
+        97,
+        154,
+        211,
+        268,
+        325,
+        382,
+        439
+      ],
+      "a": [
+        5,
+        17,
+        31,
+        47
+      ],
+      "cells": [
+        {
+          "horizon": 0,
+          "query_count": 8,
+          "truncated_bits": 440,
+          "cone_bits": [
+            8
+          ],
+          "initial_packed_bytes": 1,
+          "truncated_bytes": 55,
+          "shared_coordinate_entries": 8,
+          "shared_route_pairs": 0,
+          "coordinate_necessity_witnesses": 8,
+          "counts": {
+            "roots": 24,
+            "nodes": 24,
+            "edges": 0,
+            "query_checks": 192,
+            "packed_mismatches": 0,
+            "truncated_mismatches": 0,
+            "naive_mismatches": 0,
+            "naive_roots_failed": 0,
+            "naive_nodes_failed": 0,
+            "packed_bit_updates": 0,
+            "truncated_bit_updates": 0
+          },
+          "by_size": [
+            {
+              "size": 8,
+              "roots": 8,
+              "nodes": 8,
+              "edges": 0,
+              "query_checks": 64,
+              "packed_mismatches": 0,
+              "truncated_mismatches": 0,
+              "naive_mismatches": 0,
+              "naive_roots_failed": 0,
+              "naive_nodes_failed": 0,
+              "packed_bit_updates": 0,
+              "truncated_bit_updates": 0
+            },
+            {
+              "size": 12,
+              "roots": 8,
+              "nodes": 8,
+              "edges": 0,
+              "query_checks": 64,
+              "packed_mismatches": 0,
+              "truncated_mismatches": 0,
+              "naive_mismatches": 0,
+              "naive_roots_failed": 0,
+              "naive_nodes_failed": 0,
+              "packed_bit_updates": 0,
+              "truncated_bit_updates": 0
+            },
+            {
+              "size": 16,
+              "roots": 8,
+              "nodes": 8,
+              "edges": 0,
+              "query_checks": 64,
+              "packed_mismatches": 0,
+              "truncated_mismatches": 0,
+              "naive_mismatches": 0,
+              "naive_roots_failed": 0,
+              "naive_nodes_failed": 0,
+              "packed_bit_updates": 0,
+              "truncated_bit_updates": 0
+            }
+          ],
+          "naive_counterexample": null
+        },
+        {
+          "horizon": 1,
+          "query_count": 8,
+          "truncated_bits": 440,
+          "cone_bits": [
+            8,
+            39
+          ],
+          "initial_packed_bytes": 5,
+          "truncated_bytes": 55,
+          "shared_coordinate_entries": 47,
+          "shared_route_pairs": 32,
+          "coordinate_necessity_witnesses": 47,
+          "counts": {
+            "roots": 24,
+            "nodes": 120,
+            "edges": 96,
+            "query_checks": 960,
+            "packed_mismatches": 0,
+            "truncated_mismatches": 0,
+            "naive_mismatches": 63,
+            "naive_roots_failed": 14,
+            "naive_nodes_failed": 38,
+            "packed_bit_updates": 768,
+            "truncated_bit_updates": 42240
+          },
+          "by_size": [
+            {
+              "size": 8,
+              "roots": 8,
+              "nodes": 40,
+              "edges": 32,
+              "query_checks": 320,
+              "packed_mismatches": 0,
+              "truncated_mismatches": 0,
+              "naive_mismatches": 52,
+              "naive_roots_failed": 8,
+              "naive_nodes_failed": 27,
+              "packed_bit_updates": 256,
+              "truncated_bit_updates": 14080
+            },
+            {
+              "size": 12,
+              "roots": 8,
+              "nodes": 40,
+              "edges": 32,
+              "query_checks": 320,
+              "packed_mismatches": 0,
+              "truncated_mismatches": 0,
+              "naive_mismatches": 7,
+              "naive_roots_failed": 3,
+              "naive_nodes_failed": 7,
+              "packed_bit_updates": 256,
+              "truncated_bit_updates": 14080
+            },
+            {
+              "size": 16,
+              "roots": 8,
+              "nodes": 40,
+              "edges": 32,
+              "query_checks": 320,
+              "packed_mismatches": 0,
+              "truncated_mismatches": 0,
+              "naive_mismatches": 4,
+              "naive_roots_failed": 3,
+              "naive_nodes_failed": 4,
+              "packed_bit_updates": 256,
+              "truncated_bit_updates": 14080
+            }
+          ],
+          "naive_counterexample": {
+            "size": 8,
+            "seed": 11,
+            "weights": [
+              52,
+              71,
+              86,
+              81,
+              5,
+              5,
+              38,
+              96
+            ],
+            "extension_counts": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "target": 439,
+            "exact": 1,
+            "naive": 0
+          }
+        },
+        {
+          "horizon": 2,
+          "query_count": 8,
+          "truncated_bits": 440,
+          "cone_bits": [
+            8,
+            39,
+            106
+          ],
+          "initial_packed_bytes": 14,
+          "truncated_bytes": 55,
+          "shared_coordinate_entries": 153,
+          "shared_route_pairs": 188,
+          "coordinate_necessity_witnesses": 153,
+          "counts": {
+            "roots": 24,
+            "nodes": 360,
+            "edges": 480,
+            "query_checks": 2880,
+            "packed_mismatches": 0,
+            "truncated_mismatches": 0,
+            "naive_mismatches": 322,
+            "naive_roots_failed": 17,
+            "naive_nodes_failed": 159,
+            "packed_bit_updates": 6816,
+            "truncated_bit_updates": 211200
+          },
+          "by_size": [
+            {
+              "size": 8,
+              "roots": 8,
+              "nodes": 120,
+              "edges": 160,
+              "query_checks": 960,
+              "packed_mismatches": 0,
+              "truncated_mismatches": 0,
+              "naive_mismatches": 269,
+              "naive_roots_failed": 8,
+              "naive_nodes_failed": 106,
+              "packed_bit_updates": 2272,
+              "truncated_bit_updates": 70400
+            },
+            {
+              "size": 12,
+              "roots": 8,
+              "nodes": 120,
+              "edges": 160,
+              "query_checks": 960,
+              "packed_mismatches": 0,
+              "truncated_mismatches": 0,
+              "naive_mismatches": 34,
+              "naive_roots_failed": 6,
+              "naive_nodes_failed": 34,
+              "packed_bit_updates": 2272,
+              "truncated_bit_updates": 70400
+            },
+            {
+              "size": 16,
+              "roots": 8,
+              "nodes": 120,
+              "edges": 160,
+              "query_checks": 960,
+              "packed_mismatches": 0,
+              "truncated_mismatches": 0,
+              "naive_mismatches": 19,
+              "naive_roots_failed": 3,
+              "naive_nodes_failed": 19,
+              "packed_bit_updates": 2272,
+              "truncated_bit_updates": 70400
+            }
+          ],
+          "naive_counterexample": {
+            "size": 8,
+            "seed": 11,
+            "weights": [
+              52,
+              71,
+              86,
+              81,
+              5,
+              5,
+              38,
+              96
+            ],
+            "extension_counts": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "target": 439,
+            "exact": 1,
+            "naive": 0
+          }
+        },
+        {
+          "horizon": 4,
+          "query_count": 8,
+          "truncated_bits": 440,
+          "cone_bits": [
+            8,
+            39,
+            106,
+            204,
+            306
+          ],
+          "initial_packed_bytes": 39,
+          "truncated_bytes": 55,
+          "shared_coordinate_entries": 663,
+          "shared_route_pairs": 1428,
+          "coordinate_necessity_witnesses": 663,
+          "counts": {
+            "roots": 24,
+            "nodes": 1680,
+            "edges": 3360,
+            "query_checks": 13440,
+            "packed_mismatches": 0,
+            "truncated_mismatches": 0,
+            "naive_mismatches": 2310,
+            "naive_roots_failed": 17,
+            "naive_nodes_failed": 919,
+            "packed_bit_updates": 113088,
+            "truncated_bit_updates": 1478400
+          },
+          "by_size": [
+            {
+              "size": 8,
+              "roots": 8,
+              "nodes": 560,
+              "edges": 1120,
+              "query_checks": 4480,
+              "packed_mismatches": 0,
+              "truncated_mismatches": 0,
+              "naive_mismatches": 1935,
+              "naive_roots_failed": 8,
+              "naive_nodes_failed": 544,
+              "packed_bit_updates": 37696,
+              "truncated_bit_updates": 492800
+            },
+            {
+              "size": 12,
+              "roots": 8,
+              "nodes": 560,
+              "edges": 1120,
+              "query_checks": 4480,
+              "packed_mismatches": 0,
+              "truncated_mismatches": 0,
+              "naive_mismatches": 250,
+              "naive_roots_failed": 6,
+              "naive_nodes_failed": 250,
+              "packed_bit_updates": 37696,
+              "truncated_bit_updates": 492800
+            },
+            {
+              "size": 16,
+              "roots": 8,
+              "nodes": 560,
+              "edges": 1120,
+              "query_checks": 4480,
+              "packed_mismatches": 0,
+              "truncated_mismatches": 0,
+              "naive_mismatches": 125,
+              "naive_roots_failed": 3,
+              "naive_nodes_failed": 125,
+              "packed_bit_updates": 37696,
+              "truncated_bit_updates": 492800
+            }
+          ],
+          "naive_counterexample": {
+            "size": 8,
+            "seed": 11,
+            "weights": [
+              52,
+              71,
+              86,
+              81,
+              5,
+              5,
+              38,
+              96
+            ],
+            "extension_counts": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "target": 439,
+            "exact": 1,
+            "naive": 0
+          }
+        },
+        {
+          "horizon": 6,
+          "query_count": 8,
+          "truncated_bits": 440,
+          "cone_bits": [
+            8,
+            39,
+            106,
+            204,
+            306,
+            368,
+            399
+          ],
+          "initial_packed_bytes": 50,
+          "truncated_bytes": 55,
+          "shared_coordinate_entries": 1430,
+          "shared_route_pairs": 4124,
+          "coordinate_necessity_witnesses": 1430,
+          "counts": {
+            "roots": 24,
+            "nodes": 5040,
+            "edges": 12096,
+            "query_checks": 40320,
+            "packed_mismatches": 0,
+            "truncated_mismatches": 0,
+            "naive_mismatches": 8457,
+            "naive_roots_failed": 17,
+            "naive_nodes_failed": 3007,
+            "packed_bit_updates": 726240,
+            "truncated_bit_updates": 5322240
+          },
+          "by_size": [
+            {
+              "size": 8,
+              "roots": 8,
+              "nodes": 1680,
+              "edges": 4032,
+              "query_checks": 13440,
+              "packed_mismatches": 0,
+              "truncated_mismatches": 0,
+              "naive_mismatches": 7114,
+              "naive_roots_failed": 8,
+              "naive_nodes_failed": 1664,
+              "packed_bit_updates": 242080,
+              "truncated_bit_updates": 1774080
+            },
+            {
+              "size": 12,
+              "roots": 8,
+              "nodes": 1680,
+              "edges": 4032,
+              "query_checks": 13440,
+              "packed_mismatches": 0,
+              "truncated_mismatches": 0,
+              "naive_mismatches": 909,
+              "naive_roots_failed": 6,
+              "naive_nodes_failed": 909,
+              "packed_bit_updates": 242080,
+              "truncated_bit_updates": 1774080
+            },
+            {
+              "size": 16,
+              "roots": 8,
+              "nodes": 1680,
+              "edges": 4032,
+              "query_checks": 13440,
+              "packed_mismatches": 0,
+              "truncated_mismatches": 0,
+              "naive_mismatches": 434,
+              "naive_roots_failed": 3,
+              "naive_nodes_failed": 434,
+              "packed_bit_updates": 242080,
+              "truncated_bit_updates": 1774080
+            }
+          ],
+          "naive_counterexample": {
+            "size": 8,
+            "seed": 11,
+            "weights": [
+              52,
+              71,
+              86,
+              81,
+              5,
+              5,
+              38,
+              96
+            ],
+            "extension_counts": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "target": 439,
+            "exact": 1,
+            "naive": 0
+          }
+        }
+      ]
+    }
+  ],
+  "actual_support_counterexample": {
+    "q": 2,
+    "a": 1,
+    "left": [],
+    "right": [
+      1
+    ],
+    "before": [
+      0,
+      0
+    ],
+    "after": [
+      0,
+      1
+    ]
+  }
+}

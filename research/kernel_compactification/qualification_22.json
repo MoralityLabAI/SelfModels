@@ -1,0 +1,458 @@
+{
+  "schema": "kc22-ci-qualification/v1",
+  "source": {
+    "commit": "4f0b9cd892edd34d99cc6f15e5fc820de44843e6",
+    "run": 46381039623,
+    "job": 141719934851
+  },
+  "receipts": [
+    {
+      "schema": "kc22-cpu/v1",
+      "lean_version": "Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)",
+      "startup": {
+        "cpu_seconds": 2.43407,
+        "wall_seconds": 1.587111550000003,
+        "body_bytes": 0
+      },
+      "cells": [
+        {
+          "width": 6,
+          "arm": "exhaustive",
+          "pairs": [
+            "rotation-square",
+            "union-shift-commute",
+            "three-composition"
+          ],
+          "source_pairs": 3,
+          "individual_obligations": 3,
+          "logical_probes": 192,
+          "cpu_seconds": 2.794292,
+          "wall_seconds": 1.8454062429999993,
+          "body_bytes": 521
+        },
+        {
+          "width": 6,
+          "arm": "normalize",
+          "pairs": [
+            "rotation-square",
+            "union-shift-commute",
+            "three-composition"
+          ],
+          "source_pairs": 3,
+          "individual_obligations": 3,
+          "logical_probes": 0,
+          "cpu_seconds": 2.978090999999999,
+          "wall_seconds": 1.993221167999998,
+          "body_bytes": 422
+        },
+        {
+          "width": 6,
+          "arm": "rank-probe",
+          "pairs": [
+            "rotation-square",
+            "union-shift-commute",
+            "three-composition"
+          ],
+          "source_pairs": 3,
+          "individual_obligations": 18,
+          "logical_probes": 49,
+          "cpu_seconds": 15.858391000000003,
+          "wall_seconds": 10.240999630000005,
+          "body_bytes": 13017
+        },
+        {
+          "width": 8,
+          "arm": "rank-probe",
+          "pairs": [
+            "rotation-square",
+            "union-shift-commute",
+            "three-composition"
+          ],
+          "source_pairs": 3,
+          "individual_obligations": 24,
+          "logical_probes": 53,
+          "cpu_seconds": 25.176500000000004,
+          "wall_seconds": 15.74632114,
+          "body_bytes": 20741
+        },
+        {
+          "width": 8,
+          "arm": "normalize",
+          "pairs": [
+            "rotation-square",
+            "union-shift-commute",
+            "three-composition"
+          ],
+          "source_pairs": 3,
+          "individual_obligations": 3,
+          "logical_probes": 0,
+          "cpu_seconds": 3.2983739999999955,
+          "wall_seconds": 2.2107022339999958,
+          "body_bytes": 422
+        },
+        {
+          "width": 8,
+          "arm": "exhaustive",
+          "pairs": [
+            "rotation-square",
+            "union-shift-commute",
+            "three-composition"
+          ],
+          "source_pairs": 3,
+          "individual_obligations": 3,
+          "logical_probes": 768,
+          "cpu_seconds": 3.7790689999999927,
+          "wall_seconds": 2.559685634999994,
+          "body_bytes": 521
+        },
+        {
+          "width": 10,
+          "arm": "exhaustive",
+          "pairs": [
+            "rotation-square",
+            "union-shift-commute",
+            "three-composition"
+          ],
+          "source_pairs": 3,
+          "individual_obligations": 3,
+          "logical_probes": 3072,
+          "cpu_seconds": 8.128274000000005,
+          "wall_seconds": 5.6624851509999985,
+          "body_bytes": 530
+        },
+        {
+          "width": 10,
+          "arm": "normalize",
+          "pairs": [
+            "rotation-square",
+            "union-shift-commute",
+            "three-composition"
+          ],
+          "source_pairs": 3,
+          "individual_obligations": 3,
+          "logical_probes": 0,
+          "cpu_seconds": 3.529762000000005,
+          "wall_seconds": 2.4030674910000016,
+          "body_bytes": 425
+        },
+        {
+          "width": 10,
+          "arm": "rank-probe",
+          "pairs": [
+            "rotation-square",
+            "union-shift-commute",
+            "three-composition"
+          ],
+          "source_pairs": 3,
+          "individual_obligations": 30,
+          "logical_probes": 63,
+          "cpu_seconds": 35.777259,
+          "wall_seconds": 22.091809167999997,
+          "body_bytes": 28902
+        },
+        {
+          "width": 12,
+          "arm": "rank-probe",
+          "pairs": [
+            "rotation-square",
+            "union-shift-commute",
+            "three-composition"
+          ],
+          "source_pairs": 3,
+          "individual_obligations": 36,
+          "logical_probes": 66,
+          "cpu_seconds": 44.90503799999999,
+          "wall_seconds": 28.013856061999988,
+          "body_bytes": 37867
+        },
+        {
+          "width": 12,
+          "arm": "normalize",
+          "pairs": [
+            "rotation-square",
+            "union-shift-commute",
+            "three-composition"
+          ],
+          "source_pairs": 3,
+          "individual_obligations": 3,
+          "logical_probes": 0,
+          "cpu_seconds": 3.7979600000000175,
+          "wall_seconds": 2.595329430000021,
+          "body_bytes": 425
+        },
+        {
+          "width": 12,
+          "arm": "exhaustive",
+          "pairs": [
+            "rotation-square",
+            "union-shift-commute",
+            "three-composition"
+          ],
+          "source_pairs": 3,
+          "individual_obligations": 3,
+          "logical_probes": 12288,
+          "cpu_seconds": 24.830759999999998,
+          "wall_seconds": 17.717983478999997,
+          "body_bytes": 530
+        },
+        {
+          "width": 16,
+          "arm": "rank-probe",
+          "pairs": [
+            "rotation-square",
+            "union-shift-commute",
+            "three-composition"
+          ],
+          "source_pairs": 3,
+          "individual_obligations": 48,
+          "logical_probes": 76,
+          "cpu_seconds": 69.34534099999999,
+          "wall_seconds": 42.38694015499999,
+          "body_bytes": 61515
+        },
+        {
+          "width": 16,
+          "arm": "normalize",
+          "pairs": [
+            "rotation-square",
+            "union-shift-commute",
+            "three-composition"
+          ],
+          "source_pairs": 3,
+          "individual_obligations": 3,
+          "logical_probes": 0,
+          "cpu_seconds": 4.652469999999994,
+          "wall_seconds": 3.1329987180000103,
+          "body_bytes": 425
+        }
+      ]
+    },
+    {
+      "schema": "kc22-cpu/v1",
+      "lean_version": "Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)",
+      "startup": {
+        "cpu_seconds": 2.4637439999999997,
+        "wall_seconds": 1.6127353940000262,
+        "body_bytes": 0
+      },
+      "cells": [
+        {
+          "width": 6,
+          "arm": "exhaustive",
+          "pairs": [
+            "rotation-square",
+            "union-shift-commute",
+            "three-composition"
+          ],
+          "source_pairs": 3,
+          "individual_obligations": 3,
+          "logical_probes": 192,
+          "cpu_seconds": 2.788589000000001,
+          "wall_seconds": 1.865088232000005,
+          "body_bytes": 521
+        },
+        {
+          "width": 6,
+          "arm": "normalize",
+          "pairs": [
+            "rotation-square",
+            "union-shift-commute",
+            "three-composition"
+          ],
+          "source_pairs": 3,
+          "individual_obligations": 3,
+          "logical_probes": 0,
+          "cpu_seconds": 3.0000340000000003,
+          "wall_seconds": 2.0025793460000045,
+          "body_bytes": 422
+        },
+        {
+          "width": 6,
+          "arm": "rank-probe",
+          "pairs": [
+            "rotation-square",
+            "union-shift-commute",
+            "three-composition"
+          ],
+          "source_pairs": 3,
+          "individual_obligations": 18,
+          "logical_probes": 49,
+          "cpu_seconds": 15.305867000000001,
+          "wall_seconds": 9.894476158999964,
+          "body_bytes": 12368
+        },
+        {
+          "width": 8,
+          "arm": "rank-probe",
+          "pairs": [
+            "rotation-square",
+            "union-shift-commute",
+            "three-composition"
+          ],
+          "source_pairs": 3,
+          "individual_obligations": 24,
+          "logical_probes": 49,
+          "cpu_seconds": 24.292808,
+          "wall_seconds": 15.314909994000004,
+          "body_bytes": 19197
+        },
+        {
+          "width": 8,
+          "arm": "normalize",
+          "pairs": [
+            "rotation-square",
+            "union-shift-commute",
+            "three-composition"
+          ],
+          "source_pairs": 3,
+          "individual_obligations": 3,
+          "logical_probes": 0,
+          "cpu_seconds": 3.232114999999993,
+          "wall_seconds": 2.1825519209999698,
+          "body_bytes": 422
+        },
+        {
+          "width": 8,
+          "arm": "exhaustive",
+          "pairs": [
+            "rotation-square",
+            "union-shift-commute",
+            "three-composition"
+          ],
+          "source_pairs": 3,
+          "individual_obligations": 3,
+          "logical_probes": 768,
+          "cpu_seconds": 3.7807490000000072,
+          "wall_seconds": 2.575121386000035,
+          "body_bytes": 521
+        },
+        {
+          "width": 10,
+          "arm": "exhaustive",
+          "pairs": [
+            "rotation-square",
+            "union-shift-commute",
+            "three-composition"
+          ],
+          "source_pairs": 3,
+          "individual_obligations": 3,
+          "logical_probes": 3072,
+          "cpu_seconds": 7.911456999999999,
+          "wall_seconds": 5.5096429060000105,
+          "body_bytes": 530
+        },
+        {
+          "width": 10,
+          "arm": "normalize",
+          "pairs": [
+            "rotation-square",
+            "union-shift-commute",
+            "three-composition"
+          ],
+          "source_pairs": 3,
+          "individual_obligations": 3,
+          "logical_probes": 0,
+          "cpu_seconds": 3.539884999999998,
+          "wall_seconds": 2.424224460000005,
+          "body_bytes": 425
+        },
+        {
+          "width": 10,
+          "arm": "rank-probe",
+          "pairs": [
+            "rotation-square",
+            "union-shift-commute",
+            "three-composition"
+          ],
+          "source_pairs": 3,
+          "individual_obligations": 30,
+          "logical_probes": 49,
+          "cpu_seconds": 33.861988999999994,
+          "wall_seconds": 20.855364180000038,
+          "body_bytes": 26430
+        },
+        {
+          "width": 12,
+          "arm": "rank-probe",
+          "pairs": [
+            "rotation-square",
+            "union-shift-commute",
+            "three-composition"
+          ],
+          "source_pairs": 3,
+          "individual_obligations": 36,
+          "logical_probes": 49,
+          "cpu_seconds": 44.161979,
+          "wall_seconds": 27.07183714399997,
+          "body_bytes": 35370
+        },
+        {
+          "width": 12,
+          "arm": "normalize",
+          "pairs": [
+            "rotation-square",
+            "union-shift-commute",
+            "three-composition"
+          ],
+          "source_pairs": 3,
+          "individual_obligations": 3,
+          "logical_probes": 0,
+          "cpu_seconds": 3.9190209999999865,
+          "wall_seconds": 2.6902568209999913,
+          "body_bytes": 425
+        },
+        {
+          "width": 12,
+          "arm": "exhaustive",
+          "pairs": [
+            "rotation-square",
+            "union-shift-commute",
+            "three-composition"
+          ],
+          "source_pairs": 3,
+          "individual_obligations": 3,
+          "logical_probes": 12288,
+          "cpu_seconds": 25.517950000000013,
+          "wall_seconds": 17.88816883999999,
+          "body_bytes": 530
+        },
+        {
+          "width": 16,
+          "arm": "rank-probe",
+          "pairs": [
+            "rotation-square",
+            "union-shift-commute",
+            "three-composition"
+          ],
+          "source_pairs": 3,
+          "individual_obligations": 48,
+          "logical_probes": 49,
+          "cpu_seconds": 63.538217,
+          "wall_seconds": 38.33707835800004,
+          "body_bytes": 54204
+        },
+        {
+          "width": 16,
+          "arm": "normalize",
+          "pairs": [
+            "rotation-square",
+            "union-shift-commute",
+            "three-composition"
+          ],
+          "source_pairs": 3,
+          "individual_obligations": 3,
+          "logical_probes": 0,
+          "cpu_seconds": 4.405676,
+          "wall_seconds": 3.0543154590000086,
+          "body_bytes": 425
+        }
+      ]
+    }
+  ],
+  "axioms": [
+    "'KC22.bound_check_sound' depends on axioms: [propext, Quot.sound]",
+    "'KC22.polynomial_dependency' depends on axioms: [propext, Quot.sound]",
+    "'KC22.span_zero' depends on axioms: [propext, Quot.sound]",
+    "'KC22.program_probe_sound' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ]
+}

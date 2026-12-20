@@ -1,0 +1,267 @@
+{
+  "schema": "kc24-ci/v1",
+  "source": {
+    "commit": "d60d3b57050ed95183b73b1000f7970813b87af8",
+    "run": 46386012176,
+    "job": 141736394258
+  },
+  "receipt": {
+    "schema": "kc24-cpu/v1",
+    "lean_version": "Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)",
+    "startup": {
+      "status": "completed",
+      "cpu_seconds": 1.690359,
+      "wall_seconds": 1.1189227929999959,
+      "body_bytes": 0
+    },
+    "cells": [
+      {
+        "width": 8,
+        "depth": 32,
+        "arm": "direct",
+        "claims": 4,
+        "status": "completed",
+        "cpu_seconds": 1.677669,
+        "wall_seconds": 1.1021962370000011,
+        "body_bytes": 361
+      },
+      {
+        "width": 8,
+        "depth": 32,
+        "arm": "cycle",
+        "claims": 4,
+        "status": "completed",
+        "cpu_seconds": 1.6802729999999997,
+        "wall_seconds": 1.108641622999997,
+        "body_bytes": 680
+      },
+      {
+        "width": 8,
+        "depth": 128,
+        "arm": "direct",
+        "claims": 4,
+        "status": "completed",
+        "cpu_seconds": 1.7953410000000005,
+        "wall_seconds": 1.1783796980000005,
+        "body_bytes": 365
+      },
+      {
+        "width": 8,
+        "depth": 128,
+        "arm": "cycle",
+        "claims": 4,
+        "status": "completed",
+        "cpu_seconds": 1.6734530000000003,
+        "wall_seconds": 1.1431096689999976,
+        "body_bytes": 688
+      },
+      {
+        "width": 8,
+        "depth": 1024,
+        "arm": "cycle",
+        "claims": 4,
+        "status": "completed",
+        "cpu_seconds": 1.7732279999999996,
+        "wall_seconds": 1.1401535270000096,
+        "body_bytes": 696
+      },
+      {
+        "width": 8,
+        "depth": 1024,
+        "arm": "direct",
+        "claims": 4,
+        "status": "stack-overflow",
+        "cpu_seconds": 2.869975,
+        "wall_seconds": 3.0737615399999925,
+        "body_bytes": 369
+      },
+      {
+        "width": 8,
+        "depth": 4096,
+        "arm": "cycle",
+        "claims": 4,
+        "status": "completed",
+        "cpu_seconds": 1.7623709999999981,
+        "wall_seconds": 1.167260517999992,
+        "body_bytes": 696
+      },
+      {
+        "width": 8,
+        "depth": 4096,
+        "arm": "direct",
+        "claims": 4,
+        "status": "stack-overflow",
+        "cpu_seconds": 3.221706000000001,
+        "wall_seconds": 3.4832094250000125,
+        "body_bytes": 369
+      },
+      {
+        "width": 12,
+        "depth": 32,
+        "arm": "direct",
+        "claims": 4,
+        "status": "completed",
+        "cpu_seconds": 1.7332520000000002,
+        "wall_seconds": 1.1435712440000003,
+        "body_bytes": 367
+      },
+      {
+        "width": 12,
+        "depth": 32,
+        "arm": "cycle",
+        "claims": 4,
+        "status": "completed",
+        "cpu_seconds": 1.684111999999999,
+        "wall_seconds": 1.1279635530000007,
+        "body_bytes": 692
+      },
+      {
+        "width": 12,
+        "depth": 128,
+        "arm": "direct",
+        "claims": 4,
+        "status": "completed",
+        "cpu_seconds": 1.8344419999999992,
+        "wall_seconds": 1.2058873470000009,
+        "body_bytes": 371
+      },
+      {
+        "width": 12,
+        "depth": 128,
+        "arm": "cycle",
+        "claims": 4,
+        "status": "completed",
+        "cpu_seconds": 1.720207000000002,
+        "wall_seconds": 1.1450928590000018,
+        "body_bytes": 700
+      },
+      {
+        "width": 12,
+        "depth": 1024,
+        "arm": "direct",
+        "claims": 4,
+        "status": "stack-overflow",
+        "cpu_seconds": 2.8122760000000007,
+        "wall_seconds": 2.8057323910000065,
+        "body_bytes": 376
+      },
+      {
+        "width": 12,
+        "depth": 1024,
+        "arm": "cycle",
+        "claims": 4,
+        "status": "completed",
+        "cpu_seconds": 1.6736310000000003,
+        "wall_seconds": 1.1094901879999952,
+        "body_bytes": 709
+      },
+      {
+        "width": 12,
+        "depth": 4096,
+        "arm": "direct",
+        "claims": 4,
+        "status": "stack-overflow",
+        "cpu_seconds": 3.056245999999998,
+        "wall_seconds": 2.8853449559999973,
+        "body_bytes": 376
+      },
+      {
+        "width": 12,
+        "depth": 4096,
+        "arm": "cycle",
+        "claims": 4,
+        "status": "completed",
+        "cpu_seconds": 1.7186060000000012,
+        "wall_seconds": 1.1348899430000046,
+        "body_bytes": 709
+      },
+      {
+        "width": 16,
+        "depth": 32,
+        "arm": "cycle",
+        "claims": 4,
+        "status": "completed",
+        "cpu_seconds": 1.682853999999999,
+        "wall_seconds": 1.111170020000003,
+        "body_bytes": 692
+      },
+      {
+        "width": 16,
+        "depth": 32,
+        "arm": "direct",
+        "claims": 4,
+        "status": "completed",
+        "cpu_seconds": 1.6735579999999999,
+        "wall_seconds": 1.1055112190000074,
+        "body_bytes": 367
+      },
+      {
+        "width": 16,
+        "depth": 128,
+        "arm": "cycle",
+        "claims": 4,
+        "status": "completed",
+        "cpu_seconds": 1.6699190000000002,
+        "wall_seconds": 1.0967454040000035,
+        "body_bytes": 700
+      },
+      {
+        "width": 16,
+        "depth": 128,
+        "arm": "direct",
+        "claims": 4,
+        "status": "completed",
+        "cpu_seconds": 1.7836599999999976,
+        "wall_seconds": 1.1621560749999986,
+        "body_bytes": 371
+      },
+      {
+        "width": 16,
+        "depth": 1024,
+        "arm": "direct",
+        "claims": 4,
+        "status": "stack-overflow",
+        "cpu_seconds": 2.8730640000000065,
+        "wall_seconds": 2.8208106600000065,
+        "body_bytes": 375
+      },
+      {
+        "width": 16,
+        "depth": 1024,
+        "arm": "cycle",
+        "claims": 4,
+        "status": "completed",
+        "cpu_seconds": 1.6852809999999963,
+        "wall_seconds": 1.1152082149999956,
+        "body_bytes": 708
+      },
+      {
+        "width": 16,
+        "depth": 4096,
+        "arm": "direct",
+        "claims": 4,
+        "status": "stack-overflow",
+        "cpu_seconds": 3.0236870000000025,
+        "wall_seconds": 2.894325574000007,
+        "body_bytes": 375
+      },
+      {
+        "width": 16,
+        "depth": 4096,
+        "arm": "cycle",
+        "claims": 4,
+        "status": "completed",
+        "cpu_seconds": 1.7048209999999955,
+        "wall_seconds": 1.1252214370000075,
+        "body_bytes": 708
+      }
+    ]
+  },
+  "axioms": [
+    "'KC24.local_period' depends on axioms: [propext, Quot.sound]",
+    "'KC24.global_period' depends on axioms: [propext, Quot.sound]",
+    "'KC24.reduced_sound' depends on axioms: [propext, Quot.sound]",
+    "'KC24.local_skip' depends on axioms: [propext, Quot.sound]",
+    "'KC24.global_checked_skip' depends on axioms: [propext, Quot.sound]"
+  ]
+}

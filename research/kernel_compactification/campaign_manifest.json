@@ -1,0 +1,1045 @@
+{
+  "schema": "kernel-comp-closeout/v1",
+  "scope": "offline synthetic mathematical and abstract policy research only",
+  "snapshot": "ef05cd1449800f3b39cd604d18372423140a452c",
+  "branch": "research/kernel-comp-01",
+  "pr": 11,
+  "stage_count": 27,
+  "numerical_campaign": "complete",
+  "baseline_qualification": {
+    "commit": "d60d3b57050ed95183b73b1000f7970813b87af8",
+    "stages": "01–24",
+    "runs": [
+      {
+        "name": "KERNEL-COMP-15 policy-relative support",
+        "id": 46386012157,
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "KERNEL-COMP-17 learned quotient",
+        "id": 46386012297,
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "KERNEL-COMP-01–10 reproducibility",
+        "id": 46386012451,
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "KERNEL-COMP-20 compositional synthesis",
+        "id": 46386012197,
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "KERNEL-COMP-13 proof compactification",
+        "id": 46386012413,
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "KERNEL-COMP-18 discrete quotient distillation",
+        "id": 46386012341,
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "KERNEL-COMP-24 certified recurrent dynamics",
+        "id": 46386012176,
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "KERNEL-COMP-22 structural probe certificates",
+        "id": 46386012179,
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "KERNEL-COMP-16 behavioral quotient",
+        "id": 46386012325,
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "KERNEL-COMP-19 structured transition learning",
+        "id": 46386012971,
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "KERNEL-COMP-21 algebraic certificates",
+        "id": 46386012374,
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "KERNEL-COMP-14 certificate reuse",
+        "id": 46386012330,
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "KERNEL-COMP-11/12 Lean verification",
+        "id": 46386012444,
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "KERNEL-COMP-23 recurrent certificate propagation",
+        "id": 46386012250,
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ]
+  },
+  "latest_qualification": {
+    "commit": "ef05cd1449800f3b39cd604d18372423140a452c",
+    "stages": "25–27",
+    "runs": [
+      {
+        "name": "KERNEL-COMP-25–27 approximate halting and robust invariants",
+        "id": 46392973416,
+        "status": "in_progress",
+        "conclusion": null
+      }
+    ]
+  },
+  "stages": [
+    {
+      "stage": 1,
+      "name": "Exact finite policy quotient",
+      "report": "research/kernel_compactification/README.md",
+      "evidence": [
+        "research/kernel_compactification/summary.json"
+      ]
+    },
+    {
+      "stage": 2,
+      "name": "Partial observation and Bayes error",
+      "report": "research/kernel_compactification/KERNEL_COMP_02.md",
+      "evidence": [
+        "research/kernel_compactification/summary_02.json"
+      ]
+    },
+    {
+      "stage": 3,
+      "name": "Epistemic audit selection",
+      "report": "research/kernel_compactification/KERNEL_COMP_03.md",
+      "evidence": [
+        "research/kernel_compactification/summary_03.json"
+      ]
+    },
+    {
+      "stage": 4,
+      "name": "Expanded candidate bank and shift",
+      "report": "research/kernel_compactification/KERNEL_COMP_04.md",
+      "evidence": [
+        "research/kernel_compactification/summary_04.json"
+      ]
+    },
+    {
+      "stage": 5,
+      "name": "Fixed-look promotion certificates",
+      "report": "research/kernel_compactification/KERNEL_COMP_05.md",
+      "evidence": [
+        "research/kernel_compactification/summary_05.json"
+      ]
+    },
+    {
+      "stage": 6,
+      "name": "Anytime confidence and allocation",
+      "report": "research/kernel_compactification/KERNEL_COMP_06.md",
+      "evidence": [
+        "research/kernel_compactification/KC06_TWO_DIRECTION.md",
+        "research/kernel_compactification/summary_06_two_direction.json",
+        "research/kernel_compactification/summary_06.json"
+      ]
+    },
+    {
+      "stage": 7,
+      "name": "Noisy symmetric teachers",
+      "report": "research/kernel_compactification/KERNEL_COMP_07.md",
+      "evidence": [
+        "research/kernel_compactification/summary_07.json"
+      ]
+    },
+    {
+      "stage": 8,
+      "name": "Asymmetric paired teacher calibration",
+      "report": "research/kernel_compactification/KERNEL_COMP_08.md",
+      "evidence": [
+        "research/kernel_compactification/summary_08.json"
+      ]
+    },
+    {
+      "stage": 9,
+      "name": "Transport guard under distribution shift",
+      "report": "research/kernel_compactification/KERNEL_COMP_09.md",
+      "evidence": [
+        "research/kernel_compactification/summary_09.json"
+      ]
+    },
+    {
+      "stage": 10,
+      "name": "Residual-based verifier economics",
+      "report": "research/kernel_compactification/KERNEL_COMP_10.md",
+      "evidence": [
+        "research/kernel_compactification/summary_10.json"
+      ]
+    },
+    {
+      "stage": 11,
+      "name": "Independent finite mathematical proofs",
+      "report": "research/kernel_compactification/KERNEL_COMP_11.md",
+      "evidence": [
+        "research/kernel_compactification/KC11_12_QUALIFICATION.md",
+        "research/kernel_compactification/KC11SubsetSum.lean",
+        "research/kernel_compactification/qualification_11_12.json",
+        "research/kernel_compactification/summary_11.json"
+      ]
+    },
+    {
+      "stage": 12,
+      "name": "Formal disagreement and interval algebra",
+      "report": "research/kernel_compactification/KERNEL_COMP_12.md",
+      "evidence": [
+        "research/kernel_compactification/KC12Certificate.lean"
+      ]
+    },
+    {
+      "stage": 13,
+      "name": "Exact bitset and witness compactification",
+      "report": "research/kernel_compactification/KERNEL_COMP_13.md",
+      "evidence": [
+        "research/kernel_compactification/KC13SubsetSum.lean",
+        "research/kernel_compactification/qualification_13.json"
+      ]
+    },
+    {
+      "stage": 14,
+      "name": "Amortized proof reuse",
+      "report": "research/kernel_compactification/KERNEL_COMP_14.md",
+      "evidence": [
+        "research/kernel_compactification/KC14Reuse.lean",
+        "research/kernel_compactification/qualification_14.json"
+      ]
+    },
+    {
+      "stage": 15,
+      "name": "Dependency-cone compression",
+      "report": "research/kernel_compactification/KERNEL_COMP_15.md",
+      "evidence": [
+        "research/kernel_compactification/KC15Cone.lean",
+        "research/kernel_compactification/summary_15.json"
+      ]
+    },
+    {
+      "stage": 16,
+      "name": "Minimal finite behavioral automata",
+      "report": "research/kernel_compactification/KERNEL_COMP_16.md",
+      "evidence": [
+        "research/kernel_compactification/KC16Behavior.lean",
+        "research/kernel_compactification/summary_16.json"
+      ]
+    },
+    {
+      "stage": 17,
+      "name": "Learned recurrent quotient supervision",
+      "report": "research/kernel_compactification/KERNEL_COMP_17.md",
+      "evidence": [
+        "research/kernel_compactification/summary_17.json"
+      ]
+    },
+    {
+      "stage": 18,
+      "name": "Discrete ID distillation",
+      "report": "research/kernel_compactification/KERNEL_COMP_18.md",
+      "evidence": [
+        "research/kernel_compactification/summary_18.json"
+      ]
+    },
+    {
+      "stage": 19,
+      "name": "Algebraic transition identification",
+      "report": "research/kernel_compactification/KERNEL_COMP_19.md",
+      "evidence": [
+        "research/kernel_compactification/KC19Linear.lean",
+        "research/kernel_compactification/summary_19.json"
+      ]
+    },
+    {
+      "stage": 20,
+      "name": "Bounded compositional synthesis",
+      "report": "research/kernel_compactification/KERNEL_COMP_20.md",
+      "evidence": [
+        "research/kernel_compactification/KC20Finite.lean",
+        "research/kernel_compactification/KC20Receipts.lean",
+        "research/kernel_compactification/summary_20.json"
+      ]
+    },
+    {
+      "stage": 21,
+      "name": "Boolean polynomial certificates",
+      "report": "research/kernel_compactification/KERNEL_COMP_21.md",
+      "evidence": [
+        "research/kernel_compactification/KC21Degree.lean",
+        "research/kernel_compactification/KC21Polynomial.lean",
+        "research/kernel_compactification/KC21Receipts.lean",
+        "research/kernel_compactification/summary_21.json"
+      ]
+    },
+    {
+      "stage": 22,
+      "name": "Structural and colored rank probes",
+      "report": "research/kernel_compactification/KERNEL_COMP_22.md",
+      "evidence": [
+        "research/kernel_compactification/KC22_COLORED.md",
+        "research/kernel_compactification/KC22Structural.lean",
+        "research/kernel_compactification/qualification_22.json",
+        "research/kernel_compactification/summary_22_colored.json",
+        "research/kernel_compactification/summary_22.json"
+      ]
+    },
+    {
+      "stage": 23,
+      "name": "Recurrent certificate composition",
+      "report": "research/kernel_compactification/KERNEL_COMP_23.md",
+      "evidence": [
+        "research/kernel_compactification/KC23Receipts.lean",
+        "research/kernel_compactification/KC23Recurrent.lean",
+        "research/kernel_compactification/qualification_23_partial.json",
+        "research/kernel_compactification/qualification_23.json",
+        "research/kernel_compactification/summary_23.json"
+      ]
+    },
+    {
+      "stage": 24,
+      "name": "Certified orbit skipping",
+      "report": "research/kernel_compactification/KERNEL_COMP_24.md",
+      "evidence": [
+        "research/kernel_compactification/KC24Dynamics.lean",
+        "research/kernel_compactification/KC24Receipts.lean",
+        "research/kernel_compactification/qualification_24_partial.json",
+        "research/kernel_compactification/qualification_24.json",
+        "research/kernel_compactification/summary_24.json"
+      ]
+    },
+    {
+      "stage": 25,
+      "name": "Approximate halting",
+      "report": "research/kernel_compactification/KERNEL_COMP_25.md",
+      "evidence": [
+        "research/kernel_compactification/KC25Halting.lean",
+        "research/kernel_compactification/summary_25.json"
+      ]
+    },
+    {
+      "stage": 26,
+      "name": "Robust switched invariants",
+      "report": "research/kernel_compactification/KERNEL_COMP_26.md",
+      "evidence": [
+        "research/kernel_compactification/KC26Receipts.lean",
+        "research/kernel_compactification/KC26Switched.lean",
+        "research/kernel_compactification/summary_26.json"
+      ]
+    },
+    {
+      "stage": 27,
+      "name": "Signed-error abstraction refinement",
+      "report": "research/kernel_compactification/KERNEL_COMP_27.md",
+      "evidence": [
+        "research/kernel_compactification/KC27Entry.lean",
+        "research/kernel_compactification/KC27Extrapolation.lean",
+        "research/kernel_compactification/summary_27.json"
+      ]
+    }
+  ],
+  "files": [
+    {
+      "path": ".github/workflows/kernel-comp-01.yml",
+      "git_blob": "19cda3a03f752dfdfda621ead168397a7ee9029c",
+      "bytes": 2722
+    },
+    {
+      "path": ".github/workflows/kernel-comp-11-lean.yml",
+      "git_blob": "332ae451e0bae47be244cf8842e14ae3ca0e5d42",
+      "bytes": 1805
+    },
+    {
+      "path": ".github/workflows/kernel-comp-13.yml",
+      "git_blob": "44efe36cbedb6f5edad806de5d649fac6f816598",
+      "bytes": 1864
+    },
+    {
+      "path": ".github/workflows/kernel-comp-14.yml",
+      "git_blob": "98f8c06d73be5288274925820149247c619000fa",
+      "bytes": 1517
+    },
+    {
+      "path": ".github/workflows/kernel-comp-15.yml",
+      "git_blob": "131b94aff2ccad36784c7ba99d5b3ad6e73ee5d7",
+      "bytes": 1519
+    },
+    {
+      "path": ".github/workflows/kernel-comp-16.yml",
+      "git_blob": "526e3c495337687f19b8465a6ad77946d82867dc",
+      "bytes": 1619
+    },
+    {
+      "path": ".github/workflows/kernel-comp-17.yml",
+      "git_blob": "65c904fa9d6fbd33b2c20de546605896e2ca9e4d",
+      "bytes": 764
+    },
+    {
+      "path": ".github/workflows/kernel-comp-18.yml",
+      "git_blob": "6176a14ab3eb4d68106f8d5836574d2cbf958996",
+      "bytes": 778
+    },
+    {
+      "path": ".github/workflows/kernel-comp-19.yml",
+      "git_blob": "073ba078726cb6a7d36418239ba9d90d0d404896",
+      "bytes": 1659
+    },
+    {
+      "path": ".github/workflows/kernel-comp-20.yml",
+      "git_blob": "9db960fddb5d18d0afdc8bc6f9d7e30e6c8dad6f",
+      "bytes": 1575
+    },
+    {
+      "path": ".github/workflows/kernel-comp-21.yml",
+      "git_blob": "8465bdc755d9ed3c371826c4fc10e2b74e29eb31",
+      "bytes": 1652
+    },
+    {
+      "path": ".github/workflows/kernel-comp-22.yml",
+      "git_blob": "444d63f6e439a2ffc64c3ab3d1d52f383ddffe7d",
+      "bytes": 2826
+    },
+    {
+      "path": ".github/workflows/kernel-comp-23.yml",
+      "git_blob": "4ef5e25fd8757442d27a8186a54fabe07a4c3e6d",
+      "bytes": 2145
+    },
+    {
+      "path": ".github/workflows/kernel-comp-24.yml",
+      "git_blob": "7b971acfef459c26be9a67236e5c19dc4532117b",
+      "bytes": 2251
+    },
+    {
+      "path": ".github/workflows/kernel-comp-25-26.yml",
+      "git_blob": "ac8ce466694e2e37562dbc290f2c654eae85b94c",
+      "bytes": 2232
+    },
+    {
+      "path": "research/kernel_compactification/compare_json.mjs",
+      "git_blob": "02aca2c10e54b8ff24a8fd293ac2085e9ce6934e",
+      "bytes": 1281
+    },
+    {
+      "path": "research/kernel_compactification/KC06_TWO_DIRECTION.md",
+      "git_blob": "29b463720d835182833da1bc124a0c74bb90234f",
+      "bytes": 2442
+    },
+    {
+      "path": "research/kernel_compactification/kc06_two_direction.mjs",
+      "git_blob": "5b17ca90f042638666f547948eafaf492522795a",
+      "bytes": 5279
+    },
+    {
+      "path": "research/kernel_compactification/KC11_12_QUALIFICATION.md",
+      "git_blob": "1e33952ad7876c1da201cda1cd7164675e2e2958",
+      "bytes": 3489
+    },
+    {
+      "path": "research/kernel_compactification/kc11_cpu.mjs",
+      "git_blob": "5efba8f18938c1816e443ae9a03aa2effcb63a70",
+      "bytes": 1363
+    },
+    {
+      "path": "research/kernel_compactification/kc11_lean_replay.py",
+      "git_blob": "32ccef44a539885f0767a637d1fa597d949501a2",
+      "bytes": 3236
+    },
+    {
+      "path": "research/kernel_compactification/KC11SubsetSum.lean",
+      "git_blob": "4976c8b9b6107911a2d207d50a21d289fc3b7299",
+      "bytes": 353
+    },
+    {
+      "path": "research/kernel_compactification/KC12Certificate.lean",
+      "git_blob": "98a4d94dc6318e5e46222ee442030d93685aef4a",
+      "bytes": 8203
+    },
+    {
+      "path": "research/kernel_compactification/kc13_benchmark.py",
+      "git_blob": "95365d5daf7615750afcf2e27e9169b12132849e",
+      "bytes": 5798
+    },
+    {
+      "path": "research/kernel_compactification/KC13SubsetSum.lean",
+      "git_blob": "8bac645be9cfcde9bd88e2a94b9e0f72854e18c4",
+      "bytes": 3192
+    },
+    {
+      "path": "research/kernel_compactification/kc14_benchmark.py",
+      "git_blob": "4618325eb8d6fad31815e4513907e7fe3a3a64a3",
+      "bytes": 5824
+    },
+    {
+      "path": "research/kernel_compactification/KC14Reuse.lean",
+      "git_blob": "0afd0b625df79b400c808748e71806c3679b3ce8",
+      "bytes": 1693
+    },
+    {
+      "path": "research/kernel_compactification/KC15Cone.lean",
+      "git_blob": "f556bc4171b7e344fc81a144e7f14e081f9c272c",
+      "bytes": 3778
+    },
+    {
+      "path": "research/kernel_compactification/KC16Behavior.lean",
+      "git_blob": "3b2d7cc6f0e5b0a9a4b2c780e3e2523b3b437722",
+      "bytes": 4368
+    },
+    {
+      "path": "research/kernel_compactification/KC19Linear.lean",
+      "git_blob": "419942d74f9e730c54327afa8f8d70d22495f866",
+      "bytes": 1966
+    },
+    {
+      "path": "research/kernel_compactification/KC20Finite.lean",
+      "git_blob": "d4978991e5804c8cc896293771d39affa83c7444",
+      "bytes": 1772
+    },
+    {
+      "path": "research/kernel_compactification/KC20Receipts.lean",
+      "git_blob": "6edf2ff9a8da0ee81a7b730cf9f8b887005210d2",
+      "bytes": 16220
+    },
+    {
+      "path": "research/kernel_compactification/KC21Degree.lean",
+      "git_blob": "0582e220e4b993e670a01c251325d37f57eed158",
+      "bytes": 3201
+    },
+    {
+      "path": "research/kernel_compactification/KC21Polynomial.lean",
+      "git_blob": "8ee9a4906578478e4e160162f5eeecda81b1e66c",
+      "bytes": 9157
+    },
+    {
+      "path": "research/kernel_compactification/KC21Receipts.lean",
+      "git_blob": "a1225119602c9fdece2d6f2595f56e737f37a19f",
+      "bytes": 8890
+    },
+    {
+      "path": "research/kernel_compactification/kc22_benchmark.py",
+      "git_blob": "503406acec97c535ecc79001bb535b6e9b59e3d0",
+      "bytes": 3817
+    },
+    {
+      "path": "research/kernel_compactification/KC22_COLORED.md",
+      "git_blob": "73ab9ecb60a69c9d460a5f9f4fb5f71d64ff0e7c",
+      "bytes": 3458
+    },
+    {
+      "path": "research/kernel_compactification/KC22Structural.lean",
+      "git_blob": "7f1a1b8f18c3d6e4499c595bf22bcad045b94acd",
+      "bytes": 7233
+    },
+    {
+      "path": "research/kernel_compactification/kc23_benchmark.py",
+      "git_blob": "27cd344612f1d6c8e9f0e96545dbbbfd4a798033",
+      "bytes": 3242
+    },
+    {
+      "path": "research/kernel_compactification/KC23Receipts.lean",
+      "git_blob": "05750f72dc6519e3ba53250f59779eaa972ce29c",
+      "bytes": 9356
+    },
+    {
+      "path": "research/kernel_compactification/KC23Recurrent.lean",
+      "git_blob": "c999b783605df2d305d3073adce953ec4cbc019d",
+      "bytes": 4161
+    },
+    {
+      "path": "research/kernel_compactification/kc24_benchmark.py",
+      "git_blob": "94589c04626ce8b75d9d53d606d37947140032d7",
+      "bytes": 2850
+    },
+    {
+      "path": "research/kernel_compactification/KC24Dynamics.lean",
+      "git_blob": "8acae1e756061d96dd0ff5a1c0f1c111fc9ff393",
+      "bytes": 3179
+    },
+    {
+      "path": "research/kernel_compactification/KC24Receipts.lean",
+      "git_blob": "edc03c222c0ef5d21a78b93dcad2167a52b6e038",
+      "bytes": 29969
+    },
+    {
+      "path": "research/kernel_compactification/KC25Halting.lean",
+      "git_blob": "abdf9e607930d9bee92e0b2df5a0d04d7ab57e30",
+      "bytes": 6666
+    },
+    {
+      "path": "research/kernel_compactification/KC26Receipts.lean",
+      "git_blob": "b66ff4b9a178264e8c317a63bc2178c0c9975cbf",
+      "bytes": 10284
+    },
+    {
+      "path": "research/kernel_compactification/KC26Switched.lean",
+      "git_blob": "25ef9a523a14405bf9dd5166c2c179147265ebb0",
+      "bytes": 4392
+    },
+    {
+      "path": "research/kernel_compactification/KC27Entry.lean",
+      "git_blob": "f0afc4d8efecde683d5bb948aadc9a77cbab2efb",
+      "bytes": 2639
+    },
+    {
+      "path": "research/kernel_compactification/KC27Extrapolation.lean",
+      "git_blob": "6c32acc9807433d43e89fd12a4ed2838cfe876a1",
+      "bytes": 4340
+    },
+    {
+      "path": "research/kernel_compactification/kernel_comp_01.mjs",
+      "git_blob": "b810bf05c8278dd8c033bcdd7228ee4522bcf553",
+      "bytes": 10238
+    },
+    {
+      "path": "research/kernel_compactification/KERNEL_COMP_02.md",
+      "git_blob": "62152c98b8f5d7d9cbf3fb43e0bc954ef0ca4d5b",
+      "bytes": 4919
+    },
+    {
+      "path": "research/kernel_compactification/kernel_comp_02.mjs",
+      "git_blob": "0343ccc6dbe704875e894cdd5f8d12dd7c8d3c24",
+      "bytes": 12023
+    },
+    {
+      "path": "research/kernel_compactification/KERNEL_COMP_03.md",
+      "git_blob": "ba092645bd2c08632ea9962aea60aed6c2ba59ed",
+      "bytes": 5157
+    },
+    {
+      "path": "research/kernel_compactification/kernel_comp_03.mjs",
+      "git_blob": "cb1e4f6ae6f8267a66052e2082675b8fcbd8c6f8",
+      "bytes": 7760
+    },
+    {
+      "path": "research/kernel_compactification/KERNEL_COMP_04.md",
+      "git_blob": "7ae37dc6cc568aabb02ed64e6c3ad4b5489fea5c",
+      "bytes": 7948
+    },
+    {
+      "path": "research/kernel_compactification/kernel_comp_04.mjs",
+      "git_blob": "61e1cabba382265450173f3e0e06053952a89b76",
+      "bytes": 10409
+    },
+    {
+      "path": "research/kernel_compactification/KERNEL_COMP_05.md",
+      "git_blob": "4d8c8a52724606b5a49ca32a696ccc43578c6be9",
+      "bytes": 6434
+    },
+    {
+      "path": "research/kernel_compactification/kernel_comp_05.mjs",
+      "git_blob": "15c83a4acef3e35393cab2d3fdb49de11f42062f",
+      "bytes": 11336
+    },
+    {
+      "path": "research/kernel_compactification/KERNEL_COMP_06.md",
+      "git_blob": "58a12116265b5eb5ebc000c5e75a2f0377376eb7",
+      "bytes": 6919
+    },
+    {
+      "path": "research/kernel_compactification/kernel_comp_06.mjs",
+      "git_blob": "b71e7c5dd0e41dc7fd7db8a75c871a8bdb28e3c4",
+      "bytes": 12393
+    },
+    {
+      "path": "research/kernel_compactification/KERNEL_COMP_07.md",
+      "git_blob": "c887adddf9354ce4789137e882b340cfc1a3e062",
+      "bytes": 9428
+    },
+    {
+      "path": "research/kernel_compactification/kernel_comp_07.mjs",
+      "git_blob": "ebb3935492b1f06645b0dcd895b76e490721403d",
+      "bytes": 11106
+    },
+    {
+      "path": "research/kernel_compactification/KERNEL_COMP_08.md",
+      "git_blob": "82a6c3ec32232768135ee59d18a55bb86d3ac3d8",
+      "bytes": 7204
+    },
+    {
+      "path": "research/kernel_compactification/kernel_comp_08.mjs",
+      "git_blob": "d85b69ac73a76f35c6b868a85d8dc2f7512d168f",
+      "bytes": 10665
+    },
+    {
+      "path": "research/kernel_compactification/KERNEL_COMP_09.md",
+      "git_blob": "ef36780ee348557dc793501c66caedd56a3659cc",
+      "bytes": 9340
+    },
+    {
+      "path": "research/kernel_compactification/kernel_comp_09.mjs",
+      "git_blob": "6dec64504acc643e0aa4a8516493bba6a8bc4291",
+      "bytes": 12007
+    },
+    {
+      "path": "research/kernel_compactification/KERNEL_COMP_10.md",
+      "git_blob": "10c124ca47b85635f1c66f7835e093abeff232fe",
+      "bytes": 8898
+    },
+    {
+      "path": "research/kernel_compactification/kernel_comp_10.mjs",
+      "git_blob": "00f84707e40decdaa7888e0d37a9db029e13669c",
+      "bytes": 9660
+    },
+    {
+      "path": "research/kernel_compactification/KERNEL_COMP_11.md",
+      "git_blob": "42fb085a640dbb7395bb464a07e94cbc3dd2ca53",
+      "bytes": 5287
+    },
+    {
+      "path": "research/kernel_compactification/kernel_comp_11.mjs",
+      "git_blob": "2dd23275112d062e875ae4d057b88c78fc3b5d92",
+      "bytes": 8595
+    },
+    {
+      "path": "research/kernel_compactification/KERNEL_COMP_12.md",
+      "git_blob": "df8077260ece486ee16b9cd2db3529fe13f6b089",
+      "bytes": 3616
+    },
+    {
+      "path": "research/kernel_compactification/KERNEL_COMP_13.md",
+      "git_blob": "07bc695ee7e43523882ae6081ea12f93858df750",
+      "bytes": 3767
+    },
+    {
+      "path": "research/kernel_compactification/KERNEL_COMP_14.md",
+      "git_blob": "2eecec63bc9aa4f0a2c3c6286bef347e3b2c71b6",
+      "bytes": 3551
+    },
+    {
+      "path": "research/kernel_compactification/KERNEL_COMP_15.md",
+      "git_blob": "07d3c1afc35f21d167376e640c33e958f37adbf0",
+      "bytes": 5335
+    },
+    {
+      "path": "research/kernel_compactification/kernel_comp_15.mjs",
+      "git_blob": "a036295bddee9a836804f554a60a82e09dd2b1ca",
+      "bytes": 6259
+    },
+    {
+      "path": "research/kernel_compactification/KERNEL_COMP_16.md",
+      "git_blob": "66f01a9c506f2af7b33daafc6b685a8813b27eb4",
+      "bytes": 6403
+    },
+    {
+      "path": "research/kernel_compactification/kernel_comp_16.mjs",
+      "git_blob": "f68b605573462ec9205f52721d4942cc032bffa8",
+      "bytes": 7691
+    },
+    {
+      "path": "research/kernel_compactification/KERNEL_COMP_17.md",
+      "git_blob": "679d91c5adfea41ab76c105bf8406ca9eb40af28",
+      "bytes": 8799
+    },
+    {
+      "path": "research/kernel_compactification/kernel_comp_17.mjs",
+      "git_blob": "af8d0c0571172c498794d26c7a1f225a8fc393cc",
+      "bytes": 11894
+    },
+    {
+      "path": "research/kernel_compactification/KERNEL_COMP_18.md",
+      "git_blob": "79cbba77720636ff6748dece49c99e728a2dfb91",
+      "bytes": 6711
+    },
+    {
+      "path": "research/kernel_compactification/kernel_comp_18.mjs",
+      "git_blob": "0e3c9ddff9811218d4e26dbddfefc3e5e35c9573",
+      "bytes": 12968
+    },
+    {
+      "path": "research/kernel_compactification/KERNEL_COMP_19.md",
+      "git_blob": "10b011e8307f6b77aa613abacc1d3295a17677ac",
+      "bytes": 8014
+    },
+    {
+      "path": "research/kernel_compactification/kernel_comp_19.mjs",
+      "git_blob": "9ba4ed0a15ce17a8cbb937438bde99454fe465ec",
+      "bytes": 10017
+    },
+    {
+      "path": "research/kernel_compactification/KERNEL_COMP_20.md",
+      "git_blob": "2907172149b0c96de427b3987adfde32bbd287a0",
+      "bytes": 7227
+    },
+    {
+      "path": "research/kernel_compactification/kernel_comp_20.mjs",
+      "git_blob": "66f3552c19df7150aa1a22f5bcadac90a2481389",
+      "bytes": 9773
+    },
+    {
+      "path": "research/kernel_compactification/KERNEL_COMP_21.md",
+      "git_blob": "7a06b3c6a9b294e322a0b123c60b63364fd37413",
+      "bytes": 9399
+    },
+    {
+      "path": "research/kernel_compactification/kernel_comp_21.mjs",
+      "git_blob": "c7dc71c488fe8b8ebf86c855813e3bd53592010d",
+      "bytes": 9786
+    },
+    {
+      "path": "research/kernel_compactification/kernel_comp_22_colored.mjs",
+      "git_blob": "a13fc32fddb74d890944d488f39732343694ae39",
+      "bytes": 5338
+    },
+    {
+      "path": "research/kernel_compactification/KERNEL_COMP_22.md",
+      "git_blob": "f316821538050b0722ab9988fb9fecef79ed0b2d",
+      "bytes": 6777
+    },
+    {
+      "path": "research/kernel_compactification/kernel_comp_22.mjs",
+      "git_blob": "de0266360fd8492a234d60fcc87976ef6bc8b939",
+      "bytes": 7226
+    },
+    {
+      "path": "research/kernel_compactification/KERNEL_COMP_23.md",
+      "git_blob": "ad09223cedc151475fbcfd8fa0d311ac38e65c69",
+      "bytes": 10695
+    },
+    {
+      "path": "research/kernel_compactification/kernel_comp_23.mjs",
+      "git_blob": "a5ad0f1b2fb623fd45df5a3b9b7ad840f9f2253c",
+      "bytes": 5921
+    },
+    {
+      "path": "research/kernel_compactification/KERNEL_COMP_24.md",
+      "git_blob": "878fa7b03d2cd41fe35edbb6717f5032ace33eff",
+      "bytes": 5102
+    },
+    {
+      "path": "research/kernel_compactification/kernel_comp_24.mjs",
+      "git_blob": "6350c5bf7197ad1a2bdd1288c1fb48de31a0a627",
+      "bytes": 6557
+    },
+    {
+      "path": "research/kernel_compactification/kernel_comp_25_26.mjs",
+      "git_blob": "0028a90af982512570cd9e323f55a1abf08c1a9a",
+      "bytes": 11133
+    },
+    {
+      "path": "research/kernel_compactification/KERNEL_COMP_25.md",
+      "git_blob": "9d1f0c0994d620cdb73226509326662e4f2579d5",
+      "bytes": 3087
+    },
+    {
+      "path": "research/kernel_compactification/KERNEL_COMP_26.md",
+      "git_blob": "97461e2e653c9848900bc0d71cd95b5e06692ae0",
+      "bytes": 2901
+    },
+    {
+      "path": "research/kernel_compactification/KERNEL_COMP_27.md",
+      "git_blob": "a4e1fdb662fb92d7764beb3260cdf7f08eb091c8",
+      "bytes": 6611
+    },
+    {
+      "path": "research/kernel_compactification/kernel_comp_27.mjs",
+      "git_blob": "99fca0c9d23d82cf54ce82af5eeff641964b15e0",
+      "bytes": 5261
+    },
+    {
+      "path": "research/kernel_compactification/qualification_11_12.json",
+      "git_blob": "25f2d09a4d5a082adc59a58cd4e018f0566858b4",
+      "bytes": 12407
+    },
+    {
+      "path": "research/kernel_compactification/qualification_13.json",
+      "git_blob": "52b8f5cc9e4ba5db8e8f6621c5c07fcd67808fdc",
+      "bytes": 14682
+    },
+    {
+      "path": "research/kernel_compactification/qualification_14.json",
+      "git_blob": "f7beab6d83f5a2d41311c1a8bb6204fd905a225a",
+      "bytes": 16752
+    },
+    {
+      "path": "research/kernel_compactification/qualification_22.json",
+      "git_blob": "b5ae76b53ce03c64137f8a29e8bf30178542c202",
+      "bytes": 12978
+    },
+    {
+      "path": "research/kernel_compactification/qualification_23_partial.json",
+      "git_blob": "80345bf377ffcc7fc8fed10ece0f793b857115d8",
+      "bytes": 2200
+    },
+    {
+      "path": "research/kernel_compactification/qualification_23.json",
+      "git_blob": "d748a88f746b7716db009447d3a580b8c0da589d",
+      "bytes": 10169
+    },
+    {
+      "path": "research/kernel_compactification/qualification_24_partial.json",
+      "git_blob": "294a966fb39fcd5202a13ca12b3073b712bd3826",
+      "bytes": 1695
+    },
+    {
+      "path": "research/kernel_compactification/qualification_24.json",
+      "git_blob": "5c955fe589cac4bec928ecd7d4db4b6e9ac81a21",
+      "bytes": 6824
+    },
+    {
+      "path": "research/kernel_compactification/README.md",
+      "git_blob": "6e3af1a9ae31d94e87e2ad455b53506aa3cb57d9",
+      "bytes": 4410
+    },
+    {
+      "path": "research/kernel_compactification/summary_02.json",
+      "git_blob": "2ff34399cb8f4ecbc152f2b29f8e6776569f3eac",
+      "bytes": 40466
+    },
+    {
+      "path": "research/kernel_compactification/summary_03.json",
+      "git_blob": "b050f410e50523a22f0b4c63e1478d6a99407084",
+      "bytes": 687389
+    },
+    {
+      "path": "research/kernel_compactification/summary_04.json",
+      "git_blob": "fb5996916952d470d2190507223aeff57c38b39d",
+      "bytes": 1910928
+    },
+    {
+      "path": "research/kernel_compactification/summary_05.json",
+      "git_blob": "8012164e7e50e86dc2ab13d9321d7adba57dd237",
+      "bytes": 389915
+    },
+    {
+      "path": "research/kernel_compactification/summary_06_two_direction.json",
+      "git_blob": "3c9395c25addcda009e050fa57b9452e7f661b12",
+      "bytes": 401649
+    },
+    {
+      "path": "research/kernel_compactification/summary_06.json",
+      "git_blob": "faf137ba3d7741d8ce1fcc1acd68efaee8106e6d",
+      "bytes": 645591
+    },
+    {
+      "path": "research/kernel_compactification/summary_07.json",
+      "git_blob": "be93b6a92d03af8eb143acacb40653f6ea61535f",
+      "bytes": 59507
+    },
+    {
+      "path": "research/kernel_compactification/summary_08.json",
+      "git_blob": "1a31fb354c4b38bd139fadee3c845a046fff11cf",
+      "bytes": 69033
+    },
+    {
+      "path": "research/kernel_compactification/summary_09.json",
+      "git_blob": "e20e2decc57b9843199786162866e4737356aeb4",
+      "bytes": 77962
+    },
+    {
+      "path": "research/kernel_compactification/summary_10.json",
+      "git_blob": "8b1a19de2aa5fcd4f71ee96dc769bd72ac4af3dc",
+      "bytes": 138208
+    },
+    {
+      "path": "research/kernel_compactification/summary_11.json",
+      "git_blob": "fc866cea2cb4511cd6c75d11cd1394c06db5ded9",
+      "bytes": 5634
+    },
+    {
+      "path": "research/kernel_compactification/summary_15.json",
+      "git_blob": "7ac9f6414ffd92553889ffd3ae8fd9f2f52bb0a7",
+      "bytes": 53021
+    },
+    {
+      "path": "research/kernel_compactification/summary_16.json",
+      "git_blob": "97cc30c9d9dff1f4a342e085bb44bacbc80a841f",
+      "bytes": 101716
+    },
+    {
+      "path": "research/kernel_compactification/summary_17.json",
+      "git_blob": "33350434450d7ec91ed8ede7e8c024b5025d19ca",
+      "bytes": 294541
+    },
+    {
+      "path": "research/kernel_compactification/summary_18.json",
+      "git_blob": "674cc3b8b3f9676bc93a502a32ebc8a719a5cb5a",
+      "bytes": 150482
+    },
+    {
+      "path": "research/kernel_compactification/summary_19.json",
+      "git_blob": "50a4158bc0e7b7f103d6f22b4040d7fad7f43202",
+      "bytes": 334612
+    },
+    {
+      "path": "research/kernel_compactification/summary_20.json",
+      "git_blob": "2ac6b229f7d154922ecf8452c7a2ee6595c92a83",
+      "bytes": 31364
+    },
+    {
+      "path": "research/kernel_compactification/summary_21.json",
+      "git_blob": "fae2d0857ea4edd4d9aaf4f1afc6d86c70777320",
+      "bytes": 168904
+    },
+    {
+      "path": "research/kernel_compactification/summary_22_colored.json",
+      "git_blob": "26693baca24e7277d3d426263f16cf7ff35f2e79",
+      "bytes": 39401
+    },
+    {
+      "path": "research/kernel_compactification/summary_22.json",
+      "git_blob": "336eecd439cac04bdc7c069de097feba1a2b79e1",
+      "bytes": 30863
+    },
+    {
+      "path": "research/kernel_compactification/summary_23.json",
+      "git_blob": "17926e2855b6f5796febd35730a1a816ea39db63",
+      "bytes": 105833
+    },
+    {
+      "path": "research/kernel_compactification/summary_24.json",
+      "git_blob": "719f2fa0c1c3cb0eb5085cdece2b307ff61a6e0f",
+      "bytes": 636213
+    },
+    {
+      "path": "research/kernel_compactification/summary_25.json",
+      "git_blob": "a4c238c38d273f79e5a37656ebae8acd53665543",
+      "bytes": 459822
+    },
+    {
+      "path": "research/kernel_compactification/summary_26.json",
+      "git_blob": "2d6a27de31b1e83a6155039cd95ed4d56c5f4afc",
+      "bytes": 34132
+    },
+    {
+      "path": "research/kernel_compactification/summary_27.json",
+      "git_blob": "c48b3f3c1b2d56ec70be6dcdb64a244c60f2b9ea",
+      "bytes": 287291
+    },
+    {
+      "path": "research/kernel_compactification/summary.json",
+      "git_blob": "125788f51fa01f0a4b21603688a3fbee3012aef3",
+      "bytes": 30557
+    },
+    {
+      "path": "research/kernel_compactification/train.jsonl",
+      "git_blob": "3e64f42f765f3494dc38fc417f7cf3b0fb30fdf9",
+      "bytes": 78658
+    }
+  ],
+  "decisions": {
+    "no_further_experimental_stages": "campaign scope frozen at 27",
+    "draft_pr": "not merged",
+    "runtime_deployment": "out of scope",
+    "data_ingestion": "not performed",
+    "resource_limited_cells": "preserve timeout/stack-overflow outcomes as noncompleted proofs"
+  }
+}

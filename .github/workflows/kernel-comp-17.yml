@@ -1,0 +1,23 @@
+name: KERNEL-COMP-17 learned quotient
+on:
+  pull_request:
+    paths:
+      - 'research/kernel_compactification/kernel_comp_17.mjs'
+      - 'research/kernel_compactification/summary_17.json'
+      - 'research/kernel_compactification/compare_json.mjs'
+      - '.github/workflows/kernel-comp-17.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  train:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: |
+          node research/kernel_compactification/kernel_comp_17.mjs /tmp/kc17.json
+          node research/kernel_compactification/compare_json.mjs /tmp/kc17.json research/kernel_compactification/summary_17.json

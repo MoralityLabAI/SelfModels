@@ -1,0 +1,89 @@
+{
+  "schema": "kc23-partial-ci/v1",
+  "source": {
+    "commit": "b5440b74960bb08a905ebc33980467648c481427",
+    "run": 46384732946,
+    "job": 141732098947
+  },
+  "formal_qualification": "passed",
+  "benchmark": "incomplete: flattened normalization timeout",
+  "timeout_seconds": 180,
+  "completed_cells": [
+    {
+      "width": 8,
+      "depth": 1,
+      "arm": "compositional",
+      "pairs": [
+        "affine-xor",
+        "union-commutation",
+        "mixed-nonlinear"
+      ],
+      "source_pairs": 3,
+      "cpu_seconds": 2.6888140000000003,
+      "wall_seconds": 1.7998417689999968,
+      "body_bytes": 1076
+    },
+    {
+      "width": 8,
+      "depth": 1,
+      "arm": "flat-normalize",
+      "pairs": [
+        "affine-xor",
+        "union-commutation",
+        "mixed-nonlinear"
+      ],
+      "source_pairs": 3,
+      "cpu_seconds": 2.6279699999999995,
+      "wall_seconds": 1.7599411799999984,
+      "body_bytes": 1193
+    },
+    {
+      "width": 8,
+      "depth": 1,
+      "arm": "exhaustive",
+      "pairs": [
+        "affine-xor",
+        "union-commutation",
+        "mixed-nonlinear"
+      ],
+      "source_pairs": 3,
+      "cpu_seconds": 3.137105000000001,
+      "wall_seconds": 1.958185716999992,
+      "body_bytes": 1292
+    },
+    {
+      "width": 8,
+      "depth": 2,
+      "arm": "flat-normalize",
+      "pairs": [
+        "affine-xor",
+        "union-commutation",
+        "mixed-nonlinear"
+      ],
+      "source_pairs": 3,
+      "cpu_seconds": 42.632192,
+      "wall_seconds": 32.78017538100001,
+      "body_bytes": 1193
+    },
+    {
+      "width": 8,
+      "depth": 2,
+      "arm": "compositional",
+      "pairs": [
+        "affine-xor",
+        "union-commutation",
+        "mixed-nonlinear"
+      ],
+      "source_pairs": 3,
+      "cpu_seconds": 2.7941669999999945,
+      "wall_seconds": 1.8741692919999764,
+      "body_bytes": 1076
+    }
+  ],
+  "axioms": [
+    "'KC23.program_preserves' depends on axioms: [propext, Quot.sound]",
+    "'KC23.iterate_agree' does not depend on any axioms",
+    "'KC23.repeat_checked' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'KC23.blocks_checked' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ]
+}
