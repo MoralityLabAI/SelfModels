@@ -1,0 +1,19 @@
+{
+  "format": "jsonl",
+  "count": 3072,
+  "characters": 1259008,
+  "per_task": {
+    "attribution": 384,
+    "memory": 384,
+    "capability": 384,
+    "commitment": 768,
+    "peer": 384,
+    "neutral": 384,
+    "collective": 384
+  },
+  "exact_text_unique": 3072,
+  "semantic_holdout_overlap": 0,
+  "verification": "all labels and scores independently recomputed against the synthetic oracle",
+  "token_count": null,
+  "token_count_status": "requires actual Aleph tokenizer"
+}

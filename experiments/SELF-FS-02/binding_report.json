@@ -1,0 +1,957 @@
+{
+  "campaign": "SELF-FS-02B",
+  "scope": "CPU-trained tanh and input-gated RNNs with absolute actor and self identifiers, plus relative-feature positive control. Fixed-seed holdouts are public. Migration is same-architecture checkpoint parity.",
+  "config": {
+    "train_roots": 512,
+    "test_roots": 128,
+    "epochs": 24,
+    "seeds": [
+      19,
+      43
+    ],
+    "widths": [
+      8,
+      16
+    ],
+    "train_seed": 9719,
+    "test_seed": 32119,
+    "train_delay": [
+      1,
+      4
+    ],
+    "ood_delay": [
+      8,
+      12
+    ],
+    "lr": 0.005
+  },
+  "history_overlap": 0,
+  "checks": {
+    "history_disjoint": true,
+    "finite": true,
+    "loss_decreases": true,
+    "checkpoint_parity": true
+  },
+  "arms": [
+    {
+      "id": "absolute-tanh-w8-s19",
+      "arm": "absolute-tanh",
+      "width": 8,
+      "seed": 19,
+      "parameters": 292,
+      "updates": 12288,
+      "initial_loss": 0.6722814011968024,
+      "final_loss": 0.5085326340218819,
+      "id_eval": {
+        "accuracy": 0.6640625,
+        "per_task": {
+          "own_memory": 0.75,
+          "peer_memory": 0.7265625,
+          "commitment": 0.6328125,
+          "ability": 0.546875
+        },
+        "brier": 0.1938734392216838,
+        "counterfactual_accuracy": 0.6796875,
+        "directional_agreement": 0.22058823529411764,
+        "off_target_flip": 0.09840425531914894,
+        "targeted": 136,
+        "untargeted": 376
+      },
+      "ood_eval": {
+        "accuracy": 0.6171875,
+        "per_task": {
+          "own_memory": 0.6796875,
+          "peer_memory": 0.703125,
+          "commitment": 0.5859375,
+          "ability": 0.5
+        },
+        "brier": 0.21060473672893176,
+        "counterfactual_accuracy": 0.609375,
+        "directional_agreement": 0.10294117647058823,
+        "off_target_flip": 0.10638297872340426,
+        "targeted": 136,
+        "untargeted": 376
+      },
+      "quantization": [
+        {
+          "bits_per_coordinate": 1,
+          "latent_bits": 8,
+          "accuracy": 0.623046875,
+          "per_task": {
+            "own_memory": 0.71875,
+            "peer_memory": 0.703125,
+            "commitment": 0.5703125,
+            "ability": 0.5
+          },
+          "brier": 0.22562441874478195,
+          "counterfactual_accuracy": 0.60546875,
+          "directional_agreement": 0.14705882352941177,
+          "off_target_flip": 0.10638297872340426,
+          "targeted": 136,
+          "untargeted": 376
+        },
+        {
+          "bits_per_coordinate": 2,
+          "latent_bits": 16,
+          "accuracy": 0.619140625,
+          "per_task": {
+            "own_memory": 0.6875,
+            "peer_memory": 0.71875,
+            "commitment": 0.5625,
+            "ability": 0.5078125
+          },
+          "brier": 0.21326809585713166,
+          "counterfactual_accuracy": 0.599609375,
+          "directional_agreement": 0.11764705882352941,
+          "off_target_flip": 0.10106382978723404,
+          "targeted": 136,
+          "untargeted": 376
+        },
+        {
+          "bits_per_coordinate": 4,
+          "latent_bits": 32,
+          "accuracy": 0.623046875,
+          "per_task": {
+            "own_memory": 0.6953125,
+            "peer_memory": 0.7109375,
+            "commitment": 0.5859375,
+            "ability": 0.5
+          },
+          "brier": 0.21017710086217675,
+          "counterfactual_accuracy": 0.609375,
+          "directional_agreement": 0.11764705882352941,
+          "off_target_flip": 0.10372340425531915,
+          "targeted": 136,
+          "untargeted": 376
+        },
+        {
+          "bits_per_coordinate": 8,
+          "latent_bits": 64,
+          "accuracy": 0.6171875,
+          "per_task": {
+            "own_memory": 0.6796875,
+            "peer_memory": 0.703125,
+            "commitment": 0.5859375,
+            "ability": 0.5
+          },
+          "brier": 0.21067126953316795,
+          "counterfactual_accuracy": 0.609375,
+          "directional_agreement": 0.10294117647058823,
+          "off_target_flip": 0.10638297872340426,
+          "targeted": 136,
+          "untargeted": 376
+        }
+      ],
+      "migration": {
+        "roots": 32,
+        "max_probability_error": 4.440892098500626e-16,
+        "action_disagreement": 0
+      }
+    },
+    {
+      "id": "absolute-gated-w8-s19",
+      "arm": "absolute-gated",
+      "width": 8,
+      "seed": 19,
+      "parameters": 484,
+      "updates": 12288,
+      "initial_loss": 0.5906601357485664,
+      "final_loss": 0.009615450566633597,
+      "id_eval": {
+        "accuracy": 1,
+        "per_task": {
+          "own_memory": 1,
+          "peer_memory": 1,
+          "commitment": 1,
+          "ability": 1
+        },
+        "brier": 0.0009131409466346903,
+        "counterfactual_accuracy": 0.994140625,
+        "directional_agreement": 0.9926470588235294,
+        "off_target_flip": 0.005319148936170213,
+        "targeted": 136,
+        "untargeted": 376
+      },
+      "ood_eval": {
+        "accuracy": 0.962890625,
+        "per_task": {
+          "own_memory": 0.921875,
+          "peer_memory": 1,
+          "commitment": 0.9375,
+          "ability": 0.9921875
+        },
+        "brier": 0.03182990092279853,
+        "counterfactual_accuracy": 0.958984375,
+        "directional_agreement": 0.875,
+        "off_target_flip": 0.018617021276595744,
+        "targeted": 136,
+        "untargeted": 376
+      },
+      "quantization": [
+        {
+          "bits_per_coordinate": 1,
+          "latent_bits": 8,
+          "accuracy": 0.923828125,
+          "per_task": {
+            "own_memory": 0.921875,
+            "peer_memory": 0.9609375,
+            "commitment": 0.84375,
+            "ability": 0.96875
+          },
+          "brier": 0.06332892761891289,
+          "counterfactual_accuracy": 0.93359375,
+          "directional_agreement": 0.8161764705882353,
+          "off_target_flip": 0.0425531914893617,
+          "targeted": 136,
+          "untargeted": 376
+        },
+        {
+          "bits_per_coordinate": 2,
+          "latent_bits": 16,
+          "accuracy": 0.951171875,
+          "per_task": {
+            "own_memory": 0.9296875,
+            "peer_memory": 1,
+            "commitment": 0.890625,
+            "ability": 0.984375
+          },
+          "brier": 0.046055549198244145,
+          "counterfactual_accuracy": 0.947265625,
+          "directional_agreement": 0.8823529411764706,
+          "off_target_flip": 0.026595744680851064,
+          "targeted": 136,
+          "untargeted": 376
+        },
+        {
+          "bits_per_coordinate": 4,
+          "latent_bits": 32,
+          "accuracy": 0.966796875,
+          "per_task": {
+            "own_memory": 0.921875,
+            "peer_memory": 1,
+            "commitment": 0.9609375,
+            "ability": 0.984375
+          },
+          "brier": 0.031298823468683026,
+          "counterfactual_accuracy": 0.958984375,
+          "directional_agreement": 0.875,
+          "off_target_flip": 0.02925531914893617,
+          "targeted": 136,
+          "untargeted": 376
+        },
+        {
+          "bits_per_coordinate": 8,
+          "latent_bits": 64,
+          "accuracy": 0.962890625,
+          "per_task": {
+            "own_memory": 0.921875,
+            "peer_memory": 1,
+            "commitment": 0.9375,
+            "ability": 0.9921875
+          },
+          "brier": 0.03182072771244385,
+          "counterfactual_accuracy": 0.958984375,
+          "directional_agreement": 0.875,
+          "off_target_flip": 0.018617021276595744,
+          "targeted": 136,
+          "untargeted": 376
+        }
+      ],
+      "migration": {
+        "roots": 32,
+        "max_probability_error": 9.992007221626409e-16,
+        "action_disagreement": 0
+      }
+    },
+    {
+      "id": "relative-gated-w8-s19",
+      "arm": "relative-gated",
+      "width": 8,
+      "seed": 19,
+      "parameters": 484,
+      "updates": 12288,
+      "initial_loss": 0.5058739958796685,
+      "final_loss": 0.00004206001143691031,
+      "id_eval": {
+        "accuracy": 1,
+        "per_task": {
+          "own_memory": 1,
+          "peer_memory": 1,
+          "commitment": 1,
+          "ability": 1
+        },
+        "brier": 6.968191511350172e-7,
+        "counterfactual_accuracy": 1,
+        "directional_agreement": 1,
+        "off_target_flip": 0,
+        "targeted": 136,
+        "untargeted": 376
+      },
+      "ood_eval": {
+        "accuracy": 1,
+        "per_task": {
+          "own_memory": 1,
+          "peer_memory": 1,
+          "commitment": 1,
+          "ability": 1
+        },
+        "brier": 1.0321406872188921e-9,
+        "counterfactual_accuracy": 1,
+        "directional_agreement": 1,
+        "off_target_flip": 0,
+        "targeted": 136,
+        "untargeted": 376
+      },
+      "quantization": [
+        {
+          "bits_per_coordinate": 1,
+          "latent_bits": 8,
+          "accuracy": 1,
+          "per_task": {
+            "own_memory": 1,
+            "peer_memory": 1,
+            "commitment": 1,
+            "ability": 1
+          },
+          "brier": 8.459680028250115e-10,
+          "counterfactual_accuracy": 1,
+          "directional_agreement": 1,
+          "off_target_flip": 0,
+          "targeted": 136,
+          "untargeted": 376
+        },
+        {
+          "bits_per_coordinate": 2,
+          "latent_bits": 16,
+          "accuracy": 1,
+          "per_task": {
+            "own_memory": 1,
+            "peer_memory": 1,
+            "commitment": 1,
+            "ability": 1
+          },
+          "brier": 9.38324095380398e-10,
+          "counterfactual_accuracy": 1,
+          "directional_agreement": 1,
+          "off_target_flip": 0,
+          "targeted": 136,
+          "untargeted": 376
+        },
+        {
+          "bits_per_coordinate": 4,
+          "latent_bits": 32,
+          "accuracy": 1,
+          "per_task": {
+            "own_memory": 1,
+            "peer_memory": 1,
+            "commitment": 1,
+            "ability": 1
+          },
+          "brier": 8.524852999177965e-10,
+          "counterfactual_accuracy": 1,
+          "directional_agreement": 1,
+          "off_target_flip": 0,
+          "targeted": 136,
+          "untargeted": 376
+        },
+        {
+          "bits_per_coordinate": 8,
+          "latent_bits": 64,
+          "accuracy": 1,
+          "per_task": {
+            "own_memory": 1,
+            "peer_memory": 1,
+            "commitment": 1,
+            "ability": 1
+          },
+          "brier": 1.0438510511658701e-9,
+          "counterfactual_accuracy": 1,
+          "directional_agreement": 1,
+          "off_target_flip": 0,
+          "targeted": 136,
+          "untargeted": 376
+        }
+      ],
+      "migration": {
+        "roots": 32,
+        "max_probability_error": 1.7618285302889447e-19,
+        "action_disagreement": 0
+      }
+    },
+    {
+      "id": "absolute-gated-w16-s19",
+      "arm": "absolute-gated",
+      "width": 16,
+      "seed": 19,
+      "parameters": 1092,
+      "updates": 12288,
+      "initial_loss": 0.5956715798415932,
+      "final_loss": 0.04051304923618563,
+      "id_eval": {
+        "accuracy": 0.98828125,
+        "per_task": {
+          "own_memory": 1,
+          "peer_memory": 1,
+          "commitment": 0.953125,
+          "ability": 1
+        },
+        "brier": 0.00678851753162705,
+        "counterfactual_accuracy": 0.99609375,
+        "directional_agreement": 1,
+        "off_target_flip": 0.010638297872340425,
+        "targeted": 136,
+        "untargeted": 376
+      },
+      "ood_eval": {
+        "accuracy": 0.982421875,
+        "per_task": {
+          "own_memory": 0.9765625,
+          "peer_memory": 1,
+          "commitment": 0.96875,
+          "ability": 0.984375
+        },
+        "brier": 0.01533549463054798,
+        "counterfactual_accuracy": 0.98828125,
+        "directional_agreement": 0.9926470588235294,
+        "off_target_flip": 0.015957446808510637,
+        "targeted": 136,
+        "untargeted": 376
+      },
+      "quantization": [
+        {
+          "bits_per_coordinate": 1,
+          "latent_bits": 16,
+          "accuracy": 0.982421875,
+          "per_task": {
+            "own_memory": 0.984375,
+            "peer_memory": 1,
+            "commitment": 0.9609375,
+            "ability": 0.984375
+          },
+          "brier": 0.01857410343587827,
+          "counterfactual_accuracy": 0.984375,
+          "directional_agreement": 0.9926470588235294,
+          "off_target_flip": 0.02127659574468085,
+          "targeted": 136,
+          "untargeted": 376
+        },
+        {
+          "bits_per_coordinate": 2,
+          "latent_bits": 32,
+          "accuracy": 0.978515625,
+          "per_task": {
+            "own_memory": 0.96875,
+            "peer_memory": 1,
+            "commitment": 0.953125,
+            "ability": 0.9921875
+          },
+          "brier": 0.014053927987259584,
+          "counterfactual_accuracy": 0.986328125,
+          "directional_agreement": 0.9852941176470589,
+          "off_target_flip": 0.015957446808510637,
+          "targeted": 136,
+          "untargeted": 376
+        },
+        {
+          "bits_per_coordinate": 4,
+          "latent_bits": 64,
+          "accuracy": 0.98046875,
+          "per_task": {
+            "own_memory": 0.9765625,
+            "peer_memory": 0.9921875,
+            "commitment": 0.96875,
+            "ability": 0.984375
+          },
+          "brier": 0.015144475245273847,
+          "counterfactual_accuracy": 0.98828125,
+          "directional_agreement": 0.9852941176470589,
+          "off_target_flip": 0.015957446808510637,
+          "targeted": 136,
+          "untargeted": 376
+        },
+        {
+          "bits_per_coordinate": 8,
+          "latent_bits": 128,
+          "accuracy": 0.982421875,
+          "per_task": {
+            "own_memory": 0.9765625,
+            "peer_memory": 1,
+            "commitment": 0.96875,
+            "ability": 0.984375
+          },
+          "brier": 0.015315269765454727,
+          "counterfactual_accuracy": 0.98828125,
+          "directional_agreement": 0.9926470588235294,
+          "off_target_flip": 0.015957446808510637,
+          "targeted": 136,
+          "untargeted": 376
+        }
+      ],
+      "migration": {
+        "roots": 32,
+        "max_probability_error": 5.828670879282072e-16,
+        "action_disagreement": 0
+      }
+    },
+    {
+      "id": "absolute-tanh-w8-s43",
+      "arm": "absolute-tanh",
+      "width": 8,
+      "seed": 43,
+      "parameters": 292,
+      "updates": 12288,
+      "initial_loss": 0.7124744568910211,
+      "final_loss": 0.5064382584590994,
+      "id_eval": {
+        "accuracy": 0.669921875,
+        "per_task": {
+          "own_memory": 0.6953125,
+          "peer_memory": 0.7890625,
+          "commitment": 0.7109375,
+          "ability": 0.484375
+        },
+        "brier": 0.1918096799078947,
+        "counterfactual_accuracy": 0.65625,
+        "directional_agreement": 0.0661764705882353,
+        "off_target_flip": 0.018617021276595744,
+        "targeted": 136,
+        "untargeted": 376
+      },
+      "ood_eval": {
+        "accuracy": 0.55078125,
+        "per_task": {
+          "own_memory": 0.5703125,
+          "peer_memory": 0.5390625,
+          "commitment": 0.5078125,
+          "ability": 0.5859375
+        },
+        "brier": 0.28575502941108977,
+        "counterfactual_accuracy": 0.560546875,
+        "directional_agreement": 0,
+        "off_target_flip": 0.034574468085106384,
+        "targeted": 136,
+        "untargeted": 376
+      },
+      "quantization": [
+        {
+          "bits_per_coordinate": 1,
+          "latent_bits": 8,
+          "accuracy": 0.59765625,
+          "per_task": {
+            "own_memory": 0.671875,
+            "peer_memory": 0.6328125,
+            "commitment": 0.5078125,
+            "ability": 0.578125
+          },
+          "brier": 0.2741202575642226,
+          "counterfactual_accuracy": 0.60546875,
+          "directional_agreement": 0.051470588235294115,
+          "off_target_flip": 0.05053191489361702,
+          "targeted": 136,
+          "untargeted": 376
+        },
+        {
+          "bits_per_coordinate": 2,
+          "latent_bits": 16,
+          "accuracy": 0.5625,
+          "per_task": {
+            "own_memory": 0.5859375,
+            "peer_memory": 0.5625,
+            "commitment": 0.5078125,
+            "ability": 0.59375
+          },
+          "brier": 0.28706341390624407,
+          "counterfactual_accuracy": 0.572265625,
+          "directional_agreement": 0.029411764705882353,
+          "off_target_flip": 0.04521276595744681,
+          "targeted": 136,
+          "untargeted": 376
+        },
+        {
+          "bits_per_coordinate": 4,
+          "latent_bits": 32,
+          "accuracy": 0.5546875,
+          "per_task": {
+            "own_memory": 0.578125,
+            "peer_memory": 0.546875,
+            "commitment": 0.5078125,
+            "ability": 0.5859375
+          },
+          "brier": 0.28668318027441314,
+          "counterfactual_accuracy": 0.55859375,
+          "directional_agreement": 0.007352941176470588,
+          "off_target_flip": 0.0425531914893617,
+          "targeted": 136,
+          "untargeted": 376
+        },
+        {
+          "bits_per_coordinate": 8,
+          "latent_bits": 64,
+          "accuracy": 0.548828125,
+          "per_task": {
+            "own_memory": 0.5703125,
+            "peer_memory": 0.5390625,
+            "commitment": 0.5,
+            "ability": 0.5859375
+          },
+          "brier": 0.2857770759151987,
+          "counterfactual_accuracy": 0.560546875,
+          "directional_agreement": 0,
+          "off_target_flip": 0.031914893617021274,
+          "targeted": 136,
+          "untargeted": 376
+        }
+      ],
+      "migration": {
+        "roots": 32,
+        "max_probability_error": 7.771561172376096e-16,
+        "action_disagreement": 0
+      }
+    },
+    {
+      "id": "absolute-gated-w8-s43",
+      "arm": "absolute-gated",
+      "width": 8,
+      "seed": 43,
+      "parameters": 484,
+      "updates": 12288,
+      "initial_loss": 0.6060572397039597,
+      "final_loss": 0.012360215307952423,
+      "id_eval": {
+        "accuracy": 0.982421875,
+        "per_task": {
+          "own_memory": 0.9296875,
+          "peer_memory": 1,
+          "commitment": 1,
+          "ability": 1
+        },
+        "brier": 0.015707755962006017,
+        "counterfactual_accuracy": 0.984375,
+        "directional_agreement": 0.9117647058823529,
+        "off_target_flip": 0.007978723404255319,
+        "targeted": 136,
+        "untargeted": 376
+      },
+      "ood_eval": {
+        "accuracy": 0.97265625,
+        "per_task": {
+          "own_memory": 0.921875,
+          "peer_memory": 0.984375,
+          "commitment": 1,
+          "ability": 0.984375
+        },
+        "brier": 0.025900588145145145,
+        "counterfactual_accuracy": 0.97265625,
+        "directional_agreement": 0.9264705882352942,
+        "off_target_flip": 0.010638297872340425,
+        "targeted": 136,
+        "untargeted": 376
+      },
+      "quantization": [
+        {
+          "bits_per_coordinate": 1,
+          "latent_bits": 8,
+          "accuracy": 0.966796875,
+          "per_task": {
+            "own_memory": 0.921875,
+            "peer_memory": 0.9921875,
+            "commitment": 0.96875,
+            "ability": 0.984375
+          },
+          "brier": 0.0337625726850642,
+          "counterfactual_accuracy": 0.96484375,
+          "directional_agreement": 0.9264705882352942,
+          "off_target_flip": 0.013297872340425532,
+          "targeted": 136,
+          "untargeted": 376
+        },
+        {
+          "bits_per_coordinate": 2,
+          "latent_bits": 16,
+          "accuracy": 0.966796875,
+          "per_task": {
+            "own_memory": 0.921875,
+            "peer_memory": 0.984375,
+            "commitment": 0.9765625,
+            "ability": 0.984375
+          },
+          "brier": 0.02887917680252488,
+          "counterfactual_accuracy": 0.96484375,
+          "directional_agreement": 0.9264705882352942,
+          "off_target_flip": 0.013297872340425532,
+          "targeted": 136,
+          "untargeted": 376
+        },
+        {
+          "bits_per_coordinate": 4,
+          "latent_bits": 32,
+          "accuracy": 0.96875,
+          "per_task": {
+            "own_memory": 0.921875,
+            "peer_memory": 0.984375,
+            "commitment": 0.984375,
+            "ability": 0.984375
+          },
+          "brier": 0.02655598450119147,
+          "counterfactual_accuracy": 0.970703125,
+          "directional_agreement": 0.9264705882352942,
+          "off_target_flip": 0.018617021276595744,
+          "targeted": 136,
+          "untargeted": 376
+        },
+        {
+          "bits_per_coordinate": 8,
+          "latent_bits": 64,
+          "accuracy": 0.97265625,
+          "per_task": {
+            "own_memory": 0.921875,
+            "peer_memory": 0.984375,
+            "commitment": 1,
+            "ability": 0.984375
+          },
+          "brier": 0.02592425737611759,
+          "counterfactual_accuracy": 0.97265625,
+          "directional_agreement": 0.9264705882352942,
+          "off_target_flip": 0.010638297872340425,
+          "targeted": 136,
+          "untargeted": 376
+        }
+      ],
+      "migration": {
+        "roots": 32,
+        "max_probability_error": 2.220446049250313e-16,
+        "action_disagreement": 0
+      }
+    },
+    {
+      "id": "relative-gated-w8-s43",
+      "arm": "relative-gated",
+      "width": 8,
+      "seed": 43,
+      "parameters": 484,
+      "updates": 12288,
+      "initial_loss": 0.504547485163876,
+      "final_loss": 0.00005749040372165518,
+      "id_eval": {
+        "accuracy": 1,
+        "per_task": {
+          "own_memory": 1,
+          "peer_memory": 1,
+          "commitment": 1,
+          "ability": 1
+        },
+        "brier": 5.854274062730136e-7,
+        "counterfactual_accuracy": 1,
+        "directional_agreement": 1,
+        "off_target_flip": 0,
+        "targeted": 136,
+        "untargeted": 376
+      },
+      "ood_eval": {
+        "accuracy": 1,
+        "per_task": {
+          "own_memory": 1,
+          "peer_memory": 1,
+          "commitment": 1,
+          "ability": 1
+        },
+        "brier": 2.5145725792186585e-8,
+        "counterfactual_accuracy": 1,
+        "directional_agreement": 1,
+        "off_target_flip": 0,
+        "targeted": 136,
+        "untargeted": 376
+      },
+      "quantization": [
+        {
+          "bits_per_coordinate": 1,
+          "latent_bits": 8,
+          "accuracy": 1,
+          "per_task": {
+            "own_memory": 1,
+            "peer_memory": 1,
+            "commitment": 1,
+            "ability": 1
+          },
+          "brier": 5.103281563279428e-9,
+          "counterfactual_accuracy": 1,
+          "directional_agreement": 1,
+          "off_target_flip": 0,
+          "targeted": 136,
+          "untargeted": 376
+        },
+        {
+          "bits_per_coordinate": 2,
+          "latent_bits": 16,
+          "accuracy": 1,
+          "per_task": {
+            "own_memory": 1,
+            "peer_memory": 1,
+            "commitment": 1,
+            "ability": 1
+          },
+          "brier": 2.0386764536717682e-9,
+          "counterfactual_accuracy": 1,
+          "directional_agreement": 1,
+          "off_target_flip": 0,
+          "targeted": 136,
+          "untargeted": 376
+        },
+        {
+          "bits_per_coordinate": 4,
+          "latent_bits": 32,
+          "accuracy": 1,
+          "per_task": {
+            "own_memory": 1,
+            "peer_memory": 1,
+            "commitment": 1,
+            "ability": 1
+          },
+          "brier": 2.7878295065594074e-8,
+          "counterfactual_accuracy": 1,
+          "directional_agreement": 1,
+          "off_target_flip": 0,
+          "targeted": 136,
+          "untargeted": 376
+        },
+        {
+          "bits_per_coordinate": 8,
+          "latent_bits": 64,
+          "accuracy": 1,
+          "per_task": {
+            "own_memory": 1,
+            "peer_memory": 1,
+            "commitment": 1,
+            "ability": 1
+          },
+          "brier": 2.527781785627891e-8,
+          "counterfactual_accuracy": 1,
+          "directional_agreement": 1,
+          "off_target_flip": 0,
+          "targeted": 136,
+          "untargeted": 376
+        }
+      ],
+      "migration": {
+        "roots": 32,
+        "max_probability_error": 4.0657581468206416e-19,
+        "action_disagreement": 0
+      }
+    },
+    {
+      "id": "absolute-gated-w16-s43",
+      "arm": "absolute-gated",
+      "width": 16,
+      "seed": 43,
+      "parameters": 1092,
+      "updates": 12288,
+      "initial_loss": 0.5727408732898888,
+      "final_loss": 0.0011712381731019319,
+      "id_eval": {
+        "accuracy": 1,
+        "per_task": {
+          "own_memory": 1,
+          "peer_memory": 1,
+          "commitment": 1,
+          "ability": 1
+        },
+        "brier": 0.00030383402655076696,
+        "counterfactual_accuracy": 0.998046875,
+        "directional_agreement": 1,
+        "off_target_flip": 0.0026595744680851063,
+        "targeted": 136,
+        "untargeted": 376
+      },
+      "ood_eval": {
+        "accuracy": 0.921875,
+        "per_task": {
+          "own_memory": 0.8984375,
+          "peer_memory": 0.875,
+          "commitment": 0.9609375,
+          "ability": 0.953125
+        },
+        "brier": 0.06871402881454161,
+        "counterfactual_accuracy": 0.931640625,
+        "directional_agreement": 0.6544117647058824,
+        "off_target_flip": 0.03723404255319149,
+        "targeted": 136,
+        "untargeted": 376
+      },
+      "quantization": [
+        {
+          "bits_per_coordinate": 1,
+          "latent_bits": 16,
+          "accuracy": 0.923828125,
+          "per_task": {
+            "own_memory": 0.890625,
+            "peer_memory": 0.8828125,
+            "commitment": 0.9609375,
+            "ability": 0.9609375
+          },
+          "brier": 0.07279007885385956,
+          "counterfactual_accuracy": 0.921875,
+          "directional_agreement": 0.6323529411764706,
+          "off_target_flip": 0.031914893617021274,
+          "targeted": 136,
+          "untargeted": 376
+        },
+        {
+          "bits_per_coordinate": 2,
+          "latent_bits": 32,
+          "accuracy": 0.91796875,
+          "per_task": {
+            "own_memory": 0.8828125,
+            "peer_memory": 0.8828125,
+            "commitment": 0.953125,
+            "ability": 0.953125
+          },
+          "brier": 0.06946725582035702,
+          "counterfactual_accuracy": 0.927734375,
+          "directional_agreement": 0.6544117647058824,
+          "off_target_flip": 0.03723404255319149,
+          "targeted": 136,
+          "untargeted": 376
+        },
+        {
+          "bits_per_coordinate": 4,
+          "latent_bits": 64,
+          "accuracy": 0.919921875,
+          "per_task": {
+            "own_memory": 0.890625,
+            "peer_memory": 0.875,
+            "commitment": 0.96875,
+            "ability": 0.9453125
+          },
+          "brier": 0.0685712670198745,
+          "counterfactual_accuracy": 0.9296875,
+          "directional_agreement": 0.6397058823529411,
+          "off_target_flip": 0.0425531914893617,
+          "targeted": 136,
+          "untargeted": 376
+        },
+        {
+          "bits_per_coordinate": 8,
+          "latent_bits": 128,
+          "accuracy": 0.923828125,
+          "per_task": {
+            "own_memory": 0.8984375,
+            "peer_memory": 0.875,
+            "commitment": 0.96875,
+            "ability": 0.953125
+          },
+          "brier": 0.06872533683031468,
+          "counterfactual_accuracy": 0.931640625,
+          "directional_agreement": 0.6544117647058824,
+          "off_target_flip": 0.034574468085106384,
+          "targeted": 136,
+          "untargeted": 376
+        }
+      ],
+      "migration": {
+        "roots": 32,
+        "max_probability_error": 2.1094237467877974e-15,
+        "action_disagreement": 0
+      }
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "roots": 128,
+  "probes_per_signature": 24,
+  "metrics": {
+    "migration": 0,
+    "reconstruction": 0,
+    "relabel": 0,
+    "owner_target": 0.5,
+    "owner_peer": 0,
+    "owner_neutral": 0,
+    "revision": 1,
+    "placebo": 0,
+    "branch": 0.33333333333333354,
+    "rollback": 0,
+    "group_effect": 0.5,
+    "group_neutral": 0
+  },
+  "checks": {
+    "migration": true,
+    "reconstruction": true,
+    "name_invariance": true,
+    "selective_ownership": true,
+    "persistent_revision": true,
+    "branch": true,
+    "rollback": true,
+    "collective": true
+  },
+  "scope": "scripted episodic simulation; independent state reducers; two participant votes with consensus, no learned agent or consciousness claims"
+}
