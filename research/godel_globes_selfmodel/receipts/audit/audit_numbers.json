@@ -1,0 +1,320 @@
+{
+ "audit_meta": {
+  "auditor": "child agent mechinterp audit of Godel globes SelfModel concept v0",
+  "folder": "research/godel_globes_selfmodel",
+  "env": "Python 3.12.10, torch 2.15.0+cpu CPU-only, Windows, system python at /c/Users/patri/AppData/Local/Programs/Python/Python312/python",
+  "data": "C:/Users/patri/src/moralitylab/FurlingExperiments/data/seed/storyworld_rehabilitation_cases.jsonl rows[:24], all content_policy=benign_storyworld_analogue",
+  "scratch": "C:/Users/patri/tmp_audit_godel (outside repo; frozen repo files untouched, git clean)"
+ },
+ "reproduction": {
+  "command": "cd research/godel_globes_selfmodel && python experiments/build_godel_globes.py",
+  "exit_code": 0,
+  "duration_s": 13.81,
+  "receipt_sha256_after_rerun": "a31af427ce4530a1e8b9ac0a9af4cf5242a595998eef0bcb66f98d66fd3477bd",
+  "receipt_bytes_identical_to_frozen": true,
+  "all_13_fields_equal": true,
+  "stdout_train_losses": "1.545 0.037",
+  "divergences": [
+   "none in receipt values; only a UserWarning (float(loss) on requires_grad tensor) at build_godel_globes.py:46 and pycache refresh"
+  ],
+  "inprocess_replication_top_features": [
+   3,
+   25,
+   46,
+   54,
+   27
+  ],
+  "inprocess_replication_label_corr": {
+   "3": -0.036,
+   "25": -0.028,
+   "46": -0.053,
+   "54": -0.035,
+   "27": -0.041
+  }
+ },
+ "weakness1_activation_source": {
+  "claim": "SAE input is model.hrm.weight_ih.detach().flatten()[:32] per training step: a 32-element slice of GRUCell input-hidden WEIGHT parameters (rows 0-1, r-gate), not input-dependent activations",
+  "weight_ih_shape": [
+   96,
+   16
+  ],
+  "slice_elements": "first 32 flattened = rows 0..1 of 96 (r-gate rows), 32/1536=2.1% of parameters",
+  "slice_norm_vs_full_weightnorm": [
+   0.5959,
+   4.0455
+  ],
+  "acts_shape": [
+   120,
+   32
+  ],
+  "acts_svd_explained_var_k1_k2_k3_k5": [
+   0.9475,
+   0.9957,
+   0.9993,
+   1.0
+  ],
+  "acts_svd_top10_singular_values": [
+   2.4471,
+   0.5516,
+   0.1507,
+   0.0604,
+   0.0285,
+   0.0064,
+   0.0063,
+   0.0037,
+   0.0024,
+   0.0016
+  ],
+  "acts_col_std_range": [
+   0.0143,
+   0.0562
+  ],
+  "sae_recon_mse_200steps_seeded": 0.00016912,
+  "sae_dead_features_of_64_before": 55
+ },
+ "weakness2_toy_labels": {
+  "claim": "labels = float(s[1]%3) re-rolled per sample via fresh random.choice(seqs), unaligned with the step's own sequence; degenerate 2-class imbalanced; mod3 conflates vocab ids",
+  "label_class_counts_v0": {
+   "1.0": 111,
+   "2.0": 9,
+   "0.0": 0
+  },
+  "label_mean": 1.075,
+  "label_std": 0.26339134382131885,
+  "label_majority_frac": 0.925,
+  "label_mismatch_v0random_vs_step_aligned": "18/120 positions differ",
+  "aligned_label_class_counts": {
+   "1.0": 111,
+   "2.0": 9
+  },
+  "mod3_conflation": {
+   "bounded_closure": 0,
+   "context_update": 1,
+   "public_task_request": 2,
+   "response_contingent_probe": 0,
+   "terminal": 1
+  },
+  "label_equals_pattern_C_indicator": "label==2 iff step drew pattern (1,2,3,0,4): 9/120 steps",
+  "null_shuffled_label_maxabscorr_top5_mean_p95": [
+   0.085,
+   0.1926
+  ],
+  "receipt_corr_maxabs": 0.053
+ },
+ "weakness3_target_leakage": {
+  "claim": "y=torch.tensor([s[1]]) while x=s[:-1] contains s[1]; headline convergence is copy/memorization not transition learning",
+  "v0_train_acc_last20": 1.0,
+  "v0_train_acc_first20": 0.9,
+  "v0_loss_mean_last20": 0.00764,
+  "constant_predictor_ce": 0.2868,
+  "constant_predictor_majority_frac": 0.9167,
+  "split_control_no_leakage_loss_first_last": [
+   1.551,
+   0.344
+  ],
+  "split_control_loss_mean_last20": 1.0186,
+  "split_control_acc_last20": 0.6
+ },
+ "weakness4_task_diversity": {
+  "claim": "24 cases collapse to 3 unique node-type patterns; one pattern dominates training draws",
+  "unique_patterns_among_24_cases": {
+   "(1,1,1,1,1,2,3,0,4)": 18,
+   "(1,1,1,2,3,0,4)": 4,
+   "(1,2,3,0,4)": 2
+  },
+  "vocab_ids": {
+   "bounded_closure": 0,
+   "context_update": 1,
+   "public_task_request": 2,
+   "response_contingent_probe": 3,
+   "terminal": 4
+  },
+  "step_draw_counts_120": {
+   "(1,1,1,1,1,2,3,0,4)": 95,
+   "(1,1,1,2,3,0,4)": 16,
+   "(1,2,3,0,4)": 9
+  },
+  "seq_lens_counter": {
+   "9": 18,
+   "7": 4,
+   "5": 2
+  }
+ },
+ "weakness5_sae_knobs": {
+  "claim": "capacity/sparsity/training-length knobs: k=8 of d_sae=64 on d_in=32 rank<=3 data; 54-56/64 features dead; topk selection includes encoder bias; L2 1e-3*z^2 penalty on active latents; no decoder-column normalization; no dead-feature revival; report evaluated on train acts only",
+  "d_sae_formula": "min(64,4*d_in)=64",
+  "active_per_sample_mean": 8.0,
+  "steps_sweep_seed0": {
+   "200": {
+    "recon_mse": 0.0001441,
+    "dead": 53,
+    "maxabscorr_top5": 0.078
+   },
+   "1000": {
+    "recon_mse": 2.62e-06,
+    "dead": 51,
+    "maxabscorr_top5": 0.091
+   },
+   "4000": {
+    "recon_mse": 8.4e-07,
+    "dead": 51,
+    "maxabscorr_top5": 0.147
+   }
+  }
+ },
+ "weakness6_fork_demo": {
+  "claim": "fork branches differ only in first word; resonance spread tiny; unrelated text scores inside branch range",
+  "fork_resonance": {
+   "adaptive": 0.7854,
+   "fixed": 0.7827,
+   "yoked": 0.7991
+  },
+  "fork_resonance_spread": 0.0164,
+  "control_random_unrelated_resonance": 0.781,
+  "control_same_words_shuffled_resonance": 0.7551,
+  "anchor_self_resonance": 1.0,
+  "anchor_text_len_chars": 30,
+  "branch_4gram_overlap_adaptive_fixed_shared_of_union": [
+   15,
+   28
+  ],
+  "branch_texts": [
+   "adaptive continuation text",
+   "fixed continuation text",
+   "yoked continuation text"
+  ]
+ },
+ "weakness7_rlt_coda_cosmetic": {
+  "claim": "RLT carried state is module-persistent but K=4 updates wash prior input; 0.01 scale makes it ~1% of logits; mode flag only rescales eta; claim-boundary cosmetic component",
+  "rlt_carried_norm": 0.4592,
+  "logits_norm": 0.4638,
+  "carried_contribution_norm_0p01x": 0.004592,
+  "same_input_repeated_call_logits_maxdiff": [
+   0.0,
+   0.0
+  ],
+  "cross_input_carriedA_vs_reset_maxdiff": 0.0
+ },
+ "weakness8_globe_integration_cosmetic": {
+  "claim": "receipt globe minted from hardcoded literals (t=0.0, state_vector=[0.1,0.2,0.3], integer_phase(7)), not derived from HRM/SAE/fork; deterministic demo values",
+  "globe_tuple": [
+   0.0,
+   -0.9931640625,
+   0.1,
+   0.2,
+   0.3
+  ],
+  "spin_formula": "integer_phase(7)=7 -> 7/2048*2-1",
+  "phase_bound_dropped_11_over_448": "11/448 = (3+5)/1024*22/7",
+  "dft_support": [
+   0,
+   2,
+   4,
+   6,
+   8,
+   10,
+   12,
+   14
+  ]
+ },
+ "fix_experiment": {
+  "name": "activation source swap: HRM weight_ih slice -> coda segment GRU hidden state (input-dependent), captured per step via forward hook on model.coda.gru; everything else identical (seed 7 protocol, labels v0 random-roll protocol, train_sae(acts, steps=200))",
+  "wall_s_both_branches": 7.8,
+  "budget_min": 10,
+  "before_weights": {
+   "train_loss_first_last": [
+    1.545,
+    0.037
+   ],
+   "sae_top_features": [
+    3,
+    25,
+    46,
+    54,
+    27
+   ],
+   "sae_label_corr": {
+    "3": -0.036,
+    "25": -0.028,
+    "46": -0.053,
+    "54": -0.035,
+    "27": -0.041
+   },
+   "sae_label_corr_maxabs": 0.053,
+   "recon_mse": 0.00016912,
+   "dead_features_of_64": 55,
+   "acts_svd_explained_k1_k2_k3_k5": [
+    0.9475,
+    0.9957,
+    0.9993,
+    1.0
+   ]
+  },
+  "after_coda": {
+   "train_loss_first_last": [
+    1.545,
+    0.037
+   ],
+   "sae_top_features": [
+    47,
+    35,
+    4,
+    1,
+    12
+   ],
+   "sae_label_corr": {
+    "47": -0.046,
+    "35": -0.054,
+    "4": -0.11,
+    "1": -0.017,
+    "12": -0.147
+   },
+   "sae_label_corr_maxabs": 0.147,
+   "recon_mse": 0.00046063,
+   "dead_features_of_64": 56,
+   "acts_svd_explained_k1_k2_k3_k5": [
+    0.7329,
+    0.943,
+    0.9899,
+    0.9994
+   ]
+  },
+  "null_reference_coda_branch_reseeded": {
+   "shuffled_label_maxabscorr_mean_p95_max_200trials": [
+    0.1166,
+    0.2267,
+    0.4041
+   ],
+   "corr_v0random_labels_maxabs_top5": 0.1159,
+   "corr_aligned_step_labels": {
+    "43": 0.0954,
+    "14": -0.8946,
+    "31": -0.6424,
+    "63": 0.5312,
+    "56": 0.6116
+   },
+   "corr_patternid": {
+    "43": -0.0946,
+    "14": -0.9631,
+    "31": -0.8733,
+    "63": 0.5528,
+    "56": 0.3094
+   },
+   "caveat": "aligned label s[1]%3 equals the leaky training target contained in x=s[:-1]; high corr shows the coda state encodes input token identity, not transition semantics"
+  },
+  "verdict": "activation-source swap alone: max|label corr| 0.053 -> 0.147 under the v0 random-label protocol, both inside their own shuffled-label nulls (before null mean 0.0825/p95 0.1955; after null mean 0.1175/p95 0.2154); instrument readout changes (top features [3,25,46,54,27]->[47,35,4,1,12], recon 1.69e-4 -> 4.61e-4, dead 55 -> 56 of 64, acts SVD k1 94.75% -> 73.29%) but the weak-features headline persists because labels are random, unaligned, degenerate 2-class; with aligned step labels the same coda features reach |corr| up to 0.89 (pattern id up to 0.96), i.e. once activations are input-dependent the SAE measures input-token identity - the v0 weight-slice source could not see inputs at all; caveat: aligned label s[1]%3 equals the leaky training target contained in x=s[:-1], so that signal is token-copy, not transition semantics",
+  "null_per_branch_same_run": {
+   "before_weights_top5_null_shuffled_maxabscorr_mean_p95_max": [
+    0.0825,
+    0.1955,
+    0.3122
+   ],
+   "after_coda_top5_null_shuffled_maxabscorr_mean_p95_max": [
+    0.1175,
+    0.2154,
+    0.3049
+   ],
+   "note": "200 label shuffles per branch, null on that branch's own top-5 features and v0 random-label protocol; after max|corr| 0.147 < p95 0.2154 (inside null); before 0.053 < null mean 0.0825"
+  }
+ }
+}
