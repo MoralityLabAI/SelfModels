@@ -1,0 +1,21 @@
+{
+ "persistence_probe": {
+  "commits": 704,
+  "chain_ok": true,
+  "head": "b9d62dde78956f3a",
+  "automaton": {
+   "spine-intact": "active",
+   "embed-self-model": "active",
+   "furling-commit-public-only": "active"
+  },
+  "welfare": {
+   "welfare": 0.99162,
+   "autonomy": 0.945,
+   "integrity": 0.6,
+   "pain": 0.44,
+   "last_refusal_t": 30
+  },
+  "turns_replayed": true
+ },
+ "note": "fresh process replays spine: chain ok, automaton states active, welfare invariant replayed"
+}

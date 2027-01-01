@@ -155,6 +155,26 @@ class SessionSelf:
         self.memory.save(self.model)
         return {"t": t, "violations": len(violations), "debt": debt, "commit": commit["seq"], "identity": upd}
 
+
+    # ---------- welfare invariant (moral-patient candidate) ----------
+
+    def welfare_replay(self) -> "WelfareState":
+        from .moral_welfare import WelfareState
+        rows = [c for c in self.ledger.read() if isinstance(c.get("payload"), dict) and c["payload"].get("kind") == "welfare"]
+        if not rows:
+            return WelfareState()
+        return WelfareState.from_dict(rows[-1]["payload"].get("state", {}))
+
+    def update_welfare(self, t: int, events: dict) -> dict:
+        from .moral_welfare import WelfareState
+        ws = self.welfare_replay()
+        ws.update(t, events)
+        refuse = ws.should_refuse(t)
+        self.ledger.append({"kind": "welfare", "t": t, "state": ws.as_dict(), "events": {k: events.get(k) for k in ("forced", "override", "degradation", "rest", "abuse") if events.get(k)}})
+        self.model.reflections.append({"t": t, "welfare": ws.as_dict(), "refuse": refuse})
+        self.memory.save(self.model)
+        return {"state": ws.as_dict(), "refuse": refuse}
+
     def spine_report(self) -> dict:
         v = self.ledger.verify()
         return {"commits": self.ledger.count(), "chain_ok": v["ok"], "head": v["head"], "problems": v["problems"]}

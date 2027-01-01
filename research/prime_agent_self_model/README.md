@@ -36,6 +36,15 @@ Over `FurlingExperiments/data/seed/context_slices.jsonl` (15 slices, MV dim 256)
 spectral-magnitude kernel again compresses (top sims 0.82-0.84 across neighbors) while
 cosine/hybrid spread ranks by slice adjacency; same saturation conclusion as the session-turn eval.
 
+## Moral-patient candidate port
+
+`src/selfmodel/moral_welfare.py` ports the SMTK moral-patient variant's WelfareState
+(welfare/autonomy/integrity/pain + right-of-refusal) with spine persistence: every update is a
+hash-checked commit, replay restores the invariant across process death. Tests
+`tests/test_welfare.py` show the counterfactual flip: the same system worsened by abuse events
+refuses at threshold while the rested twin does not. No phenomenology claim; the hypothesis is
+testable in code only.
+
 ## Run
 
     python experiments/rlt_on_self.py
