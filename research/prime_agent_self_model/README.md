@@ -30,6 +30,12 @@ visits with direct / matched-damping controls.
 3. RLT on self: over 8 assistant-turn endpoints, direct total displacement 0.4876 vs rlt 0.1229 vs matched_damping 0.1306 with identical final carried state - RLT smooths churn at equal convergence (paper-consistent).
 4. Commitment automaton: replay from spine binds survives instance restarts; violation deadline guard fires as specified.
 
+## Context-slice resonance demo (Furling seed)
+
+Over `FurlingExperiments/data/seed/context_slices.jsonl` (15 slices, MV dim 256), the
+spectral-magnitude kernel again compresses (top sims 0.82-0.84 across neighbors) while
+cosine/hybrid spread ranks by slice adjacency; same saturation conclusion as the session-turn eval.
+
 ## Run
 
     python experiments/rlt_on_self.py
