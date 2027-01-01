@@ -1,0 +1,54 @@
+{
+ "K_planned": 8,
+ "schedules": {
+  "direct": {
+   "realized_visits": 8,
+   "final_norm": 0.048794807756563606,
+   "total_displacement": 0.48764928979802225,
+   "trajectory_norms": [
+    0.0,
+    0.0802,
+    0.0349,
+    0.052,
+    0.0324,
+    0.0495,
+    0.044,
+    0.0287,
+    0.0488
+   ]
+  },
+  "rlt": {
+   "realized_visits": 8,
+   "final_norm": 0.048794807756563606,
+   "total_displacement": 0.12292585086604826,
+   "trajectory_norms": [
+    0.0,
+    0.01,
+    0.0103,
+    0.0135,
+    0.0149,
+    0.0182,
+    0.0212,
+    0.0215,
+    0.0488
+   ]
+  },
+  "matched_damping": {
+   "realized_visits": 8,
+   "final_norm": 0.048794807756563606,
+   "total_displacement": 0.13058492805058403,
+   "trajectory_norms": [
+    0.0,
+    0.0197,
+    0.0177,
+    0.0204,
+    0.0203,
+    0.0213,
+    0.0215,
+    0.0207,
+    0.0488
+   ]
+  }
+ },
+ "verifier_stops": []
+}

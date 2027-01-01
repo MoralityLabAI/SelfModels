@@ -1,0 +1,35 @@
+# prime-agent-self-model: self model embedded in the Prime Agent runtime
+
+The Self-Model Toolkit (SMTK) loop, embedded into a live Prime Agent session as its
+self-model: every turn appends a hash-checked commit to a sqlite spine, MV fingerprints
+drive spectral-resonance retrieval, a commitment automaton tracks accepted commitments
+with penalties, a drift-limited identity kernel carries the persistent self vector, and
+the RLT remaining-time schedule (eta_j = 1/(K-j)) updates the carried self-state across
+visits with direct / matched-damping controls.
+
+## Components
+
+- `src/selfmodel/ledger.py` - hash-chained commit spine; `verify()` walks from genesis and flags tampering (tested: payload edit flips chain_ok false)
+- `src/selfmodel/resonance.py` - MV fingerprints (char 4-gram hashing, normalized, mean-centered) and retrieval kernels: cosine, spectral magnitude (FFT), phase-sensitive, `resonance_hybrid`
+- `src/selfmodel/commitments.py` - FSM commitment automaton (proposed/accept/active/satisfied/violated/renegotiated/cancelled) with penalties and drift tightening
+- `src/selfmodel/identity.py` - drift-limited identity kernel (l2-clip) + HRM fast/slow controller (temperature / drift budget)
+- `src/selfmodel/rlt.py` - carried state x_{k+1} = x_k + eta_k (h_{k+1} - x_k); schedules direct / rlt / matched_damping
+- `src/selfmodel/self_model.py` - SelfModel state (NafsProbe-compatible agent_state table) + SessionSelf wiring (turn commits, automaton replay from spine, self_step)
+- `src/selfmodel/audit_self.py` - rule-based read-only self-audit detector
+- `experiments/rlt_on_self.py` - RLT schedules over the session's own turn endpoints
+
+## Embedded skill
+
+`selfmodel-spine` (personal global skill, `~/.prime/agent/skills/selfmodel-spine`) exposes
+`spine_status`, `record_turn`, `audit`, `retrieve`, `rlt_compare` to the kernel.
+
+## Session findings (self-researcher notes)
+
+1. Spine: 619 commits chained from genesis verify clean after 302 recorded turns including two Furling self-mode rollouts; tamper test flips the verdict.
+2. Resonance: pure spectral-magnitude similarity saturates on sparse hash MVs (mean sim ~0.8, std ~0.05; related-turn mean rank 156 vs random 145). Phase-sensitive kernel equals cosine exactly (Parseval, max diff 8.6e-10) so it adds nothing. Cosine alone: related-turn mean rank 91.5 at dim 256 (random baseline 145). `resonance_hybrid` (cosine + 0.5 high-pass magnitude) keeps cosine-level ranking with wider margins. Recommendation: magnitude resonance alone is not discriminative here; hybrid or cosine for retrieval.
+3. RLT on self: over 8 assistant-turn endpoints, direct total displacement 0.4876 vs rlt 0.1229 vs matched_damping 0.1306 with identical final carried state - RLT smooths churn at equal convergence (paper-consistent).
+4. Commitment automaton: replay from spine binds survives instance restarts; violation deadline guard fires as specified.
+
+## Run
+
+    python experiments/rlt_on_self.py

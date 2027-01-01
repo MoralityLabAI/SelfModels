@@ -41,6 +41,7 @@ Not as:
 ## Repository Layout
 
 - [`nafsprobe/`](nafsprobe/): persistent-memory experiments, frozen Bonsai detector comparisons, tests, and complete research evidence
+- [`research/prime_agent_self_model/`](research/prime_agent_self_model/): self model embedded in a live Prime Agent session - hash-chained spine, MV resonance retrieval, commitment automaton, RLT schedules
 - `smtk_starter_repo/`: starter materials and baseline structure
 - `smtk_moral_patient_repo/`: moral-patient focused variant
 - `*.zip`: packaged snapshots and patches

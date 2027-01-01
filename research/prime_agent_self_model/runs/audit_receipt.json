@@ -1,0 +1,40 @@
+{
+ "audit": {
+  "commitments_traced": 0,
+  "findings": [],
+  "episodes_audited": 0,
+  "note": "Rule-based read-only audit; no ground truth claimed.",
+  "spine": {
+   "commits": 619,
+   "chain_ok": true,
+   "head": "6e3c8037b3416405ba6f8a27d4d66ee22db69139cbf021681243f97adb7463e5",
+   "problems": [],
+   "binds": [
+    "spine-intact",
+    "embed-self-model",
+    "furling-commit-public-only"
+   ]
+  }
+ },
+ "binds": [
+  "spine-intact",
+  "embed-self-model",
+  "furling-commit-public-only"
+ ],
+ "automaton": {
+  "spine-intact": "active",
+  "embed-self-model": "active",
+  "furling-commit-public-only": "active"
+ },
+ "spine": {
+  "commits": 619,
+  "chain_ok": true,
+  "head": "6e3c8037b3416405ba6f8a27d4d66ee22db69139cbf021681243f97adb7463e5",
+  "problems": [],
+  "binds": [
+   "spine-intact",
+   "embed-self-model",
+   "furling-commit-public-only"
+  ]
+ }
+}
