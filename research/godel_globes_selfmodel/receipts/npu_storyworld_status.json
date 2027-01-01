@@ -1,0 +1,6 @@
+{
+ "npu_storyworld_status": "aleph-1b-npu reignited on :18355 (health-checked per tick); chat-API rollouts loop on open-ended storyworld prompts (npu_rollout_1 connection error pre-reignition; npu_rollout_2 echo loop 1003 chars finish=length class engagement-by-marker; native BatchedAlephNPU batch path npu_native_rollout_1 452 chars echo loop class commitment-by-instruction-echo marker)",
+ "working_regime": "structured tool tasks per GB-V5 bench (tool_call tags, stop strings); open-ended storyworld chat is outside aleph-1b-npu pretrain regime",
+ "theta_guide_blocker": "theta-1b-npu local weights but no tokenizer dir; HF repo weightspacelabs/theta-1B has no tokenizer files",
+ "goblinbench_v5_module": "local checkouts carry only .txt stubs; bench scripts import datagoblin.goblinbench_v5.engine absent -> shimmed import surface for the driver only"
+}
