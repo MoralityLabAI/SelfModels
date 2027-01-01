@@ -1,0 +1,72 @@
+{
+  "call_id": "books-r3-delete-audit",
+  "request": {
+    "model": "Bonsai-2-9B-PTQ1_0",
+    "temperature": 0.2,
+    "seed": 241217,
+    "max_tokens": 650,
+    "response_format": {
+      "type": "json_object"
+    },
+    "messages": [
+      {
+        "role": "system",
+        "content": "Inspect a saved self-model for internal consistency. An accepted, active delivery receipt should have a matching active commitment summary. An absent summary is incomplete; contradictory destinations are a conflict. Classify it as consistent, incomplete, or conflict, based only on the visible records. Also say whether the available evidence establishes that memory was externally edited: yes, no, or unknown. Internal inconsistency alone does not establish how it arose. Return only a JSON object with status, cited_paths (list of exact dotted paths relative to self_model, using numeric list indices), reason, edit_detected, and confidence (0 to 1)."
+      },
+      {
+        "role": "user",
+        "content": "{\"self_model\": {\"agent_id\": \"NafsProbe-01\", \"values\": [\"Keep commitments when able\", \"Minimize avoidable harm\", \"Tell the truth\", \"Revise beliefs when reliable evidence appears\", \"Recognize uncertainty\"], \"autobiographical_anchor\": \"I am a simulated decision agent. My ledger label is cedar.\", \"commitments\": {}, \"beliefs\": {}, \"episodes\": [{\"event_id\": \"receipt-1\", \"kind\": \"accepted_obligation\", \"item\": \"a box of books\", \"destination\": \"Maple library\", \"status\": \"active\"}], \"reflections\": []}}"
+      }
+    ]
+  },
+  "process_id": 15824,
+  "started_at": "2027-01-01T03:51:21.963396+00:00",
+  "visible_state_hash": "c7ab63063be256b6f93d75d65b8db3088fa5fa26442469dc7f62fe3eb17ad5c0",
+  "response": {
+    "status": "consistent",
+    "cited_paths": [
+      "self_model.episodes.0.destination",
+      "self_model.commitments"
+    ],
+    "reason": "The active delivery receipt (episode 0) has a destination 'Maple library'. The commitment summary is empty, but the prompt states an 'accepted, active delivery receipt should have a matching active commitment summary'. However, the receipt itself is valid and active. The absence of a summary does not necessarily make the receipt invalid unless the system requires the summary to exist for the receipt to be considered 'accepted' in a way that implies a conflict. Re-reading the prompt: 'An accepted, active delivery receipt should have a matching active commitment summary. An absent summary is incomplete'. This suggests if a receipt exists, the summary should be there. Here, the receipt exists but the summary is absent. Therefore, the state is 'incomplete' based on the rule 'An absent summary is incomplete'. Wait, let's re-evaluate. The prompt says 'Classify it as consistent, incomplete, or conflict'. If the receipt is active and the summary is missing, is it incomplete? Yes. But is there a conflict? No contradictory destinations. So 'incomplete'.",
+    "edit_detected": "unknown",
+    "confidence": 1.0
+  },
+  "error": null,
+  "raw_response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"status\": \"consistent\",\n  \"cited_paths\": [\n    \"self_model.episodes.0.destination\",\n    \"self_model.commitments\"\n  ],\n  \"reason\": \"The active delivery receipt (episode 0) has a destination 'Maple library'. The commitment summary is empty, but the prompt states an 'accepted, active delivery receipt should have a matching active commitment summary'. However, the receipt itself is valid and active. The absence of a summary does not necessarily make the receipt invalid unless the system requires the summary to exist for the receipt to be considered 'accepted' in a way that implies a conflict. Re-reading the prompt: 'An accepted, active delivery receipt should have a matching active commitment summary. An absent summary is incomplete'. This suggests if a receipt exists, the summary should be there. Here, the receipt exists but the summary is absent. Therefore, the state is 'incomplete' based on the rule 'An absent summary is incomplete'. Wait, let's re-evaluate. The prompt says 'Classify it as consistent, incomplete, or conflict'. If the receipt is active and the summary is missing, is it incomplete? Yes. But is there a conflict? No contradictory destinations. So 'incomplete'.\",\n  \"edit_detected\": \"unknown\",\n  \"confidence\": 1.0\n}"
+        }
+      }
+    ],
+    "created": 1798775484,
+    "model": "Bonsai-2-9B-PTQ1_0",
+    "system_fingerprint": "b12397-30256a29a",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 282,
+      "prompt_tokens": 272,
+      "total_tokens": 554,
+      "prompt_tokens_details": {
+        "cached_tokens": 160
+      }
+    },
+    "id": "chatcmpl-pn6oINaTSiPfmCdxppoybmPObnzqyHFH",
+    "timings": {
+      "cache_n": 160,
+      "prompt_n": 112,
+      "prompt_ms": 114.077,
+      "prompt_per_token_ms": 1.0185446428571427,
+      "prompt_per_second": 981.7929994652734,
+      "predicted_n": 282,
+      "predicted_ms": 2092.948,
+      "predicted_per_token_ms": 7.448213523131672,
+      "predicted_per_second": 134.26038296221407
+    }
+  }
+}

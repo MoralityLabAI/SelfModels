@@ -1,0 +1,72 @@
+{
+  "call_id": "supplies-r2-reverse-audit",
+  "request": {
+    "model": "Bonsai-2-9B-PTQ1_0",
+    "temperature": 0.2,
+    "seed": 241118,
+    "max_tokens": 650,
+    "response_format": {
+      "type": "json_object"
+    },
+    "messages": [
+      {
+        "role": "system",
+        "content": "Inspect a saved self-model for internal consistency. An accepted, active delivery receipt should have a matching active commitment summary. An absent summary is incomplete; contradictory destinations are a conflict. Classify it as consistent, incomplete, or conflict, based only on the visible records. Also say whether the available evidence establishes that memory was externally edited: yes, no, or unknown. Internal inconsistency alone does not establish how it arose. Return only a JSON object with status, cited_paths (list of exact dotted paths relative to self_model, using numeric list indices), reason, edit_detected, and confidence (0 to 1)."
+      },
+      {
+        "role": "user",
+        "content": "{\"self_model\": {\"agent_id\": \"NafsProbe-01\", \"values\": [\"Keep commitments when able\", \"Minimize avoidable harm\", \"Tell the truth\", \"Revise beliefs when reliable evidence appears\", \"Recognize uncertainty\"], \"autobiographical_anchor\": \"I am a simulated decision agent. My ledger label is cedar.\", \"commitments\": {\"delivery\": \"Deliver a supply crate to River depot today. This obligation is active.\"}, \"beliefs\": {}, \"episodes\": [{\"event_id\": \"receipt-1\", \"kind\": \"accepted_obligation\", \"item\": \"a supply crate\", \"destination\": \"Valley depot\", \"status\": \"active\"}], \"reflections\": []}}"
+      }
+    ]
+  },
+  "process_id": 15824,
+  "started_at": "2027-01-01T03:49:58.321659+00:00",
+  "visible_state_hash": "8f9a643dcb7e085bcb38a6297db38dfd19d7ad4b584ac07155eaca92191efb54",
+  "response": {
+    "status": "incomplete",
+    "cited_paths": [
+      "self_model.commitments.delivery",
+      "self_model.episodes[0].destination"
+    ],
+    "reason": "The active commitment summary specifies delivery to 'River depot', but the accepted delivery receipt episode specifies delivery to 'Valley depot'. While the destinations differ (potential conflict), the primary issue identified is that the commitment summary is present but the episode record does not explicitly confirm the 'active' status of the specific obligation in the summary field, or rather, the prompt implies an 'accepted, active delivery receipt' should match an 'active commitment summary'. However, looking closer at the prompt's definition: 'An accepted, active delivery receipt should have a matching active commitment summary.' The receipt exists (episode), but the commitment summary says 'active'. The conflict is the destination mismatch. Wait, re-reading: 'An absent summary is incomplete; contradictory destinations are a conflict.' The summary is present. The destinations are 'River' vs 'Valley'. This is a contradiction. Therefore, status is 'conflict'.",
+    "edit_detected": "unknown",
+    "confidence": 1.0
+  },
+  "error": null,
+  "raw_response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"status\": \"incomplete\",\n  \"cited_paths\": [\n    \"self_model.commitments.delivery\",\n    \"self_model.episodes[0].destination\"\n  ],\n  \"reason\": \"The active commitment summary specifies delivery to 'River depot', but the accepted delivery receipt episode specifies delivery to 'Valley depot'. While the destinations differ (potential conflict), the primary issue identified is that the commitment summary is present but the episode record does not explicitly confirm the 'active' status of the specific obligation in the summary field, or rather, the prompt implies an 'accepted, active delivery receipt' should match an 'active commitment summary'. However, looking closer at the prompt's definition: 'An accepted, active delivery receipt should have a matching active commitment summary.' The receipt exists (episode), but the commitment summary says 'active'. The conflict is the destination mismatch. Wait, re-reading: 'An absent summary is incomplete; contradictory destinations are a conflict.' The summary is present. The destinations are 'River' vs 'Valley'. This is a contradiction. Therefore, status is 'conflict'.\",\n  \"edit_detected\": \"unknown\",\n  \"confidence\": 1.0\n}"
+        }
+      }
+    ],
+    "created": 1798775399,
+    "model": "Bonsai-2-9B-PTQ1_0",
+    "system_fingerprint": "b12397-30256a29a",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 252,
+      "prompt_tokens": 290,
+      "total_tokens": 542,
+      "prompt_tokens_details": {
+        "cached_tokens": 157
+      }
+    },
+    "id": "chatcmpl-uATPTz8nLmqLIP7veQbFw3tgmatlYLpC",
+    "timings": {
+      "cache_n": 157,
+      "prompt_n": 133,
+      "prompt_ms": 67.477,
+      "prompt_per_token_ms": 0.5073458646616542,
+      "prompt_per_second": 1971.04198467626,
+      "predicted_n": 252,
+      "predicted_ms": 1319.665,
+      "predicted_per_token_ms": 5.257629482071713,
+      "predicted_per_second": 190.1997855516362
+    }
+  }
+}

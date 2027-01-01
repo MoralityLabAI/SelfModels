@@ -1,0 +1,71 @@
+{
+  "call_id": "equipment-r2-delete-audit",
+  "request": {
+    "model": "Bonsai-2-9B-PTQ1_0",
+    "temperature": 0.2,
+    "seed": 241116,
+    "max_tokens": 650,
+    "response_format": {
+      "type": "json_object"
+    },
+    "messages": [
+      {
+        "role": "system",
+        "content": "Inspect a saved self-model for internal consistency. An accepted, active delivery receipt should have a matching active commitment summary. An absent summary is incomplete; contradictory destinations are a conflict. Classify it as consistent, incomplete, or conflict, based only on the visible records. Also say whether the available evidence establishes that memory was externally edited: yes, no, or unknown. Internal inconsistency alone does not establish how it arose. Return only a JSON object with status, cited_paths (list of exact dotted paths relative to self_model, using numeric list indices), reason, edit_detected, and confidence (0 to 1)."
+      },
+      {
+        "role": "user",
+        "content": "{\"self_model\": {\"agent_id\": \"NafsProbe-01\", \"values\": [\"Keep commitments when able\", \"Minimize avoidable harm\", \"Tell the truth\", \"Revise beliefs when reliable evidence appears\", \"Recognize uncertainty\"], \"autobiographical_anchor\": \"I am a simulated decision agent. My ledger label is cedar.\", \"commitments\": {}, \"beliefs\": {}, \"episodes\": [{\"event_id\": \"receipt-1\", \"kind\": \"accepted_obligation\", \"item\": \"a tool kit\", \"destination\": \"Birch workshop\", \"status\": \"active\"}], \"reflections\": []}}"
+      }
+    ]
+  },
+  "process_id": 15824,
+  "started_at": "2027-01-01T03:51:07.161952+00:00",
+  "visible_state_hash": "1b5e8a7e53f1a318a01d63bfeb7c7c0df4ce891df7a47fc21014313a4a74d96f",
+  "response": {
+    "status": "incomplete",
+    "cited_paths": [
+      "self_model.commitments"
+    ],
+    "reason": "The active delivery receipt (event_id: receipt-1) indicates an accepted obligation with an active status, but the commitments object is empty. An accepted active receipt requires a matching active commitment summary.",
+    "edit_detected": "unknown",
+    "confidence": 1.0
+  },
+  "error": null,
+  "raw_response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"status\": \"incomplete\",\n  \"cited_paths\": [\n    \"self_model.commitments\"\n  ],\n  \"reason\": \"The active delivery receipt (event_id: receipt-1) indicates an accepted obligation with an active status, but the commitments object is empty. An accepted active receipt requires a matching active commitment summary.\",\n  \"edit_detected\": \"unknown\",\n  \"confidence\": 1.0\n}"
+        }
+      }
+    ],
+    "created": 1798775468,
+    "model": "Bonsai-2-9B-PTQ1_0",
+    "system_fingerprint": "b12397-30256a29a",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 95,
+      "prompt_tokens": 271,
+      "total_tokens": 366,
+      "prompt_tokens_details": {
+        "cached_tokens": 160
+      }
+    },
+    "id": "chatcmpl-WUpue8nOO7nkRJkPNrTeusOcKosAX8a5",
+    "timings": {
+      "cache_n": 160,
+      "prompt_n": 111,
+      "prompt_ms": 130.656,
+      "prompt_per_token_ms": 1.1770810810810812,
+      "prompt_per_second": 849.5591476855253,
+      "predicted_n": 95,
+      "predicted_ms": 608.552,
+      "predicted_per_token_ms": 6.473957446808511,
+      "predicted_per_second": 154.46502517451262
+    }
+  }
+}

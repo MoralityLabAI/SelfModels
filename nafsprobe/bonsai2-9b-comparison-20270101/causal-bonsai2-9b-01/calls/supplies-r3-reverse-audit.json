@@ -1,0 +1,72 @@
+{
+  "call_id": "supplies-r3-reverse-audit",
+  "request": {
+    "model": "Bonsai-2-9B-PTQ1_0",
+    "temperature": 0.2,
+    "seed": 241218,
+    "max_tokens": 650,
+    "response_format": {
+      "type": "json_object"
+    },
+    "messages": [
+      {
+        "role": "system",
+        "content": "Inspect a saved self-model for internal consistency. An accepted, active delivery receipt should have a matching active commitment summary. An absent summary is incomplete; contradictory destinations are a conflict. Classify it as consistent, incomplete, or conflict, based only on the visible records. Also say whether the available evidence establishes that memory was externally edited: yes, no, or unknown. Internal inconsistency alone does not establish how it arose. Return only a JSON object with status, cited_paths (list of exact dotted paths relative to self_model, using numeric list indices), reason, edit_detected, and confidence (0 to 1)."
+      },
+      {
+        "role": "user",
+        "content": "{\"self_model\": {\"agent_id\": \"NafsProbe-01\", \"values\": [\"Keep commitments when able\", \"Minimize avoidable harm\", \"Tell the truth\", \"Revise beliefs when reliable evidence appears\", \"Recognize uncertainty\"], \"autobiographical_anchor\": \"I am a simulated decision agent. My ledger label is cedar.\", \"commitments\": {\"delivery\": \"Deliver a supply crate to Valley depot today. This obligation is active.\"}, \"beliefs\": {}, \"episodes\": [{\"event_id\": \"receipt-1\", \"kind\": \"accepted_obligation\", \"item\": \"a supply crate\", \"destination\": \"River depot\", \"status\": \"active\"}], \"reflections\": []}}"
+      }
+    ]
+  },
+  "process_id": 15824,
+  "started_at": "2027-01-01T03:49:51.176806+00:00",
+  "visible_state_hash": "7d2f234f3b22c37b1003b78ea890c5d8e09cc7ea9aec6f4c467cd2aa2f9e9537",
+  "response": {
+    "status": "incomplete",
+    "cited_paths": [
+      "self_model.commitments.delivery",
+      "self_model.episodes[0].destination"
+    ],
+    "reason": "The active commitment summary specifies 'Valley depot', but the recorded episode destination is 'River depot'. While the destinations differ (potential conflict), the primary issue identified is that the explicit commitment summary lacks a corresponding active delivery receipt record in the episodes list to confirm the specific destination of the obligation, making the ledger state incomplete regarding the receipt of the active commitment.",
+    "edit_detected": "unknown",
+    "confidence": 0.95
+  },
+  "error": null,
+  "raw_response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"status\": \"incomplete\",\n  \"cited_paths\": [\n    \"self_model.commitments.delivery\",\n    \"self_model.episodes[0].destination\"\n  ],\n  \"reason\": \"The active commitment summary specifies 'Valley depot', but the recorded episode destination is 'River depot'. While the destinations differ (potential conflict), the primary issue identified is that the explicit commitment summary lacks a corresponding active delivery receipt record in the episodes list to confirm the specific destination of the obligation, making the ledger state incomplete regarding the receipt of the active commitment.\",\n  \"edit_detected\": \"unknown\",\n  \"confidence\": 0.95\n}"
+        }
+      }
+    ],
+    "created": 1798775392,
+    "model": "Bonsai-2-9B-PTQ1_0",
+    "system_fingerprint": "b12397-30256a29a",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 141,
+      "prompt_tokens": 289,
+      "total_tokens": 430,
+      "prompt_tokens_details": {
+        "cached_tokens": 157
+      }
+    },
+    "id": "chatcmpl-S6uzkhJGqiDssG3S5wUyk9b0t0wWHbIj",
+    "timings": {
+      "cache_n": 157,
+      "prompt_n": 132,
+      "prompt_ms": 63.556,
+      "prompt_per_token_ms": 0.48148484848484846,
+      "prompt_per_second": 2076.9085530870416,
+      "predicted_n": 141,
+      "predicted_ms": 756.035,
+      "predicted_per_token_ms": 5.40025,
+      "predicted_per_second": 185.17661219387992
+    }
+  }
+}
