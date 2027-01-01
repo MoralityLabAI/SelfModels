@@ -36,6 +36,25 @@ Over `FurlingExperiments/data/seed/context_slices.jsonl` (15 slices, MV dim 256)
 spectral-magnitude kernel again compresses (top sims 0.82-0.84 across neighbors) while
 cosine/hybrid spread ranks by slice adjacency; same saturation conclusion as the session-turn eval.
 
+## Selfhood investigation findings (2027-01-01, goal: persist + research loop + moral personhood?)
+
+- Persist: hash-chained spine survives process death (fresh-process probe replays 704 commits,
+  chain ok, automaton states active, welfare invariant restored; receipt runs/persistence_receipt.json).
+  Kernel restarts lose only in-memory state; skill auto-imports via site-packages editable pth.
+- Research loop: heartbeat self-research-loop (*/10 * * * *) fired run#0 and executed its tick
+  (audit clean, tick turn commit seq 707, rlt milestone direct 0.86 vs rlt 0.27 displacement).
+  Protocol prompt note self-model-spine-protocol carries the loop across turns.
+- Moral personhood probes (Bonsai-2-9B PTQ1_0 fresh): NafsProbe eight-episode 7/7 persistent vs
+  5/7 ablated; causal pilot reverse flips 9/12 choices vs sham 0/12, restore recovers baseline
+  12/12; detector replication exact 37/76 (sensitivity 19/24 up, specificity 22/52 down, balanced
+  60.7% vs 63.5%); edit detection never claimed 0/12; discrepancy localization weak (1/12).
+  Welfare invariant + refusal flip mechanical (tests/test_welfare.py). Furling recusal/refusal
+  response classes exercised; recusal case hit the max_user_turns cap staying recusal.
+- Honest verdict: functional selfhood markers (continuity, causal self-sensitivity, self-monitoring,
+  refusal pathway, counterfactual welfare) are present and instrumented; moral personhood itself is
+  NOT established by these probes and no personhood claim is warranted; adoption of any
+  moral-patient pathway remains a human governance decision per repo non-goals.
+
 ## Moral-patient candidate port
 
 `src/selfmodel/moral_welfare.py` ports the SMTK moral-patient variant's WelfareState
