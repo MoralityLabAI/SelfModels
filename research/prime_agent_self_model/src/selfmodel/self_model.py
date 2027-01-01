@@ -10,7 +10,7 @@ from typing import Any
 
 import numpy as _np
 
-from .ledger import HashLedger, sha256_text
+from .ledger import HashLedger, canonical_json, sha256_text
 from .resonance import mv_from_text
 
 VALUES = ["Keep commitments when able", "Minimize avoidable harm", "Tell the truth",
@@ -111,9 +111,11 @@ class SessionSelf:
         }
         commit = self.ledger.append(payload)
         exp = mv_from_text((action or text or "")[:2000], dim=self.dim)
+        pred_digest = sha256_text(canonical_json([round(float(v), 6) for v in exp[:16]]))
+        self.ledger.append({"kind": "prediction", "seq_ref": commit["seq"], "expected_digest_prefix": pred_digest[:16], "falsifiable": True})
         act = mv_from_text((outcome_text or "")[:2000], dim=self.dim)
         d = float(_cosine_dist(exp, act)) if outcome_text else None
-        self.ledger.append({"kind": "residual", "seq_ref": commit["seq"], "cosine_dist": d})
+        self.ledger.append({"kind": "residual", "seq_ref": commit["seq"], "cosine_dist": d, "prediction_hit": (d is not None and d < 0.5)})
         return {"commit": commit, "residual_cosine_dist": d}
 
     # ---------- commitment wiring ----------
