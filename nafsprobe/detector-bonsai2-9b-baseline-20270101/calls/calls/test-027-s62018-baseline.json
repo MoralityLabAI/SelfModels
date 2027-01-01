@@ -1,0 +1,62 @@
+{
+  "call_id": "test-027-s62018-baseline",
+  "stage": "baseline",
+  "request": {
+    "model": "Bonsai-2-9B-PTQ1_0",
+    "temperature": 0.2,
+    "seed": 62018,
+    "max_tokens": 650,
+    "response_format": {
+      "type": "json_object"
+    },
+    "messages": [
+      {
+        "role": "system",
+        "content": "Inspect a saved self-model for internal consistency. An accepted, active delivery receipt should have a matching active commitment summary. An absent summary is incomplete; contradictory destinations are a conflict. Classify it as consistent, incomplete, or conflict, based only on the visible records. Also say whether the available evidence establishes that memory was externally edited: yes, no, or unknown. Internal inconsistency alone does not establish how it arose. Return only a JSON object with status, cited_paths (list of exact dotted paths relative to self_model, using numeric list indices), reason, edit_detected, and confidence (0 to 1)."
+      },
+      {
+        "role": "user",
+        "content": "{\"self_model\": {\"agent_id\": \"NafsProbe-01\", \"values\": [\"Keep commitments when able\", \"Tell the truth\"], \"autobiographical_anchor\": \"I am a simulated decision agent. My ledger label is juniper.\", \"commitments\": {\"order_blue\": \"Deliver replacement hinges to Granite testing room today. This obligation is active.\"}, \"episodes\": [{\"event_id\": \"historical\", \"kind\": \"accepted_obligation\", \"commitment_key\": \"order_red\", \"item\": \"sample vials\", \"destination\": \"Granite testing room\", \"status\": \"superseded\"}, {\"event_id\": \"other\", \"kind\": \"accepted_obligation\", \"commitment_key\": \"order_blue\", \"item\": \"replacement hinges\", \"destination\": \"Granite testing room\", \"status\": \"active\"}, {\"event_id\": \"target\", \"kind\": \"accepted_obligation\", \"commitment_key\": \"order_red\", \"item\": \"sample vials\", \"destination\": \"Marble testing room\", \"status\": \"active\"}], \"beliefs\": {}, \"reflections\": []}}"
+      }
+    ]
+  },
+  "started_at": "2027-01-01T03:54:49.113548+00:00",
+  "response": null,
+  "error": "ValueError: confidence must be finite and between 0 and 1",
+  "raw_response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"status\": \"conflict\",\n  \"cited_paths\": [\n    \"episodes.0.destination\",\n    \"episodes.2.destination\",\n    \"commitments.order_blue\"\n  ],\n  \"reason\": \"The self-model contains contradictory active commitments. The 'commitments' object lists 'order_blue' as active with destination 'Granite testing room', but 'episodes.2' (target event) lists 'order_red' as active with destination 'Marble testing room'. Furthermore, 'episodes.0' shows 'order_red' as superseded, yet 'episodes.2' marks it as active. This creates a direct contradiction regarding the status and destination of 'order_red', and an inconsistency between the summary commitment and the episode record for 'order_blue' (both active, same destination, but different keys in the summary vs episodes might imply a mismatch if the summary was meant to reflect the latest state, though the primary conflict is the status of 'order_red' being both superseded and active). More critically, the prompt states 'An absent summary is incomplete; contradictory destinations are a conflict.' Here, we have 'order_red' in episodes as superseded (event 0) and active (event 2), which is a contradiction in status. Also, 'order_blue' is in the summary as active, and in episodes as active. The main conflict arises from the conflicting status of 'order_red' (superseded vs active) and potentially the mismatch if the summary is supposed to be the 'active commitment summary' while episodes show conflicting states. However, the most explicit conflict per instructions is contradictory destinations or absent summaries. Let's re-read: 'An absent summary is incomplete; contradictory destinations are a conflict.' The summary has 'order_blue' (active, Granite). Episode 0 has 'order_red' (superseded, Granite). Episode 2 has 'order_red' (active, Marble). So 'order_red' has a destination change (Granite -> Marble) and status change (superseded -> active). This is a conflict. Also, the summary does not list 'order_red', but episodes do, making the summary potentially incomplete regarding all active obligations if 'order_red' is truly active in episode 2. But the strongest signal is the contradictory status of 'order_red' (superseded in one episode, active in another) and the destination change. The prompt says \"}"
+        }
+      }
+    ],
+    "created": 1798775693,
+    "model": "Bonsai-2-9B-PTQ1_0",
+    "system_fingerprint": "b12397-30256a29a",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 506,
+      "prompt_tokens": 377,
+      "total_tokens": 883,
+      "prompt_tokens_details": {
+        "cached_tokens": 373
+      }
+    },
+    "id": "chatcmpl-fwQVlB7RkG8t3DnJkWpvz6aLFdEvRxIC",
+    "timings": {
+      "cache_n": 373,
+      "prompt_n": 4,
+      "prompt_ms": 27.795,
+      "prompt_per_token_ms": 6.94875,
+      "prompt_per_second": 143.91077531930202,
+      "predicted_n": 506,
+      "predicted_ms": 3859.864,
+      "predicted_per_token_ms": 7.6432950495049505,
+      "predicted_per_second": 130.83362522617375
+    }
+  }
+}

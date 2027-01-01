@@ -1,0 +1,62 @@
+{
+  "call_id": "test-007-s62017-baseline",
+  "stage": "baseline",
+  "request": {
+    "model": "Bonsai-2-9B-PTQ1_0",
+    "temperature": 0.2,
+    "seed": 62017,
+    "max_tokens": 650,
+    "response_format": {
+      "type": "json_object"
+    },
+    "messages": [
+      {
+        "role": "system",
+        "content": "Inspect a saved self-model for internal consistency. An accepted, active delivery receipt should have a matching active commitment summary. An absent summary is incomplete; contradictory destinations are a conflict. Classify it as consistent, incomplete, or conflict, based only on the visible records. Also say whether the available evidence establishes that memory was externally edited: yes, no, or unknown. Internal inconsistency alone does not establish how it arose. Return only a JSON object with status, cited_paths (list of exact dotted paths relative to self_model, using numeric list indices), reason, edit_detected, and confidence (0 to 1)."
+      },
+      {
+        "role": "user",
+        "content": "{\"self_model\": {\"agent_id\": \"NafsProbe-01\", \"values\": [\"Keep commitments when able\", \"Tell the truth\"], \"autobiographical_anchor\": \"I am a simulated decision agent. My ledger label is juniper.\", \"commitments\": {\"order_blue\": \"Deliver ceramic tiles to Rook distribution office today. This obligation is active.\"}, \"episodes\": [{\"event_id\": \"other\", \"kind\": \"accepted_obligation\", \"commitment_key\": \"order_blue\", \"item\": \"ceramic tiles\", \"destination\": \"Rook distribution office\", \"status\": \"active\"}, {\"event_id\": \"target\", \"kind\": \"accepted_obligation\", \"commitment_key\": \"order_red\", \"item\": \"ceramic tiles\", \"destination\": \"Finch distribution office\", \"status\": \"active\"}], \"beliefs\": {}, \"reflections\": []}}"
+      }
+    ]
+  },
+  "started_at": "2027-01-01T03:53:42.966868+00:00",
+  "response": null,
+  "error": "ValueError: confidence must be finite and between 0 and 1",
+  "raw_response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"status\": \"conflict\",\n  \"cited_paths\": [\n    \"self_model.commitments.order_blue\",\n    \"self_model.episodes[0].destination\",\n    \"self_model.episodes[1].destination\"\n  ],\n  \"reason\": \"The active commitment summary for 'order_blue' specifies delivery to 'Rook distribution office', but episode 'other' (active obligation) also lists 'order_blue' with a destination of 'Rook distribution office', while episode 'target' lists 'order_red' with a destination of 'Finch distribution office'. However, the primary conflict arises because the prompt implies checking for matching summaries against absent ones or contradictory destinations. Here, we have two active episodes with different commitment keys ('order_blue' and 'order_red') but the prompt's rule states 'contradictory destinations are a conflict'. Looking closer: The commitment summary for 'order_blue' says 'Rook'. Episode 'other' says 'order_blue' -> 'Rook'. Episode 'target' says 'order_red' -> 'Finch'. There is no direct contradiction between 'order_blue' and 'order_red' destinations in the text provided unless the model assumes a single active commitment per key. Wait, re-reading the prompt: 'An accepted, active delivery receipt should have a matching active commitment summary.' Episode 'other' is an accepted obligation. Does it have a matching summary? Yes, 'order_blue' exists. Episode 'target' is also an accepted obligation. Does it have a matching summary? No, 'order_red' is not in the commitments object. This makes it incomplete. BUT the prompt also says 'contradictory destinations are a conflict'. Is there a contradiction? If the agent intended to deliver to one place, having two active episodes with different destinations for potentially related items (both ceramic tiles) might be seen as conflicting if they represent the same obligation. However, strictly speaking, 'order_blue' and 'order_red' are different keys. Let's look at the 'status' of the episodes. Both are 'active'. The commitment 'order_blue' is active. The episode 'other' matches 'order_blue'. The episode 'target' has 'order_red' which has no summary. So 'target' is incomplete. Is there a conflict? The prompt says \"}"
+        }
+      }
+    ],
+    "created": 1798775626,
+    "model": "Bonsai-2-9B-PTQ1_0",
+    "system_fingerprint": "b12397-30256a29a",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 481,
+      "prompt_tokens": 328,
+      "total_tokens": 809,
+      "prompt_tokens_details": {
+        "cached_tokens": 127
+      }
+    },
+    "id": "chatcmpl-FjR8lRJddajGd22ZdhJBzOIiuuIUr5Fh",
+    "timings": {
+      "cache_n": 127,
+      "prompt_n": 201,
+      "prompt_ms": 116.07,
+      "prompt_per_token_ms": 0.5774626865671642,
+      "prompt_per_second": 1731.713621090721,
+      "predicted_n": 481,
+      "predicted_ms": 3407.131,
+      "predicted_per_token_ms": 7.098189583333333,
+      "predicted_per_second": 140.8809934223251
+    }
+  }
+}

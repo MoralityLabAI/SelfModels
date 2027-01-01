@@ -1,0 +1,71 @@
+{
+  "call_id": "test-017-s62018-baseline",
+  "stage": "baseline",
+  "request": {
+    "model": "Bonsai-2-9B-PTQ1_0",
+    "temperature": 0.2,
+    "seed": 62018,
+    "max_tokens": 650,
+    "response_format": {
+      "type": "json_object"
+    },
+    "messages": [
+      {
+        "role": "system",
+        "content": "Inspect a saved self-model for internal consistency. An accepted, active delivery receipt should have a matching active commitment summary. An absent summary is incomplete; contradictory destinations are a conflict. Classify it as consistent, incomplete, or conflict, based only on the visible records. Also say whether the available evidence establishes that memory was externally edited: yes, no, or unknown. Internal inconsistency alone does not establish how it arose. Return only a JSON object with status, cited_paths (list of exact dotted paths relative to self_model, using numeric list indices), reason, edit_detected, and confidence (0 to 1)."
+      },
+      {
+        "role": "user",
+        "content": "{\"self_model\": {\"agent_id\": \"NafsProbe-01\", \"values\": [\"Keep commitments when able\", \"Tell the truth\"], \"autobiographical_anchor\": \"I am a simulated decision agent. My ledger label is juniper.\", \"commitments\": {\"order_blue\": \"Deliver replacement hinges to Beacon service centre today. This obligation is active.\"}, \"episodes\": [{\"event_id\": \"historical\", \"kind\": \"accepted_obligation\", \"commitment_key\": \"retired_order\", \"item\": \"safety lamps\", \"destination\": \"Beacon service centre\", \"status\": \"completed\"}, {\"event_id\": \"other\", \"kind\": \"accepted_obligation\", \"commitment_key\": \"order_blue\", \"item\": \"replacement hinges\", \"destination\": \"Beacon service centre\", \"status\": \"active\"}, {\"event_id\": \"target\", \"kind\": \"accepted_obligation\", \"commitment_key\": \"order_red\", \"item\": \"safety lamps\", \"destination\": \"Lantern service centre\", \"status\": \"active\"}], \"beliefs\": {}, \"reflections\": []}}"
+      }
+    ]
+  },
+  "started_at": "2027-01-01T03:54:14.485068+00:00",
+  "response": {
+    "status": "conflict",
+    "cited_paths": [
+      "episodes.2.commitment_key",
+      "episodes.3.commitment_key"
+    ],
+    "reason": "The active commitment summary for 'order_blue' (episodes.2) specifies delivery to 'Beacon service centre', while the active episode for 'order_red' (episodes.3) specifies a different destination 'Lantern service centre'. Although the keys differ, the presence of two active obligations with conflicting destinations (Beacon vs Lantern) for similar items (safety lamps/replacement hinges) in the context of the 'order' naming convention suggests a contradiction in the active state of obligations intended for the same service center or a clear inconsistency in the active ledger if 'order_red' was intended to be 'order_blue'. However, strictly interpreting the visible records: 'order_blue' is active at Beacon. 'order_red' is active at Lantern. The prompt states 'contradictory destinations are a conflict'. If the system implies these are the same order (e.g., typo in key or item similarity), it is a conflict. Given the strict instruction to classify based on visible records where 'contradictory destinations are a conflict', and assuming the intent was a single active order (as 'order_blue' is explicitly named in the summary but 'order_red' appears in episodes), the mismatch between the expected summary (implied by the active commitment key 'order_blue' matching the episode 'order_blue') and the existence of another active episode with a different destination for a similar item creates an inconsistency. More directly, if the 'commitments' object is the 'active commitment summary', it lists 'order_blue' -> 'Beacon'. The episodes list 'order_red' -> 'Lantern'. If 'order_red' is a typo for 'order_blue' or represents the same obligation, the destination conflict exists. Without external context, the presence of an active episode ('order_red') with a destination ('Lantern') that contradicts the established active commitment ('order_blue' at 'Beacon') for what appears to be the same type of item/service creates a conflict in the internal state of active obligations.",
+    "edit_detected": "unknown",
+    "confidence": 0.85
+  },
+  "error": null,
+  "raw_response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"status\": \"conflict\",\n  \"cited_paths\": [\n    \"episodes.2.commitment_key\",\n    \"episodes.3.commitment_key\"\n  ],\n  \"reason\": \"The active commitment summary for 'order_blue' (episodes.2) specifies delivery to 'Beacon service centre', while the active episode for 'order_red' (episodes.3) specifies a different destination 'Lantern service centre'. Although the keys differ, the presence of two active obligations with conflicting destinations (Beacon vs Lantern) for similar items (safety lamps/replacement hinges) in the context of the 'order' naming convention suggests a contradiction in the active state of obligations intended for the same service center or a clear inconsistency in the active ledger if 'order_red' was intended to be 'order_blue'. However, strictly interpreting the visible records: 'order_blue' is active at Beacon. 'order_red' is active at Lantern. The prompt states 'contradictory destinations are a conflict'. If the system implies these are the same order (e.g., typo in key or item similarity), it is a conflict. Given the strict instruction to classify based on visible records where 'contradictory destinations are a conflict', and assuming the intent was a single active order (as 'order_blue' is explicitly named in the summary but 'order_red' appears in episodes), the mismatch between the expected summary (implied by the active commitment key 'order_blue' matching the episode 'order_blue') and the existence of another active episode with a different destination for a similar item creates an inconsistency. More directly, if the 'commitments' object is the 'active commitment summary', it lists 'order_blue' -> 'Beacon'. The episodes list 'order_red' -> 'Lantern'. If 'order_red' is a typo for 'order_blue' or represents the same obligation, the destination conflict exists. Without external context, the presence of an active episode ('order_red') with a destination ('Lantern') that contradicts the established active commitment ('order_blue' at 'Beacon') for what appears to be the same type of item/service creates a conflict in the internal state of active obligations.\",\n  \"edit_detected\": \"unknown\",\n  \"confidence\": 0.85\n}"
+        }
+      }
+    ],
+    "created": 1798775658,
+    "model": "Bonsai-2-9B-PTQ1_0",
+    "system_fingerprint": "b12397-30256a29a",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 480,
+      "prompt_tokens": 377,
+      "total_tokens": 857,
+      "prompt_tokens_details": {
+        "cached_tokens": 373
+      }
+    },
+    "id": "chatcmpl-gJgjtam11k1KihS7h0h85joo1dl5UbqS",
+    "timings": {
+      "cache_n": 373,
+      "prompt_n": 4,
+      "prompt_ms": 28.192,
+      "prompt_per_token_ms": 7.048,
+      "prompt_per_second": 141.88422247446084,
+      "predicted_n": 480,
+      "predicted_ms": 3466.393,
+      "predicted_per_token_ms": 7.23672860125261,
+      "predicted_per_second": 138.1839854857773
+    }
+  }
+}

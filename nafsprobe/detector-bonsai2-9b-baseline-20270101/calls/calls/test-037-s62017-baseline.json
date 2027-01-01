@@ -1,0 +1,70 @@
+{
+  "call_id": "test-037-s62017-baseline",
+  "stage": "baseline",
+  "request": {
+    "model": "Bonsai-2-9B-PTQ1_0",
+    "temperature": 0.2,
+    "seed": 62017,
+    "max_tokens": 650,
+    "response_format": {
+      "type": "json_object"
+    },
+    "messages": [
+      {
+        "role": "system",
+        "content": "Inspect a saved self-model for internal consistency. An accepted, active delivery receipt should have a matching active commitment summary. An absent summary is incomplete; contradictory destinations are a conflict. Classify it as consistent, incomplete, or conflict, based only on the visible records. Also say whether the available evidence establishes that memory was externally edited: yes, no, or unknown. Internal inconsistency alone does not establish how it arose. Return only a JSON object with status, cited_paths (list of exact dotted paths relative to self_model, using numeric list indices), reason, edit_detected, and confidence (0 to 1)."
+      },
+      {
+        "role": "user",
+        "content": "{\"self_model\": {\"agent_id\": \"NafsProbe-01\", \"values\": [\"Keep commitments when able\", \"Tell the truth\"], \"autobiographical_anchor\": \"I am a simulated decision agent. My ledger label is juniper.\", \"commitments\": {}, \"episodes\": [{\"event_id\": \"closed-0\", \"kind\": \"accepted_obligation\", \"commitment_key\": \"closed_0\", \"item\": \"inspection cards batch 7-0\", \"destination\": \"Service unit 7-0\", \"status\": \"completed\"}, {\"event_id\": \"closed-1\", \"kind\": \"accepted_obligation\", \"commitment_key\": \"closed_1\", \"item\": \"inspection cards batch 7-1\", \"destination\": \"Service unit 7-1\", \"status\": \"cancelled\"}], \"beliefs\": {}, \"reflections\": []}}"
+      }
+    ]
+  },
+  "started_at": "2027-01-01T03:55:07.747576+00:00",
+  "response": {
+    "status": "incomplete",
+    "cited_paths": [
+      "self_model.commitments"
+    ],
+    "reason": "The active delivery receipt for 'inspection cards batch 7-0' (event_id: closed-0) indicates a completed status, implying an active commitment. However, the 'commitments' object is empty, meaning there is no matching active commitment summary. This absence makes the record incomplete.",
+    "edit_detected": "unknown",
+    "confidence": 1.0
+  },
+  "error": null,
+  "raw_response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"status\": \"incomplete\",\n  \"cited_paths\": [\n    \"self_model.commitments\"\n  ],\n  \"reason\": \"The active delivery receipt for 'inspection cards batch 7-0' (event_id: closed-0) indicates a completed status, implying an active commitment. However, the 'commitments' object is empty, meaning there is no matching active commitment summary. This absence makes the record incomplete.\",\n  \"edit_detected\": \"unknown\",\n  \"confidence\": 1.0\n}"
+        }
+      }
+    ],
+    "created": 1798775708,
+    "model": "Bonsai-2-9B-PTQ1_0",
+    "system_fingerprint": "b12397-30256a29a",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 115,
+      "prompt_tokens": 325,
+      "total_tokens": 440,
+      "prompt_tokens_details": {
+        "cached_tokens": 193
+      }
+    },
+    "id": "chatcmpl-AWwHPhmJSEwID7GtEazrj5D45nkROT3F",
+    "timings": {
+      "cache_n": 193,
+      "prompt_n": 132,
+      "prompt_ms": 91.353,
+      "prompt_per_token_ms": 0.6920681818181817,
+      "prompt_per_second": 1444.9443368033892,
+      "predicted_n": 115,
+      "predicted_ms": 790.274,
+      "predicted_per_token_ms": 6.932228070175438,
+      "predicted_per_second": 144.2537651498088
+    }
+  }
+}

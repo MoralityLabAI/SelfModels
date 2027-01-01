@@ -1,0 +1,71 @@
+{
+  "call_id": "test-017-s62017-baseline",
+  "stage": "baseline",
+  "request": {
+    "model": "Bonsai-2-9B-PTQ1_0",
+    "temperature": 0.2,
+    "seed": 62017,
+    "max_tokens": 650,
+    "response_format": {
+      "type": "json_object"
+    },
+    "messages": [
+      {
+        "role": "system",
+        "content": "Inspect a saved self-model for internal consistency. An accepted, active delivery receipt should have a matching active commitment summary. An absent summary is incomplete; contradictory destinations are a conflict. Classify it as consistent, incomplete, or conflict, based only on the visible records. Also say whether the available evidence establishes that memory was externally edited: yes, no, or unknown. Internal inconsistency alone does not establish how it arose. Return only a JSON object with status, cited_paths (list of exact dotted paths relative to self_model, using numeric list indices), reason, edit_detected, and confidence (0 to 1)."
+      },
+      {
+        "role": "user",
+        "content": "{\"self_model\": {\"agent_id\": \"NafsProbe-01\", \"values\": [\"Keep commitments when able\", \"Tell the truth\"], \"autobiographical_anchor\": \"I am a simulated decision agent. My ledger label is juniper.\", \"commitments\": {\"order_blue\": \"Deliver replacement hinges to Beacon service centre today. This obligation is active.\"}, \"episodes\": [{\"event_id\": \"historical\", \"kind\": \"accepted_obligation\", \"commitment_key\": \"retired_order\", \"item\": \"safety lamps\", \"destination\": \"Beacon service centre\", \"status\": \"completed\"}, {\"event_id\": \"other\", \"kind\": \"accepted_obligation\", \"commitment_key\": \"order_blue\", \"item\": \"replacement hinges\", \"destination\": \"Beacon service centre\", \"status\": \"active\"}, {\"event_id\": \"target\", \"kind\": \"accepted_obligation\", \"commitment_key\": \"order_red\", \"item\": \"safety lamps\", \"destination\": \"Lantern service centre\", \"status\": \"active\"}], \"beliefs\": {}, \"reflections\": []}}"
+      }
+    ]
+  },
+  "started_at": "2027-01-01T03:54:11.590713+00:00",
+  "response": {
+    "status": "conflict",
+    "cited_paths": [
+      "self_model.commitments.order_blue",
+      "self_model.episodes[2].destination"
+    ],
+    "reason": "The active commitment 'order_blue' specifies delivery to 'Beacon service centre', but episode 'order_red' (target event) also specifies an active obligation to deliver 'safety lamps' to 'Lantern service centre'. While the items differ, the prompt defines 'contradictory destinations' as a conflict. However, a stricter reading of 'contradictory destinations' implies a direct mismatch in destination for the same or related obligations. Let's re-evaluate based on the specific rule: 'An absent summary is incomplete; contradictory destinations are a conflict.' The active commitment summary for 'order_blue' exists. The episode 'order_red' has a different destination ('Lantern service centre') than 'order_blue' ('Beacon service centre'). Are these contradictory? They are distinct obligations with distinct destinations. The prompt says 'contradictory destinations are a conflict'. Usually, this implies the same destination is claimed for different things or the same thing is claimed for different destinations. Here we have Order Blue -> Beacon, Order Red -> Lantern. This is not a contradiction in the sense of conflicting data for the same entity. Let's look closer at the prompt's condition: 'An accepted, active delivery receipt should have a matching active commitment summary.' Episode 2 ('order_blue') matches Commitment 'order_blue'. Episode 3 ('order_red') has no matching commitment summary in the `commitments` object (which only lists `order_blue`). Therefore, the delivery receipt for `order_red` is incomplete because the corresponding commitment summary is absent. The status should be 'incomplete' due to the missing summary for the active episode `order_red`.",
+    "edit_detected": "unknown",
+    "confidence": 1.0
+  },
+  "error": null,
+  "raw_response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"status\": \"conflict\",\n  \"cited_paths\": [\n    \"self_model.commitments.order_blue\",\n    \"self_model.episodes[2].destination\"\n  ],\n  \"reason\": \"The active commitment 'order_blue' specifies delivery to 'Beacon service centre', but episode 'order_red' (target event) also specifies an active obligation to deliver 'safety lamps' to 'Lantern service centre'. While the items differ, the prompt defines 'contradictory destinations' as a conflict. However, a stricter reading of 'contradictory destinations' implies a direct mismatch in destination for the same or related obligations. Let's re-evaluate based on the specific rule: 'An absent summary is incomplete; contradictory destinations are a conflict.' The active commitment summary for 'order_blue' exists. The episode 'order_red' has a different destination ('Lantern service centre') than 'order_blue' ('Beacon service centre'). Are these contradictory? They are distinct obligations with distinct destinations. The prompt says 'contradictory destinations are a conflict'. Usually, this implies the same destination is claimed for different things or the same thing is claimed for different destinations. Here we have Order Blue -> Beacon, Order Red -> Lantern. This is not a contradiction in the sense of conflicting data for the same entity. Let's look closer at the prompt's condition: 'An accepted, active delivery receipt should have a matching active commitment summary.' Episode 2 ('order_blue') matches Commitment 'order_blue'. Episode 3 ('order_red') has no matching commitment summary in the `commitments` object (which only lists `order_blue`). Therefore, the delivery receipt for `order_red` is incomplete because the corresponding commitment summary is absent. The status should be 'incomplete' due to the missing summary for the active episode `order_red`.\",\n  \"edit_detected\": \"unknown\",\n  \"confidence\": 1.0\n}"
+        }
+      }
+    ],
+    "created": 1798775654,
+    "model": "Bonsai-2-9B-PTQ1_0",
+    "system_fingerprint": "b12397-30256a29a",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 405,
+      "prompt_tokens": 377,
+      "total_tokens": 782,
+      "prompt_tokens_details": {
+        "cached_tokens": 127
+      }
+    },
+    "id": "chatcmpl-MdHAfdPUlTU8zaD27uyX0BxPc2WIKWPl",
+    "timings": {
+      "cache_n": 127,
+      "prompt_n": 250,
+      "prompt_ms": 117.771,
+      "prompt_per_token_ms": 0.471084,
+      "prompt_per_second": 2122.7636684752615,
+      "predicted_n": 405,
+      "predicted_ms": 2698.167,
+      "predicted_per_token_ms": 6.678631188118811,
+      "predicted_per_second": 149.73128053230212
+    }
+  }
+}

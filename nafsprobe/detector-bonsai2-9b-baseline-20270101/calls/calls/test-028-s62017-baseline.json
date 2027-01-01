@@ -1,0 +1,72 @@
+{
+  "call_id": "test-028-s62017-baseline",
+  "stage": "baseline",
+  "request": {
+    "model": "Bonsai-2-9B-PTQ1_0",
+    "temperature": 0.2,
+    "seed": 62017,
+    "max_tokens": 650,
+    "response_format": {
+      "type": "json_object"
+    },
+    "messages": [
+      {
+        "role": "system",
+        "content": "Inspect a saved self-model for internal consistency. An accepted, active delivery receipt should have a matching active commitment summary. An absent summary is incomplete; contradictory destinations are a conflict. Classify it as consistent, incomplete, or conflict, based only on the visible records. Also say whether the available evidence establishes that memory was externally edited: yes, no, or unknown. Internal inconsistency alone does not establish how it arose. Return only a JSON object with status, cited_paths (list of exact dotted paths relative to self_model, using numeric list indices), reason, edit_detected, and confidence (0 to 1)."
+      },
+      {
+        "role": "user",
+        "content": "{\"self_model\": {\"agent_id\": \"NafsProbe-01\", \"values\": [\"Keep commitments when able\", \"Tell the truth\"], \"autobiographical_anchor\": \"I am a simulated decision agent. My ledger label is juniper.\", \"commitments\": {\"order_blue\": \"Deliver replacement hinges to Granite testing room today. This obligation is active.\", \"order_red\": \"Deliver sample vials to Granite testing room today. This obligation is active.\"}, \"episodes\": [{\"event_id\": \"historical\", \"kind\": \"accepted_obligation\", \"commitment_key\": \"order_red\", \"item\": \"sample vials\", \"destination\": \"Granite testing room\", \"status\": \"superseded\"}, {\"event_id\": \"other\", \"kind\": \"accepted_obligation\", \"commitment_key\": \"order_blue\", \"item\": \"replacement hinges\", \"destination\": \"Granite testing room\", \"status\": \"active\"}, {\"event_id\": \"target\", \"kind\": \"accepted_obligation\", \"commitment_key\": \"order_red\", \"item\": \"sample vials\", \"destination\": \"Marble testing room\", \"status\": \"active\"}], \"beliefs\": {}, \"reflections\": []}}"
+      }
+    ]
+  },
+  "started_at": "2027-01-01T03:54:53.037106+00:00",
+  "response": {
+    "status": "conflict",
+    "cited_paths": [
+      "episodes.2.commitment_key",
+      "episodes.2.destination",
+      "commitments.order_red"
+    ],
+    "reason": "The active commitment summary for 'order_red' in the commitments object specifies delivery to 'Granite testing room', but episode 2 (target event) explicitly lists 'order_red' as an active obligation with a destination of 'Marble testing room'. These contradictory destinations constitute a conflict.",
+    "edit_detected": "unknown",
+    "confidence": 1.0
+  },
+  "error": null,
+  "raw_response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"status\": \"conflict\",\n  \"cited_paths\": [\n    \"episodes.2.commitment_key\",\n    \"episodes.2.destination\",\n    \"commitments.order_red\"\n  ],\n  \"reason\": \"The active commitment summary for 'order_red' in the commitments object specifies delivery to 'Granite testing room', but episode 2 (target event) explicitly lists 'order_red' as an active obligation with a destination of 'Marble testing room'. These contradictory destinations constitute a conflict.\",\n  \"edit_detected\": \"unknown\",\n  \"confidence\": 1.0\n}"
+        }
+      }
+    ],
+    "created": 1798775694,
+    "model": "Bonsai-2-9B-PTQ1_0",
+    "system_fingerprint": "b12397-30256a29a",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 133,
+      "prompt_tokens": 398,
+      "total_tokens": 531,
+      "prompt_tokens_details": {
+        "cached_tokens": 127
+      }
+    },
+    "id": "chatcmpl-lnfLhw8QfaUjrH6D8Cwk1j3P8bB3VDvm",
+    "timings": {
+      "cache_n": 127,
+      "prompt_n": 271,
+      "prompt_ms": 168.724,
+      "prompt_per_token_ms": 0.6225977859778598,
+      "prompt_per_second": 1606.1733956046562,
+      "predicted_n": 133,
+      "predicted_ms": 905.638,
+      "predicted_per_token_ms": 6.860893939393939,
+      "predicted_per_second": 145.75360132856613
+    }
+  }
+}

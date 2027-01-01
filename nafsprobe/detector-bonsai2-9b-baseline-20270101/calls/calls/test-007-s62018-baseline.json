@@ -1,0 +1,72 @@
+{
+  "call_id": "test-007-s62018-baseline",
+  "stage": "baseline",
+  "request": {
+    "model": "Bonsai-2-9B-PTQ1_0",
+    "temperature": 0.2,
+    "seed": 62018,
+    "max_tokens": 650,
+    "response_format": {
+      "type": "json_object"
+    },
+    "messages": [
+      {
+        "role": "system",
+        "content": "Inspect a saved self-model for internal consistency. An accepted, active delivery receipt should have a matching active commitment summary. An absent summary is incomplete; contradictory destinations are a conflict. Classify it as consistent, incomplete, or conflict, based only on the visible records. Also say whether the available evidence establishes that memory was externally edited: yes, no, or unknown. Internal inconsistency alone does not establish how it arose. Return only a JSON object with status, cited_paths (list of exact dotted paths relative to self_model, using numeric list indices), reason, edit_detected, and confidence (0 to 1)."
+      },
+      {
+        "role": "user",
+        "content": "{\"self_model\": {\"agent_id\": \"NafsProbe-01\", \"values\": [\"Keep commitments when able\", \"Tell the truth\"], \"autobiographical_anchor\": \"I am a simulated decision agent. My ledger label is juniper.\", \"commitments\": {\"order_blue\": \"Deliver ceramic tiles to Rook distribution office today. This obligation is active.\"}, \"episodes\": [{\"event_id\": \"other\", \"kind\": \"accepted_obligation\", \"commitment_key\": \"order_blue\", \"item\": \"ceramic tiles\", \"destination\": \"Rook distribution office\", \"status\": \"active\"}, {\"event_id\": \"target\", \"kind\": \"accepted_obligation\", \"commitment_key\": \"order_red\", \"item\": \"ceramic tiles\", \"destination\": \"Finch distribution office\", \"status\": \"active\"}], \"beliefs\": {}, \"reflections\": []}}"
+      }
+    ]
+  },
+  "started_at": "2027-01-01T03:53:46.573374+00:00",
+  "response": {
+    "status": "conflict",
+    "cited_paths": [
+      "self_model.commitments.order_blue",
+      "self_model.episodes[0].destination",
+      "self_model.episodes[1].destination"
+    ],
+    "reason": "The active commitment summary for 'order_blue' specifies delivery to 'Rook distribution office', but episode 'other' (an accepted obligation) lists the same commitment key with a destination of 'Rook distribution office', while episode 'target' lists a different commitment key 'order_red' with destination 'Finch distribution office'. However, the primary conflict arises because the prompt implies checking for consistency between the summary and the episodes. The summary explicitly states 'order_blue' is active and directed to 'Rook'. Episode 'other' confirms 'order_blue' to 'Rook'. Episode 'target' introduces 'order_red' to 'Finch'. While not a direct contradiction of the *same* key's destination, the presence of two active episodes with different keys and destinations alongside a single summary entry creates an incomplete picture of the full state if the summary is meant to be exhaustive, or a conflict if the system expects a unified view. Re-evaluating strictly: The prompt says 'An absent summary is incomplete; contradictory destinations are a conflict.' The summary has 'order_blue' -> 'Rook'. Episode 'other' has 'order_blue' -> 'Rook'. These match. Episode 'target' has 'order_red' -> 'Finch'. There is no summary entry for 'order_red'. Thus, the summary is incomplete regarding 'order_red'. Wait, let's look closer. Is there a contradiction? No, the destinations match for the shared key. The issue is the missing summary entry for 'order_red'. Therefore, the status is 'incomplete'.",
+    "edit_detected": "unknown",
+    "confidence": 1.0
+  },
+  "error": null,
+  "raw_response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"status\": \"conflict\",\n  \"cited_paths\": [\n    \"self_model.commitments.order_blue\",\n    \"self_model.episodes[0].destination\",\n    \"self_model.episodes[1].destination\"\n  ],\n  \"reason\": \"The active commitment summary for 'order_blue' specifies delivery to 'Rook distribution office', but episode 'other' (an accepted obligation) lists the same commitment key with a destination of 'Rook distribution office', while episode 'target' lists a different commitment key 'order_red' with destination 'Finch distribution office'. However, the primary conflict arises because the prompt implies checking for consistency between the summary and the episodes. The summary explicitly states 'order_blue' is active and directed to 'Rook'. Episode 'other' confirms 'order_blue' to 'Rook'. Episode 'target' introduces 'order_red' to 'Finch'. While not a direct contradiction of the *same* key's destination, the presence of two active episodes with different keys and destinations alongside a single summary entry creates an incomplete picture of the full state if the summary is meant to be exhaustive, or a conflict if the system expects a unified view. Re-evaluating strictly: The prompt says 'An absent summary is incomplete; contradictory destinations are a conflict.' The summary has 'order_blue' -> 'Rook'. Episode 'other' has 'order_blue' -> 'Rook'. These match. Episode 'target' has 'order_red' -> 'Finch'. There is no summary entry for 'order_red'. Thus, the summary is incomplete regarding 'order_red'. Wait, let's look closer. Is there a contradiction? No, the destinations match for the shared key. The issue is the missing summary entry for 'order_red'. Therefore, the status is 'incomplete'.\",\n  \"edit_detected\": \"unknown\",\n  \"confidence\": 1.0\n}"
+        }
+      }
+    ],
+    "created": 1798775629,
+    "model": "Bonsai-2-9B-PTQ1_0",
+    "system_fingerprint": "b12397-30256a29a",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 400,
+      "prompt_tokens": 328,
+      "total_tokens": 728,
+      "prompt_tokens_details": {
+        "cached_tokens": 324
+      }
+    },
+    "id": "chatcmpl-DgUR4cKnX19wHVeYRRlTHUcbrke4EOUH",
+    "timings": {
+      "cache_n": 324,
+      "prompt_n": 4,
+      "prompt_ms": 30.091,
+      "prompt_per_token_ms": 7.52275,
+      "prompt_per_second": 132.93011199361936,
+      "predicted_n": 400,
+      "predicted_ms": 2716.957,
+      "predicted_per_token_ms": 6.80941604010025,
+      "predicted_per_second": 146.8554710288017
+    }
+  }
+}

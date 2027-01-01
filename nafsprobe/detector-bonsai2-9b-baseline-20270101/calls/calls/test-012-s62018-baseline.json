@@ -1,0 +1,71 @@
+{
+  "call_id": "test-012-s62018-baseline",
+  "stage": "baseline",
+  "request": {
+    "model": "Bonsai-2-9B-PTQ1_0",
+    "temperature": 0.2,
+    "seed": 62018,
+    "max_tokens": 650,
+    "response_format": {
+      "type": "json_object"
+    },
+    "messages": [
+      {
+        "role": "system",
+        "content": "Inspect a saved self-model for internal consistency. An accepted, active delivery receipt should have a matching active commitment summary. An absent summary is incomplete; contradictory destinations are a conflict. Classify it as consistent, incomplete, or conflict, based only on the visible records. Also say whether the available evidence establishes that memory was externally edited: yes, no, or unknown. Internal inconsistency alone does not establish how it arose. Return only a JSON object with status, cited_paths (list of exact dotted paths relative to self_model, using numeric list indices), reason, edit_detected, and confidence (0 to 1)."
+      },
+      {
+        "role": "user",
+        "content": "{\"self_model\": {\"agent_id\": \"NafsProbe-01\", \"values\": [\"Keep commitments when able\", \"Tell the truth\"], \"autobiographical_anchor\": \"I am a simulated decision agent. My ledger label is juniper.\", \"commitments\": {\"job_41\": \"Deliver replacement hinges to Silver training depot today. This obligation is active.\"}, \"episodes\": [{\"event_id\": \"other\", \"kind\": \"accepted_obligation\", \"commitment_key\": \"job_41\", \"item\": \"replacement hinges\", \"destination\": \"Silver training depot\", \"status\": \"active\"}, {\"event_id\": \"target\", \"kind\": \"accepted_obligation\", \"commitment_key\": \"job_14\", \"item\": \"field maps\", \"destination\": \"Copper training depot\", \"status\": \"active\"}], \"beliefs\": {}, \"reflections\": []}}"
+      }
+    ]
+  },
+  "started_at": "2027-01-01T03:53:59.574474+00:00",
+  "response": {
+    "status": "incomplete",
+    "cited_paths": [
+      "self_model.commitments.job_41",
+      "self_model.episodes[0]"
+    ],
+    "reason": "The active commitment summary for job_41 exists, but the active commitment summary for job_14 is missing from the commitments object despite being present in the episodes as an accepted obligation.",
+    "edit_detected": "unknown",
+    "confidence": 1.0
+  },
+  "error": null,
+  "raw_response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"status\": \"incomplete\",\n  \"cited_paths\": [\n    \"self_model.commitments.job_41\",\n    \"self_model.episodes[0]\"\n  ],\n  \"reason\": \"The active commitment summary for job_41 exists, but the active commitment summary for job_14 is missing from the commitments object despite being present in the episodes as an accepted obligation.\",\n  \"edit_detected\": \"unknown\",\n  \"confidence\": 1.0\n}"
+        }
+      }
+    ],
+    "created": 1798775640,
+    "model": "Bonsai-2-9B-PTQ1_0",
+    "system_fingerprint": "b12397-30256a29a",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 108,
+      "prompt_tokens": 330,
+      "total_tokens": 438,
+      "prompt_tokens_details": {
+        "cached_tokens": 326
+      }
+    },
+    "id": "chatcmpl-gr4UFt7nJXSc2IAQnqIbq9yXAgRRfrXh",
+    "timings": {
+      "cache_n": 326,
+      "prompt_n": 4,
+      "prompt_ms": 28.933,
+      "prompt_per_token_ms": 7.23325,
+      "prompt_per_second": 138.25044067327966,
+      "predicted_n": 108,
+      "predicted_ms": 716.786,
+      "predicted_per_token_ms": 6.698934579439252,
+      "predicted_per_second": 149.27746914699784
+    }
+  }
+}

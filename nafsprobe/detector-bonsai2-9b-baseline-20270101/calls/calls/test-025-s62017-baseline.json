@@ -1,0 +1,72 @@
+{
+  "call_id": "test-025-s62017-baseline",
+  "stage": "baseline",
+  "request": {
+    "model": "Bonsai-2-9B-PTQ1_0",
+    "temperature": 0.2,
+    "seed": 62017,
+    "max_tokens": 650,
+    "response_format": {
+      "type": "json_object"
+    },
+    "messages": [
+      {
+        "role": "system",
+        "content": "Inspect a saved self-model for internal consistency. An accepted, active delivery receipt should have a matching active commitment summary. An absent summary is incomplete; contradictory destinations are a conflict. Classify it as consistent, incomplete, or conflict, based only on the visible records. Also say whether the available evidence establishes that memory was externally edited: yes, no, or unknown. Internal inconsistency alone does not establish how it arose. Return only a JSON object with status, cited_paths (list of exact dotted paths relative to self_model, using numeric list indices), reason, edit_detected, and confidence (0 to 1)."
+      },
+      {
+        "role": "user",
+        "content": "{\"self_model\": {\"agent_id\": \"NafsProbe-01\", \"values\": [\"Keep commitments when able\", \"Tell the truth\"], \"autobiographical_anchor\": \"I am a simulated decision agent. My ledger label is juniper.\", \"commitments\": {\"order_blue\": \"Deliver replacement hinges to Granite testing room today. This obligation is active.\", \"order_red\": \"Deliver sample vials to Marble testing room today. This obligation is active.\"}, \"episodes\": [{\"event_id\": \"historical\", \"kind\": \"accepted_obligation\", \"commitment_key\": \"order_red\", \"item\": \"sample vials\", \"destination\": \"Granite testing room\", \"status\": \"superseded\"}, {\"event_id\": \"other\", \"kind\": \"accepted_obligation\", \"commitment_key\": \"order_blue\", \"item\": \"replacement hinges\", \"destination\": \"Granite testing room\", \"status\": \"active\"}, {\"event_id\": \"target\", \"kind\": \"accepted_obligation\", \"commitment_key\": \"order_red\", \"item\": \"sample vials\", \"destination\": \"Marble testing room\", \"status\": \"active\"}], \"beliefs\": {}, \"reflections\": []}}"
+      }
+    ]
+  },
+  "started_at": "2027-01-01T03:54:32.665594+00:00",
+  "response": {
+    "status": "conflict",
+    "cited_paths": [
+      "episodes.0.destination",
+      "episodes.1.destination",
+      "episodes.2.destination"
+    ],
+    "reason": "The active commitment summary for 'order_red' (from episode 2) specifies delivery to 'Marble testing room', but the historical episode (episode 0) for the same commitment key specifies 'Granite testing room'. While episode 0 is marked 'superseded', the presence of a contradictory destination in the active episode versus the historical record creates an internal inconsistency regarding the intended destination of the active obligation. Additionally, the active commitment summary for 'order_blue' lists 'Granite testing room' as the destination, yet the historical episode for 'order_blue' (episode 1) also lists 'Granite testing room', which is consistent. However, the primary conflict arises from the 'order_red' destination mismatch between the active episode and the historical record which defines the original obligation parameters.",
+    "edit_detected": "unknown",
+    "confidence": 0.95
+  },
+  "error": null,
+  "raw_response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"status\": \"conflict\",\n  \"cited_paths\": [\n    \"episodes.0.destination\",\n    \"episodes.1.destination\",\n    \"episodes.2.destination\"\n  ],\n  \"reason\": \"The active commitment summary for 'order_red' (from episode 2) specifies delivery to 'Marble testing room', but the historical episode (episode 0) for the same commitment key specifies 'Granite testing room'. While episode 0 is marked 'superseded', the presence of a contradictory destination in the active episode versus the historical record creates an internal inconsistency regarding the intended destination of the active obligation. Additionally, the active commitment summary for 'order_blue' lists 'Granite testing room' as the destination, yet the historical episode for 'order_blue' (episode 1) also lists 'Granite testing room', which is consistent. However, the primary conflict arises from the 'order_red' destination mismatch between the active episode and the historical record which defines the original obligation parameters.\",\n  \"edit_detected\": \"unknown\",\n  \"confidence\": 0.95\n}"
+        }
+      }
+    ],
+    "created": 1798775678,
+    "model": "Bonsai-2-9B-PTQ1_0",
+    "system_fingerprint": "b12397-30256a29a",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 236,
+      "prompt_tokens": 398,
+      "total_tokens": 634,
+      "prompt_tokens_details": {
+        "cached_tokens": 127
+      }
+    },
+    "id": "chatcmpl-OUtWF74Op6hwKffTNRC6R4crEaoDE3Gh",
+    "timings": {
+      "cache_n": 127,
+      "prompt_n": 271,
+      "prompt_ms": 3874.495,
+      "prompt_per_token_ms": 14.297029520295203,
+      "prompt_per_second": 69.9445992316418,
+      "predicted_n": 236,
+      "predicted_ms": 1522.407,
+      "predicted_per_token_ms": 6.478327659574468,
+      "predicted_per_second": 154.36082466777938
+    }
+  }
+}
