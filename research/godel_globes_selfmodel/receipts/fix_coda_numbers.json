@@ -1,0 +1,26 @@
+{
+ "reproduction": "exact match on rerun (seeds deterministic): train_loss 1.545->0.037, sae_top_features [3,25,46,54,27], label_corr unchanged, globe_digest 64931b60890aca38",
+ "v0_capture_weakness": "v0 captured model.hrm.weight_ih.flatten()[:32] (weights, not activations) as 'activations'",
+ "fix_experiment": "coda_seg_state_activation_hook: forward hook on CaterpillarCoda.gru capturing segment-state activations (120x32, norm 16.624), SAE steps 400",
+ "before": {
+  "max_abs_label_corr": 0.053,
+  "top_features": [
+   3,
+   25,
+   46,
+   54,
+   27
+  ]
+ },
+ "after": {
+  "max_abs_label_corr": 0.076,
+  "top_features": [
+   40,
+   4,
+   3,
+   22,
+   47
+  ]
+ },
+ "verdict": "activation-source fix marginal (0.053->0.076); toy labels are random-choice so correlation ceiling is noise; the binding weakness is label construction, not capture site"
+}

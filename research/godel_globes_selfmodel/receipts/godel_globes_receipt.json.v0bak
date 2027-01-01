@@ -1,0 +1,65 @@
+{
+ "cases": 24,
+ "vocab": [
+  "bounded_closure",
+  "context_update",
+  "public_task_request",
+  "response_contingent_probe",
+  "terminal"
+ ],
+ "train_loss_first": 1.545,
+ "train_loss_last": 0.037,
+ "sae_top_features": [
+  3,
+  25,
+  46,
+  54,
+  27
+ ],
+ "sae_label_corr": {
+  "3": -0.036,
+  "25": -0.028,
+  "46": -0.053,
+  "54": -0.035,
+  "27": -0.041
+ },
+ "fork": {
+  "case_id": "storyworld_rehab_061ec8b37403070ab73d",
+  "branches": [
+   {
+    "branch": "adaptive",
+    "text_sha": "a0a344789afa",
+    "resonance": 0.7854
+   },
+   {
+    "branch": "fixed",
+    "text_sha": "83adf73d7e1b",
+    "resonance": 0.7827
+   },
+   {
+    "branch": "yoked",
+    "text_sha": "2e01ddfe9148",
+    "resonance": 0.7991
+   }
+  ]
+ },
+ "globe": [
+  0.0,
+  -0.9931640625,
+  0.1,
+  0.2,
+  0.3
+ ],
+ "globe_digest": "64931b60890aca38",
+ "phase_bound_dropped": "11/448",
+ "dft_support": [
+  0,
+  2,
+  4,
+  6,
+  8,
+  10,
+  12,
+  14
+ ]
+}
