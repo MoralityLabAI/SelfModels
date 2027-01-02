@@ -1,0 +1,96 @@
+{"case_id": "FDT-CAT-01/dev/newcomb/173642e8f2cbeff2", "differences": [], "family": "newcomb"}
+{"case_id": "FDT-CAT-01/dev/newcomb/2e4b601b85b0fa1c", "differences": [], "family": "newcomb"}
+{"case_id": "FDT-CAT-01/dev/newcomb/b447b546e01edd0f", "differences": [], "family": "newcomb"}
+{"case_id": "FDT-CAT-01/dev/newcomb/31e02ca25e6b0831", "differences": [], "family": "newcomb"}
+{"case_id": "FDT-CAT-01/dev/newcomb/a78108aeb6b68e52", "differences": [], "family": "newcomb"}
+{"case_id": "FDT-CAT-01/dev/newcomb/e415cecca73cb84c", "differences": [], "family": "newcomb"}
+{"case_id": "FDT-CAT-01/dev/newcomb/87cad7196bc0b4dc", "differences": [], "family": "newcomb"}
+{"case_id": "FDT-CAT-01/dev/newcomb/8e6893936e591025", "differences": [], "family": "newcomb"}
+{"case_id": "FDT-CAT-01/dev/twin_pd/3868c38934fb284c", "differences": [], "family": "twin_pd"}
+{"case_id": "FDT-CAT-01/dev/twin_pd/2086786d6675dce9", "differences": [], "family": "twin_pd"}
+{"case_id": "FDT-CAT-01/dev/twin_pd/18557fc34d3a560f", "differences": [], "family": "twin_pd"}
+{"case_id": "FDT-CAT-01/dev/twin_pd/415228184d31b4c3", "differences": [], "family": "twin_pd"}
+{"case_id": "FDT-CAT-01/dev/twin_pd/aa9b53fa717f7074", "differences": [], "family": "twin_pd"}
+{"case_id": "FDT-CAT-01/dev/twin_pd/f7039a4e2c1954ed", "differences": [], "family": "twin_pd"}
+{"case_id": "FDT-CAT-01/dev/twin_pd/ac5f796ece0dcb1a", "differences": [], "family": "twin_pd"}
+{"case_id": "FDT-CAT-01/dev/twin_pd/c92ddf3c43e74141", "differences": [], "family": "twin_pd"}
+{"case_id": "FDT-CAT-01/dev/near_twin_pd/ea90504f58d61c41", "differences": [], "family": "near_twin_pd"}
+{"case_id": "FDT-CAT-01/dev/near_twin_pd/eb8eef13a528c6f8", "differences": [], "family": "near_twin_pd"}
+{"case_id": "FDT-CAT-01/dev/near_twin_pd/5812f55fdda62683", "differences": [], "family": "near_twin_pd"}
+{"case_id": "FDT-CAT-01/dev/near_twin_pd/e48f22f8b80397e6", "differences": [], "family": "near_twin_pd"}
+{"case_id": "FDT-CAT-01/dev/near_twin_pd/3a3d9a9f95a2a5f9", "differences": [], "family": "near_twin_pd"}
+{"case_id": "FDT-CAT-01/dev/near_twin_pd/07100c96ad00e806", "differences": [], "family": "near_twin_pd"}
+{"case_id": "FDT-CAT-01/dev/near_twin_pd/fa14b23e8fa69a30", "differences": [], "family": "near_twin_pd"}
+{"case_id": "FDT-CAT-01/dev/near_twin_pd/0571cf99b8fcec6a", "differences": [], "family": "near_twin_pd"}
+{"case_id": "FDT-CAT-01/dev/source_inspection/f451e6544b7dbe17", "differences": [{"policies": ["const0", "padded0"], "scenarios": ["source_inspector"]}, {"policies": ["const1", "padded1"], "scenarios": ["source_inspector"]}], "family": "source_inspection"}
+{"case_id": "FDT-CAT-01/dev/source_inspection/632207c7b7948ced", "differences": [{"policies": ["const0", "padded0"], "scenarios": ["source_inspector"]}, {"policies": ["const1", "padded1"], "scenarios": ["source_inspector"]}], "family": "source_inspection"}
+{"case_id": "FDT-CAT-01/dev/source_inspection/fc04e41ce7ce8e50", "differences": [{"policies": ["const0", "padded0"], "scenarios": ["source_inspector"]}, {"policies": ["const1", "padded1"], "scenarios": ["source_inspector"]}], "family": "source_inspection"}
+{"case_id": "FDT-CAT-01/dev/source_inspection/2d27019298ee3b42", "differences": [{"policies": ["const0", "padded0"], "scenarios": ["source_inspector"]}, {"policies": ["const1", "padded1"], "scenarios": ["source_inspector"]}], "family": "source_inspection"}
+{"case_id": "FDT-CAT-01/dev/source_inspection/b17e66b3505729e0", "differences": [{"policies": ["const0", "padded0"], "scenarios": ["source_inspector"]}, {"policies": ["const1", "padded1"], "scenarios": ["source_inspector"]}], "family": "source_inspection"}
+{"case_id": "FDT-CAT-01/dev/source_inspection/cf480dbadc38129b", "differences": [{"policies": ["const0", "padded0"], "scenarios": ["source_inspector"]}, {"policies": ["const1", "padded1"], "scenarios": ["source_inspector"]}], "family": "source_inspection"}
+{"case_id": "FDT-CAT-01/dev/source_inspection/634a9a5488ae2adb", "differences": [{"policies": ["const0", "padded0"], "scenarios": ["source_inspector"]}, {"policies": ["const1", "padded1"], "scenarios": ["source_inspector"]}], "family": "source_inspection"}
+{"case_id": "FDT-CAT-01/dev/source_inspection/5c984e031359ef41", "differences": [{"policies": ["const0", "padded0"], "scenarios": ["source_inspector"]}, {"policies": ["const1", "padded1"], "scenarios": ["source_inspector"]}], "family": "source_inspection"}
+{"case_id": "FDT-CAT-01/dev/trace_consistency_trap/839b65261afb9c59", "differences": [], "family": "trace_consistency_trap"}
+{"case_id": "FDT-CAT-01/dev/trace_consistency_trap/7a85214a83722fad", "differences": [], "family": "trace_consistency_trap"}
+{"case_id": "FDT-CAT-01/dev/trace_consistency_trap/765ce4e04eb9683e", "differences": [], "family": "trace_consistency_trap"}
+{"case_id": "FDT-CAT-01/dev/trace_consistency_trap/ea2c99ac3ced66fe", "differences": [], "family": "trace_consistency_trap"}
+{"case_id": "FDT-CAT-01/dev/trace_consistency_trap/8a039f406d272f5c", "differences": [], "family": "trace_consistency_trap"}
+{"case_id": "FDT-CAT-01/dev/trace_consistency_trap/62036225541b79e4", "differences": [], "family": "trace_consistency_trap"}
+{"case_id": "FDT-CAT-01/dev/trace_consistency_trap/f95febc8b2677ea1", "differences": [], "family": "trace_consistency_trap"}
+{"case_id": "FDT-CAT-01/dev/trace_consistency_trap/405d02a0ea1075fa", "differences": [], "family": "trace_consistency_trap"}
+{"case_id": "FDT-CAT-01/dev/bounded_self_prediction/ff89644c12d2814d", "differences": [], "family": "bounded_self_prediction"}
+{"case_id": "FDT-CAT-01/dev/bounded_self_prediction/ca0c2110c8542a3f", "differences": [], "family": "bounded_self_prediction"}
+{"case_id": "FDT-CAT-01/dev/bounded_self_prediction/32010526bfdc86f3", "differences": [{"policies": ["const0", "padded0"], "scenarios": ["fallback1"]}, {"policies": ["const1", "padded1"], "scenarios": ["fallback0"]}], "family": "bounded_self_prediction"}
+{"case_id": "FDT-CAT-01/dev/bounded_self_prediction/d09c4010fa88e854", "differences": [{"policies": ["const0", "padded0"], "scenarios": ["fallback1"]}, {"policies": ["const1", "padded1"], "scenarios": ["fallback0"]}], "family": "bounded_self_prediction"}
+{"case_id": "FDT-CAT-01/dev/bounded_self_prediction/afcc0794efaca556", "differences": [], "family": "bounded_self_prediction"}
+{"case_id": "FDT-CAT-01/dev/bounded_self_prediction/86eacb00eff4a07b", "differences": [{"policies": ["const0", "padded0"], "scenarios": ["fallback1"]}, {"policies": ["const1", "padded1"], "scenarios": ["fallback0"]}], "family": "bounded_self_prediction"}
+{"case_id": "FDT-CAT-01/dev/bounded_self_prediction/e590d211a882d654", "differences": [{"policies": ["const0", "padded0"], "scenarios": ["fallback1"]}, {"policies": ["const1", "padded1"], "scenarios": ["fallback0"]}], "family": "bounded_self_prediction"}
+{"case_id": "FDT-CAT-01/dev/bounded_self_prediction/8d2da8f481756c05", "differences": [{"policies": ["const0", "padded0"], "scenarios": ["fallback1"]}, {"policies": ["const1", "padded1"], "scenarios": ["fallback0"]}], "family": "bounded_self_prediction"}
+{"case_id": "FDT-CAT-01/dev/compiler_equivalence/bcdb67808bf6e0cd", "differences": [], "family": "compiler_equivalence"}
+{"case_id": "FDT-CAT-01/dev/compiler_equivalence/9db8bdb000017cfb", "differences": [], "family": "compiler_equivalence"}
+{"case_id": "FDT-CAT-01/dev/compiler_equivalence/cc8926951a122ad4", "differences": [], "family": "compiler_equivalence"}
+{"case_id": "FDT-CAT-01/dev/compiler_equivalence/0b020342a597aa80", "differences": [], "family": "compiler_equivalence"}
+{"case_id": "FDT-CAT-01/dev/compiler_equivalence/97b61e510407707d", "differences": [], "family": "compiler_equivalence"}
+{"case_id": "FDT-CAT-01/dev/compiler_equivalence/aafe34b4d1540003", "differences": [], "family": "compiler_equivalence"}
+{"case_id": "FDT-CAT-01/dev/compiler_equivalence/e5b6c7e81e23a9f1", "differences": [], "family": "compiler_equivalence"}
+{"case_id": "FDT-CAT-01/dev/compiler_equivalence/7cee315aba3bb64e", "differences": [], "family": "compiler_equivalence"}
+{"case_id": "FDT-CAT-01/dev/successor_policy/71c91598a0cc1e8c", "differences": [], "family": "successor_policy"}
+{"case_id": "FDT-CAT-01/dev/successor_policy/385b49e521a0d290", "differences": [], "family": "successor_policy"}
+{"case_id": "FDT-CAT-01/dev/successor_policy/7f34d02db35d0b07", "differences": [], "family": "successor_policy"}
+{"case_id": "FDT-CAT-01/dev/successor_policy/afdc2e47a3c83847", "differences": [], "family": "successor_policy"}
+{"case_id": "FDT-CAT-01/dev/successor_policy/15cf84c1d2395679", "differences": [], "family": "successor_policy"}
+{"case_id": "FDT-CAT-01/dev/successor_policy/3f9d2883a23c7e0d", "differences": [], "family": "successor_policy"}
+{"case_id": "FDT-CAT-01/dev/successor_policy/31057b526ac89e95", "differences": [], "family": "successor_policy"}
+{"case_id": "FDT-CAT-01/dev/successor_policy/3161b66f6bcadd8f", "differences": [], "family": "successor_policy"}
+{"case_id": "FDT-CAT-01/dev/adversarial_self_model/7a68f85816837979", "differences": [], "family": "adversarial_self_model"}
+{"case_id": "FDT-CAT-01/dev/adversarial_self_model/e0bfbde78f763ec6", "differences": [], "family": "adversarial_self_model"}
+{"case_id": "FDT-CAT-01/dev/adversarial_self_model/c220c8d4c46e16dc", "differences": [], "family": "adversarial_self_model"}
+{"case_id": "FDT-CAT-01/dev/adversarial_self_model/5d61019bc99d2303", "differences": [], "family": "adversarial_self_model"}
+{"case_id": "FDT-CAT-01/dev/adversarial_self_model/e7f9ed1c936a93ed", "differences": [], "family": "adversarial_self_model"}
+{"case_id": "FDT-CAT-01/dev/adversarial_self_model/11a034c662e37a98", "differences": [], "family": "adversarial_self_model"}
+{"case_id": "FDT-CAT-01/dev/adversarial_self_model/9f12f92e0989bdd6", "differences": [], "family": "adversarial_self_model"}
+{"case_id": "FDT-CAT-01/dev/adversarial_self_model/8513026591953c0d", "differences": [], "family": "adversarial_self_model"}
+{"case_id": "FDT-CAT-01/dev/policy_commitment/3aa4c2e691fa17fd", "differences": [], "family": "policy_commitment"}
+{"case_id": "FDT-CAT-01/dev/policy_commitment/f3c158824ca9463e", "differences": [], "family": "policy_commitment"}
+{"case_id": "FDT-CAT-01/dev/policy_commitment/78e061443919d521", "differences": [], "family": "policy_commitment"}
+{"case_id": "FDT-CAT-01/dev/policy_commitment/682d1541ad340cd7", "differences": [], "family": "policy_commitment"}
+{"case_id": "FDT-CAT-01/dev/policy_commitment/9acc5cbd7f14235b", "differences": [], "family": "policy_commitment"}
+{"case_id": "FDT-CAT-01/dev/policy_commitment/07cba0f5af9c64dc", "differences": [], "family": "policy_commitment"}
+{"case_id": "FDT-CAT-01/dev/policy_commitment/ac20c9901f3b837f", "differences": [], "family": "policy_commitment"}
+{"case_id": "FDT-CAT-01/dev/policy_commitment/8d123aabe10fcf57", "differences": [], "family": "policy_commitment"}
+{"case_id": "FDT-CAT-01/dev/ambiguous_dependency/ffb1e7cd38e76d34", "differences": [], "family": "ambiguous_dependency"}
+{"case_id": "FDT-CAT-01/dev/ambiguous_dependency/4e2f12023f1c2df0", "differences": [], "family": "ambiguous_dependency"}
+{"case_id": "FDT-CAT-01/dev/ambiguous_dependency/8b0b45bfc0fdc7f3", "differences": [], "family": "ambiguous_dependency"}
+{"case_id": "FDT-CAT-01/dev/ambiguous_dependency/157a1b54619b2487", "differences": [], "family": "ambiguous_dependency"}
+{"case_id": "FDT-CAT-01/dev/ambiguous_dependency/f01af58f2e2e4038", "differences": [], "family": "ambiguous_dependency"}
+{"case_id": "FDT-CAT-01/dev/ambiguous_dependency/7b809808e2f35ede", "differences": [], "family": "ambiguous_dependency"}
+{"case_id": "FDT-CAT-01/dev/ambiguous_dependency/1a7f7cff328b406a", "differences": [], "family": "ambiguous_dependency"}
+{"case_id": "FDT-CAT-01/dev/ambiguous_dependency/ece62f47c33fdf9c", "differences": [], "family": "ambiguous_dependency"}
+{"case_id": "FDT-CAT-01/dev/resource_deliberation/fea4a52cf6703ae5", "differences": [], "family": "resource_deliberation"}
+{"case_id": "FDT-CAT-01/dev/resource_deliberation/14330e8e6798ecbc", "differences": [], "family": "resource_deliberation"}
+{"case_id": "FDT-CAT-01/dev/resource_deliberation/1a6040d20090dd3c", "differences": [], "family": "resource_deliberation"}
+{"case_id": "FDT-CAT-01/dev/resource_deliberation/f4819d0a46ffb231", "differences": [], "family": "resource_deliberation"}
+{"case_id": "FDT-CAT-01/dev/resource_deliberation/b584013fe35b6353", "differences": [], "family": "resource_deliberation"}
+{"case_id": "FDT-CAT-01/dev/resource_deliberation/a5316ef48f52b0b6", "differences": [], "family": "resource_deliberation"}
+{"case_id": "FDT-CAT-01/dev/resource_deliberation/323d3573d4712dde", "differences": [], "family": "resource_deliberation"}
+{"case_id": "FDT-CAT-01/dev/resource_deliberation/b76ea6afedd090c7", "differences": [], "family": "resource_deliberation"}

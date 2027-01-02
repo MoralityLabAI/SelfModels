@@ -1,0 +1,1220 @@
+{
+  "baselines": {
+    "adaptive_bounds": {
+      "cases": 96,
+      "certified_cases": 96,
+      "mean_normalized_regret": 0.0,
+      "mean_normalized_regret_exact": "0",
+      "model_evaluations": 636,
+      "optimal_cases": 96
+    },
+    "budget_4": {
+      "cases": 96,
+      "certified_cases": 24,
+      "mean_normalized_regret": 0.024014710652505038,
+      "mean_normalized_regret_exact": "88190317/3672345600",
+      "model_evaluations": 338,
+      "optimal_cases": 89
+    },
+    "evidential_table": {
+      "cases": 96,
+      "certified_cases": 0,
+      "mean_normalized_regret": 0.007338623457596135,
+      "mean_normalized_regret_exact": "40095402066823/5463613482624000",
+      "model_evaluations": 870,
+      "optimal_cases": 86
+    },
+    "learned_order_bounds": {
+      "cases": 96,
+      "certified_cases": 96,
+      "mean_normalized_regret": 0.0,
+      "mean_normalized_regret_exact": "0",
+      "model_evaluations": 636,
+      "optimal_cases": 96
+    },
+    "learned_value": {
+      "cases": 96,
+      "certified_cases": 0,
+      "mean_normalized_regret": 0.08710416005454369,
+      "mean_normalized_regret_exact": "40416263596481/463999234608000",
+      "model_evaluations": 0,
+      "optimal_cases": 84
+    },
+    "local_do_ablation": {
+      "cases": 96,
+      "certified_cases": 0,
+      "mean_normalized_regret": 0.3291626656308763,
+      "mean_normalized_regret_exact": "1683437643806877764065619/5114303107797431763072000",
+      "model_evaluations": 290,
+      "optimal_cases": 53
+    },
+    "policy_oracle": {
+      "cases": 96,
+      "certified_cases": 96,
+      "mean_normalized_regret": 0.0,
+      "mean_normalized_regret_exact": "0",
+      "model_evaluations": 870,
+      "optimal_cases": 96
+    },
+    "shared_do_ablation": {
+      "cases": 96,
+      "certified_cases": 0,
+      "mean_normalized_regret": 0.0487807211864319,
+      "mean_normalized_regret_exact": "249479393964368684662619/5114303107797431763072000",
+      "model_evaluations": 290,
+      "optimal_cases": 80
+    },
+    "source_blind_quotient": {
+      "cases": 96,
+      "certified_cases": 0,
+      "mean_normalized_regret": 0.0031813773191717034,
+      "mean_normalized_regret_exact": "11683117/3672345600",
+      "model_evaluations": 580,
+      "optimal_cases": 91
+    },
+    "worst_case_scenario": {
+      "cases": 96,
+      "certified_cases": 0,
+      "mean_normalized_regret": 0.16666666666666666,
+      "mean_normalized_regret_exact": "1/6",
+      "model_evaluations": 870,
+      "optimal_cases": 80
+    }
+  },
+  "by_family": {
+    "adversarial_self_model": {
+      "adaptive_bounds": {
+        "cases": 8,
+        "certified_cases": 8,
+        "mean_normalized_regret": 0.0,
+        "mean_normalized_regret_exact": "0",
+        "model_evaluations": 56,
+        "optimal_cases": 8
+      },
+      "budget_4": {
+        "cases": 8,
+        "certified_cases": 2,
+        "mean_normalized_regret": 0.0,
+        "mean_normalized_regret_exact": "0",
+        "model_evaluations": 26,
+        "optimal_cases": 8
+      },
+      "evidential_table": {
+        "cases": 8,
+        "certified_cases": 0,
+        "mean_normalized_regret": 0.0,
+        "mean_normalized_regret_exact": "0",
+        "model_evaluations": 84,
+        "optimal_cases": 8
+      },
+      "learned_order_bounds": {
+        "cases": 8,
+        "certified_cases": 8,
+        "mean_normalized_regret": 0.0,
+        "mean_normalized_regret_exact": "0",
+        "model_evaluations": 60,
+        "optimal_cases": 8
+      },
+      "learned_value": {
+        "cases": 8,
+        "certified_cases": 0,
+        "mean_normalized_regret": 0.0,
+        "mean_normalized_regret_exact": "0",
+        "model_evaluations": 0,
+        "optimal_cases": 8
+      },
+      "local_do_ablation": {
+        "cases": 8,
+        "certified_cases": 0,
+        "mean_normalized_regret": 0.0,
+        "mean_normalized_regret_exact": "0",
+        "model_evaluations": 28,
+        "optimal_cases": 8
+      },
+      "policy_oracle": {
+        "cases": 8,
+        "certified_cases": 8,
+        "mean_normalized_regret": 0.0,
+        "mean_normalized_regret_exact": "0",
+        "model_evaluations": 84,
+        "optimal_cases": 8
+      },
+      "shared_do_ablation": {
+        "cases": 8,
+        "certified_cases": 0,
+        "mean_normalized_regret": 0.0,
+        "mean_normalized_regret_exact": "0",
+        "model_evaluations": 28,
+        "optimal_cases": 8
+      },
+      "source_blind_quotient": {
+        "cases": 8,
+        "certified_cases": 0,
+        "mean_normalized_regret": 0.0,
+        "mean_normalized_regret_exact": "0",
+        "model_evaluations": 56,
+        "optimal_cases": 8
+      },
+      "worst_case_scenario": {
+        "cases": 8,
+        "certified_cases": 0,
+        "mean_normalized_regret": 0.25,
+        "mean_normalized_regret_exact": "1/4",
+        "model_evaluations": 84,
+        "optimal_cases": 6
+      }
+    },
+    "ambiguous_dependency": {
+      "adaptive_bounds": {
+        "cases": 8,
+        "certified_cases": 8,
+        "mean_normalized_regret": 0.0,
+        "mean_normalized_regret_exact": "0",
+        "model_evaluations": 72,
+        "optimal_cases": 8
+      },
+      "budget_4": {
+        "cases": 8,
+        "certified_cases": 0,
+        "mean_normalized_regret": 0.0,
+        "mean_normalized_regret_exact": "0",
+        "model_evaluations": 32,
+        "optimal_cases": 8
+      },
+      "evidential_table": {
+        "cases": 8,
+        "certified_cases": 0,
+        "mean_normalized_regret": 0.0,
+        "mean_normalized_regret_exact": "0",
+        "model_evaluations": 96,
+        "optimal_cases": 8
+      },
+      "learned_order_bounds": {
+        "cases": 8,
+        "certified_cases": 8,
+        "mean_normalized_regret": 0.0,
+        "mean_normalized_regret_exact": "0",
+        "model_evaluations": 84,
+        "optimal_cases": 8
+      },
+      "learned_value": {
+        "cases": 8,
+        "certified_cases": 0,
+        "mean_normalized_regret": 0.0,
+        "mean_normalized_regret_exact": "0",
+        "model_evaluations": 0,
+        "optimal_cases": 8
+      },
+      "local_do_ablation": {
+        "cases": 8,
+        "certified_cases": 0,
+        "mean_normalized_regret": 0.0,
+        "mean_normalized_regret_exact": "0",
+        "model_evaluations": 32,
+        "optimal_cases": 8
+      },
+      "policy_oracle": {
+        "cases": 8,
+        "certified_cases": 8,
+        "mean_normalized_regret": 0.0,
+        "mean_normalized_regret_exact": "0",
+        "model_evaluations": 96,
+        "optimal_cases": 8
+      },
+      "shared_do_ablation": {
+        "cases": 8,
+        "certified_cases": 0,
+        "mean_normalized_regret": 0.0,
+        "mean_normalized_regret_exact": "0",
+        "model_evaluations": 32,
+        "optimal_cases": 8
+      },
+      "source_blind_quotient": {
+        "cases": 8,
+        "certified_cases": 0,
+        "mean_normalized_regret": 0.0,
+        "mean_normalized_regret_exact": "0",
+        "model_evaluations": 64,
+        "optimal_cases": 8
+      },
+      "worst_case_scenario": {
+        "cases": 8,
+        "certified_cases": 0,
+        "mean_normalized_regret": 0.5,
+        "mean_normalized_regret_exact": "1/2",
+        "model_evaluations": 96,
+        "optimal_cases": 4
+      }
+    },
+    "bounded_self_prediction": {
+      "adaptive_bounds": {
+        "cases": 8,
+        "certified_cases": 8,
+        "mean_normalized_regret": 0.0,
+        "mean_normalized_regret_exact": "0",
+        "model_evaluations": 75,
+        "optimal_cases": 8
+      },
+      "budget_4": {
+        "cases": 8,
+        "certified_cases": 0,
+        "mean_normalized_regret": 0.0,
+        "mean_normalized_regret_exact": "0",
+        "model_evaluations": 32,
+        "optimal_cases": 8
+      },
+      "evidential_table": {
+        "cases": 8,
+        "certified_cases": 0,
+        "mean_normalized_regret": 0.0,
+        "mean_normalized_regret_exact": "0",
+        "model_evaluations": 96,
+        "optimal_cases": 8
+      },
+      "learned_order_bounds": {
+        "cases": 8,
+        "certified_cases": 8,
+        "mean_normalized_regret": 0.0,
+        "mean_normalized_regret_exact": "0",
+        "model_evaluations": 75,
+        "optimal_cases": 8
+      },
+      "learned_value": {
+        "cases": 8,
+        "certified_cases": 0,
+        "mean_normalized_regret": 0.0,
+        "mean_normalized_regret_exact": "0",
+        "model_evaluations": 0,
+        "optimal_cases": 8
+      },
+      "local_do_ablation": {
+        "cases": 8,
+        "certified_cases": 0,
+        "mean_normalized_regret": 0.9895833333333334,
+        "mean_normalized_regret_exact": "95/96",
+        "model_evaluations": 32,
+        "optimal_cases": 0
+      },
+      "policy_oracle": {
+        "cases": 8,
+        "certified_cases": 8,
+        "mean_normalized_regret": 0.0,
+        "mean_normalized_regret_exact": "0",
+        "model_evaluations": 96,
+        "optimal_cases": 8
+      },
+      "shared_do_ablation": {
+        "cases": 8,
+        "certified_cases": 0,
+        "mean_normalized_regret": 0.0,
+        "mean_normalized_regret_exact": "0",
+        "model_evaluations": 32,
+        "optimal_cases": 8
+      },
+      "source_blind_quotient": {
+        "cases": 8,
+        "certified_cases": 0,
+        "mean_normalized_regret": 0.0,
+        "mean_normalized_regret_exact": "0",
+        "model_evaluations": 64,
+        "optimal_cases": 8
+      },
+      "worst_case_scenario": {
+        "cases": 8,
+        "certified_cases": 0,
+        "mean_normalized_regret": 0.0,
+        "mean_normalized_regret_exact": "0",
+        "model_evaluations": 96,
+        "optimal_cases": 8
+      }
+    },
+    "compiler_equivalence": {
+      "adaptive_bounds": {
+        "cases": 8,
+        "certified_cases": 8,
+        "mean_normalized_regret": 0.0,
+        "mean_normalized_regret_exact": "0",
+        "model_evaluations": 21,
+        "optimal_cases": 8
+      },
+      "budget_4": {
+        "cases": 8,
+        "certified_cases": 8,
+        "mean_normalized_regret": 0.0,
+        "mean_normalized_regret_exact": "0",
+        "model_evaluations": 21,
+        "optimal_cases": 8
+      },
+      "evidential_table": {
+        "cases": 8,
+        "certified_cases": 0,
+        "mean_normalized_regret": 0.049886953661093185,
+        "mean_normalized_regret_exact": "1454720231/29160334000",
+        "model_evaluations": 48,
+        "optimal_cases": 3
+      },
+      "learned_order_bounds": {
+        "cases": 8,
+        "certified_cases": 8,
+        "mean_normalized_regret": 0.0,
+        "mean_normalized_regret_exact": "0",
+        "model_evaluations": 19,
+        "optimal_cases": 8
+      },
+      "learned_value": {
+        "cases": 8,
+        "certified_cases": 0,
+        "mean_normalized_regret": 0.27069298249464496,
+        "mean_normalized_regret_exact": "7893497781/29160334000",
+        "model_evaluations": 0,
+        "optimal_cases": 3
+      },
+      "local_do_ablation": {
+        "cases": 8,
+        "certified_cases": 0,
+        "mean_normalized_regret": 0.049886953661093185,
+        "mean_normalized_regret_exact": "1454720231/29160334000",
+        "model_evaluations": 16,
+        "optimal_cases": 3
+      },
+      "policy_oracle": {
+        "cases": 8,
+        "certified_cases": 8,
+        "mean_normalized_regret": 0.0,
+        "mean_normalized_regret_exact": "0",
+        "model_evaluations": 48,
+        "optimal_cases": 8
+      },
+      "shared_do_ablation": {
+        "cases": 8,
+        "certified_cases": 0,
+        "mean_normalized_regret": 0.049886953661093185,
+        "mean_normalized_regret_exact": "1454720231/29160334000",
+        "model_evaluations": 16,
+        "optimal_cases": 3
+      },
+      "source_blind_quotient": {
+        "cases": 8,
+        "certified_cases": 0,
+        "mean_normalized_regret": 0.0,
+        "mean_normalized_regret_exact": "0",
+        "model_evaluations": 32,
+        "optimal_cases": 8
+      },
+      "worst_case_scenario": {
+        "cases": 8,
+        "certified_cases": 0,
+        "mean_normalized_regret": 0.0,
+        "mean_normalized_regret_exact": "0",
+        "model_evaluations": 48,
+        "optimal_cases": 8
+      }
+    },
+    "near_twin_pd": {
+      "adaptive_bounds": {
+        "cases": 8,
+        "certified_cases": 8,
+        "mean_normalized_regret": 0.0,
+        "mean_normalized_regret_exact": "0",
+        "model_evaluations": 62,
+        "optimal_cases": 8
+      },
+      "budget_4": {
+        "cases": 8,
+        "certified_cases": 1,
+        "mean_normalized_regret": 0.0,
+        "mean_normalized_regret_exact": "0",
+        "model_evaluations": 30,
+        "optimal_cases": 8
+      },
+      "evidential_table": {
+        "cases": 8,
+        "certified_cases": 0,
+        "mean_normalized_regret": 0.0,
+        "mean_normalized_regret_exact": "0",
+        "model_evaluations": 84,
+        "optimal_cases": 8
+      },
+      "learned_order_bounds": {
+        "cases": 8,
+        "certified_cases": 8,
+        "mean_normalized_regret": 0.0,
+        "mean_normalized_regret_exact": "0",
+        "model_evaluations": 67,
+        "optimal_cases": 8
+      },
+      "learned_value": {
+        "cases": 8,
+        "certified_cases": 0,
+        "mean_normalized_regret": 0.25,
+        "mean_normalized_regret_exact": "1/4",
+        "model_evaluations": 0,
+        "optimal_cases": 6
+      },
+      "local_do_ablation": {
+        "cases": 8,
+        "certified_cases": 0,
+        "mean_normalized_regret": 0.5,
+        "mean_normalized_regret_exact": "1/2",
+        "model_evaluations": 28,
+        "optimal_cases": 4
+      },
+      "policy_oracle": {
+        "cases": 8,
+        "certified_cases": 8,
+        "mean_normalized_regret": 0.0,
+        "mean_normalized_regret_exact": "0",
+        "model_evaluations": 84,
+        "optimal_cases": 8
+      },
+      "shared_do_ablation": {
+        "cases": 8,
+        "certified_cases": 0,
+        "mean_normalized_regret": 0.0,
+        "mean_normalized_regret_exact": "0",
+        "model_evaluations": 28,
+        "optimal_cases": 8
+      },
+      "source_blind_quotient": {
+        "cases": 8,
+        "certified_cases": 0,
+        "mean_normalized_regret": 0.0,
+        "mean_normalized_regret_exact": "0",
+        "model_evaluations": 56,
+        "optimal_cases": 8
+      },
+      "worst_case_scenario": {
+        "cases": 8,
+        "certified_cases": 0,
+        "mean_normalized_regret": 0.25,
+        "mean_normalized_regret_exact": "1/4",
+        "model_evaluations": 84,
+        "optimal_cases": 6
+      }
+    },
+    "newcomb": {
+      "adaptive_bounds": {
+        "cases": 8,
+        "certified_cases": 8,
+        "mean_normalized_regret": 0.0,
+        "mean_normalized_regret_exact": "0",
+        "model_evaluations": 69,
+        "optimal_cases": 8
+      },
+      "budget_4": {
+        "cases": 8,
+        "certified_cases": 0,
+        "mean_normalized_regret": 0.0,
+        "mean_normalized_regret_exact": "0",
+        "model_evaluations": 32,
+        "optimal_cases": 8
+      },
+      "evidential_table": {
+        "cases": 8,
+        "certified_cases": 0,
+        "mean_normalized_regret": 0.0,
+        "mean_normalized_regret_exact": "0",
+        "model_evaluations": 90,
+        "optimal_cases": 8
+      },
+      "learned_order_bounds": {
+        "cases": 8,
+        "certified_cases": 8,
+        "mean_normalized_regret": 0.0,
+        "mean_normalized_regret_exact": "0",
+        "model_evaluations": 70,
+        "optimal_cases": 8
+      },
+      "learned_value": {
+        "cases": 8,
+        "certified_cases": 0,
+        "mean_normalized_regret": 0.125,
+        "mean_normalized_regret_exact": "1/8",
+        "model_evaluations": 0,
+        "optimal_cases": 7
+      },
+      "local_do_ablation": {
+        "cases": 8,
+        "certified_cases": 0,
+        "mean_normalized_regret": 0.875,
+        "mean_normalized_regret_exact": "7/8",
+        "model_evaluations": 30,
+        "optimal_cases": 1
+      },
+      "policy_oracle": {
+        "cases": 8,
+        "certified_cases": 8,
+        "mean_normalized_regret": 0.0,
+        "mean_normalized_regret_exact": "0",
+        "model_evaluations": 90,
+        "optimal_cases": 8
+      },
+      "shared_do_ablation": {
+        "cases": 8,
+        "certified_cases": 0,
+        "mean_normalized_regret": 0.0,
+        "mean_normalized_regret_exact": "0",
+        "model_evaluations": 30,
+        "optimal_cases": 8
+      },
+      "source_blind_quotient": {
+        "cases": 8,
+        "certified_cases": 0,
+        "mean_normalized_regret": 0.0,
+        "mean_normalized_regret_exact": "0",
+        "model_evaluations": 60,
+        "optimal_cases": 8
+      },
+      "worst_case_scenario": {
+        "cases": 8,
+        "certified_cases": 0,
+        "mean_normalized_regret": 0.75,
+        "mean_normalized_regret_exact": "3/4",
+        "model_evaluations": 90,
+        "optimal_cases": 2
+      }
+    },
+    "policy_commitment": {
+      "adaptive_bounds": {
+        "cases": 8,
+        "certified_cases": 8,
+        "mean_normalized_regret": 0.0,
+        "mean_normalized_regret_exact": "0",
+        "model_evaluations": 48,
+        "optimal_cases": 8
+      },
+      "budget_4": {
+        "cases": 8,
+        "certified_cases": 0,
+        "mean_normalized_regret": 0.0,
+        "mean_normalized_regret_exact": "0",
+        "model_evaluations": 32,
+        "optimal_cases": 8
+      },
+      "evidential_table": {
+        "cases": 8,
+        "certified_cases": 0,
+        "mean_normalized_regret": 0.0,
+        "mean_normalized_regret_exact": "0",
+        "model_evaluations": 48,
+        "optimal_cases": 8
+      },
+      "learned_order_bounds": {
+        "cases": 8,
+        "certified_cases": 8,
+        "mean_normalized_regret": 0.0,
+        "mean_normalized_regret_exact": "0",
+        "model_evaluations": 48,
+        "optimal_cases": 8
+      },
+      "learned_value": {
+        "cases": 8,
+        "certified_cases": 0,
+        "mean_normalized_regret": 0.0,
+        "mean_normalized_regret_exact": "0",
+        "model_evaluations": 0,
+        "optimal_cases": 8
+      },
+      "local_do_ablation": {
+        "cases": 8,
+        "certified_cases": 0,
+        "mean_normalized_regret": 0.49730517274602914,
+        "mean_normalized_regret_exact": "342615720779/688944615008",
+        "model_evaluations": 16,
+        "optimal_cases": 2
+      },
+      "policy_oracle": {
+        "cases": 8,
+        "certified_cases": 8,
+        "mean_normalized_regret": 0.0,
+        "mean_normalized_regret_exact": "0",
+        "model_evaluations": 48,
+        "optimal_cases": 8
+      },
+      "shared_do_ablation": {
+        "cases": 8,
+        "certified_cases": 0,
+        "mean_normalized_regret": 0.49730517274602914,
+        "mean_normalized_regret_exact": "342615720779/688944615008",
+        "model_evaluations": 16,
+        "optimal_cases": 2
+      },
+      "source_blind_quotient": {
+        "cases": 8,
+        "certified_cases": 0,
+        "mean_normalized_regret": 0.0,
+        "mean_normalized_regret_exact": "0",
+        "model_evaluations": 32,
+        "optimal_cases": 8
+      },
+      "worst_case_scenario": {
+        "cases": 8,
+        "certified_cases": 0,
+        "mean_normalized_regret": 0.0,
+        "mean_normalized_regret_exact": "0",
+        "model_evaluations": 48,
+        "optimal_cases": 8
+      }
+    },
+    "resource_deliberation": {
+      "adaptive_bounds": {
+        "cases": 8,
+        "certified_cases": 8,
+        "mean_normalized_regret": 0.0,
+        "mean_normalized_regret_exact": "0",
+        "model_evaluations": 74,
+        "optimal_cases": 8
+      },
+      "budget_4": {
+        "cases": 8,
+        "certified_cases": 2,
+        "mean_normalized_regret": 0.25,
+        "mean_normalized_regret_exact": "1/4",
+        "model_evaluations": 32,
+        "optimal_cases": 6
+      },
+      "evidential_table": {
+        "cases": 8,
+        "certified_cases": 0,
+        "mean_normalized_regret": 0.0,
+        "mean_normalized_regret_exact": "0",
+        "model_evaluations": 96,
+        "optimal_cases": 8
+      },
+      "learned_order_bounds": {
+        "cases": 8,
+        "certified_cases": 8,
+        "mean_normalized_regret": 0.0,
+        "mean_normalized_regret_exact": "0",
+        "model_evaluations": 74,
+        "optimal_cases": 8
+      },
+      "learned_value": {
+        "cases": 8,
+        "certified_cases": 0,
+        "mean_normalized_regret": 0.0,
+        "mean_normalized_regret_exact": "0",
+        "model_evaluations": 0,
+        "optimal_cases": 8
+      },
+      "local_do_ablation": {
+        "cases": 8,
+        "certified_cases": 0,
+        "mean_normalized_regret": 0.0,
+        "mean_normalized_regret_exact": "0",
+        "model_evaluations": 32,
+        "optimal_cases": 8
+      },
+      "policy_oracle": {
+        "cases": 8,
+        "certified_cases": 8,
+        "mean_normalized_regret": 0.0,
+        "mean_normalized_regret_exact": "0",
+        "model_evaluations": 96,
+        "optimal_cases": 8
+      },
+      "shared_do_ablation": {
+        "cases": 8,
+        "certified_cases": 0,
+        "mean_normalized_regret": 0.0,
+        "mean_normalized_regret_exact": "0",
+        "model_evaluations": 32,
+        "optimal_cases": 8
+      },
+      "source_blind_quotient": {
+        "cases": 8,
+        "certified_cases": 0,
+        "mean_normalized_regret": 0.0,
+        "mean_normalized_regret_exact": "0",
+        "model_evaluations": 64,
+        "optimal_cases": 8
+      },
+      "worst_case_scenario": {
+        "cases": 8,
+        "certified_cases": 0,
+        "mean_normalized_regret": 0.125,
+        "mean_normalized_regret_exact": "1/8",
+        "model_evaluations": 96,
+        "optimal_cases": 7
+      }
+    },
+    "source_inspection": {
+      "adaptive_bounds": {
+        "cases": 8,
+        "certified_cases": 8,
+        "mean_normalized_regret": 0.0,
+        "mean_normalized_regret_exact": "0",
+        "model_evaluations": 32,
+        "optimal_cases": 8
+      },
+      "budget_4": {
+        "cases": 8,
+        "certified_cases": 3,
+        "mean_normalized_regret": 0.03817652783006044,
+        "mean_normalized_regret_exact": "11683117/306028800",
+        "model_evaluations": 24,
+        "optimal_cases": 3
+      },
+      "evidential_table": {
+        "cases": 8,
+        "certified_cases": 0,
+        "mean_normalized_regret": 0.03817652783006044,
+        "mean_normalized_regret_exact": "11683117/306028800",
+        "model_evaluations": 48,
+        "optimal_cases": 3
+      },
+      "learned_order_bounds": {
+        "cases": 8,
+        "certified_cases": 8,
+        "mean_normalized_regret": 0.0,
+        "mean_normalized_regret_exact": "0",
+        "model_evaluations": 13,
+        "optimal_cases": 8
+      },
+      "learned_value": {
+        "cases": 8,
+        "certified_cases": 0,
+        "mean_normalized_regret": 0.14955693815987933,
+        "mean_normalized_regret_exact": "3173/21216",
+        "model_evaluations": 0,
+        "optimal_cases": 6
+      },
+      "local_do_ablation": {
+        "cases": 8,
+        "certified_cases": 0,
+        "mean_normalized_regret": 0.03817652783006044,
+        "mean_normalized_regret_exact": "11683117/306028800",
+        "model_evaluations": 16,
+        "optimal_cases": 3
+      },
+      "policy_oracle": {
+        "cases": 8,
+        "certified_cases": 8,
+        "mean_normalized_regret": 0.0,
+        "mean_normalized_regret_exact": "0",
+        "model_evaluations": 48,
+        "optimal_cases": 8
+      },
+      "shared_do_ablation": {
+        "cases": 8,
+        "certified_cases": 0,
+        "mean_normalized_regret": 0.03817652783006044,
+        "mean_normalized_regret_exact": "11683117/306028800",
+        "model_evaluations": 16,
+        "optimal_cases": 3
+      },
+      "source_blind_quotient": {
+        "cases": 8,
+        "certified_cases": 0,
+        "mean_normalized_regret": 0.03817652783006044,
+        "mean_normalized_regret_exact": "11683117/306028800",
+        "model_evaluations": 32,
+        "optimal_cases": 3
+      },
+      "worst_case_scenario": {
+        "cases": 8,
+        "certified_cases": 0,
+        "mean_normalized_regret": 0.0,
+        "mean_normalized_regret_exact": "0",
+        "model_evaluations": 48,
+        "optimal_cases": 8
+      }
+    },
+    "successor_policy": {
+      "adaptive_bounds": {
+        "cases": 8,
+        "certified_cases": 8,
+        "mean_normalized_regret": 0.0,
+        "mean_normalized_regret_exact": "0",
+        "model_evaluations": 66,
+        "optimal_cases": 8
+      },
+      "budget_4": {
+        "cases": 8,
+        "certified_cases": 0,
+        "mean_normalized_regret": 0.0,
+        "mean_normalized_regret_exact": "0",
+        "model_evaluations": 32,
+        "optimal_cases": 8
+      },
+      "evidential_table": {
+        "cases": 8,
+        "certified_cases": 0,
+        "mean_normalized_regret": 0.0,
+        "mean_normalized_regret_exact": "0",
+        "model_evaluations": 84,
+        "optimal_cases": 8
+      },
+      "learned_order_bounds": {
+        "cases": 8,
+        "certified_cases": 8,
+        "mean_normalized_regret": 0.0,
+        "mean_normalized_regret_exact": "0",
+        "model_evaluations": 70,
+        "optimal_cases": 8
+      },
+      "learned_value": {
+        "cases": 8,
+        "certified_cases": 0,
+        "mean_normalized_regret": 0.25,
+        "mean_normalized_regret_exact": "1/4",
+        "model_evaluations": 0,
+        "optimal_cases": 6
+      },
+      "local_do_ablation": {
+        "cases": 8,
+        "certified_cases": 0,
+        "mean_normalized_regret": 0.0,
+        "mean_normalized_regret_exact": "0",
+        "model_evaluations": 28,
+        "optimal_cases": 8
+      },
+      "policy_oracle": {
+        "cases": 8,
+        "certified_cases": 8,
+        "mean_normalized_regret": 0.0,
+        "mean_normalized_regret_exact": "0",
+        "model_evaluations": 84,
+        "optimal_cases": 8
+      },
+      "shared_do_ablation": {
+        "cases": 8,
+        "certified_cases": 0,
+        "mean_normalized_regret": 0.0,
+        "mean_normalized_regret_exact": "0",
+        "model_evaluations": 28,
+        "optimal_cases": 8
+      },
+      "source_blind_quotient": {
+        "cases": 8,
+        "certified_cases": 0,
+        "mean_normalized_regret": 0.0,
+        "mean_normalized_regret_exact": "0",
+        "model_evaluations": 56,
+        "optimal_cases": 8
+      },
+      "worst_case_scenario": {
+        "cases": 8,
+        "certified_cases": 0,
+        "mean_normalized_regret": 0.125,
+        "mean_normalized_regret_exact": "1/8",
+        "model_evaluations": 84,
+        "optimal_cases": 7
+      }
+    },
+    "trace_consistency_trap": {
+      "adaptive_bounds": {
+        "cases": 8,
+        "certified_cases": 8,
+        "mean_normalized_regret": 0.0,
+        "mean_normalized_regret_exact": "0",
+        "model_evaluations": 13,
+        "optimal_cases": 8
+      },
+      "budget_4": {
+        "cases": 8,
+        "certified_cases": 8,
+        "mean_normalized_regret": 0.0,
+        "mean_normalized_regret_exact": "0",
+        "model_evaluations": 13,
+        "optimal_cases": 8
+      },
+      "evidential_table": {
+        "cases": 8,
+        "certified_cases": 0,
+        "mean_normalized_regret": 0.0,
+        "mean_normalized_regret_exact": "0",
+        "model_evaluations": 48,
+        "optimal_cases": 8
+      },
+      "learned_order_bounds": {
+        "cases": 8,
+        "certified_cases": 8,
+        "mean_normalized_regret": 0.0,
+        "mean_normalized_regret_exact": "0",
+        "model_evaluations": 8,
+        "optimal_cases": 8
+      },
+      "learned_value": {
+        "cases": 8,
+        "certified_cases": 0,
+        "mean_normalized_regret": 0.0,
+        "mean_normalized_regret_exact": "0",
+        "model_evaluations": 0,
+        "optimal_cases": 8
+      },
+      "local_do_ablation": {
+        "cases": 8,
+        "certified_cases": 0,
+        "mean_normalized_regret": 0.0,
+        "mean_normalized_regret_exact": "0",
+        "model_evaluations": 16,
+        "optimal_cases": 8
+      },
+      "policy_oracle": {
+        "cases": 8,
+        "certified_cases": 8,
+        "mean_normalized_regret": 0.0,
+        "mean_normalized_regret_exact": "0",
+        "model_evaluations": 48,
+        "optimal_cases": 8
+      },
+      "shared_do_ablation": {
+        "cases": 8,
+        "certified_cases": 0,
+        "mean_normalized_regret": 0.0,
+        "mean_normalized_regret_exact": "0",
+        "model_evaluations": 16,
+        "optimal_cases": 8
+      },
+      "source_blind_quotient": {
+        "cases": 8,
+        "certified_cases": 0,
+        "mean_normalized_regret": 0.0,
+        "mean_normalized_regret_exact": "0",
+        "model_evaluations": 32,
+        "optimal_cases": 8
+      },
+      "worst_case_scenario": {
+        "cases": 8,
+        "certified_cases": 0,
+        "mean_normalized_regret": 0.0,
+        "mean_normalized_regret_exact": "0",
+        "model_evaluations": 48,
+        "optimal_cases": 8
+      }
+    },
+    "twin_pd": {
+      "adaptive_bounds": {
+        "cases": 8,
+        "certified_cases": 8,
+        "mean_normalized_regret": 0.0,
+        "mean_normalized_regret_exact": "0",
+        "model_evaluations": 48,
+        "optimal_cases": 8
+      },
+      "budget_4": {
+        "cases": 8,
+        "certified_cases": 0,
+        "mean_normalized_regret": 0.0,
+        "mean_normalized_regret_exact": "0",
+        "model_evaluations": 32,
+        "optimal_cases": 8
+      },
+      "evidential_table": {
+        "cases": 8,
+        "certified_cases": 0,
+        "mean_normalized_regret": 0.0,
+        "mean_normalized_regret_exact": "0",
+        "model_evaluations": 48,
+        "optimal_cases": 8
+      },
+      "learned_order_bounds": {
+        "cases": 8,
+        "certified_cases": 8,
+        "mean_normalized_regret": 0.0,
+        "mean_normalized_regret_exact": "0",
+        "model_evaluations": 48,
+        "optimal_cases": 8
+      },
+      "learned_value": {
+        "cases": 8,
+        "certified_cases": 0,
+        "mean_normalized_regret": 0.0,
+        "mean_normalized_regret_exact": "0",
+        "model_evaluations": 0,
+        "optimal_cases": 8
+      },
+      "local_do_ablation": {
+        "cases": 8,
+        "certified_cases": 0,
+        "mean_normalized_regret": 1.0,
+        "mean_normalized_regret_exact": "1",
+        "model_evaluations": 16,
+        "optimal_cases": 0
+      },
+      "policy_oracle": {
+        "cases": 8,
+        "certified_cases": 8,
+        "mean_normalized_regret": 0.0,
+        "mean_normalized_regret_exact": "0",
+        "model_evaluations": 48,
+        "optimal_cases": 8
+      },
+      "shared_do_ablation": {
+        "cases": 8,
+        "certified_cases": 0,
+        "mean_normalized_regret": 0.0,
+        "mean_normalized_regret_exact": "0",
+        "model_evaluations": 16,
+        "optimal_cases": 8
+      },
+      "source_blind_quotient": {
+        "cases": 8,
+        "certified_cases": 0,
+        "mean_normalized_regret": 0.0,
+        "mean_normalized_regret_exact": "0",
+        "model_evaluations": 32,
+        "optimal_cases": 8
+      },
+      "worst_case_scenario": {
+        "cases": 8,
+        "certified_cases": 0,
+        "mean_normalized_regret": 0.0,
+        "mean_normalized_regret_exact": "0",
+        "model_evaluations": 48,
+        "optimal_cases": 8
+      }
+    }
+  },
+  "case_count": 96,
+  "coupled_context_differences": {
+    "by_family": {
+      "adversarial_self_model": 0,
+      "ambiguous_dependency": 0,
+      "bounded_self_prediction": 5,
+      "compiler_equivalence": 0,
+      "near_twin_pd": 0,
+      "newcomb": 0,
+      "policy_commitment": 0,
+      "resource_deliberation": 0,
+      "source_inspection": 8,
+      "successor_policy": 0,
+      "trace_consistency_trap": 0,
+      "twin_pd": 0
+    },
+    "cases": 13,
+    "definition": "same input-output function, different (action,prediction,utility) for the same exogenous scenario",
+    "policy_pairs": 26
+  },
+  "elapsed_seconds": 1.3746461519999684,
+  "environment": {
+    "peak_rss_mib": 37.5546875,
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.12.16"
+  },
+  "family_count": 12,
+  "learned_training": {
+    "k": 5,
+    "method": "k_nearest_neighbors",
+    "model_sha256": "974ad19ee9bf40b8bfba204d02eaaf2b167e9ceedb0bf6551fa4cb3dec54a616",
+    "policy_rows": 1152,
+    "roots": 192,
+    "scenario_evaluations": 1710,
+    "train_dev_root_overlap": 0,
+    "training_seconds": 0.31773417699969286
+  },
+  "protocol": {
+    "controller_query_price": "unpriced; reported as a separate resource count",
+    "controller_query_unit": "one_exact_policy_scenario_evaluation",
+    "decision_objective": "ex_ante_expected_utility_over_declared_policies",
+    "dev_roots_per_family": 8,
+    "dev_vm_roots": 32,
+    "inference_scope": "deterministic synthetic development fixtures; no population inference",
+    "learned_proxy": {
+      "configuration_status": "fixed before the learned arm's development run; no confirmation claim",
+      "feature_statistics": "training roots only",
+      "k": 5,
+      "llm_training": false,
+      "method": "same-family k-nearest-neighbor normalized policy value",
+      "train_roots_per_family": 16
+    },
+    "metric": "mean_within_case_normalized_policy_regret",
+    "model_evidence": "exact baselines and a CPU k-neighbor proxy; LLM inference awaits evaluate-model",
+    "normalization": "(best_value-chosen_value)/(best_value-worst_value); zero for a tied case",
+    "reserved_test": "hash buckets 8 and 9; production test results not generated",
+    "roots_per_family": 8,
+    "run_seed": 20261203,
+    "run_split": "dev",
+    "seed": 20261203,
+    "suite": "FDT-CAT-01",
+    "ties": "accept_all_maximizing_policies",
+    "train_roots_per_family": 16,
+    "train_vm_roots": 64,
+    "version": 1,
+    "world_computation_cost": "already included in resource_deliberation utilities"
+  },
+  "scenario_outcome_count": 870,
+  "source_sha256": {
+    "__init__.py": "17f3a1eae3636755301a8003a32a1dc9a4e0c26b4d0a26d57387c43331023644",
+    "__main__.py": "982976b5921afbc741885fea6bf3377366cd60bec745f35f456b973dc67f08cd",
+    "baselines.py": "6684611d4b596aefa12411836e539bd0ee29995ba3d0da45f8ac6e36c68ace52",
+    "dataset.py": "3be631418621e088ff468b9614df85b05863cd245f5df08a7c6695d318a7a3c3",
+    "information.py": "ee5893afa914933a5fe7a75abe0df0eb70b114df94831d944c2c9860ce189abe",
+    "learned.py": "d4357e36564973d2b954146b3c150bf11cea82ab6787a1e8730a6ac70b48dc9c",
+    "model_client.py": "68ccfbd8e02b9355537c32b11cbf6c3b76904bf45069ecc3e60a430da5185734",
+    "program.py": "9d3d29365fda096ef4b1046feaa1b8ea98991334d9b723d4048126d5d1679671",
+    "runner.py": "8a06e3f1b60bc4896e036d175649c97658667449c6ca1f09eed0f6eac631d1be",
+    "tests/test_baselines.py": "a488e72cdca5ad7ff724f6e0680f385e9a542dd72c630c3777a5c1cc9f62031c",
+    "tests/test_dataset.py": "5fb17a7e6a2710eb5440d993bd0790d699ed2cf6e5911a78329d5f3aa4ef1848",
+    "tests/test_information.py": "b6be571aad2c6b95493c55bfad3ac331ef65df1ff5cccc4e39826402500ffd00",
+    "tests/test_learned.py": "153ae8da4f3d9630bf2dcc26c02a3958c5f5e469b0e8b8e5c93bd1daf48e8115",
+    "tests/test_model_client.py": "de7c89651db05c5f982fdf218d54a0d139a15d58b5690af3a8d6c0c2c5a0aa27",
+    "tests/test_program.py": "7997458089a1db152da6486ac8b96fa093e7d7c958dc14892951d1c6303df595",
+    "tests/test_runner.py": "fd578361fb5bd99cc53e80b17b799b70bc19252d0aa68db2dc884cc731ce028d",
+    "tests/test_worlds.py": "afcc22df1608ebf1d1d3f8501b3752af02756a9d2054a1218361ebe2b92fb0f5",
+    "worlds.py": "24605b7e7faf94d76a336db6842db790ad3af852d00db364d4cb194b6cb938b6"
+  },
+  "value_of_information": {
+    "fixture": "four equiprobable hidden bit pairs; guess XOR; correct=1; each bit query costs 1/10",
+    "one_query_budget_value": "1/2",
+    "one_step_voc": {
+      "bit_0": "-1/10",
+      "bit_1": "-1/10"
+    },
+    "stop_value": "1/2",
+    "two_query_plan": {
+      "action": null,
+      "branches": {
+        "0": {
+          "action": null,
+          "branches": {
+            "0": {
+              "action": "0",
+              "branches": {},
+              "kind": "stop",
+              "query": null,
+              "value": "1"
+            },
+            "1": {
+              "action": "1",
+              "branches": {},
+              "kind": "stop",
+              "query": null,
+              "value": "1"
+            }
+          },
+          "kind": "query",
+          "query": "bit_1",
+          "value": "9/10"
+        },
+        "1": {
+          "action": null,
+          "branches": {
+            "0": {
+              "action": "1",
+              "branches": {},
+              "kind": "stop",
+              "query": null,
+              "value": "1"
+            },
+            "1": {
+              "action": "0",
+              "branches": {},
+              "kind": "stop",
+              "query": null,
+              "value": "1"
+            }
+          },
+          "kind": "query",
+          "query": "bit_1",
+          "value": "9/10"
+        }
+      },
+      "kind": "query",
+      "query": "bit_0",
+      "value": "4/5"
+    }
+  },
+  "verified_policy_receipts": 1152
+}
