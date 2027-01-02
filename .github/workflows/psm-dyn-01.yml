@@ -1,0 +1,26 @@
+name: PSM-DYN-01 CPU
+on:
+  pull_request:
+    paths:
+      - 'psm_dyn_01/**'
+      - '.github/workflows/psm-dyn-01.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  synthetic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install torch==2.10.0 --index-url https://download.pytorch.org/whl/cpu
+      - run: python psm_dyn_01/gym.py --seeds 1 --epochs 25 --train 512 --eval 128 --out artifacts/psm_dyn_01/results.json
+      - run: python psm_dyn_01/matched.py --seeds 5 --epochs 45 --train 768 --eval 256 --out artifacts/psm_dyn_01/matched.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: psm-dyn-01-cpu-results
+          path: artifacts/psm_dyn_01/*.json
+          if-no-files-found: error
