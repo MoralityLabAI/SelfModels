@@ -1,0 +1,28 @@
+name: AMS-03 continuation value qualification
+on:
+  pull_request:
+    paths:
+      - 'research/ams02/**'
+      - 'research/ams03/**'
+      - '.github/workflows/ams03.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  qualification:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Fit train-only value models and evaluate frozen holdouts
+        run: node research/ams03/ams03.mjs ams03-results
+      - name: Audit train receipts and recompute exported counterfactual values
+        run: node research/ams03/audit.mjs ams03-results
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ams03-train-and-report
+          path: ams03-results/
+          retention-days: 30
